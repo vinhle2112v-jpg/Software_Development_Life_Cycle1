@@ -257,14 +257,25 @@ def evaluate(root, fid, base, env):
             require(type(target) == int and target > 0, "idle seconds")
         for layer in item["layers"]:
             expected.setdefault(layer, set()).add(k)
+    from .artifacts import index
+
+    artifacts = index(root, workspace(root)[0], fid)
     for layer, keys in expected.items():
         path = inside(root, ".spec/security-maps/" + fid + "/" + layer + ".json")
         data = readfile(path) if path.is_file() else {}
         require(type(data) == dict, "invalid map")
         observed[layer] = data
         for k in sorted(keys | data.keys()):
-            if k not in keys or not compare(
-                CP[k]["mode"], policy[k]["target"], data.get(k)
+            if (
+                k not in keys
+                or (
+                    k == "CP-16"
+                    and (
+                        type(data.get(k)) != str
+                        or artifacts.get(data[k], {}).get("kind") != "evidence"
+                    )
+                )
+                or not compare(CP[k]["mode"], policy[k]["target"], data.get(k))
             ):
                 issues.append(
                     dict(
@@ -277,7 +288,7 @@ def evaluate(root, fid, base, env):
     return dict(
         status="BLOCKED" if issues else "MATCHED",
         issues=issues,
-        digest=digest([p, observed]),
+        digest=digest([p, observed, artifacts]),
         profile=p,
         checks={k: CP[k]["field"] for k in policy},
     )
@@ -344,12 +355,15 @@ def check(plan, d):
     )
     for k, g in d["groups"].items():
         require(g["control"] == CARDS[k]["control"], "wrong control")
-        ident(g["test"])
-        ident(g["task"])
+        from .artifacts import resolve
+
+        resolve(plan, "test", g["test"])
+        resolve(plan, "task", g["task"])
     ids = set()
     for k, c in d["contracts"].items():
         require(ident(c["id"]) not in ids, "duplicate security contract")
         ids.add(c["id"])
+        resolve(plan, "requirement", c["requirement"])
         for field in c.keys() & p["inherited"].keys():
             require(c[field] == p["inherited"][field], "privacy mismatch " + field)
     if "SC-07" in d["contracts"] and "CP-03" in p["cross"]["profile"]["policy"]:

@@ -1,6 +1,8 @@
-# SDLC Skills 31.12.0 · Từ ý tưởng đến bảo trì và quản lý thay đổi
+# SDLC Skills 32.11.0 · Từ ý tưởng đến bảo trì và quản lý thay đổi
 
-[Kiểm toán v31.12.0 và lệnh chạy](audit/README.md) · [Kết quả kiểm thử v30.0.0](audit/REPORT-v30.md)
+[Cài đặt, nâng cấp và sử dụng v32](audit/GUIDE-v32.md) · [Báo cáo tái kiểm toán v32](audit/REPORT-v32.md)
+
+[Kiểm toán gốc v31 và lệnh chạy](audit/README.md) · [Kết quả kiểm thử v30.0.0](audit/REPORT-v30.md)
 
 [Điều phối v30.0.0 · Engineering Pack Orchestration & Optimization](engineering/packs/orchestration.md) · [Danh mục và cách nâng cấp](engineering/packs/README.md)
 

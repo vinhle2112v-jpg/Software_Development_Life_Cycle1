@@ -1,0 +1,2261 @@
+{
+  "id": "AR-09",
+  "title": "Kiến thức",
+  "data": {
+    "knowledge": {
+      "fundamentals-guide": {
+        "domain": "fundamentals",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 590
+      },
+      "architecture-guide": {
+        "domain": "architecture",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 635
+      },
+      "backend-guide": {
+        "domain": "backend",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 627
+      },
+      "frontend-guide": {
+        "domain": "frontend",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [
+          "semantic-html"
+        ],
+        "references": 2,
+        "bodyBytes": 616
+      },
+      "database-guide": {
+        "domain": "database",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 627
+      },
+      "api-guide": {
+        "domain": "api",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [
+          "http-semantics"
+        ],
+        "references": 2,
+        "bodyBytes": 620
+      },
+      "security-guide": {
+        "domain": "security",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 635
+      },
+      "privacy-guide": {
+        "domain": "privacy",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 608
+      },
+      "ux-guide": {
+        "domain": "ux",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 592
+      },
+      "quality-guide": {
+        "domain": "quality",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [
+          "coverage-check"
+        ],
+        "references": 2,
+        "bodyBytes": 616
+      },
+      "performance-guide": {
+        "domain": "performance",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 588
+      },
+      "reliability-guide": {
+        "domain": "reliability",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [
+          "bounded-retry"
+        ],
+        "references": 2,
+        "bodyBytes": 615
+      },
+      "devops-guide": {
+        "domain": "devops",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 587
+      },
+      "infrastructure-guide": {
+        "domain": "infrastructure",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 611
+      },
+      "observability-guide": {
+        "domain": "observability",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 605
+      },
+      "mobile-guide": {
+        "domain": "mobile",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 599
+      },
+      "desktop-guide": {
+        "domain": "desktop",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 590
+      },
+      "data-guide": {
+        "domain": "data",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 610
+      },
+      "ai-guide": {
+        "domain": "ai",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 601
+      },
+      "platform-guide": {
+        "domain": "platform",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 610
+      },
+      "semantic-html": {
+        "domain": "frontend",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 1,
+        "bodyBytes": 575
+      },
+      "http-semantics": {
+        "domain": "api",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 1,
+        "bodyBytes": 567
+      },
+      "bounded-retry": {
+        "domain": "reliability",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 578
+      },
+      "shared-secret": {
+        "domain": "security",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 585
+      },
+      "coverage-check": {
+        "domain": "quality",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 576
+      },
+      "source-of-truth": {
+        "domain": "fundamentals",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 558
+      },
+      "browser-trace": {
+        "domain": "performance",
+        "origin": "internal:engineering/13.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 597
+      },
+      "be-01": {
+        "domain": "backend",
+        "origin": "internal:backend/14.0.0",
+        "expires": "release-bound",
+        "depends": [
+          "http-semantics"
+        ],
+        "references": 3,
+        "bodyBytes": 1197
+      },
+      "be-02": {
+        "domain": "backend",
+        "origin": "internal:backend/14.0.0",
+        "expires": "release-bound",
+        "depends": [
+          "be-01"
+        ],
+        "references": 2,
+        "bodyBytes": 1117
+      },
+      "be-03": {
+        "domain": "backend",
+        "origin": "internal:backend/14.1.0",
+        "expires": "release-bound",
+        "depends": [
+          "be-21"
+        ],
+        "references": 2,
+        "bodyBytes": 1167
+      },
+      "be-04": {
+        "domain": "backend",
+        "origin": "internal:backend/14.1.0",
+        "expires": "release-bound",
+        "depends": [
+          "be-21"
+        ],
+        "references": 3,
+        "bodyBytes": 1159
+      },
+      "be-05": {
+        "domain": "backend",
+        "origin": "internal:backend/14.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 1,
+        "bodyBytes": 984
+      },
+      "be-06": {
+        "domain": "backend",
+        "origin": "internal:backend/14.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 1,
+        "bodyBytes": 949
+      },
+      "be-07": {
+        "domain": "backend",
+        "origin": "internal:backend/14.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 1040
+      },
+      "be-08": {
+        "domain": "backend",
+        "origin": "internal:backend/14.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 1086
+      },
+      "be-09": {
+        "domain": "backend",
+        "origin": "internal:backend/14.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 1216
+      },
+      "be-10": {
+        "domain": "backend",
+        "origin": "internal:backend/14.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 4,
+        "bodyBytes": 1294
+      },
+      "be-11": {
+        "domain": "backend",
+        "origin": "internal:backend/14.2.0",
+        "expires": "release-bound",
+        "depends": [
+          "be-10"
+        ],
+        "references": 2,
+        "bodyBytes": 1094
+      },
+      "be-12": {
+        "domain": "backend",
+        "origin": "internal:backend/14.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 5,
+        "bodyBytes": 1397
+      },
+      "be-13": {
+        "domain": "backend",
+        "origin": "internal:backend/14.2.0",
+        "expires": "release-bound",
+        "depends": [
+          "be-10"
+        ],
+        "references": 3,
+        "bodyBytes": 1237
+      },
+      "be-14": {
+        "domain": "backend",
+        "origin": "internal:backend/14.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 1091
+      },
+      "be-15": {
+        "domain": "backend",
+        "origin": "internal:backend/14.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 1218
+      },
+      "be-16": {
+        "domain": "backend",
+        "origin": "internal:backend/14.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 4,
+        "bodyBytes": 1374
+      },
+      "be-17": {
+        "domain": "backend",
+        "origin": "internal:backend/14.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 1079
+      },
+      "be-18": {
+        "domain": "backend",
+        "origin": "internal:backend/14.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 6,
+        "bodyBytes": 1660
+      },
+      "be-19": {
+        "domain": "backend",
+        "origin": "internal:backend/14.5.0",
+        "expires": "release-bound",
+        "depends": [
+          "bounded-retry"
+        ],
+        "references": 4,
+        "bodyBytes": 1376
+      },
+      "be-20": {
+        "domain": "backend",
+        "origin": "internal:backend/14.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 6,
+        "bodyBytes": 1549
+      },
+      "be-21": {
+        "domain": "backend",
+        "origin": "internal:backend/14.1.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 1302
+      },
+      "be-22": {
+        "domain": "backend",
+        "origin": "internal:backend/14.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 1255
+      },
+      "be-23": {
+        "domain": "backend",
+        "origin": "internal:backend/14.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 1243
+      },
+      "be-24": {
+        "domain": "backend",
+        "origin": "internal:backend/14.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 5,
+        "bodyBytes": 1520
+      },
+      "fe-01": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.0.0",
+        "expires": "release-bound",
+        "depends": [
+          "semantic-html"
+        ],
+        "references": 3,
+        "bodyBytes": 732
+      },
+      "fe-02": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.0.0",
+        "expires": "release-bound",
+        "depends": [
+          "fe-01"
+        ],
+        "references": 5,
+        "bodyBytes": 771
+      },
+      "fe-03": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.1.0",
+        "expires": "release-bound",
+        "depends": [
+          "fe-02"
+        ],
+        "references": 3,
+        "bodyBytes": 808
+      },
+      "fe-04": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.1.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 749
+      },
+      "fe-05": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 745
+      },
+      "fe-06": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 830
+      },
+      "fe-07": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 778
+      },
+      "fe-08": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 721
+      },
+      "fe-09": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 757
+      },
+      "fe-10": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.5.0",
+        "expires": "release-bound",
+        "depends": [
+          "semantic-html"
+        ],
+        "references": 3,
+        "bodyBytes": 776
+      },
+      "fe-11": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 729
+      },
+      "fe-12": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.7.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 742
+      },
+      "fe-13": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.7.0",
+        "expires": "release-bound",
+        "depends": [
+          "coverage-check"
+        ],
+        "references": 3,
+        "bodyBytes": 753
+      },
+      "fe-14": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 726
+      },
+      "fe-15": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 724
+      },
+      "fe-16": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 759
+      },
+      "fe-17": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.4.0",
+        "expires": "release-bound",
+        "depends": [
+          "fe-14"
+        ],
+        "references": 3,
+        "bodyBytes": 773
+      },
+      "fe-18": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.4.0",
+        "expires": "release-bound",
+        "depends": [
+          "fe-10"
+        ],
+        "references": 3,
+        "bodyBytes": 782
+      },
+      "fe-19": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 754
+      },
+      "fe-20": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 754
+      },
+      "fe-21": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 788
+      },
+      "fe-22": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 752
+      },
+      "fe-23": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 3,
+        "bodyBytes": 771
+      },
+      "fe-24": {
+        "domain": "frontend",
+        "origin": "internal:frontend/15.6.0",
+        "expires": "release-bound",
+        "depends": [
+          "fe-07"
+        ],
+        "references": 3,
+        "bodyBytes": 798
+      },
+      "db-01": {
+        "domain": "database",
+        "origin": "internal:database/16.1.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 642
+      },
+      "db-02": {
+        "domain": "database",
+        "origin": "internal:database/16.1.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 637
+      },
+      "db-03": {
+        "domain": "database",
+        "origin": "internal:database/16.1.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 617
+      },
+      "db-04": {
+        "domain": "database",
+        "origin": "internal:database/16.1.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 603
+      },
+      "db-05": {
+        "domain": "database",
+        "origin": "internal:database/16.1.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 600
+      },
+      "db-06": {
+        "domain": "database",
+        "origin": "internal:database/16.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 620
+      },
+      "db-07": {
+        "domain": "database",
+        "origin": "internal:database/16.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 604
+      },
+      "db-08": {
+        "domain": "database",
+        "origin": "internal:database/16.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 645
+      },
+      "db-09": {
+        "domain": "database",
+        "origin": "internal:database/16.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 610
+      },
+      "db-10": {
+        "domain": "database",
+        "origin": "internal:database/16.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 606
+      },
+      "db-11": {
+        "domain": "database",
+        "origin": "internal:database/16.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 612
+      },
+      "db-12": {
+        "domain": "database",
+        "origin": "internal:database/16.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 628
+      },
+      "db-13": {
+        "domain": "database",
+        "origin": "internal:database/16.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 583
+      },
+      "db-14": {
+        "domain": "database",
+        "origin": "internal:database/16.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 585
+      },
+      "db-15": {
+        "domain": "database",
+        "origin": "internal:database/16.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 596
+      },
+      "db-16": {
+        "domain": "database",
+        "origin": "internal:database/16.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 633
+      },
+      "db-17": {
+        "domain": "database",
+        "origin": "internal:database/16.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 643
+      },
+      "db-18": {
+        "domain": "database",
+        "origin": "internal:database/16.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 597
+      },
+      "db-19": {
+        "domain": "database",
+        "origin": "internal:database/16.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 610
+      },
+      "db-20": {
+        "domain": "database",
+        "origin": "internal:database/16.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 618
+      },
+      "db-21": {
+        "domain": "database",
+        "origin": "internal:database/16.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 597
+      },
+      "db-22": {
+        "domain": "database",
+        "origin": "internal:database/16.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 615
+      },
+      "db-23": {
+        "domain": "database",
+        "origin": "internal:database/16.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 652
+      },
+      "db-24": {
+        "domain": "database",
+        "origin": "internal:database/16.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 625
+      },
+      "db-25": {
+        "domain": "database",
+        "origin": "internal:database/16.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 635
+      },
+      "db-26": {
+        "domain": "database",
+        "origin": "internal:database/16.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 637
+      },
+      "db-27": {
+        "domain": "database",
+        "origin": "internal:database/16.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 636
+      },
+      "db-28": {
+        "domain": "database",
+        "origin": "internal:database/16.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 629
+      },
+      "db-29": {
+        "domain": "database",
+        "origin": "internal:database/16.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 610
+      },
+      "db-30": {
+        "domain": "database",
+        "origin": "internal:database/16.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 609
+      },
+      "sec-01": {
+        "domain": "security",
+        "origin": "internal:security/17.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 589
+      },
+      "sec-02": {
+        "domain": "security",
+        "origin": "internal:security/17.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 595
+      },
+      "sec-03": {
+        "domain": "security",
+        "origin": "internal:security/17.1.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 622
+      },
+      "sec-04": {
+        "domain": "security",
+        "origin": "internal:security/17.1.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 637
+      },
+      "sec-05": {
+        "domain": "security",
+        "origin": "internal:security/17.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 590
+      },
+      "sec-06": {
+        "domain": "security",
+        "origin": "internal:security/17.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 632
+      },
+      "sec-07": {
+        "domain": "security",
+        "origin": "internal:security/17.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 605
+      },
+      "sec-08": {
+        "domain": "security",
+        "origin": "internal:security/17.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 611
+      },
+      "sec-09": {
+        "domain": "security",
+        "origin": "internal:security/17.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 618
+      },
+      "sec-10": {
+        "domain": "security",
+        "origin": "internal:security/17.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 586
+      },
+      "sec-11": {
+        "domain": "security",
+        "origin": "internal:security/17.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 601
+      },
+      "sec-12": {
+        "domain": "security",
+        "origin": "internal:security/17.2.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 599
+      },
+      "sec-13": {
+        "domain": "security",
+        "origin": "internal:security/17.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 598
+      },
+      "sec-14": {
+        "domain": "security",
+        "origin": "internal:security/17.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 619
+      },
+      "sec-15": {
+        "domain": "security",
+        "origin": "internal:security/17.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 601
+      },
+      "sec-16": {
+        "domain": "security",
+        "origin": "internal:security/17.3.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 609
+      },
+      "sec-17": {
+        "domain": "security",
+        "origin": "internal:security/17.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 596
+      },
+      "sec-18": {
+        "domain": "security",
+        "origin": "internal:security/17.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 591
+      },
+      "sec-19": {
+        "domain": "security",
+        "origin": "internal:security/17.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 589
+      },
+      "sec-20": {
+        "domain": "security",
+        "origin": "internal:security/17.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 610
+      },
+      "sec-21": {
+        "domain": "security",
+        "origin": "internal:security/17.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 596
+      },
+      "sec-22": {
+        "domain": "security",
+        "origin": "internal:security/17.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 609
+      },
+      "sec-23": {
+        "domain": "security",
+        "origin": "internal:security/17.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 606
+      },
+      "sec-24": {
+        "domain": "security",
+        "origin": "internal:security/17.4.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 594
+      },
+      "sec-25": {
+        "domain": "security",
+        "origin": "internal:security/17.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 617
+      },
+      "sec-26": {
+        "domain": "security",
+        "origin": "internal:security/17.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 631
+      },
+      "sec-27": {
+        "domain": "security",
+        "origin": "internal:security/17.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 640
+      },
+      "sec-28": {
+        "domain": "security",
+        "origin": "internal:security/17.5.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 624
+      },
+      "sec-29": {
+        "domain": "privacy",
+        "origin": "internal:security/17.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 591
+      },
+      "sec-30": {
+        "domain": "privacy",
+        "origin": "internal:security/17.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 612
+      },
+      "sec-31": {
+        "domain": "privacy",
+        "origin": "internal:security/17.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 632
+      },
+      "sec-32": {
+        "domain": "privacy",
+        "origin": "internal:security/17.6.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 626
+      },
+      "sec-33": {
+        "domain": "privacy",
+        "origin": "internal:security/17.7.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 603
+      },
+      "sec-34": {
+        "domain": "privacy",
+        "origin": "internal:security/17.7.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 600
+      },
+      "sec-35": {
+        "domain": "privacy",
+        "origin": "internal:security/17.7.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 622
+      },
+      "sec-36": {
+        "domain": "privacy",
+        "origin": "internal:security/17.7.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 620
+      },
+      "sec-37": {
+        "domain": "security",
+        "origin": "internal:security/17.8.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 600
+      },
+      "sec-38": {
+        "domain": "security",
+        "origin": "internal:security/17.8.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 592
+      },
+      "sec-39": {
+        "domain": "security",
+        "origin": "internal:security/17.8.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 606
+      },
+      "sec-40": {
+        "domain": "security",
+        "origin": "internal:security/17.8.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 573
+      },
+      "sec-41": {
+        "domain": "security",
+        "origin": "internal:security/17.9.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 597
+      },
+      "sec-42": {
+        "domain": "security",
+        "origin": "internal:security/17.9.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 587
+      },
+      "sec-43": {
+        "domain": "security",
+        "origin": "internal:security/17.9.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 576
+      },
+      "sec-44": {
+        "domain": "security",
+        "origin": "internal:security/17.9.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 627
+      },
+      "sec-45": {
+        "domain": "security",
+        "origin": "internal:security/17.10.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 624
+      },
+      "sec-46": {
+        "domain": "security",
+        "origin": "internal:security/17.10.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 593
+      },
+      "sec-47": {
+        "domain": "security",
+        "origin": "internal:security/17.10.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 632
+      },
+      "sec-48": {
+        "domain": "security",
+        "origin": "internal:security/17.10.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 607
+      },
+      "architecture-01": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 699
+      },
+      "architecture-02": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 741
+      },
+      "architecture-03": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 691
+      },
+      "architecture-04": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 691
+      },
+      "architecture-05": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 723
+      },
+      "architecture-06": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 699
+      },
+      "architecture-07": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 705
+      },
+      "architecture-08": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 697
+      },
+      "architecture-09": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 700
+      },
+      "architecture-10": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 702
+      },
+      "architecture-11": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 698
+      },
+      "architecture-12": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 716
+      },
+      "architecture-13": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 702
+      },
+      "architecture-14": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 746
+      },
+      "architecture-15": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 720
+      },
+      "architecture-16": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 724
+      },
+      "architecture-17": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 696
+      },
+      "architecture-18": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 677
+      },
+      "architecture-19": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 710
+      },
+      "architecture-20": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 723
+      },
+      "architecture-21": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 664
+      },
+      "architecture-22": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 700
+      },
+      "architecture-23": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 714
+      },
+      "architecture-24": {
+        "domain": "architecture",
+        "origin": "internal:packs/18.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 700
+      },
+      "testing-01": {
+        "domain": "quality",
+        "origin": "internal:packs/19.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 651
+      },
+      "testing-02": {
+        "domain": "quality",
+        "origin": "internal:packs/19.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 637
+      },
+      "testing-03": {
+        "domain": "quality",
+        "origin": "internal:packs/19.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 629
+      },
+      "testing-04": {
+        "domain": "quality",
+        "origin": "internal:packs/19.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 634
+      },
+      "testing-05": {
+        "domain": "quality",
+        "origin": "internal:packs/19.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 652
+      },
+      "testing-06": {
+        "domain": "quality",
+        "origin": "internal:packs/19.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 655
+      },
+      "testing-07": {
+        "domain": "quality",
+        "origin": "internal:packs/19.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 654
+      },
+      "testing-08": {
+        "domain": "quality",
+        "origin": "internal:packs/19.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 693
+      },
+      "devops-01": {
+        "domain": "devops",
+        "origin": "internal:packs/20.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 624
+      },
+      "devops-02": {
+        "domain": "devops",
+        "origin": "internal:packs/20.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 653
+      },
+      "devops-03": {
+        "domain": "devops",
+        "origin": "internal:packs/20.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 658
+      },
+      "devops-04": {
+        "domain": "devops",
+        "origin": "internal:packs/20.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 674
+      },
+      "devops-05": {
+        "domain": "devops",
+        "origin": "internal:packs/20.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 653
+      },
+      "devops-06": {
+        "domain": "devops",
+        "origin": "internal:packs/20.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 662
+      },
+      "devops-07": {
+        "domain": "devops",
+        "origin": "internal:packs/20.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 688
+      },
+      "devops-08": {
+        "domain": "devops",
+        "origin": "internal:packs/20.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 651
+      },
+      "cloud-01": {
+        "domain": "platform",
+        "origin": "internal:packs/21.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 677
+      },
+      "cloud-02": {
+        "domain": "platform",
+        "origin": "internal:packs/21.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 653
+      },
+      "cloud-03": {
+        "domain": "platform",
+        "origin": "internal:packs/21.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 663
+      },
+      "cloud-04": {
+        "domain": "platform",
+        "origin": "internal:packs/21.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 653
+      },
+      "cloud-05": {
+        "domain": "platform",
+        "origin": "internal:packs/21.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 635
+      },
+      "cloud-06": {
+        "domain": "platform",
+        "origin": "internal:packs/21.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 665
+      },
+      "cloud-07": {
+        "domain": "platform",
+        "origin": "internal:packs/21.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 658
+      },
+      "cloud-08": {
+        "domain": "platform",
+        "origin": "internal:packs/21.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 659
+      },
+      "sre-01": {
+        "domain": "observability",
+        "origin": "internal:packs/22.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 624
+      },
+      "sre-02": {
+        "domain": "observability",
+        "origin": "internal:packs/22.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 645
+      },
+      "sre-03": {
+        "domain": "observability",
+        "origin": "internal:packs/22.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 632
+      },
+      "sre-04": {
+        "domain": "observability",
+        "origin": "internal:packs/22.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 625
+      },
+      "sre-05": {
+        "domain": "observability",
+        "origin": "internal:packs/22.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 625
+      },
+      "sre-06": {
+        "domain": "observability",
+        "origin": "internal:packs/22.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 616
+      },
+      "sre-07": {
+        "domain": "observability",
+        "origin": "internal:packs/22.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 603
+      },
+      "sre-08": {
+        "domain": "observability",
+        "origin": "internal:packs/22.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 629
+      },
+      "design-01": {
+        "domain": "ux",
+        "origin": "internal:packs/23.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 719
+      },
+      "design-02": {
+        "domain": "ux",
+        "origin": "internal:packs/23.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 642
+      },
+      "design-03": {
+        "domain": "ux",
+        "origin": "internal:packs/23.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 697
+      },
+      "design-04": {
+        "domain": "ux",
+        "origin": "internal:packs/23.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 664
+      },
+      "design-05": {
+        "domain": "ux",
+        "origin": "internal:packs/23.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 683
+      },
+      "design-06": {
+        "domain": "ux",
+        "origin": "internal:packs/23.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 641
+      },
+      "design-07": {
+        "domain": "ux",
+        "origin": "internal:packs/23.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 716
+      },
+      "design-08": {
+        "domain": "ux",
+        "origin": "internal:packs/23.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 664
+      },
+      "mobile-01": {
+        "domain": "mobile",
+        "origin": "internal:packs/24.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 706
+      },
+      "mobile-02": {
+        "domain": "mobile",
+        "origin": "internal:packs/24.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 658
+      },
+      "mobile-03": {
+        "domain": "mobile",
+        "origin": "internal:packs/24.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 678
+      },
+      "mobile-04": {
+        "domain": "mobile",
+        "origin": "internal:packs/24.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 672
+      },
+      "mobile-05": {
+        "domain": "mobile",
+        "origin": "internal:packs/24.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 664
+      },
+      "mobile-06": {
+        "domain": "mobile",
+        "origin": "internal:packs/24.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 670
+      },
+      "mobile-07": {
+        "domain": "mobile",
+        "origin": "internal:packs/24.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 660
+      },
+      "mobile-08": {
+        "domain": "mobile",
+        "origin": "internal:packs/24.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 660
+      },
+      "api-01": {
+        "domain": "api",
+        "origin": "internal:packs/25.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 646
+      },
+      "api-02": {
+        "domain": "api",
+        "origin": "internal:packs/25.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 642
+      },
+      "api-03": {
+        "domain": "api",
+        "origin": "internal:packs/25.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 652
+      },
+      "api-04": {
+        "domain": "api",
+        "origin": "internal:packs/25.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 663
+      },
+      "api-05": {
+        "domain": "api",
+        "origin": "internal:packs/25.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 652
+      },
+      "api-06": {
+        "domain": "api",
+        "origin": "internal:packs/25.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 626
+      },
+      "api-07": {
+        "domain": "api",
+        "origin": "internal:packs/25.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 670
+      },
+      "api-08": {
+        "domain": "api",
+        "origin": "internal:packs/25.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 659
+      },
+      "distributed-01": {
+        "domain": "reliability",
+        "origin": "internal:packs/26.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 634
+      },
+      "distributed-02": {
+        "domain": "reliability",
+        "origin": "internal:packs/26.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 672
+      },
+      "distributed-03": {
+        "domain": "reliability",
+        "origin": "internal:packs/26.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 619
+      },
+      "distributed-04": {
+        "domain": "reliability",
+        "origin": "internal:packs/26.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 651
+      },
+      "distributed-05": {
+        "domain": "reliability",
+        "origin": "internal:packs/26.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 617
+      },
+      "distributed-06": {
+        "domain": "reliability",
+        "origin": "internal:packs/26.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 646
+      },
+      "distributed-07": {
+        "domain": "reliability",
+        "origin": "internal:packs/26.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 641
+      },
+      "distributed-08": {
+        "domain": "reliability",
+        "origin": "internal:packs/26.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 633
+      },
+      "ai-01": {
+        "domain": "ai",
+        "origin": "internal:packs/27.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 685
+      },
+      "ai-02": {
+        "domain": "ai",
+        "origin": "internal:packs/27.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 690
+      },
+      "ai-03": {
+        "domain": "ai",
+        "origin": "internal:packs/27.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 691
+      },
+      "ai-04": {
+        "domain": "ai",
+        "origin": "internal:packs/27.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 685
+      },
+      "ai-05": {
+        "domain": "ai",
+        "origin": "internal:packs/27.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 714
+      },
+      "ai-06": {
+        "domain": "ai",
+        "origin": "internal:packs/27.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 706
+      },
+      "ai-07": {
+        "domain": "ai",
+        "origin": "internal:packs/27.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 714
+      },
+      "ai-08": {
+        "domain": "ai",
+        "origin": "internal:packs/27.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 680
+      },
+      "performance-01": {
+        "domain": "performance",
+        "origin": "internal:packs/28.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 676
+      },
+      "performance-02": {
+        "domain": "performance",
+        "origin": "internal:packs/28.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 611
+      },
+      "performance-03": {
+        "domain": "performance",
+        "origin": "internal:packs/28.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 685
+      },
+      "performance-04": {
+        "domain": "performance",
+        "origin": "internal:packs/28.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 636
+      },
+      "performance-05": {
+        "domain": "performance",
+        "origin": "internal:packs/28.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 632
+      },
+      "performance-06": {
+        "domain": "performance",
+        "origin": "internal:packs/28.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 670
+      },
+      "performance-07": {
+        "domain": "performance",
+        "origin": "internal:packs/28.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 663
+      },
+      "performance-08": {
+        "domain": "performance",
+        "origin": "internal:packs/28.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 682
+      },
+      "maintenance-01": {
+        "domain": "quality",
+        "origin": "internal:packs/29.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 670
+      },
+      "maintenance-02": {
+        "domain": "quality",
+        "origin": "internal:packs/29.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 716
+      },
+      "maintenance-03": {
+        "domain": "quality",
+        "origin": "internal:packs/29.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 692
+      },
+      "maintenance-04": {
+        "domain": "quality",
+        "origin": "internal:packs/29.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 706
+      },
+      "maintenance-05": {
+        "domain": "quality",
+        "origin": "internal:packs/29.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 653
+      },
+      "maintenance-06": {
+        "domain": "quality",
+        "origin": "internal:packs/29.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 678
+      },
+      "maintenance-07": {
+        "domain": "quality",
+        "origin": "internal:packs/29.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 708
+      },
+      "maintenance-08": {
+        "domain": "quality",
+        "origin": "internal:packs/29.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 705
+      },
+      "orchestration-01": {
+        "domain": "platform",
+        "origin": "internal:packs/30.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 732
+      },
+      "orchestration-02": {
+        "domain": "platform",
+        "origin": "internal:packs/30.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 709
+      },
+      "orchestration-03": {
+        "domain": "platform",
+        "origin": "internal:packs/30.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 743
+      },
+      "orchestration-04": {
+        "domain": "platform",
+        "origin": "internal:packs/30.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 696
+      },
+      "orchestration-05": {
+        "domain": "platform",
+        "origin": "internal:packs/30.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 687
+      },
+      "orchestration-06": {
+        "domain": "platform",
+        "origin": "internal:packs/30.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 739
+      },
+      "orchestration-07": {
+        "domain": "platform",
+        "origin": "internal:packs/30.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 701
+      },
+      "orchestration-08": {
+        "domain": "platform",
+        "origin": "internal:packs/30.0.0",
+        "expires": "release-bound",
+        "depends": [],
+        "references": 2,
+        "bodyBytes": 741
+      }
+    },
+    "identicalPractice": []
+  },
+  "rules": {
+    "AUD-29": {
+      "id": "AUD-29",
+      "area": "Kiến thức",
+      "title": "Bao phủ",
+      "probe": "backend.all_reachable",
+      "status": "PASS"
+    },
+    "AUD-30": {
+      "id": "AUD-30",
+      "area": "Kiến thức",
+      "title": "Trùng lặp",
+      "probe": "frontend.cors",
+      "status": "PASS"
+    },
+    "AUD-31": {
+      "id": "AUD-31",
+      "area": "Kiến thức",
+      "title": "Độ mới",
+      "probe": "engineering.expiry",
+      "status": "PASS"
+    },
+    "AUD-32": {
+      "id": "AUD-32",
+      "area": "Kiến thức",
+      "title": "Áp dụng",
+      "probe": "frontend.no_backend",
+      "status": "PASS"
+    }
+  }
+}

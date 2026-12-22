@@ -1,4 +1,4 @@
-# Feature Specification & Contract Management · v31.12.0
+# Feature Specification & Contract Management · v32.11.0
 
 Mỗi chức năng có một ID ổn định, phạm vi riêng, hai bản chốt và chuỗi bằng chứng. Skill Contract 1.8 giữ nguyên phiên bản và có thêm liên kết Feature Contract 1.0. Hồ sơ chức năng bổ sung cho hồ sơ phase. Cả hai lớp kiểm soát đều áp dụng.
 
@@ -89,7 +89,7 @@ Trước khi sửa hãy archive, lưu đường dẫn được trả về và gh
 
 ## Nâng cấp từ 11.4.0
 
-Sao lưu dữ liệu và hoàn tất hoặc đối soát lượt cũ. Cài wheel 31.12.0, chạy update --check rồi update ở repo đã cài theo dự án. Với plugin gốc, cập nhật nguồn marketplace và plugin theo hướng dẫn host. Chạy doctor. Tạo sổ chức năng khi sẵn sàng quản lý các thao tác Phase 4–6. Không dùng lại biên nhận giả lập hay chuyển lượt đang dở giữa phiên bản.
+Sao lưu dữ liệu và hoàn tất hoặc đối soát lượt cũ. Cài wheel 32.11.0, chạy update --check rồi update ở repo đã cài theo dự án. Với plugin gốc, cập nhật nguồn marketplace và plugin theo hướng dẫn host. Chạy doctor. Tạo sổ chức năng khi sẵn sàng quản lý các thao tác Phase 4–6. Không dùng lại biên nhận giả lập hay chuyển lượt đang dở giữa phiên bản.
 
 
 Đọc [Engineering Knowledge 13.6](../../engineering/README.md) để tra nguồn quyết định, phiên bản tài nguyên và điểm chặn của hồ sơ kỹ thuật.

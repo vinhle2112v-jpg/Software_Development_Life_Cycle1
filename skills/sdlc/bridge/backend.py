@@ -62,6 +62,15 @@ def assess_pack(index):
 def selection(raw, values):
     signals = set(raw)
     groups = set(values)
+    # Public pages inherit a quota group even without a server.
+    if (
+        signals <= {"web", "public", "static", "seo"}
+        and not groups.intersection(
+            {"api", "transaction", "data", "events", "dependencies"}
+        )
+        and not any(values.get("quota", {}).values())
+    ):
+        return {}
     if "credentials" in signals:
         signals.add("auth")
     if "finance" in signals:
@@ -221,7 +230,7 @@ def cli(root, op, *args):
             **plan["backend"],
             basis=plan["basis"],
             status=plan["status"],
-            blockers=plan["blockers"]
+            blockers=plan["blockers"],
         )
     if op == "template":
         return rows(plan)

@@ -120,6 +120,10 @@ def check(plan, doc):
             )
             continue
         require(ident(r["test"]) != "EXCLUDED" and ident(r["task"]), "test required")
+        from .artifacts import resolve
+
+        for kind in ("requirement", "task", "test"):
+            resolve(plan, kind, r[kind])
         seen.add(c["pack"])
         if c["mode"] == "zero":
             require(r["limit"] == 0, "fixed zero gate")
@@ -224,7 +228,10 @@ def page(plan, budget, offset):
     return dict(
         items=items,
         basis=plan["basis"],
-        estimatedTokens=(len(encoded(items)) + 2) // 3,
+        # 4 bytes/token for these compact summaries only. Admission above
+        # deliberately retains the conservative 3 byte ceiling.
+        estimatedTokens=(len(encoded(items)) + 3) // 4,
+        reservedTokens=(len(encoded(items)) + 2) // 3,
         next=end if end < len(ids) else None,
         deferred=len(ids) - end,
     )
@@ -247,7 +254,7 @@ def cli(root, op, *args):
             **plan["packs"],
             basis=plan["basis"],
             status=plan["status"],
-            blockers=plan["blockers"]
+            blockers=plan["blockers"],
         )
     if op == "template":
         return rows(plan)

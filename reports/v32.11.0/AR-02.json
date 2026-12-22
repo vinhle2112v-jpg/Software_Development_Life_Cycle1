@@ -1,0 +1,41 @@
+{
+  "id": "AR-02",
+  "title": "Cấu trúc",
+  "data": {
+    "edges": 1984,
+    "links": 3638,
+    "schemas": 116,
+    "wheelFiles": 1759,
+    "issues": []
+  },
+  "rules": {
+    "AUD-01": {
+      "id": "AUD-01",
+      "area": "Cấu trúc",
+      "title": "Tệp",
+      "probe": "core.links",
+      "status": "PASS"
+    },
+    "AUD-02": {
+      "id": "AUD-02",
+      "area": "Cấu trúc",
+      "title": "Registry",
+      "probe": "engineering.diagnostics",
+      "status": "PASS"
+    },
+    "AUD-03": {
+      "id": "AUD-03",
+      "area": "Cấu trúc",
+      "title": "Tham chiếu",
+      "probe": "core.producer",
+      "status": "PASS"
+    },
+    "AUD-04": {
+      "id": "AUD-04",
+      "area": "Cấu trúc",
+      "title": "Phiên bản",
+      "probe": "integration.doctor",
+      "status": "PASS"
+    }
+  }
+}

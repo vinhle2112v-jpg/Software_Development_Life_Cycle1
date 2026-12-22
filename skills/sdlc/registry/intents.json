@@ -26,5 +26,7 @@
   "history": "sdlc",
   "explain": "sdlc",
   "resume": "sdlc",
+  "read": "sdlc",
+  "pause": "sdlc",
   "doctor": "sdlc"
 }

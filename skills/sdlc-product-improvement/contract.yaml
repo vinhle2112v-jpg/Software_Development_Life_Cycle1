@@ -89,7 +89,7 @@ artifacts:
   writes: *id001
   produces: *id001
 contract_version: '1.8'
-version: 31.12.0
+version: 32.11.0
 context:
   strategy: progressive
   budget_policy: inherited

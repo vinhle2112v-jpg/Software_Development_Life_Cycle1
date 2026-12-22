@@ -144,6 +144,8 @@ PAT = [
     ("impact", "ảnh hưởng|tác động"),
     ("trace", "truy vết|truy xuất"),
     ("history", "lịch sử|tại sao"),
+    ("pause", "tạm dừng|tạm ngưng"),
+    ("read", "giải thích|mô tả hiện trạng"),
     ("status", "trạng thái|tiến độ"),
     ("resume", "tiếp tục|khôi phục phiên"),
     ("research", "nghiên cứu|research"),
@@ -153,8 +155,8 @@ PAT = [
     ("test", "kiểm thử|chạy test"),
     ("retire", "ngừng sử dụng"),
     ("fix", "sửa lỗi|vá lỗi"),
-    ("feature", "thêm tính năng"),
-    ("change", "thay đổi|đổi quyền"),
+    ("feature", r"thêm (tính năng|đăng nhập|chức năng|phương thức)"),
+    ("change", "thay đổi|đổi (quyền|màu|tên|giao diện)"),
     ("release", "phát hành|deploy"),
     ("implement", "viết code|lập trình|triển khai code|hiện thực"),
     ("plan", "lập kế hoạch|chia task"),
@@ -171,6 +173,10 @@ def analyze(q):
     check("request", q)
     text = unicodedata.normalize("NFC", q["text"].lower())
     hits = [k for k, v in PAT if re.search(v, text)]
+    if "read" in hits:
+        hits = [k for k in hits if k != "design"]
+    if "pause" in hits:
+        hits = [k for k in hits if k != "status"]
     chosen = q["intent"] if q["intent"] != "auto" else next(iter(hits), "unknown")
     if re.search(
         "chỉ (phân tích|nghiên cứu|xem)|chưa (sửa|code|viết|triển khai)|không (sửa|code|triển khai)|read.only",
@@ -186,6 +192,8 @@ def analyze(q):
         )
     ):
         raise ValueError("NEEDS_INPUT: multiple goals, select explicit intent")
+    if chosen in ("read", "pause"):
+        require(q["mode"] == "read", "preview only")
     if chosen == "unknown":
         raise ValueError("NEEDS_INPUT: clarify goal")
     require(chosen in INT or chosen in B and chosen != "sdlc", "unknown intent")
@@ -485,7 +493,7 @@ def run(l, p, q, a, event):
     )
     require(re.fullmatch("[a-zA-Z0-9_.-]{1,48}", q["id"]), "run id")
     adapter(a, l.a, "read")
-    stamp = digest([p, q, a, l.p, w, opt.CONFIG, "31.12.0"])
+    stamp = digest([p, q, a, l.p, w, opt.CONFIG, "32.11.0"])
     with l.db:
         l.db.execute("BEGIN IMMEDIATE")
         l.db.execute(

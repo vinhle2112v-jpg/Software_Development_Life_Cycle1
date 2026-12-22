@@ -8,7 +8,7 @@ from bridge.cli import dispatch
 
 with tempfile.TemporaryDirectory() as tmp:
     root = Path(tmp)
-    db, _ = runpy.run_path(str(base / "examples/security/demo.py"))["prepare"](root)
+    db, prepared = runpy.run_path(str(base / "examples/security/demo.py"))["prepare"](root)
     for k, v in load(base / "examples/database/maps.json").items():
         save(root / f".spec/data-maps/LOGIN/{k}.json", v)
     save(
@@ -25,7 +25,7 @@ with tempfile.TemporaryDirectory() as tmp:
     d = runpy.run_path(str(base / "examples/engineering/demo.py"))["draft"](root)
     for name in ("frontend", "backend", "database"):
         d[name] = load(base / f"examples/{name}/login-review.json")
-    d["security"] = load(base / "examples/security/review.json")
+    d["security"] = prepared["security"]
     for k, g in d["packs"].items():
         g.update(
             test="TEST-" + k,

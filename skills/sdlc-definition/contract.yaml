@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-definition
-version: 31.12.0
+version: 32.11.0
 phase: 2
 trigger: Điều phối Phase 2 từ phạm vi được duyệt tới đặc tả có thể nghiệm thu. Dùng
   cho tính năng mới hoặc sửa đặc tả cần phối hợp nhiều bước.

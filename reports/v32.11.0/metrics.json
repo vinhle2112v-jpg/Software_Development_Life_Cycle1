@@ -1,0 +1,44 @@
+{
+  "M01": {
+    "issues": 0,
+    "files": 1772
+  },
+  "M02": {
+    "inventoried": 121,
+    "direct": 120,
+    "agent": "NOT_VERIFIED"
+  },
+  "M03": {
+    "labeledDecisions": 122,
+    "production": "NOT_VERIFIED"
+  },
+  "M04": {
+    "schemas": 116,
+    "suite": "PASS"
+  },
+  "M05": 1.0,
+  "M06": 1.0,
+  "M07": {
+    "rejectedBrokenLinks": 12,
+    "total": 12
+  },
+  "M08": {
+    "mixed": "PASS",
+    "changedBlocked": 5
+  },
+  "M09": {
+    "estimate": 43807,
+    "offline": 43952,
+    "modelCost": "NOT_VERIFIED"
+  },
+  "M10": {
+    "FI-16": "PASS",
+    "FI-19": "PASS",
+    "FI-20": "PASS"
+  },
+  "M11": {
+    "count": 324,
+    "status": "PASS"
+  },
+  "M12": "NOT_VERIFIED"
+}

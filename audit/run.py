@@ -158,6 +158,22 @@ def simulate(case, token_inputs=None):
             blocked(lambda: P.select(set(), {}, dict(specialties=["invalid"]))),
         )
         F.save(root / E.PROFILE, dict(profile, packs_review=True))
+        records = {"REQ-" + sid: dict(kind="requirement", body=case["brief"])}
+        for k in pack["selected"]:
+            for kind in ("task", "test"):
+                records[kind.upper() + "-" + k] = dict(
+                    kind=kind, body=kind + " " + P.CARDS[k]["title"]
+                )
+        F.save(
+            root / ".spec/trace/DEMO.json",
+            dict(
+                project=data["project"],
+                scope=sid,
+                feature="DEMO",
+                version=f["version"],
+                records=records,
+            ),
+        )
         pinned = E.route(root, "DEMO")[0]
         test("review active", True, pinned["packs"]["required"])
         test("profile changes basis", True, pinned["basis"] != plan["basis"])
@@ -249,7 +265,14 @@ def inventory():
     registry = yaml.safe_load((BASE / "registry.yaml").read_bytes())
     modules = read(BASE / "shared/governance-contract/catalog.json")
     bindings = read(BASE / "shared/governance-contract/bindings.json")
-    files = [p for p in BASE.rglob("*") if p.is_file() and "__pycache__" not in p.parts]
+    files = [
+        p
+        for p in BASE.rglob("*")
+        if p.is_file()
+        and not {".git", "__pycache__", ".venv", ".pytest_cache"}.intersection(
+            p.relative_to(BASE).parts
+        )
+    ]
     tree = {p.relative_to(BASE).as_posix(): h(p.read_bytes()) for p in sorted(files)}
     bad = []
     links = 0
@@ -913,7 +936,7 @@ def assess(inv, scenarios, extra, tests, joined, measurement):
             if any(i["severity"] in ("P0", "P1") for i in issues)
             else "PENDING"
         ),
-        reason="Cần xử lý P0/P1, xác nhận độc lập và quyết định của người có thẩm quyền. Không tự cấp quyền phát hành.",
+        reason="Cần xử lý P0/P1 nếu có, xác nhận độc lập và quyết định của người có thẩm quyền. Không tự cấp quyền phát hành.",
     )
     return dict(mapping=rows, stats=stats, findings=issues, acceptance=acceptance)
 
@@ -1258,6 +1281,118 @@ def run_probe(probe):
     return dict(probe=probe, status="PASS", log=x["log"])
 
 
+def cost(receipt):
+    """USD for text usage only, according to caller-supplied provider rates."""
+    from decimal import Decimal
+
+    unit = Decimal(1000000)
+    verify(
+        isinstance(receipt, dict)
+        and all(
+            isinstance(receipt.get(k), str) and receipt[k].strip()
+            for k in ["provider", "model", "receiptId", "rateDate"]
+        ),
+        "missing provenance",
+    )
+    counts = [receipt[k] for k in ("input", "cached", "output")]
+    verify(
+        all(type(n) == int and n >= 0 for n in counts) and counts[1] <= counts[0],
+        "bad token counts",
+    )
+    rates = [receipt[k] for k in ("inputUSDPerM", "cachedUSDPerM", "outputUSDPerM")]
+    verify(all(type(r) in (int, float) and 0 <= r <= 1e9 for r in rates), "bad rates")
+    counts[0] -= counts[1]
+    return dict(
+        source="DECLARED",
+        receipt=receipt["receiptId"],
+        tokens=sum(counts),
+        textUSD=str(sum(Decimal(str(r)) * n / unit for n, r in zip(counts, rates))),
+    )
+
+
+def acceptance_evidence(root, folder, receipt):
+    """Validate bindings, never impersonate an operator or attest a signature."""
+    new = verify_archive(folder)
+    summary = recheck(new)
+    verify(summary["status"] == "PENDING", "recheck blocked")
+    verify(
+        receipt["version"] == F.V
+        and receipt["auditSHA256"] == h((folder / "results.json").read_bytes()),
+        "wrong audit",
+    )
+    verify(
+        re.fullmatch("[a-f0-9]{40,64}", receipt["revision"])
+        and receipt["project"].strip(),
+        "project or revision",
+    )
+    seen = set()
+    for name in ("agentRun", "deployment", "rollback", "monitoring", "approval"):
+        record = receipt[name]
+        f = F.inside(root, record["file"])
+        verify(
+            record["project"] == receipt["project"]
+            and record["revision"] == receipt["revision"]
+            and f.is_file()
+            and 0 < f.stat().st_size <= 16777216
+            and record["sha256"] == h(f.read_bytes())
+            and record["sha256"] not in seen,
+            "invalid " + name,
+        )
+        seen.add(record["sha256"])
+    verify(
+        receipt["agentRun"]["actor"].strip()
+        and receipt["approval"]["actor"].strip()
+        and receipt["agentRun"]["actor"] != receipt["approval"]["actor"],
+        "independent review required",
+    )
+    return dict(
+        status="PENDING",
+        evidence="BOUND_FOR_REVIEW",
+        revision=receipt["revision"],
+        project=receipt["project"],
+        releaseAuthorized=False,
+    )
+
+
+def recheck(new):
+    old = verify_archive(A / "baseline-v30")
+    verify(new["baseline"]["version"] == F.V, "wrong version")
+    diff = regression_diff(old, new)
+    checks = {r["id"]: r["status"] for r in new["probes"]}
+    unresolved = {i["id"] for i in new["findings"]}
+    ok = (
+        not diff["lost"]
+        and not diff["regressions"]
+        and not new["baseline"]["issues"]
+        and new["regression"]["status"] == "PASS"
+        and new["integration"]["status"] == "PASS"
+        and new["stats"]["checks"] == new["stats"]["passed"]
+        and set(checks) == {r["id"] for r in old["probes"]}
+        and all(v == "PASS" for v in checks.values())
+        and new["acceptance"]["status"] != "BLOCKED"
+    )
+    return dict(
+        version=F.V,
+        status="PENDING" if ok else "BLOCKED",
+        findings=[
+            dict(
+                id=r["id"],
+                severity=r["severity"],
+                state=(
+                    "OPEN"
+                    if r["id"] in unresolved or r["id"] == "F09"
+                    else ("RETESTED" if ok else "UNVERIFIED")
+                ),
+            )
+            for r in old["findings"]
+        ],
+        current=sorted(unresolved),
+        regressions=diff["regressions"],
+        lost=diff["lost"],
+        releaseAuthorized=False,
+    )
+
+
 def main(root, cmd, op, *args):
     cases = project_list()
     if cmd == "simulation":
@@ -1299,6 +1434,14 @@ def main(root, cmd, op, *args):
                 )
             return measure(t)
     if cmd == "audit":
+        if op == "evidence":
+            return acceptance_evidence(
+                root, F.inside(root, args[0]), read(F.inside(root, args[1]))
+            )
+        if op == "recheck":
+            return recheck(verify_archive(F.inside(root, args[0])))
+        if op == "cost":
+            return cost(read(F.inside(root, args[0])))
         if op == "remediation" and len(args) == 1 or op == "impact" and len(args) == 1:
             return next(
                 t

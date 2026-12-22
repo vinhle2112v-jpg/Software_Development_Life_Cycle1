@@ -8,8 +8,39 @@ sys.path.insert(0, str(PKG / "skills/sdlc"))
 from bridge.features import *
 
 
-def setup(root,registry=None):
+def setup(root, registry=None):
     db = registry or load(PKG / "examples/feature/registry.json")
+    evidence = root / "cross-lab.txt"
+    evidence.write_text("SIMULATION ONLY: cross-layer review")
+    records = {
+        "REQ-LOGIN": dict(kind="requirement", body="Authenticate registered user"),
+        "SIM-TEST": dict(
+            kind="evidence",
+            file=evidence.name,
+            sha256=sha(evidence.read_bytes()),
+            body="Lab cross-pack verification fixture",
+        ),
+    }
+    for k, r in load(PKG / "examples/security/review.json")["groups"].items():
+        for kind in ("task", "test"):
+            records[r[kind]] = dict(kind=kind, body=kind + " " + k + " " + r["reason"])
+    from bridge import packs
+
+    for k, r in packs.CARDS.items():
+        for kind in ("task", "test"):
+            records[kind.upper() + "-" + k] = dict(
+                kind=kind, body=kind + " " + k + " " + r["title"]
+            )
+    save(
+        root / ".spec/trace/LOGIN.json",
+        dict(
+            project=db["project"],
+            scope=db["scope"],
+            feature="LOGIN",
+            version=db["features"]["LOGIN"]["version"],
+            records=records,
+        ),
+    )
     p = load(D / "examples/policy.json")
     for role in p["actors"].values():
         role["scopes"] = [db["scope"]]

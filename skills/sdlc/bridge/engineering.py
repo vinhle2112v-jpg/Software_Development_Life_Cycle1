@@ -298,6 +298,9 @@ def route(root, fid, project=None):
     for k in list(chosen):
         if any(dep not in chosen for dep in idx[k]["depends"]):
             errors.append("unresolved " + k)
+    from .artifacts import index
+
+    artifacts = index(root, db, fid)
     backend_config = backend.options(
         {
             k: backend_hits.get(k, ["dependency or policy"])
@@ -363,6 +366,7 @@ def route(root, fid, project=None):
             V,
             fid,
             feature,
+            artifacts,
             p,
             chosen,
             backend_config,
@@ -379,6 +383,7 @@ def route(root, fid, project=None):
         dict(
             feature=fid,
             feature_digest=feature,
+            artifacts=artifacts,
             backend=backend_config,
             packs=packs_config,
             security=security_config,

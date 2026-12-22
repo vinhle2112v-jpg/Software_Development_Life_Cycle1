@@ -115,6 +115,21 @@ def dispatch(root, cmd, *args):
         )
         require(run.returncode == 0, run.stderr.strip() or "audit execution failed")
         return json.loads(run.stdout)
+    if cmd == "physical":
+        from .physical import verify_database
+        from .engineering import route as engineering_route, check_decision
+        from .features import readfile
+
+        fid, decision, dbfile, field = args
+        plan = engineering_route(root, fid)[0]
+        proposal = readfile(inside(root, decision))
+        check_decision(plan, proposal)
+        return verify_database(
+            inside(root, dbfile),
+            field,
+            plan["database"]["cross"]["rules"][field],
+            plan["basis"],
+        )
     if cmd == "doctor":
         r = diagnostics(root)
         if args and args[0] == "--project":
@@ -240,7 +255,7 @@ def dispatch(root, cmd, *args):
 
         return serve(root, args)
     if cmd in ["help", "--help"]:
-        return """SDLC 31.12.0 • --root DIR before any command
+        return """SDLC 32.11.0 • --root DIR before any command
   database catalog|contracts|contract NAME|guide DB-ID|compare ENTITIES MAPS|plan ID|template ID|check ID FILE|report ID FILE REVISION
   security|privacy catalog|guide SEC-ID|controls|contracts|contract NAME|agent-check FILE|profile ID|plan ID|risk ID|applicability ID|inventory ID|assessment ID|cross-check ID|context ID N|template ID|check ID FILE|gate ID PHASE LEDGER ACTOR REVISION|verify ID FILE REVISION|report ID FILE REVISION|history ID|exceptions ID|impact ID
   audit all NEW_DIR | inventory | rules | regression | report [DIR [AR-ID]] | findings [DIR] | acceptance [DIR]
@@ -250,6 +265,7 @@ def dispatch(root, cmd, *args):
   backend catalog|topics|topic N|guide BE-ID|plan ID|template ID|check ID FILE|report ID FILE REVISION
   frontend vitals FILE | frontend catalog|modern-web-guidance|topics [PREFIX]|topic CODE|guide FE-ID|plan ID|template ID|check ID FILE|report ID FILE REVISION
   engineering map-skill SKILL.md REVIEWED_PACK SOURCE_SHA256 | compare OLD_PACK NEW_PACK
+  audit recheck ARCHIVE | audit cost USAGE.json | physical FEATURE DECISION.json SQLITE TABLE.COLUMN
   engineering domains|index|init|inspect PACK|install PACK PIN
   engineering route ID | context ID SKILL [0..4] | read ID RESOURCE | template ID | check ID DECISION
   engineering record ID GOV ACTOR DECISION | bind ID GOV ACTOR PIN APPROVAL | gate ID GOV ACTOR | report ID [GOV ACTOR]

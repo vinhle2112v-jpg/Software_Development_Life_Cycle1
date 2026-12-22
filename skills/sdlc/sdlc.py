@@ -3,7 +3,7 @@
 from core.engine import *
 from contextlib import closing
 
-HELP = """SDLC 31.12.0 • local host bridge
+HELP = """SDLC 32.11.0 • local host bridge
   onboard PATH SCOPE | revision PATH | analyze REQUEST | plan PROJECT REQUEST
   approval-key PROJECT REQUEST NODE_ID
   lookup INDEX KEY | producer OUTPUT [SKILL] | contract NAME | check NAME FILE

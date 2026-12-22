@@ -1,0 +1,27 @@
+{
+  "commit": "fd183b2ced1cb5857784fe7fb22f4982f671f098",
+  "tests": [
+    "tests/test_basic.py",
+    "tests/test_arguments.py"
+  ],
+  "version": "32.11.0",
+  "health": "OK",
+  "routes": [
+    "read",
+    "test",
+    "pause"
+  ],
+  "testsElapsedSeconds": 0.781,
+  "counts": {
+    "passed": 101
+  },
+  "logSHA256": "937dd9070c55fd45c3dc8be0efac30e0ea1a370b75038e3a5c8f5fa659a1bebd",
+  "mcpTokensO200kBase": {
+    "request": 222,
+    "response": 1416
+  },
+  "trackedDiff": false,
+  "providerUsage": null,
+  "billedUSD": null,
+  "acceptance": "PENDING"
+}

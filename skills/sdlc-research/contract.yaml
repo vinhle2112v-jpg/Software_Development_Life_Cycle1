@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-research
-version: 31.12.0
+version: 32.11.0
 phase: 1
 trigger: Research trước khi chốt hoặc sửa đặc tả phần mềm. Dùng khi nhận ý tưởng,
   thêm tính năng, sửa lỗi có ảnh hưởng nghiệp vụ, hoặc khi bằng chứng cũ thay đổi.

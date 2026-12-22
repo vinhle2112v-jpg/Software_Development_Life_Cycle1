@@ -41,7 +41,7 @@ on_cycle: return_to_caller
 reuse_when: current_and_compatible_spec
 approval_authority: human_only
 requires_human_approval: false
-version: 31.12.0
+version: 32.11.0
 contract_version: '1.8'
 artifacts:
   reads: &id003

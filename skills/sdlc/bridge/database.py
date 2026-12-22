@@ -134,6 +134,7 @@ def cross(entities, maps):
         digest=digest([entities, maps]),
         layers=sorted(need),
         fields=sorted(entities),
+        rules={k: v["rules"] for k, v in entities.items()},
     )
 
 
@@ -232,6 +233,15 @@ def check(plan, review):
             key = ident(item["id"])
             require(key not in ids, "duplicate contract id")
             ids.add(key)
+            from .artifacts import resolve
+
+            resolve(plan, "requirement", item["requirement"])
+            if name == "field":
+                rules = p["cross"]["rules"].get(item["name"], {})
+                if "maxLength" in rules:
+                    from .physical import check_mapping
+
+                    check_mapping(item, rules)
         if name == "lifecycle" and "retention" in p:
             require(
                 any(item["retention"] == p["retention"] for item in items),
@@ -294,7 +304,7 @@ def cli(root, op, *args):
             **plan["database"],
             status=plan["status"],
             blockers=plan["blockers"],
-            basis=plan["basis"]
+            basis=plan["basis"],
         )
     if op == "template":
         return rows(plan)

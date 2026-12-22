@@ -44,6 +44,6 @@ Khi có lưu trữ, dùng sdlc database plan ID và sdlc engineering context ID 
 
 Đối chiếu sdlc security plan ID và sdlc engineering context ID sdlc-estimation. Theo [Security và Privacy](../../engineering/security/README.md), ghi control, test, actor, bằng chứng đã lọc và chuyển mọi ngoại lệ sang Governance.
 
-## Bộ chuyên môn v31.12.0
+## Bộ chuyên môn v32.11.0
 
 Xem [hướng dẫn](../../engineering/packs/README.md), dùng sdlc packs plan ID và sdlc engineering context ID sdlc-estimation. Gắn chỉ số với requirement, task, test và bằng chứng. Khi phép đo vượt ngưỡng, chuyển chủ sở hữu xử lý trước phát hành.

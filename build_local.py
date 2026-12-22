@@ -3,7 +3,7 @@
 import base64, hashlib, zipfile, sys, csv, io
 from pathlib import Path
 
-NAME = "sdlc_framework_local-31.12.0"
+NAME = "sdlc_framework_local-32.11.0"
 
 
 def build_wheel(wheel_directory, config_settings=None, metadata_directory=None):
@@ -57,7 +57,7 @@ def build_wheel(wheel_directory, config_settings=None, metadata_directory=None):
             add("sdlc_framework/" + path.as_posix(), p.read_bytes())
         add(
             info + "METADATA",
-            "Metadata-Version: 2.1\nName: sdlc-framework-local\nVersion: 31.12.0\nRequires-Python: >=3.10\n\n",
+            "Metadata-Version: 2.1\nName: sdlc-framework-local\nVersion: 32.11.0\nRequires-Python: >=3.10\n\n",
         )
         add(
             info + "WHEEL",

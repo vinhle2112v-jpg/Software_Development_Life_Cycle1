@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-spec-review
-version: 31.12.0
+version: 32.11.0
 phase: 2
 trigger: Review độc lập đặc tả trước phê duyệt. Phát hiện mâu thuẫn, thiếu căn cứ,
   thiếu nghiệm thu và lỗi truy vết.
