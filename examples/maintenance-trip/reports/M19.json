@@ -1,0 +1,21 @@
+{
+  "demo": true,
+  "step": "evaluate",
+  "details": {
+    "outcome": "EFFECTIVE",
+    "results": {
+      "AC-04": {
+        "before": "Từ chối",
+        "after": "Cho phép đúng trường",
+        "verdict": "PASS",
+        "evidence_ref": "EV-04"
+      },
+      "AC-07": {
+        "before": "Không ghi",
+        "after": "Đối chiếu lịch sử",
+        "verdict": "PASS",
+        "evidence_ref": "EV-07"
+      }
+    }
+  }
+}

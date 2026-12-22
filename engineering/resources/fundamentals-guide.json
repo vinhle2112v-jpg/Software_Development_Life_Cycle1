@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "fundamentals-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "fundamentals",
+  "groups": [
+    "logic"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Tách trách nhiệm",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Tách trách nhiệm — Một hàm điều phối nhiều quy tắc có vòng đời khác nhau",
+  "decision": {
+    "when": "Một hàm điều phối nhiều quy tắc có vòng đời khác nhau",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Giữ cùng module",
+      "Tách hàm thuần"
+    ],
+    "tradeoff": "Chi phí giao diện mới so với khả năng kiểm thử độc lập"
+  },
+  "practice": {
+    "inputs": [
+      "logic"
+    ],
+    "steps": [
+      "Tách tính toán khỏi I/O và định nghĩa đầu vào, đầu ra"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "So sánh kết quả trước và sau trên ca biên"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

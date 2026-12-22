@@ -1,0 +1,11 @@
+{
+  "operations": [
+    "PATCH /expenses/{id} kiểm tra quyền ngay trước khi ghi"
+  ],
+  "errors": [
+    "403 khi sai quyền, 409 khi trạng thái vừa đổi"
+  ],
+  "schemas": [
+    "amount là số nguyên VND dương"
+  ]
+}

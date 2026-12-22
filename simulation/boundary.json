@@ -1,0 +1,170 @@
+{
+  "SIM-01": [
+    {
+      "key": "design-06",
+      "metric": "overflowCases",
+      "limit": 0,
+      "outside": 1
+    },
+    {
+      "key": "design-03",
+      "metric": "taskSuccessBps",
+      "limit": 9000,
+      "outside": 8999
+    }
+  ],
+  "SIM-02": [
+    {
+      "key": "design-04",
+      "metric": "missingStates",
+      "limit": 0,
+      "outside": 1
+    },
+    {
+      "key": "design-05",
+      "metric": "tokenOverrides",
+      "limit": 1,
+      "outside": 2
+    }
+  ],
+  "SIM-03": [
+    {
+      "key": "testing-05",
+      "metric": "failedCriticalJourneys",
+      "limit": 0,
+      "outside": 1
+    },
+    {
+      "key": "design-04",
+      "metric": "missingStates",
+      "limit": 0,
+      "outside": 1
+    }
+  ],
+  "SIM-04": [
+    {
+      "key": "api-03",
+      "metric": "undocumentedErrors",
+      "limit": 0,
+      "outside": 1
+    },
+    {
+      "key": "testing-04",
+      "metric": "failedContracts",
+      "limit": 0,
+      "outside": 1
+    }
+  ],
+  "SIM-05": [
+    {
+      "key": "sre-04",
+      "metric": "sensitiveLogEvents",
+      "limit": 0,
+      "outside": 1
+    },
+    {
+      "key": "api-06",
+      "metric": "breakingChanges",
+      "limit": 0,
+      "outside": 1
+    }
+  ],
+  "SIM-06": [
+    {
+      "key": "api-05",
+      "metric": "duplicatedEffects",
+      "limit": 0,
+      "outside": 1
+    },
+    {
+      "key": "distributed-06",
+      "metric": "orphanOperations",
+      "limit": 0,
+      "outside": 1
+    }
+  ],
+  "SIM-07": [
+    {
+      "key": "api-04",
+      "metric": "missingOrDuplicateRows",
+      "limit": 0,
+      "outside": 1
+    },
+    {
+      "key": "sre-04",
+      "metric": "sensitiveLogEvents",
+      "limit": 0,
+      "outside": 1
+    }
+  ],
+  "SIM-08": [
+    {
+      "key": "sre-05",
+      "metric": "brokenTraceLinks",
+      "limit": 1,
+      "outside": 2
+    },
+    {
+      "key": "api-03",
+      "metric": "undocumentedErrors",
+      "limit": 0,
+      "outside": 1
+    }
+  ],
+  "SIM-09": [
+    {
+      "key": "mobile-04",
+      "metric": "unresolvedDuplicates",
+      "limit": 0,
+      "outside": 1
+    },
+    {
+      "key": "mobile-05",
+      "metric": "unprotectedRecords",
+      "limit": 0,
+      "outside": 1
+    }
+  ],
+  "SIM-10": [
+    {
+      "key": "ai-04",
+      "metric": "taskScoreBps",
+      "limit": 8500,
+      "outside": 8499
+    },
+    {
+      "key": "ai-06",
+      "metric": "unapprovedActions",
+      "limit": 0,
+      "outside": 1
+    }
+  ],
+  "SIM-11": [
+    {
+      "key": "distributed-03",
+      "metric": "lostMessages",
+      "limit": 0,
+      "outside": 1
+    },
+    {
+      "key": "cloud-06",
+      "metric": "failoverSeconds",
+      "limit": 90,
+      "outside": 91
+    }
+  ],
+  "SIM-12": [
+    {
+      "key": "maintenance-04",
+      "metric": "unexpectedBehaviorChanges",
+      "limit": 0,
+      "outside": 1
+    },
+    {
+      "key": "maintenance-05",
+      "metric": "unmatchedRows",
+      "limit": 0,
+      "outside": 1
+    }
+  ]
+}

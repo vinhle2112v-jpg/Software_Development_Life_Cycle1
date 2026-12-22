@@ -1,0 +1,31 @@
+{
+  "id": "SIM-12",
+  "name": "Legacy",
+  "signals": [
+    "legacy",
+    "migration",
+    "storage",
+    "api"
+  ],
+  "risk": "standard",
+  "brief": "Giữ hành vi API hiện có và chuyển dữ liệu theo lô.",
+  "change": "Bổ sung thông báo",
+  "impact": "baseline cũ, migration, hồi quy",
+  "required": [
+    "maintenance",
+    "api"
+  ],
+  "excluded": [
+    "ai",
+    "mobile",
+    "distributed",
+    "cloud"
+  ],
+  "controls": [
+    "db-26",
+    "db-27"
+  ],
+  "avoid": [
+    "sec-08"
+  ]
+}

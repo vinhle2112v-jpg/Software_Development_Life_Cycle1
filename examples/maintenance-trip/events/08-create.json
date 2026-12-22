@@ -1,0 +1,47 @@
+{
+  "actor": "maintainer",
+  "change_id": "CR-001",
+  "contract": {
+    "additional_phases": [],
+    "baseline_before": {
+      "design": "1.0.0",
+      "implementation": "1.0.0",
+      "plan": "1.0.0",
+      "release": "1.2.1",
+      "scope": "1",
+      "specification": "1.0.0"
+    },
+    "category": "BUSINESS_RULE_CHANGE",
+    "change_id": "CR-001",
+    "contract_version": "1.0",
+    "criteria": [
+      "AC-04",
+      "AC-07"
+    ],
+    "current": "Chỉ người tạo sửa được",
+    "desired": "Trưởng nhóm sửa số tiền và mô tả, bắt buộc nêu lý do và ghi lịch sử",
+    "exclude": [
+      "Xóa khoản chi",
+      "Sửa khoản đã khóa hoặc nhóm đã đóng"
+    ],
+    "include": [
+      "Phân quyền",
+      "Lịch sử chỉnh sửa"
+    ],
+    "level": "L3",
+    "maintenance_type": "PERFECTIVE",
+    "origin_ref": "FB-002",
+    "owner": "product",
+    "project_id": "TRIP-APP",
+    "reason": "Điều chỉnh sai sót trong nhóm",
+    "release_required": true,
+    "scope_id": "TRIP-01",
+    "seeds": [
+      "BRL-01"
+    ],
+    "title": "Điều chỉnh quyền sửa khoản chi"
+  },
+  "cycle": 1,
+  "id": "M8",
+  "op": "create"
+}

@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "testing-01",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "quality",
+  "groups": [
+    "verification"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Test strategy",
+  "source": "internal:packs/19.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ghép từng tiêu chí nghiệm thu với test ID, cấp kiểm thử và chủ xử lý.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi thiếu nguồn đo unmappedRequirements",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Phân tầng theo rủi ro và mức cô lập, chốt điều kiện đạt trước khi viết test."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "unmappedRequirements"
+    ],
+    "steps": [
+      "Ghép từng tiêu chí nghiệm thu với test ID, cấp kiểm thử và chủ xử lý.",
+      "Phân tầng theo rủi ro và mức cô lập, chốt điều kiện đạt trước khi viết test."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai unmappedRequirements",
+    "checks": [
+      "unmappedRequirements bằng 0"
+    ],
+    "evidence": [
+      "Ma trận requirement–test, kết quả CI và bộ dữ liệu giả"
+    ],
+    "outputs": [
+      "testing-01",
+      "measurement.unmappedRequirements"
+    ]
+  },
+  "references": [
+    "engineering/packs/testing.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

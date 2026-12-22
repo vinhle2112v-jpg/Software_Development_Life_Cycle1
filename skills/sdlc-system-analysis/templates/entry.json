@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "type": "system_profile",
+  "owner_skill": "sdlc-system-analysis",
+  "version": "",
+  "path": "artifacts/system_profile.json",
+  "status": "draft",
+  "freshness": "CURRENT",
+  "depends_on": [],
+  "checks": [],
+  "refs": [],
+  "decision_ids": []
+}

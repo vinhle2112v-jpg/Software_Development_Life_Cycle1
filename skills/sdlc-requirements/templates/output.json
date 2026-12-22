@@ -1,0 +1,11 @@
+{
+  "requirements": [
+    {
+      "id": "FR-001",
+      "text": "",
+      "priority": "must",
+      "status": "proposed",
+      "refs": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "actor": "qa",
+  "change_id": "E21",
+  "defect": "DEF-001",
+  "evidence_ref": "T03",
+  "id": "E22",
+  "op": "defect",
+  "reason": "Nhóm đóng",
+  "severity": "MAJOR",
+  "status": "FIXED",
+  "task": "T01"
+}

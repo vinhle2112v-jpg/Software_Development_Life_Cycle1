@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "group": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "side_effect": {
+      "type": "string",
+      "enum": [
+        "preview",
+        "read",
+        "local",
+        "governed"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "version",
+    "name",
+    "group",
+    "side_effect",
+    "description"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

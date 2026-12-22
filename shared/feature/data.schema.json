@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "properties": {
+    "entities": true,
+    "operations": true,
+    "retention": true,
+    "migration": true
+  },
+  "required": [
+    "entities",
+    "operations",
+    "retention"
+  ],
+  "additionalProperties": false
+}

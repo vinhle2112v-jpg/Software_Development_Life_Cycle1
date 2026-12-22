@@ -1,0 +1,55 @@
+{
+  "id": "RUN-05",
+  "name": "Concurrency & Conflict",
+  "version": "1.0",
+  "responsibility": "Khóa tài nguyên theo dự án. Kiểm tra phiên bản trước ghi và chỉ giải phóng sau khi đối soát.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "resource"
+  ],
+  "outputs": [
+    "lock_ref"
+  ],
+  "operations": {
+    "lock": [
+      "resource"
+    ],
+    "unlock": [
+      "target"
+    ]
+  },
+  "dependencies": [
+    "GOV-04"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "lock.recorded",
+    "unlock.recorded"
+  ],
+  "hooks": [
+    "before_write"
+  ],
+  "validation": "Khóa tài nguyên theo dự án. Kiểm tra phiên bản trước ghi và chỉ giải phóng sau khi đối soát.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

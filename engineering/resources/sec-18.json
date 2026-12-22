@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-18",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "API Security",
+  "source": "internal:security/17.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt quyền theo operation, giới hạn tài nguyên và danh sách trường công khai.",
+  "decision": {
+    "when": "api external",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-18",
+    "options": [
+      "Gateway và dịch vụ",
+      "Chính sách tại dịch vụ"
+    ],
+    "tradeoff": "Chốt quyền theo operation, giới hạn tài nguyên và danh sách trường công khai."
+  },
+  "practice": {
+    "inputs": [
+      "SC-11",
+      "risk"
+    ],
+    "steps": [
+      "Chốt quyền theo operation, giới hạn tài nguyên và danh sách trường công khai.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-18",
+    "checks": [
+      "So response mẫu theo vai trò với danh sách được phép"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-18",
+      "verification.sec-18"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-18.md",
+    "engineering/security/contracts/api.schema.json"
+  ]
+}

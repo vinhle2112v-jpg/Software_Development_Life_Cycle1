@@ -1,0 +1,73 @@
+{
+  "contract": "1.0",
+  "id": "be-09",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "concurrency",
+    "transaction"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Idempotency",
+  "source": "internal:backend/14.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Idempotency · Yêu cầu nào có thể được gửi lại sau khi đã commit?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện concurrency transaction @mutation @finance",
+    "avoid": "Thao tác đọc thuần thường chỉ cần chống gọi thừa phía client.",
+    "options": [
+      "Khóa nghiệp vụ duy nhất khi có định danh tự nhiên",
+      "Idempotency key có lưu kết quả khi client phát lại"
+    ],
+    "tradeoff": "Lưu dấu yêu cầu cần dung lượng và chính sách hết hạn. Thao tác đọc thuần thường chỉ cần chống gọi thừa phía client."
+  },
+  "practice": {
+    "inputs": [
+      "scope",
+      "requestFingerprint",
+      "ttl",
+      "replay",
+      "conflict"
+    ],
+    "steps": [
+      "Yêu cầu nào có thể được gửi lại sau khi đã commit?",
+      "Gắn khóa với tenant, thao tác và dấu nội dung chuẩn hóa. Đặt chỗ nguyên tử, phân biệt đang chạy và hoàn tất, chốt TTL theo cửa sổ thử lại. Đối soát tác động ngoài DB trước khi phát lại."
+    ],
+    "security": "Kiểm tra lại quyền trước khi trả kết quả cũ",
+    "performance": "Tỷ lệ trùng và số khóa tồn đọng",
+    "failure": "Điểm cần tránh — Chỉ cache sau commit khiến hai yêu cầu đồng thời cùng tạo dữ liệu",
+    "checks": [
+      "Gửi đồng thời cùng khóa, rồi cùng khóa khác nội dung và thử lại sau timeout. Chỉ có một tác động hợp lệ.",
+      "Đối soát số bản ghi sau khi gửi lại yêu cầu đã commit nhưng mất phản hồi.",
+      "Dùng đồng hồ giả và nguồn ngẫu nhiên cố định để kiểm tra số lần, thời hạn và độ phân tán."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Tỷ lệ trùng và số khóa tồn đọng",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-09",
+      "decision.be-09",
+      "verification.be-09"
+    ]
+  },
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc9110#section-9.2.2",
+    "engineering/backend/topics.json#5",
+    "engineering/backend/topics.json#21"
+  ]
+}

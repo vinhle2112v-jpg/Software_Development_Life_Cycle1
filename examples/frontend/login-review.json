@@ -1,0 +1,221 @@
+{
+  "fe-01": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Web Fundamentals cho màn hình đăng nhập công khai theo LOGIN-01",
+    "parameters": {
+      "landmarks": "main, form",
+      "documentLanguage": "vi",
+      "sourceOrder": "Email, mật khẩu, gửi"
+    },
+    "test": "TEST-FE-01"
+  },
+  "fe-02": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Modern Web Guidance cho màn hình đăng nhập công khai theo LOGIN-02",
+    "parameters": {
+      "targets": "Chromium, Firefox, WebKit",
+      "capability": "Form HTML",
+      "fallback": "Gửi bằng nút chuẩn"
+    },
+    "test": "TEST-FE-02"
+  },
+  "fe-03": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Rendering cho màn hình đăng nhập công khai theo LOGIN-03",
+    "parameters": {
+      "strategy": "HTML server",
+      "freshness": "Theo yêu cầu",
+      "personalized": "Không",
+      "hydration": "Không cần"
+    },
+    "test": "TEST-FE-03"
+  },
+  "fe-04": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Performance cho màn hình đăng nhập công khai theo LOGIN-04",
+    "parameters": {
+      "lcpMs": "2500",
+      "inpMs": "200",
+      "cls": "0.1",
+      "cohort": "Mobile p75",
+      "conditions": "28 ngày, mỗi chỉ số từ 100 mẫu"
+    },
+    "test": "TEST-FE-04"
+  },
+  "fe-05": {
+    "action": "APPLY",
+    "reason": "Đối chiếu State Management cho màn hình đăng nhập công khai theo LOGIN-05",
+    "parameters": {
+      "owner": "Form",
+      "lifetime": "Tới khi rời trang",
+      "persistence": "Không lưu",
+      "reset": "Xóa khi chuyển tài khoản"
+    },
+    "test": "TEST-FE-05"
+  },
+  "fe-06": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Networking cho màn hình đăng nhập công khai theo LOGIN-06",
+    "parameters": {
+      "endpoint": "/api/v1/auth/login",
+      "method": "POST",
+      "timeoutMs": "5000",
+      "cancellation": "Không áp dụng phản hồi khi rời trang",
+      "retry": "Không tự động"
+    },
+    "test": "TEST-FE-06"
+  },
+  "fe-07": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Caching & Storage cho màn hình đăng nhập công khai theo LOGIN-07",
+    "parameters": {
+      "storage": "no-store",
+      "keys": "Không có khóa phiên tại client",
+      "expiry": "Theo server",
+      "invalidation": "Logout"
+    },
+    "test": "TEST-FE-07"
+  },
+  "fe-08": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Architecture cho màn hình đăng nhập công khai theo LOGIN-08",
+    "parameters": {
+      "module": "Auth",
+      "boundary": "LoginForm",
+      "dependencies": "Auth client"
+    },
+    "test": "TEST-FE-08"
+  },
+  "fe-09": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Security cho màn hình đăng nhập công khai theo LOGIN-09",
+    "parameters": {
+      "trustBoundary": "Browser và auth API",
+      "session": "HttpOnly",
+      "secrets": "Không có trong bundle",
+      "thirdParty": "Không tải"
+    },
+    "test": "TEST-FE-09"
+  },
+  "fe-10": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Accessibility cho màn hình đăng nhập công khai theo LOGIN-10",
+    "parameters": {
+      "standard": "WCAG 2.2 AA",
+      "keyboard": "Tab và Enter",
+      "labels": "Nhãn cho mọi input",
+      "screenReader": "aria-live cho lỗi"
+    },
+    "test": "TEST-FE-10"
+  },
+  "fe-12": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Observability cho màn hình đăng nhập công khai theo LOGIN-12",
+    "parameters": {
+      "metrics": "p75 và lỗi",
+      "redaction": "Không thu giá trị form",
+      "sampling": "Theo chính sách riêng tư",
+      "alertOwner": "Ops"
+    },
+    "test": "TEST-FE-12"
+  },
+  "fe-13": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Testing cho màn hình đăng nhập công khai theo LOGIN-13",
+    "parameters": {
+      "browsers": "Chromium, Firefox, WebKit",
+      "fixtures": "Tài khoản giả",
+      "flows": "Đạt, lỗi, 429",
+      "visualBaseline": "LOGIN-1"
+    },
+    "test": "TEST-FE-13"
+  },
+  "fe-14": {
+    "action": "APPLY",
+    "reason": "Đối chiếu UI Engineering cho màn hình đăng nhập công khai theo LOGIN-14",
+    "parameters": {
+      "components": "Email, mật khẩu, nút đăng nhập",
+      "states": "Rảnh, chờ, lỗi",
+      "hierarchy": "Tiêu đề, trường, nút",
+      "contrast": "4.5:1 cho chữ thông thường"
+    },
+    "test": "TEST-FE-14"
+  },
+  "fe-15": {
+    "action": "APPLY",
+    "reason": "Đối chiếu UX Engineering cho màn hình đăng nhập công khai theo LOGIN-15",
+    "parameters": {
+      "actions": "Enter gửi form",
+      "feedback": "Thông báo tại form",
+      "focus": "Lỗi đầu tiên",
+      "recovery": "Giữ email, xóa mật khẩu khi bị từ chối"
+    },
+    "test": "TEST-FE-15"
+  },
+  "fe-16": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Design Systems cho màn hình đăng nhập công khai theo LOGIN-16",
+    "parameters": {
+      "library": "Bộ mẫu dự án",
+      "tokens": "brand, surface, text",
+      "variants": "input, submit",
+      "theme": "sáng"
+    },
+    "test": "TEST-FE-16"
+  },
+  "fe-17": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Responsive Design cho màn hình đăng nhập công khai theo LOGIN-17",
+    "parameters": {
+      "widths": "320, 768, 1440",
+      "zoom": "200% và 400%",
+      "overflow": "Không cuộn ngang toàn trang",
+      "inputModes": "Bàn phím và cảm ứng"
+    },
+    "test": "TEST-FE-17"
+  },
+  "fe-18": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Forms & Validation cho màn hình đăng nhập công khai theo LOGIN-18",
+    "parameters": {
+      "fields": "email,password",
+      "autocomplete": "username,current-password",
+      "errors": "Nối từng input",
+      "submit": "Một request trong khi chờ"
+    },
+    "test": "TEST-FE-18"
+  },
+  "fe-19": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Routing & Navigation cho màn hình đăng nhập công khai theo LOGIN-19",
+    "parameters": {
+      "path": "/dang-nhap",
+      "access": "Khách",
+      "redirect": "/dashboard",
+      "history": "Thay lịch sử sau khi đăng nhập"
+    },
+    "test": "TEST-FE-19"
+  },
+  "fe-22": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Browser Compatibility cho màn hình đăng nhập công khai theo LOGIN-22",
+    "parameters": {
+      "matrix": "Theo FE-13",
+      "unsupported": "Thiếu JS",
+      "fallback": "HTML gốc"
+    },
+    "test": "TEST-FE-22"
+  },
+  "fe-23": {
+    "action": "APPLY",
+    "reason": "Đối chiếu Build & Tooling cho màn hình đăng nhập công khai theo LOGIN-23",
+    "parameters": {
+      "runtime": "HTML và CSS",
+      "lockfile": "Không có gói phụ thuộc",
+      "checks": "Kiểm tra form",
+      "budget": "20 KB HTML",
+      "rollback": "Khôi phục tệp trước"
+    },
+    "test": "TEST-FE-23"
+  }
+}

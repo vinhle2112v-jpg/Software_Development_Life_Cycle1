@@ -1,0 +1,64 @@
+{
+  "contract": "1.0",
+  "id": "backend-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "logic",
+    "quota"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Giới hạn xử lý",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Giới hạn xử lý — Có tải công khai hoặc tài nguyên hữu hạn",
+  "decision": {
+    "when": "Có tải công khai hoặc tài nguyên hữu hạn",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Giới hạn tại dịch vụ",
+      "Giới hạn tại gateway"
+    ],
+    "tradeoff": "Chia sẻ bộ đếm tăng độ trễ nhưng cần khi nhiều instance dùng cùng hạn mức"
+  },
+  "practice": {
+    "inputs": [
+      "logic",
+      "quota"
+    ],
+    "steps": [
+      "Chốt khóa, cửa sổ, hành vi vượt ngưỡng và phục hồi"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Thử dưới ngưỡng, đúng ngưỡng, vượt ngưỡng và hết cửa sổ"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

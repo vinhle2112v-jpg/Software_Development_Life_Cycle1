@@ -1,0 +1,64 @@
+{
+  "contract": "1.0",
+  "id": "infrastructure-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "infrastructure",
+  "groups": [
+    "config",
+    "dependencies"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Năng lực hạ tầng",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Năng lực hạ tầng — Dự báo tải thay đổi",
+  "decision": {
+    "when": "Dự báo tải thay đổi",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Cấp cố định",
+      "Tự điều chỉnh"
+    ],
+    "tradeoff": "Tự điều chỉnh cần tính độ trễ khởi tạo"
+  },
+  "practice": {
+    "inputs": [
+      "config",
+      "dependencies"
+    ],
+    "steps": [
+      "Ước lượng tải đỉnh và giới hạn kết nối từng tầng"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Đo bão hòa trên hạ tầng thử có giới hạn"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "monitoring_summary": {
+    "window": null,
+    "sample_count": null,
+    "technical": null,
+    "business": null,
+    "cost": null,
+    "anomalies": null,
+    "verdict": null
+  }
+}

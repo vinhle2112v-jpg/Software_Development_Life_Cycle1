@@ -1,0 +1,262 @@
+{
+  "1": {
+    "title": "HTTP lifecycle",
+    "resources": [
+      "be-01",
+      "be-07"
+    ],
+    "concept": "Một request có thể hết hạn ở client trong khi server vẫn đang chạy.",
+    "verify": "Theo dấu qua proxy tới handler và xác nhận thời điểm giải phóng kết nối khi client ngắt."
+  },
+  "2": {
+    "title": "REST, RPC, GraphQL",
+    "resources": [
+      "be-02"
+    ],
+    "concept": "REST mô tả tài nguyên, RPC mô tả thao tác, GraphQL cho client chọn trường qua schema.",
+    "verify": "So cùng hành trình theo số lượt gọi, kích thước, chi phí truy vấn và khả năng đổi phiên bản."
+  },
+  "3": {
+    "title": "Auth & JWT",
+    "resources": [
+      "be-03",
+      "be-04",
+      "be-21"
+    ],
+    "concept": "JWT là định dạng mang claims. Xác thực danh tính và quyết định quyền cần các kiểm tra riêng.",
+    "verify": "Thử token thử nghiệm hết hạn, sai đối tượng nhận và tài khoản bị thu hồi quyền."
+  },
+  "4": {
+    "title": "Rate limiting",
+    "resources": [
+      "be-08"
+    ],
+    "concept": "Cửa sổ đếm và khóa phân vùng quyết định mức tải đỉnh được phép.",
+    "verify": "So hai lượt liên tiếp ở sát biên cửa sổ và hai replica chia cùng hạn mức."
+  },
+  "5": {
+    "title": "Idempotency",
+    "resources": [
+      "be-09",
+      "be-12"
+    ],
+    "concept": "Lặp cùng ý định phải giữ nguyên hiệu ứng nghiệp vụ dù phản hồi có thể khác.",
+    "verify": "Đối soát số bản ghi sau khi gửi lại yêu cầu đã commit nhưng mất phản hồi."
+  },
+  "6": {
+    "title": "SQL vs NoSQL",
+    "resources": [
+      "be-10"
+    ],
+    "concept": "Chọn mô hình theo kiểu truy cập, tính nguyên tử và chi phí cập nhật dữ liệu lặp.",
+    "verify": "So hai mô hình với cùng trường hợp đọc theo khóa và cập nhật liên thực thể."
+  },
+  "7": {
+    "title": "Indexes",
+    "resources": [
+      "be-11"
+    ],
+    "concept": "Chỉ mục giảm số trang đọc nhưng tốn dung lượng và công cập nhật.",
+    "verify": "So kế hoạch truy vấn và độ trễ ghi ở nhiều độ chọn lọc trước khi giữ chỉ mục."
+  },
+  "8": {
+    "title": "Transactions",
+    "resources": [
+      "be-12"
+    ],
+    "concept": "Tính nguyên tử không tự loại bỏ mọi bất thường do truy cập đồng thời.",
+    "verify": "Dựng lịch đọc ghi xen kẽ để kiểm chứng mức cô lập thật trên DB mục tiêu."
+  },
+  "9": {
+    "title": "Connection pools",
+    "resources": [
+      "be-13"
+    ],
+    "concept": "Pool giới hạn số phiên cùng sử dụng. Thời gian chờ có thể chiếm phần lớn deadline.",
+    "verify": "Đo lúc tăng replica và xác nhận tổng kết nối không vượt ngân sách đã trừ dự phòng."
+  },
+  "10": {
+    "title": "Caching",
+    "resources": [
+      "be-14"
+    ],
+    "concept": "TTL giới hạn thời gian lưu, không tự đảm bảo đọc thấy ghi mới.",
+    "verify": "Đo độ cũ sau cập nhật và tải nguồn khi nhiều khóa cùng hết hạn."
+  },
+  "11": {
+    "title": "Load balancing",
+    "resources": [
+      "be-20",
+      "be-24"
+    ],
+    "concept": "Chia tải theo kết nối có thể lệch khi thời lượng request rất khác nhau.",
+    "verify": "So round robin với ít kết nối nhất khi có cả tác vụ dài và ngắn."
+  },
+  "12": {
+    "title": "Gateways & CDNs",
+    "resources": [
+      "be-20",
+      "be-01"
+    ],
+    "concept": "Gateway định tuyến và áp chính sách, CDN đưa bản sao nội dung gần client.",
+    "verify": "Đối chiếu chính sách cache theo tenant, Vary và cách làm mới tài nguyên."
+  },
+  "13": {
+    "title": "Replication",
+    "resources": [
+      "be-18",
+      "be-10"
+    ],
+    "concept": "Replica bất đồng bộ có thể trả dữ liệu cũ ngay sau commit.",
+    "verify": "Đo lag và thử chuyển lần đọc cần thấy dữ liệu mới về nguồn có cam kết phù hợp."
+  },
+  "14": {
+    "title": "Sharding",
+    "resources": [
+      "be-18",
+      "be-20"
+    ],
+    "concept": "Khóa shard quyết định phân bố tải và số phân vùng phải truy vấn.",
+    "verify": "Mô phỏng khách hàng lớn, đo tỷ lệ truy vấn nhiều shard và diễn tập tái cân bằng."
+  },
+  "15": {
+    "title": "CAP theorem",
+    "resources": [
+      "be-18"
+    ],
+    "concept": "Khi mạng bị phân vùng, không thể đồng thời bảo đảm mọi thao tác khả dụng và nhất quán tuyến tính.",
+    "verify": "Ghi riêng thao tác được phép đọc cũ và thao tác cần từ chối khi mất quorum."
+  },
+  "16": {
+    "title": "Queues & jobs",
+    "resources": [
+      "be-15"
+    ],
+    "concept": "Hàng đợi hấp thụ đỉnh ngắn, nhưng backlog sẽ tăng nếu tốc độ đến liên tục lớn hơn năng lực xử lý.",
+    "verify": "Đo thời gian xả backlog sau đỉnh tải và xác nhận giới hạn tiếp nhận."
+  },
+  "17": {
+    "title": "Pub/sub",
+    "resources": [
+      "be-16"
+    ],
+    "concept": "Mỗi nhóm thuê bao có thể cần nhận một bản của cùng sự kiện.",
+    "verify": "Tạm dừng một nhóm rồi tiếp tục để kiểm tra lưu giữ, vị trí đọc và cách phát lại."
+  },
+  "18": {
+    "title": "WebSockets & SSE",
+    "resources": [
+      "be-17"
+    ],
+    "concept": "SSE dùng luồng server tới client. WebSocket duy trì kênh hai chiều.",
+    "verify": "Thử qua proxy thực tế với timeout nhàn rỗi và khôi phục sau mất mạng."
+  },
+  "19": {
+    "title": "Workers",
+    "resources": [
+      "be-15",
+      "be-24"
+    ],
+    "concept": "Worker cần lease có thời hạn và cách bàn giao khi tiến trình dừng.",
+    "verify": "Dừng giữa tác vụ, kiểm tra nhận lại sau timeout và không nhân đôi hiệu ứng."
+  },
+  "20": {
+    "title": "Outbox pattern",
+    "resources": [
+      "be-16",
+      "be-12"
+    ],
+    "concept": "Lưu sự kiện cùng giao dịch với thay đổi nghiệp vụ, relay phát riêng và có thể phát trùng.",
+    "verify": "Dừng relay sau publish trước đánh dấu hoàn tất, kiểm tra consumer khử trùng bằng ID."
+  },
+  "21": {
+    "title": "Retries & jitter",
+    "resources": [
+      "be-19",
+      "be-09"
+    ],
+    "concept": "Khoảng chờ tăng dần kèm ngẫu nhiên giúp phân tán các lần thử lại.",
+    "verify": "Dùng đồng hồ giả và nguồn ngẫu nhiên cố định để kiểm tra số lần, thời hạn và độ phân tán."
+  },
+  "22": {
+    "title": "Circuit breakers",
+    "resources": [
+      "be-19"
+    ],
+    "concept": "Mạch mở từ chối sớm, nửa mở giới hạn số yêu cầu thăm dò phục hồi.",
+    "verify": "Mô phỏng lỗi kéo dài, sau đó phục hồi một phần và kiểm tra ngưỡng đóng lại."
+  },
+  "23": {
+    "title": "Distributed locks",
+    "resources": [
+      "be-18",
+      "be-12"
+    ],
+    "concept": "Tiến trình giữ lease có thể tạm dừng lâu hơn thời hạn rồi tiếp tục ghi.",
+    "verify": "Xác minh tài nguyên từ chối thứ tự ghi cũ ngay cả khi tiến trình cũ chạy lại."
+  },
+  "24": {
+    "title": "Sagas",
+    "resources": [
+      "be-18",
+      "be-16"
+    ],
+    "concept": "Chuỗi giao dịch cục bộ cần thao tác bù nghiệp vụ cho từng bước có thể đảo ngược.",
+    "verify": "Cho bước giữa thất bại và chạy lại bước bù để xác nhận số dư cuối và luồng xử lý thủ công."
+  },
+  "25": {
+    "title": "Observability",
+    "resources": [
+      "be-22"
+    ],
+    "concept": "Đo chỉ số để nhận diện vấn đề, trace xác định chặng và log giải thích sự kiện.",
+    "verify": "Theo dấu một thao tác chậm từ chỉ số tới phiên bản gây trễ mà không lộ dữ liệu cá nhân."
+  },
+  "26": {
+    "title": "Microservices",
+    "resources": [
+      "be-23",
+      "be-19"
+    ],
+    "concept": "Đơn vị triển khai độc lập cần hợp đồng ổn định và quyền sở hữu dữ liệu rõ.",
+    "verify": "Triển khai lệch phiên bản và thử mất một dịch vụ để đo ảnh hưởng lan truyền."
+  },
+  "27": {
+    "title": "Zero downtime",
+    "resources": [
+      "be-24",
+      "be-10"
+    ],
+    "concept": "Không gián đoạn cần đủ năng lực và tương thích suốt khoảng chạy hai phiên bản.",
+    "verify": "Theo dõi lưu lượng liên tục khi nâng cấp và rollback, ghi rõ số yêu cầu lỗi và điểm mù đo."
+  },
+  "28": {
+    "title": "Security",
+    "resources": [
+      "be-21",
+      "be-04"
+    ],
+    "concept": "Kiểm soát ở biên hệ thống và tại tài nguyên giải quyết các phạm vi khác nhau.",
+    "verify": "Kiểm tra độc lập quyền đọc, ghi và xuất dữ liệu bằng hai vai trò thử nghiệm."
+  },
+  "29": {
+    "title": "Capacity planning",
+    "resources": [
+      "be-20",
+      "be-13"
+    ],
+    "concept": "Tính tải từ nhu cầu đỉnh, thời gian xử lý và mục tiêu dự phòng khi mất năng lực.",
+    "verify": "Đối chiếu ước lượng với tải đo ở mức bão hòa, công bố giả định và khoảng sai số."
+  },
+  "30": {
+    "title": "Real system design",
+    "resources": [
+      "be-23",
+      "be-20",
+      "be-24",
+      "be-22"
+    ],
+    "concept": "Bắt đầu từ luồng người dùng, bất biến và SLO rồi lần theo dữ liệu qua các ranh giới.",
+    "verify": "Vẽ sơ đồ một luồng thành công và một luồng lỗi, chỉ rõ nút thắt, điểm commit, phương án phục hồi và bằng chứng."
+  }
+}

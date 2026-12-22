@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "framework": "31.12.0",
+  "agent": "generic",
+  "mode": "minimal",
+  "location": "project",
+  "files": {},
+  "instructions": false
+}

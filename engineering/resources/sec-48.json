@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-48",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Security Maintenance & Continuous Review",
+  "source": "internal:security/17.10.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đặt hạn rà soát chính sách, quyền, nhà cung cấp và điều kiện mở lại đánh giá.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-48",
+    "options": [
+      "Định kỳ",
+      "Khi có thay đổi"
+    ],
+    "tradeoff": "Đặt hạn rà soát chính sách, quyền, nhà cung cấp và điều kiện mở lại đánh giá."
+  },
+  "practice": {
+    "inputs": [
+      "SC-24",
+      "risk"
+    ],
+    "steps": [
+      "Đặt hạn rà soát chính sách, quyền, nhà cung cấp và điều kiện mở lại đánh giá.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-48",
+    "checks": [
+      "Thử đánh dấu cũ khi đổi baseline hoặc hết thời hạn"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-48",
+      "verification.sec-48"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-48.md",
+    "engineering/security/contracts/incident.schema.json"
+  ]
+}

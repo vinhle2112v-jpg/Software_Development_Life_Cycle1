@@ -1,0 +1,74 @@
+{
+  "contract": "1.0",
+  "id": "be-13",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "be-10"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Connection Management",
+  "source": "internal:backend/14.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Connection Management · Số kết nối khả dụng sau khi trừ dự phòng quản trị và tác vụ nền là bao nhiêu?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện data",
+    "avoid": "Không thêm proxy khi pool hiện tại đáp ứng tải.",
+    "options": [
+      "Pool tại ứng dụng cho tải ổn định",
+      "Proxy pooling khi số tiến trình biến động"
+    ],
+    "tradeoff": "Proxy giúp gom phiên nhưng có thể làm hỏng giả định về trạng thái session. Không thêm proxy khi pool hiện tại đáp ứng tải."
+  },
+  "practice": {
+    "inputs": [
+      "poolMax",
+      "replicas",
+      "acquireTimeout",
+      "idleTimeout",
+      "reserve"
+    ],
+    "steps": [
+      "Số kết nối khả dụng sau khi trừ dự phòng quản trị và tác vụ nền là bao nhiêu?",
+      "Tính tổng pool ở số replica cực đại kể cả rollout. Giới hạn hàng đợi và thời gian lấy kết nối trong deadline, trả kết nối ở mọi nhánh, reset trạng thái phiên."
+    ],
+    "security": "Không tái sử dụng ngữ cảnh tenant hoặc quyền của phiên trước",
+    "performance": "Thời gian chờ pool và kết nối bị giữ lâu",
+    "failure": "Điểm cần tránh — Nhân pool mặc định với số replica mà bỏ qua giới hạn database",
+    "checks": [
+      "Bão hòa trên môi trường thử, hủy request và xác minh số kết nối đang mượn quay về mức nền.",
+      "Đo lúc tăng replica và xác nhận tổng kết nối không vượt ngân sách đã trừ dự phòng.",
+      "Đối chiếu ước lượng với tải đo ở mức bão hòa, công bố giả định và khoảng sai số."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Thời gian chờ pool và kết nối bị giữ lâu",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-13",
+      "decision.be-13",
+      "verification.be-13"
+    ]
+  },
+  "references": [
+    "https://www.postgresql.org/docs/current/runtime-config-connection.html",
+    "engineering/backend/topics.json#9",
+    "engineering/backend/topics.json#29"
+  ]
+}

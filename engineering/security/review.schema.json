@@ -1,0 +1,1099 @@
+{
+  "type": "object",
+  "properties": {
+    "groups": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "const": "APPLY"
+          },
+          "test": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "task": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "control": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          }
+        },
+        "required": [
+          "action",
+          "test",
+          "reason",
+          "task",
+          "control"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "contracts": {
+      "type": "object",
+      "properties": {
+        "SC-01": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "scope": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "baseline": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "scope",
+            "baseline"
+          ],
+          "additionalProperties": false
+        },
+        "SC-02": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "inventory": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "classification": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "inventory",
+            "classification"
+          ],
+          "additionalProperties": false
+        },
+        "SC-03": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "impact": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "treatment": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "residual": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "impact",
+            "treatment",
+            "residual"
+          ],
+          "additionalProperties": false
+        },
+        "SC-04": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "boundary": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "flow": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "mitigation": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "boundary",
+            "flow",
+            "mitigation"
+          ],
+          "additionalProperties": false
+        },
+        "SC-05": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "method": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "reauthentication": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "method",
+            "reauthentication"
+          ],
+          "additionalProperties": false
+        },
+        "SC-06": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "model": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "denyDefault": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "model",
+            "denyDefault"
+          ],
+          "additionalProperties": false
+        },
+        "SC-07": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "idleTimeout": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "absoluteTimeout": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "revocation": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "idleTimeout",
+            "absoluteTimeout",
+            "revocation"
+          ],
+          "additionalProperties": false
+        },
+        "SC-08": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "issuer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "audience": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "expiry": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "issuer",
+            "audience",
+            "expiry"
+          ],
+          "additionalProperties": false
+        },
+        "SC-09": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "provider": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "storage": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "provider",
+            "storage"
+          ],
+          "additionalProperties": false
+        },
+        "SC-10": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "identityCheck": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "revoke": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "identityCheck",
+            "revoke"
+          ],
+          "additionalProperties": false
+        },
+        "SC-11": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requestPolicy": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "outputPolicy": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "requestPolicy",
+            "outputPolicy"
+          ],
+          "additionalProperties": false
+        },
+        "SC-12": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "allowedOrigins": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "cleanup": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "allowedOrigins",
+            "cleanup"
+          ],
+          "additionalProperties": false
+        },
+        "SC-13": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "access": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "masking": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "access",
+            "masking"
+          ],
+          "additionalProperties": false
+        },
+        "SC-14": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "standard": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "keyOwner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "standard",
+            "keyOwner"
+          ],
+          "additionalProperties": false
+        },
+        "SC-15": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "reference": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "rotation": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "reference",
+            "rotation"
+          ],
+          "additionalProperties": false
+        },
+        "SC-16": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "fields": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "rights": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "fields",
+            "rights"
+          ],
+          "additionalProperties": false
+        },
+        "SC-17": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "purpose": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "basis": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "purpose",
+            "basis"
+          ],
+          "additionalProperties": false
+        },
+        "SC-18": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "notice": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "withdraw": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "notice",
+            "withdraw"
+          ],
+          "additionalProperties": false
+        },
+        "SC-19": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "retention": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "deletion": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "retention",
+            "deletion"
+          ],
+          "additionalProperties": false
+        },
+        "SC-20": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "recipients": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "limits": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "recipients",
+            "limits"
+          ],
+          "additionalProperties": false
+        },
+        "SC-21": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "jurisdiction": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "authority": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "source",
+            "jurisdiction",
+            "authority"
+          ],
+          "additionalProperties": false
+        },
+        "SC-22": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "scope": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "criteria": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "scope",
+            "criteria"
+          ],
+          "additionalProperties": false
+        },
+        "SC-23": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "events": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "redaction": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "events",
+            "redaction"
+          ],
+          "additionalProperties": false
+        },
+        "SC-24": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "1.0"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "requirement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "escalation": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "recovery": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "version",
+            "id",
+            "owner",
+            "requirement",
+            "escalation",
+            "recovery"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "securityDigest": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "groups",
+    "contracts",
+    "securityDigest"
+  ],
+  "additionalProperties": false
+}

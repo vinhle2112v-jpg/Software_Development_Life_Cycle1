@@ -1,0 +1,58 @@
+{
+  "id": "ART-05",
+  "name": "Impact Analysis",
+  "version": "1.0",
+  "responsibility": "Duyệt liên kết hai chiều. Thiếu chứng cứ giữ UNKNOWN, chỉ kết luận NO_IMPACT khi có nguồn.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "dimension",
+    "verdict",
+    "source"
+  ],
+  "outputs": [
+    "impact_ref"
+  ],
+  "operations": {
+    "impact": [
+      "target",
+      "dimension",
+      "verdict",
+      "source"
+    ]
+  },
+  "dependencies": [
+    "ART-04",
+    "ART-06"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "impact.recorded"
+  ],
+  "hooks": [
+    "on_change"
+  ],
+  "validation": "Duyệt liên kết hai chiều. Thiếu chứng cứ giữ UNKNOWN, chỉ kết luận NO_IMPACT khi có nguồn.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

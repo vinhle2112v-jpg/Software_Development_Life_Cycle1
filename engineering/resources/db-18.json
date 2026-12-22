@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-18",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data",
+    "transaction"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Consistency Models",
+  "source": "internal:database/16.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Phân loại luồng cần đọc sau ghi và hành vi khi replica trễ.",
+  "decision": {
+    "when": "distributed replica shard saga outbox",
+    "avoid": "Chốt khi chưa kiểm tra mục db-18",
+    "options": [
+      "Đọc primary",
+      "Replica có ngưỡng trễ"
+    ],
+    "tradeoff": "Phân loại luồng cần đọc sau ghi và hành vi khi replica trễ."
+  },
+  "practice": {
+    "inputs": [
+      "readAfterWrite",
+      "maxLagMs"
+    ],
+    "steps": [
+      "Phân loại luồng cần đọc sau ghi và hành vi khi replica trễ.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai transaction",
+    "checks": [
+      "Mô phỏng lag vượt ngưỡng rồi kiểm tra tuyến đọc"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "transaction",
+      "verification.db-18"
+    ]
+  },
+  "references": [
+    "engineering/database/db-18.md",
+    "engineering/database/contracts/transaction.schema.json"
+  ]
+}

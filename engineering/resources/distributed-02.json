@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "distributed-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "reliability",
+  "groups": [
+    "transaction"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Partition tolerance",
+  "source": "internal:packs/26.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Mô phỏng phân vùng bằng bộ giả lập, kiểm tra phần hệ thống được phép tiếp tục.",
+  "decision": {
+    "when": "distributed saga outbox shard replica",
+    "avoid": "Chốt khi thiếu nguồn đo invariantViolations",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Xác định bất biến, quyền ghi, thứ tự và mô hình lỗi trước khi tách dịch vụ."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "invariantViolations"
+    ],
+    "steps": [
+      "Mô phỏng phân vùng bằng bộ giả lập, kiểm tra phần hệ thống được phép tiếp tục.",
+      "Xác định bất biến, quyền ghi, thứ tự và mô hình lỗi trước khi tách dịch vụ."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai invariantViolations",
+    "checks": [
+      "invariantViolations bằng 0"
+    ],
+    "evidence": [
+      "Sơ đồ message, timeline lab, kết quả đối soát và khôi phục"
+    ],
+    "outputs": [
+      "distributed-02",
+      "measurement.invariantViolations"
+    ]
+  },
+  "references": [
+    "engineering/packs/distributed.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

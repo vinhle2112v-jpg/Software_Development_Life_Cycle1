@@ -1,0 +1,10 @@
+{
+  "actor": "ops",
+  "deployment_id": "prod-D1",
+  "digest": "75f286d5c377ff4990ea41f04e642edd600079fd5a9204425d80d4f395986ebc",
+  "environment": "prod",
+  "grant": "REL-001-E2",
+  "id": "REL-001-E9",
+  "op": "promote",
+  "percent": 25
+}

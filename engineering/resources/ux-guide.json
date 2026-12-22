@@ -1,0 +1,64 @@
+{
+  "contract": "1.0",
+  "id": "ux-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "ux",
+  "groups": [
+    "ux",
+    "ui"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Phản hồi tương tác",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Phản hồi tương tác — Thao tác có nhiều kết quả",
+  "decision": {
+    "when": "Thao tác có nhiều kết quả",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Lỗi cạnh trường",
+      "Tóm tắt lỗi"
+    ],
+    "tradeoff": "Tóm tắt hỗ trợ nhiều lỗi nhưng phải liên kết đúng trường"
+  },
+  "practice": {
+    "inputs": [
+      "ux",
+      "ui"
+    ],
+    "steps": [
+      "Mô tả phản hồi, tiêu điểm và đường thử lại"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Thử chậm mạng, mất kết nối và màn hình hẹp"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

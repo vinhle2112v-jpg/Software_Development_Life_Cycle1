@@ -1,0 +1,70 @@
+{
+  "contract": "1.0",
+  "id": "be-05",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "input",
+    "validation",
+    "api"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Input & Validation",
+  "source": "internal:backend/14.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Input & Validation · Trường nào có thể vắng, null hoặc rỗng và quy tắc nào phụ thuộc nghiệp vụ?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện input validation api",
+    "avoid": "Không dùng khả năng đọc mở rộng làm quyền ghi.",
+    "options": [
+      "Từ chối trường lạ tại biên ghi",
+      "Bỏ qua có chủ đích để đọc tương thích"
+    ],
+    "tradeoff": "Từ chối sớm giảm mơ hồ, trong khi client đọc có thể cần bỏ qua trường mới. Không dùng khả năng đọc mở rộng làm quyền ghi."
+  },
+  "practice": {
+    "inputs": [
+      "schema",
+      "limits",
+      "normalization",
+      "unknownFields",
+      "errors"
+    ],
+    "steps": [
+      "Trường nào có thể vắng, null hoặc rỗng và quy tắc nào phụ thuộc nghiệp vụ?",
+      "Giới hạn kích thước trước giải tuần tự. Định kiểu và chuẩn hóa theo từng trường, kiểm tra liên trường rồi ánh xạ danh sách cho phép. Kiểm tra schema đầu ra."
+    ],
+    "security": "Không ghi giá trị nhạy cảm vào thông báo lỗi",
+    "performance": "Bộ nhớ cực đại khi nhận payload sát ngưỡng",
+    "failure": "Điểm cần tránh — Tự trim mọi trường, ép kiểu mơ hồ hoặc gán toàn bộ body vào model",
+    "checks": [
+      "Kiểm tra biên min, max, null, thiếu và trường lạ. Dữ liệu bị loại phải không gây thay đổi."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Bộ nhớ cực đại khi nhận payload sát ngưỡng",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-05",
+      "decision.be-05",
+      "verification.be-05"
+    ]
+  },
+  "references": [
+    "https://json-schema.org/draft/2020-12/json-schema-validation"
+  ]
+}

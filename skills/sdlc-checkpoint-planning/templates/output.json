@@ -1,0 +1,5 @@
+{
+  "trigger": "Trước bàn giao hoặc khi gián đoạn",
+  "rollback": "Hoàn tác riêng thay đổi của task sau khi kiểm tra diff",
+  "recovery": "Đối chiếu revision và chạy lại test liên quan"
+}

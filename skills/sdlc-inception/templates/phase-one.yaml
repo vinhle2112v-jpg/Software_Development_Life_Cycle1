@@ -1,0 +1,80 @@
+# Dùng null khi chưa biết. Thay các dòng mẫu bằng dữ liệu thực hoặc [] khi không áp dụng.
+workflow_version: "31.12.0"
+scope_id: null
+revision: 1
+baseline_spec: null
+scope_type: null
+discovery:
+  original_request: null
+  actors: []
+  decision_owner: null
+  problem: null
+  current_workaround: null
+  desired_outcome: null
+  success: {metric: null, baseline: null, target: null, measurement: null}
+  journey: {start: null, action: null, result: null, exception: null}
+  in_scope: []
+  deferred: []
+  excluded: []
+  hard_constraints: []
+  preferences: []
+  assumptions: []
+  open_questions: []
+research_input:
+  record_ref: null
+  status: null
+  basis: []
+  blockers: []
+  deferred: []
+options:
+  - id: OPT-01
+    description: null
+    tradeoffs: null
+feasibility:
+  - id: F-01
+    option: OPT-01
+    dimension: null
+    status: null
+    basis: []
+    reasoning: null
+    confidence: null
+    next_check: null
+risks:
+  - id: R-01
+    cause_event_impact: null
+    related_ids: []
+    likelihood: null
+    impact: null
+    basis: null
+    initial: null
+    treatment: null
+    mitigation: null
+    actual: null
+    expected_after_control: null
+    verification: null
+    owner: null
+    due: null
+    fallback: null
+    revisit_when: null
+    acceptance_ref: null
+assessment:
+  selected_option: null
+  recommendation: null
+  rationale: null
+  blockers: []
+  conditions: []
+  # - {id: C-01, related_ids: [], action: null, owner: null, due: null, pass_if: null, if_failed: null}
+  state: DRAFT
+decision:
+  status: pending
+  scope_revision: null
+  confirmed_conditions: []
+  by: null
+  at: null
+  confirmation_ref: null
+handoff:
+  candidate_requirements: []
+  questions_for_phase_two: []
+  next_action: null
+history: []
+# - {id: CH-01, at: null, actor: null, reason: null, before: null, after: null, affected_ids: [], evidence_ref: null}

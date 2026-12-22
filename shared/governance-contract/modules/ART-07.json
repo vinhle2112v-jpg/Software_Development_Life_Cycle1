@@ -1,0 +1,53 @@
+{
+  "id": "ART-07",
+  "name": "Dependency Management",
+  "version": "1.0",
+  "responsibility": "Đặt target phụ thuộc other. Từ chối vòng và kiểm tra trạng thái điều kiện tiên quyết trước khi thực thi.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "other"
+  ],
+  "outputs": [
+    "depends_ref"
+  ],
+  "operations": {
+    "depends": [
+      "target",
+      "other"
+    ]
+  },
+  "dependencies": [
+    "ART-01"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "depends.recorded"
+  ],
+  "hooks": [
+    "before_skill"
+  ],
+  "validation": "Đặt target phụ thuộc other. Từ chối vòng và kiểm tra trạng thái điều kiện tiên quyết trước khi thực thi.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

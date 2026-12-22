@@ -1,0 +1,32 @@
+{
+  "id": "SIM-02",
+  "name": "Blog",
+  "signals": [
+    "web",
+    "seo",
+    "public"
+  ],
+  "risk": "low",
+  "brief": "Blog build tĩnh từ Markdown, không phiên và không API riêng.",
+  "change": "Thêm locale",
+  "impact": "routing, SEO, ngôn ngữ",
+  "required": [
+    "design"
+  ],
+  "excluded": [
+    "api",
+    "distributed",
+    "ai",
+    "mobile",
+    "maintenance",
+    "cloud"
+  ],
+  "controls": [
+    "fe-20",
+    "sec-21"
+  ],
+  "avoid": [
+    "db-26",
+    "sec-07"
+  ]
+}

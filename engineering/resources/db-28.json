@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-28",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Database Observability",
+  "source": "internal:database/16.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Gắn ngưỡng theo SLO cho độ trễ, khóa chờ, lỗi và dung lượng.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-28",
+    "options": [
+      "Metric tổng hợp",
+      "Trace đã lọc"
+    ],
+    "tradeoff": "Gắn ngưỡng theo SLO cho độ trễ, khóa chờ, lỗi và dung lượng."
+  },
+  "practice": {
+    "inputs": [
+      "metrics",
+      "alert",
+      "runbook"
+    ],
+    "steps": [
+      "Gắn ngưỡng theo SLO cho độ trễ, khóa chờ, lỗi và dung lượng.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai observability",
+    "checks": [
+      "Tạo tải lab vượt ngưỡng, xác nhận cảnh báo và hướng dẫn xử lý"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "observability",
+      "verification.db-28"
+    ]
+  },
+  "references": [
+    "engineering/database/db-28.md",
+    "engineering/database/contracts/observability.schema.json"
+  ]
+}

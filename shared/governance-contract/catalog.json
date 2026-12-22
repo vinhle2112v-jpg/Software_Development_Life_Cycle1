@@ -1,0 +1,1692 @@
+{
+  "GOV-01": {
+    "id": "GOV-01",
+    "name": "Project Constitution",
+    "version": "1.0",
+    "responsibility": "Chốt nguyên tắc bắt buộc và lý do. Khi sửa phải đối chiếu mọi baseline phụ thuộc và xin duyệt lại.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "rule",
+      "rationale"
+    ],
+    "outputs": [
+      "constitution_ref"
+    ],
+    "operations": {
+      "constitution": [
+        "rule",
+        "rationale"
+      ]
+    },
+    "dependencies": [],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "human",
+    "events": [
+      "constitution.recorded"
+    ],
+    "hooks": [
+      "on_request"
+    ],
+    "validation": "Chốt nguyên tắc bắt buộc và lý do. Khi sửa phải đối chiếu mọi baseline phụ thuộc và xin duyệt lại.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "GOV-02": {
+    "id": "GOV-02",
+    "name": "Project Profile",
+    "version": "1.0",
+    "responsibility": "Phân loại lĩnh vực và dữ liệu. Tăng mức kiểm soát cho tính năng rủi ro cao, ghi nhận khi phạm vi thị trường đổi.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "tier",
+      "domain",
+      "data_class"
+    ],
+    "outputs": [
+      "profile_ref"
+    ],
+    "operations": {
+      "profile": [
+        "tier",
+        "domain",
+        "data_class"
+      ]
+    },
+    "dependencies": [
+      "GOV-01"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "human",
+    "events": [
+      "profile.recorded"
+    ],
+    "hooks": [
+      "before_route"
+    ],
+    "validation": "Phân loại lĩnh vực và dữ liệu. Tăng mức kiểm soát cho tính năng rủi ro cao, ghi nhận khi phạm vi thị trường đổi.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "GOV-03": {
+    "id": "GOV-03",
+    "name": "Policy Management",
+    "version": "1.0",
+    "responsibility": "Hợp nhất ràng buộc tổ chức, dự án và môi trường. Chặn nếu quy định mâu thuẫn hoặc chưa rõ hiệu lực.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "rule",
+      "owner"
+    ],
+    "outputs": [
+      "policy_ref"
+    ],
+    "operations": {
+      "policy": [
+        "rule",
+        "owner"
+      ]
+    },
+    "dependencies": [
+      "GOV-01",
+      "GOV-02"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "human",
+    "events": [
+      "policy.recorded"
+    ],
+    "hooks": [
+      "before_skill"
+    ],
+    "validation": "Hợp nhất ràng buộc tổ chức, dự án và môi trường. Chặn nếu quy định mâu thuẫn hoặc chưa rõ hiệu lực.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "GOV-04": {
+    "id": "GOV-04",
+    "name": "Authority & Permission",
+    "version": "1.0",
+    "responsibility": "Đối chiếu danh tính, hành động, phạm vi và giới hạn host ngay trước thao tác. Quyền đọc không cấp quyền sửa.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "skill",
+      "action"
+    ],
+    "outputs": [
+      "authorize_ref"
+    ],
+    "operations": {
+      "authorize": [
+        "skill",
+        "action"
+      ]
+    },
+    "dependencies": [
+      "GOV-03"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "authorize.recorded"
+    ],
+    "hooks": [
+      "before_tool",
+      "before_read",
+      "before_write"
+    ],
+    "validation": "Đối chiếu danh tính, hành động, phạm vi và giới hạn host ngay trước thao tác. Quyền đọc không cấp quyền sửa.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "GOV-05": {
+    "id": "GOV-05",
+    "name": "Approval Management",
+    "version": "1.0",
+    "responsibility": "Kiểm tra biên nhận người duyệt trên đúng bản. Thu hồi khi nội dung hoặc điều kiện duyệt thay đổi.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "receipt",
+      "expires"
+    ],
+    "outputs": [
+      "approve_ref"
+    ],
+    "operations": {
+      "approve": [
+        "target",
+        "receipt",
+        "expires"
+      ],
+      "revoke": [
+        "target",
+        "reason"
+      ]
+    },
+    "dependencies": [
+      "GOV-04"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "human",
+    "events": [
+      "approve.recorded",
+      "revoke.recorded"
+    ],
+    "hooks": [
+      "on_approval"
+    ],
+    "validation": "Kiểm tra biên nhận người duyệt trên đúng bản. Thu hồi khi nội dung hoặc điều kiện duyệt thay đổi.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "MEM-01": {
+    "id": "MEM-01",
+    "name": "Context Management",
+    "version": "1.0",
+    "responsibility": "Lấy tóm tắt từ L0 đến L7 theo nhu cầu và ngân sách. Mở nguồn nếu tóm tắt thiếu căn cứ.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "level",
+      "summary"
+    ],
+    "outputs": [
+      "context_ref"
+    ],
+    "operations": {
+      "context": [
+        "target",
+        "level",
+        "summary"
+      ]
+    },
+    "dependencies": [
+      "GOV-04"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "context.recorded"
+    ],
+    "hooks": [
+      "before_skill"
+    ],
+    "validation": "Lấy tóm tắt từ L0 đến L7 theo nhu cầu và ngân sách. Mở nguồn nếu tóm tắt thiếu căn cứ.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "MEM-02": {
+    "id": "MEM-02",
+    "name": "Knowledge Management",
+    "version": "1.0",
+    "responsibility": "Ghi kết luận đã xác minh cùng nguồn và hạn rà soát. Hết hạn thì chuyển research trước khi sử dụng lại.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "source",
+      "finding",
+      "expires"
+    ],
+    "outputs": [
+      "knowledge_ref"
+    ],
+    "operations": {
+      "knowledge": [
+        "source",
+        "finding",
+        "expires"
+      ]
+    },
+    "dependencies": [
+      "GOV-02"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "knowledge.recorded"
+    ],
+    "hooks": [
+      "before_skill"
+    ],
+    "validation": "Ghi kết luận đã xác minh cùng nguồn và hạn rà soát. Hết hạn thì chuyển research trước khi sử dụng lại.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "MEM-03": {
+    "id": "MEM-03",
+    "name": "Project Memory",
+    "version": "1.0",
+    "responsibility": "Tóm tắt công việc còn lại theo scope. Nếu mâu thuẫn hãy đối chiếu sổ phase và bỏ bản nhớ cũ.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "summary",
+      "next_step"
+    ],
+    "outputs": [
+      "memory_ref"
+    ],
+    "operations": {
+      "memory": [
+        "target",
+        "summary",
+        "next_step"
+      ]
+    },
+    "dependencies": [
+      "MEM-02"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "memory.recorded"
+    ],
+    "hooks": [
+      "on_complete"
+    ],
+    "validation": "Tóm tắt công việc còn lại theo scope. Nếu mâu thuẫn hãy đối chiếu sổ phase và bỏ bản nhớ cũ.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "MEM-04": {
+    "id": "MEM-04",
+    "name": "Decision Management",
+    "version": "1.0",
+    "responsibility": "So sánh lựa chọn và lý do theo cùng tiêu chí. Tạo bản kế tiếp khi căn cứ đổi, lưu quyết định trước.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "alternatives",
+      "selected",
+      "rationale",
+      "source"
+    ],
+    "outputs": [
+      "decision_ref"
+    ],
+    "operations": {
+      "decision": [
+        "alternatives",
+        "selected",
+        "rationale",
+        "source"
+      ]
+    },
+    "dependencies": [
+      "MEM-02"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "decision.recorded"
+    ],
+    "hooks": [
+      "on_change"
+    ],
+    "validation": "So sánh lựa chọn và lý do theo cùng tiêu chí. Tạo bản kế tiếp khi căn cứ đổi, lưu quyết định trước.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "MEM-05": {
+    "id": "MEM-05",
+    "name": "Assumption & Uncertainty",
+    "version": "1.0",
+    "responsibility": "Ghi nhận giả định chưa rõ. Hỏi chủ nghiệp vụ hoặc nghiên cứu và lập bản RESOLVED có nguồn trước khi qua gate.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "statement",
+      "status",
+      "resolution"
+    ],
+    "outputs": [
+      "assumption_ref"
+    ],
+    "operations": {
+      "assumption": [
+        "statement",
+        "status",
+        "resolution"
+      ]
+    },
+    "dependencies": [
+      "MEM-02"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "assumption.recorded"
+    ],
+    "hooks": [
+      "before_route"
+    ],
+    "validation": "Ghi nhận giả định chưa rõ. Hỏi chủ nghiệp vụ hoặc nghiên cứu và lập bản RESOLVED có nguồn trước khi qua gate.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "ART-01": {
+    "id": "ART-01",
+    "name": "Artifact Management",
+    "version": "1.0",
+    "responsibility": "Đăng ký đầu ra được khai báo theo skill, phiên bản và mã băm. Đối soát tệp nguồn khi đọc.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "skill",
+      "output",
+      "revision",
+      "digest",
+      "source"
+    ],
+    "outputs": [
+      "artifact_ref"
+    ],
+    "operations": {
+      "artifact": [
+        "skill",
+        "output",
+        "revision",
+        "digest",
+        "source"
+      ]
+    },
+    "dependencies": [
+      "GOV-04"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "artifact.recorded"
+    ],
+    "hooks": [
+      "after_skill"
+    ],
+    "validation": "Đăng ký đầu ra được khai báo theo skill, phiên bản và mã băm. Đối soát tệp nguồn khi đọc.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "ART-02": {
+    "id": "ART-02",
+    "name": "Version Management",
+    "version": "1.0",
+    "responsibility": "Chỉ thêm bản kế tiếp. Đối chiếu nội dung và lý do, giữ nguyên liên kết tới bản trước.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "revision",
+      "digest",
+      "source",
+      "reason"
+    ],
+    "outputs": [
+      "revision_ref"
+    ],
+    "operations": {
+      "revision": [
+        "target",
+        "revision",
+        "digest",
+        "source",
+        "reason"
+      ]
+    },
+    "dependencies": [
+      "ART-01"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "revision.recorded"
+    ],
+    "hooks": [
+      "before_write"
+    ],
+    "validation": "Chỉ thêm bản kế tiếp. Đối chiếu nội dung và lý do, giữ nguyên liên kết tới bản trước.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "ART-03": {
+    "id": "ART-03",
+    "name": "Baseline Management",
+    "version": "1.0",
+    "responsibility": "Đối chiếu seal từ phase và phê duyệt đúng bản. Dùng con trỏ tới snapshot bất biến, giữ bản cũ để truy vết.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "approval",
+      "seal"
+    ],
+    "outputs": [
+      "baseline_ref"
+    ],
+    "operations": {
+      "baseline": [
+        "target",
+        "approval",
+        "seal"
+      ]
+    },
+    "dependencies": [
+      "ART-02",
+      "GOV-05"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "baseline.recorded"
+    ],
+    "hooks": [
+      "on_gate"
+    ],
+    "validation": "Đối chiếu seal từ phase và phê duyệt đúng bản. Dùng con trỏ tới snapshot bất biến, giữ bản cũ để truy vết.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "ART-04": {
+    "id": "ART-04",
+    "name": "Change Management",
+    "version": "1.0",
+    "responsibility": "Mở yêu cầu dựa trên bản đang áp dụng. Giao Phase 7 phân loại và đóng sau xác minh.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "reason",
+      "owner"
+    ],
+    "outputs": [
+      "change_ref"
+    ],
+    "operations": {
+      "change": [
+        "target",
+        "reason",
+        "owner"
+      ]
+    },
+    "dependencies": [
+      "ART-03"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "change.recorded"
+    ],
+    "hooks": [
+      "on_change"
+    ],
+    "validation": "Mở yêu cầu dựa trên bản đang áp dụng. Giao Phase 7 phân loại và đóng sau xác minh.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "ART-05": {
+    "id": "ART-05",
+    "name": "Impact Analysis",
+    "version": "1.0",
+    "responsibility": "Duyệt liên kết hai chiều. Thiếu chứng cứ giữ UNKNOWN, chỉ kết luận NO_IMPACT khi có nguồn.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "dimension",
+      "verdict",
+      "source"
+    ],
+    "outputs": [
+      "impact_ref"
+    ],
+    "operations": {
+      "impact": [
+        "target",
+        "dimension",
+        "verdict",
+        "source"
+      ]
+    },
+    "dependencies": [
+      "ART-04",
+      "ART-06"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "impact.recorded"
+    ],
+    "hooks": [
+      "on_change"
+    ],
+    "validation": "Duyệt liên kết hai chiều. Thiếu chứng cứ giữ UNKNOWN, chỉ kết luận NO_IMPACT khi có nguồn.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "ART-06": {
+    "id": "ART-06",
+    "name": "Traceability",
+    "version": "1.0",
+    "responsibility": "Nối hai bản cụ thể theo chiều nguồn tới kết quả. Rà lại liên kết khi một đầu đổi phiên bản.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "other",
+      "relation"
+    ],
+    "outputs": [
+      "link_ref"
+    ],
+    "operations": {
+      "link": [
+        "target",
+        "other",
+        "relation"
+      ]
+    },
+    "dependencies": [
+      "ART-01"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "link.recorded"
+    ],
+    "hooks": [
+      "after_skill"
+    ],
+    "validation": "Nối hai bản cụ thể theo chiều nguồn tới kết quả. Rà lại liên kết khi một đầu đổi phiên bản.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "ART-07": {
+    "id": "ART-07",
+    "name": "Dependency Management",
+    "version": "1.0",
+    "responsibility": "Đặt target phụ thuộc other. Từ chối vòng và kiểm tra trạng thái điều kiện tiên quyết trước khi thực thi.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "other"
+    ],
+    "outputs": [
+      "depends_ref"
+    ],
+    "operations": {
+      "depends": [
+        "target",
+        "other"
+      ]
+    },
+    "dependencies": [
+      "ART-01"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "depends.recorded"
+    ],
+    "hooks": [
+      "before_skill"
+    ],
+    "validation": "Đặt target phụ thuộc other. Từ chối vòng và kiểm tra trạng thái điều kiện tiên quyết trước khi thực thi.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "QUA-01": {
+    "id": "QUA-01",
+    "name": "Quality Gates",
+    "version": "1.0",
+    "responsibility": "Yêu cầu bằng chứng phù hợp và giải quyết điểm chặn trong scope. Đánh giá lại khi revision đổi.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "evidence"
+    ],
+    "outputs": [
+      "gate_ref"
+    ],
+    "operations": {
+      "gate": [
+        "target",
+        "evidence"
+      ]
+    },
+    "dependencies": [
+      "QUA-04",
+      "QUA-02"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "gate.recorded"
+    ],
+    "hooks": [
+      "on_gate"
+    ],
+    "validation": "Yêu cầu bằng chứng phù hợp và giải quyết điểm chặn trong scope. Đánh giá lại khi revision đổi.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "QUA-02": {
+    "id": "QUA-02",
+    "name": "Risk Management",
+    "version": "1.0",
+    "responsibility": "Giao người chịu trách nhiệm và biện pháp xử lý. Chặn rủi ro cao còn mở, xác minh phần còn lại.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "severity",
+      "mitigation",
+      "owner",
+      "status",
+      "risk_id"
+    ],
+    "outputs": [
+      "risk_ref"
+    ],
+    "operations": {
+      "risk": [
+        "severity",
+        "mitigation",
+        "owner",
+        "status",
+        "risk_id"
+      ]
+    },
+    "dependencies": [
+      "GOV-02"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "risk.recorded"
+    ],
+    "hooks": [
+      "before_route"
+    ],
+    "validation": "Giao người chịu trách nhiệm và biện pháp xử lý. Chặn rủi ro cao còn mở, xác minh phần còn lại.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "QUA-03": {
+    "id": "QUA-03",
+    "name": "Security & Compliance",
+    "version": "1.0",
+    "responsibility": "Kiểm tra phân loại dữ liệu, căn cứ pháp lý và quyền gửi ra ngoài. Loại bí mật trước khi ghi.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "control",
+      "source",
+      "status"
+    ],
+    "outputs": [
+      "security_ref"
+    ],
+    "operations": {
+      "security": [
+        "control",
+        "source",
+        "status"
+      ]
+    },
+    "dependencies": [
+      "GOV-03"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "security.recorded"
+    ],
+    "hooks": [
+      "before_tool"
+    ],
+    "validation": "Kiểm tra phân loại dữ liệu, căn cứ pháp lý và quyền gửi ra ngoài. Loại bí mật trước khi ghi.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "QUA-04": {
+    "id": "QUA-04",
+    "name": "Evidence Management",
+    "version": "1.0",
+    "responsibility": "Gắn kết quả với chính xác bản kiểm tra và digest báo cáo. Thu lại bằng chứng sau thay đổi.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "check",
+      "result",
+      "source",
+      "digest"
+    ],
+    "outputs": [
+      "evidence_ref"
+    ],
+    "operations": {
+      "evidence": [
+        "target",
+        "check",
+        "result",
+        "source",
+        "digest"
+      ]
+    },
+    "dependencies": [
+      "ART-01"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "evidence.recorded"
+    ],
+    "hooks": [
+      "after_tool"
+    ],
+    "validation": "Gắn kết quả với chính xác bản kiểm tra và digest báo cáo. Thu lại bằng chứng sau thay đổi.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "QUA-05": {
+    "id": "QUA-05",
+    "name": "Exception & Waiver",
+    "version": "1.0",
+    "responsibility": "Chỉ miễn tiêu chí được liệt kê với hạn, phê duyệt và công việc bù đắp. Hết hạn phải đánh giá lại.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "check",
+      "reason",
+      "receipt",
+      "expires",
+      "follow_up"
+    ],
+    "outputs": [
+      "waiver_ref"
+    ],
+    "operations": {
+      "waiver": [
+        "target",
+        "check",
+        "reason",
+        "receipt",
+        "expires",
+        "follow_up"
+      ]
+    },
+    "dependencies": [
+      "GOV-05"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "human",
+    "events": [
+      "waiver.recorded"
+    ],
+    "hooks": [
+      "on_approval"
+    ],
+    "validation": "Chỉ miễn tiêu chí được liệt kê với hạn, phê duyệt và công việc bù đắp. Hết hạn phải đánh giá lại.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "RUN-01": {
+    "id": "RUN-01",
+    "name": "Workflow Orchestration",
+    "version": "1.0",
+    "responsibility": "Chọn điểm vào và giải thích lý do, dừng đúng mục tiêu. Dùng reference_modes trong contract cho bước tiếp.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "skill",
+      "goal",
+      "reason"
+    ],
+    "outputs": [
+      "workflow_ref"
+    ],
+    "operations": {
+      "workflow": [
+        "skill",
+        "goal",
+        "reason"
+      ]
+    },
+    "dependencies": [
+      "GOV-04"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "workflow.recorded"
+    ],
+    "hooks": [
+      "before_route"
+    ],
+    "validation": "Chọn điểm vào và giải thích lý do, dừng đúng mục tiêu. Dùng reference_modes trong contract cho bước tiếp.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "RUN-02": {
+    "id": "RUN-02",
+    "name": "State Management",
+    "version": "1.0",
+    "responsibility": "Chuyển trạng thái run theo thứ tự hợp lệ. Giữ trạng thái task và release ở sổ phase.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "status"
+    ],
+    "outputs": [
+      "state_ref"
+    ],
+    "operations": {
+      "state": [
+        "target",
+        "status"
+      ]
+    },
+    "dependencies": [
+      "RUN-01"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "state.recorded"
+    ],
+    "hooks": [
+      "after_skill",
+      "on_failure",
+      "on_complete"
+    ],
+    "validation": "Chuyển trạng thái run theo thứ tự hợp lệ. Giữ trạng thái task và release ở sổ phase.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "RUN-03": {
+    "id": "RUN-03",
+    "name": "Checkpoint & Recovery",
+    "version": "1.0",
+    "responsibility": "So lại revision và quyền trước khi tiếp tục. Đối soát tác động ngoài chưa rõ trước khi thử lại.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "digest",
+      "next_step",
+      "external"
+    ],
+    "outputs": [
+      "checkpoint_ref"
+    ],
+    "operations": {
+      "checkpoint": [
+        "target",
+        "digest",
+        "next_step",
+        "external"
+      ],
+      "resume": [
+        "target",
+        "digest",
+        "receipt"
+      ]
+    },
+    "dependencies": [
+      "RUN-02"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "checkpoint.recorded",
+      "resume.recorded"
+    ],
+    "hooks": [
+      "on_pause",
+      "on_resume"
+    ],
+    "validation": "So lại revision và quyền trước khi tiếp tục. Đối soát tác động ngoài chưa rõ trước khi thử lại.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "RUN-04": {
+    "id": "RUN-04",
+    "name": "Token & Budget",
+    "version": "1.0",
+    "responsibility": "Cộng dồn token, chi phí và lượt gọi trong scope và dự án. Phân biệt ước tính với đo thực tế.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "tokens",
+      "cost",
+      "calls",
+      "basis"
+    ],
+    "outputs": [
+      "usage_ref"
+    ],
+    "operations": {
+      "usage": [
+        "tokens",
+        "cost",
+        "calls",
+        "basis"
+      ]
+    },
+    "dependencies": [
+      "GOV-03"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "usage.recorded"
+    ],
+    "hooks": [
+      "after_tool"
+    ],
+    "validation": "Cộng dồn token, chi phí và lượt gọi trong scope và dự án. Phân biệt ước tính với đo thực tế.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "RUN-05": {
+    "id": "RUN-05",
+    "name": "Concurrency & Conflict",
+    "version": "1.0",
+    "responsibility": "Khóa tài nguyên theo dự án. Kiểm tra phiên bản trước ghi và chỉ giải phóng sau khi đối soát.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "resource"
+    ],
+    "outputs": [
+      "lock_ref"
+    ],
+    "operations": {
+      "lock": [
+        "resource"
+      ],
+      "unlock": [
+        "target"
+      ]
+    },
+    "dependencies": [
+      "GOV-04"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "lock.recorded",
+      "unlock.recorded"
+    ],
+    "hooks": [
+      "before_write"
+    ],
+    "validation": "Khóa tài nguyên theo dự án. Kiểm tra phiên bản trước ghi và chỉ giải phóng sau khi đối soát.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "OBS-01": {
+    "id": "OBS-01",
+    "name": "Audit Trail",
+    "version": "1.0",
+    "responsibility": "Ghi hành động, tác nhân, kết quả và tham chiếu đã lọc. Đính chính bằng sự kiện mới.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "action",
+      "outcome",
+      "source"
+    ],
+    "outputs": [
+      "audit_ref"
+    ],
+    "operations": {
+      "audit": [
+        "action",
+        "outcome",
+        "source"
+      ]
+    },
+    "dependencies": [
+      "GOV-04"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "audit.recorded"
+    ],
+    "hooks": [
+      "on_request",
+      "after_tool",
+      "on_failure"
+    ],
+    "validation": "Ghi hành động, tác nhân, kết quả và tham chiếu đã lọc. Đính chính bằng sự kiện mới.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "OBS-02": {
+    "id": "OBS-02",
+    "name": "Observability & Metrics",
+    "version": "1.0",
+    "responsibility": "Đo theo scope và đơn vị. Phân biệt thiếu dữ liệu với giá trị bằng không.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "measure",
+      "value",
+      "unit"
+    ],
+    "outputs": [
+      "metric_ref"
+    ],
+    "operations": {
+      "metric": [
+        "measure",
+        "value",
+        "unit"
+      ]
+    },
+    "dependencies": [
+      "OBS-01"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "metric.recorded"
+    ],
+    "hooks": [
+      "on_complete"
+    ],
+    "validation": "Đo theo scope và đơn vị. Phân biệt thiếu dữ liệu với giá trị bằng không.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  },
+  "OBS-03": {
+    "id": "OBS-03",
+    "name": "Continuous Improvement",
+    "version": "1.0",
+    "responsibility": "Đề xuất cải tiến từ kết quả đo, xin duyệt thay đổi và đo lại trước khi áp dụng rộng.",
+    "scope": [
+      "project",
+      "feature",
+      "change",
+      "environment"
+    ],
+    "applicability": "required or conditional via skill binding",
+    "enforcement": "mandatory when applicable",
+    "inputs": [
+      "target",
+      "cause",
+      "proposal",
+      "owner"
+    ],
+    "outputs": [
+      "improvement_ref"
+    ],
+    "operations": {
+      "improvement": [
+        "target",
+        "cause",
+        "proposal",
+        "owner"
+      ]
+    },
+    "dependencies": [
+      "OBS-02"
+    ],
+    "policies": [
+      "host",
+      "project",
+      "phase"
+    ],
+    "authority": "granted_actor",
+    "events": [
+      "improvement.recorded"
+    ],
+    "hooks": [
+      "on_complete"
+    ],
+    "validation": "Đề xuất cải tiến từ kết quả đo, xin duyệt thay đổi và đo lại trước khi áp dụng rộng.",
+    "storage": ".spec/governance/ledger.sqlite",
+    "retention": "project retention policy, references only",
+    "invalidation": "scope, revision, policy or source changed",
+    "failure_behavior": "BLOCKED",
+    "recovery": "revalidate inputs and submit new event",
+    "budget": "shared project and scope limits",
+    "compatibility": [
+      "Skill Contract 1.8",
+      "Governance Contract 1.0"
+    ]
+  }
+}

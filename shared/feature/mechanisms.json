@@ -1,0 +1,98 @@
+{
+  "FM-01": {
+    "name": "Feature Registry",
+    "command": "list"
+  },
+  "FM-02": {
+    "name": "Feature Identity",
+    "command": "show"
+  },
+  "FM-03": {
+    "name": "Feature Hierarchy",
+    "command": "list"
+  },
+  "FM-04": {
+    "name": "Feature Classification",
+    "command": "plan"
+  },
+  "FM-05": {
+    "name": "Specification Catalog",
+    "command": "catalog"
+  },
+  "FM-06": {
+    "name": "Specification Routing",
+    "command": "plan"
+  },
+  "FM-07": {
+    "name": "Specification Depth",
+    "command": "plan"
+  },
+  "FM-08": {
+    "name": "Project Standards",
+    "command": "show"
+  },
+  "FM-09": {
+    "name": "Specification Inheritance",
+    "command": "show"
+  },
+  "FM-10": {
+    "name": "Specification Override",
+    "command": "check"
+  },
+  "FM-11": {
+    "name": "Specification Decision Authority",
+    "command": "check"
+  },
+  "FM-12": {
+    "name": "Specification Research",
+    "command": "check"
+  },
+  "FM-13": {
+    "name": "Specification Clarification",
+    "command": "check"
+  },
+  "FM-14": {
+    "name": "Specification Dependency",
+    "command": "list"
+  },
+  "FM-15": {
+    "name": "Specification Conflict Detection",
+    "command": "check"
+  },
+  "FM-16": {
+    "name": "Specification Completeness",
+    "command": "check"
+  },
+  "FM-17": {
+    "name": "Specification Consistency",
+    "command": "check"
+  },
+  "FM-18": {
+    "name": "Specification Approval",
+    "command": "gate"
+  },
+  "FM-19": {
+    "name": "Feature Baseline",
+    "command": "snapshot"
+  },
+  "FM-20": {
+    "name": "Implementation Readiness",
+    "command": "gate"
+  },
+  "FM-21": {
+    "name": "Feature Traceability",
+    "command": "trace"
+  },
+  "FM-22": {
+    "name": "Feature Compliance",
+    "command": "report"
+  },
+  "FM-23": {
+    "name": "Feature Change Impact",
+    "command": "impact"
+  },
+  "FM-24": {
+    "name": "Feature Reporting",
+    "command": "report"
+  }
+}

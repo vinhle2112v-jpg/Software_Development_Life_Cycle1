@@ -1,0 +1,10 @@
+{
+  "recovery_record": {
+    "point": null,
+    "compatibility": null,
+    "reconciliation": null,
+    "actual_rto": null,
+    "actual_rpo": null,
+    "evidence": null
+  }
+}

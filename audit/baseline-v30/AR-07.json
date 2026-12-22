@@ -1,0 +1,37 @@
+{
+  "id": "AR-07",
+  "title": "Phụ thuộc",
+  "data": {
+    "edges": 1984
+  },
+  "rules": {
+    "AUD-21": {
+      "id": "AUD-21",
+      "area": "Phụ thuộc",
+      "title": "Đồ thị",
+      "probe": "plan.graph",
+      "status": "PASS"
+    },
+    "AUD-22": {
+      "id": "AUD-22",
+      "area": "Phụ thuộc",
+      "title": "Chu trình",
+      "probe": "core.graph",
+      "status": "PASS"
+    },
+    "AUD-23": {
+      "id": "AUD-23",
+      "area": "Phụ thuộc",
+      "title": "Thiếu",
+      "probe": "plan.hard_dependency_guard",
+      "status": "PASS"
+    },
+    "AUD-24": {
+      "id": "AUD-24",
+      "area": "Phụ thuộc",
+      "title": "Thừa",
+      "probe": "backend.no_scaling_by_default",
+      "status": "PASS"
+    }
+  }
+}

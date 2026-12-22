@@ -1,0 +1,73 @@
+{
+  "contract": "1.0",
+  "id": "be-21",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "security",
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Application Security",
+  "source": "internal:backend/14.1.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Application Security · Tài sản nào được bảo vệ, ai có quyền và dữ liệu đi qua biên nào?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện security privacy",
+    "avoid": "Tránh nhân bản quy tắc bằng cách định nghĩa một nguồn chính sách rõ ràng.",
+    "options": [
+      "Kiểm soát chung tại gateway",
+      "Kiểm soát tại dịch vụ theo tài nguyên"
+    ],
+    "tradeoff": "Kiểm tra ở nhiều tầng tăng chi phí đồng bộ policy. Tránh nhân bản quy tắc bằng cách định nghĩa một nguồn chính sách rõ ràng."
+  },
+  "practice": {
+    "inputs": [
+      "trustBoundary",
+      "controls",
+      "secrets",
+      "redaction",
+      "incident"
+    ],
+    "steps": [
+      "Tài sản nào được bảo vệ, ai có quyền và dữ liệu đi qua biên nào?",
+      "Lập luồng dữ liệu, kiểm tra đầu vào và quyền tại dịch vụ. Quản lý bí mật ngoài mã, luân chuyển có kế hoạch, cấu hình TLS và chính sách header phù hợp với client. Kiểm soát thư viện và log."
+    ],
+    "security": "Phân tách tài khoản dịch vụ, tối thiểu quyền và giới hạn lưu dữ liệu",
+    "performance": "Độ trễ của bước kiểm tra và tần suất cảnh báo",
+    "failure": "Điểm cần tránh — Cho rằng kiểm tra ở gateway đã bao phủ các đường gọi nội bộ",
+    "checks": [
+      "Đối chiếu kiểm soát với test quyền, dữ liệu giả trong log và thay đổi cấu hình bí mật trên môi trường thử.",
+      "Thử token thử nghiệm hết hạn, sai đối tượng nhận và tài khoản bị thu hồi quyền.",
+      "Kiểm tra độc lập quyền đọc, ghi và xuất dữ liệu bằng hai vai trò thử nghiệm."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Độ trễ của bước kiểm tra và tần suất cảnh báo",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-21",
+      "decision.be-21",
+      "verification.be-21"
+    ]
+  },
+  "references": [
+    "https://owasp.org/www-project-application-security-verification-standard/",
+    "engineering/backend/topics.json#3",
+    "engineering/backend/topics.json#28"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Trace",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected": {
+      "type": [
+        "string",
+        "integer",
+        "boolean",
+        "object",
+        "array",
+        "number",
+        "null"
+      ]
+    },
+    "actual": {
+      "type": [
+        "string",
+        "integer",
+        "boolean",
+        "object",
+        "array",
+        "number",
+        "null"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "expected",
+    "actual",
+    "status"
+  ],
+  "additionalProperties": false
+}

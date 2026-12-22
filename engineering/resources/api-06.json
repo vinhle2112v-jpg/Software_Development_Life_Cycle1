@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "api-06",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "api",
+  "groups": [
+    "api"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Compatibility",
+  "source": "internal:packs/25.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "So snapshot API với phiên bản còn hỗ trợ và chạy consumer cũ.",
+  "decision": {
+    "when": "api external",
+    "avoid": "Chốt khi thiếu nguồn đo breakingChanges",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Định nghĩa consumer, operation, phiên bản, quyền, trạng thái lỗi và chiến lược tương thích."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "breakingChanges"
+    ],
+    "steps": [
+      "So snapshot API với phiên bản còn hỗ trợ và chạy consumer cũ.",
+      "Định nghĩa consumer, operation, phiên bản, quyền, trạng thái lỗi và chiến lược tương thích."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai breakingChanges",
+    "checks": [
+      "breakingChanges bằng 0"
+    ],
+    "evidence": [
+      "Schema máy đọc được, contract test và biên bản tương thích"
+    ],
+    "outputs": [
+      "api-06",
+      "measurement.breakingChanges"
+    ]
+  },
+  "references": [
+    "engineering/packs/api.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

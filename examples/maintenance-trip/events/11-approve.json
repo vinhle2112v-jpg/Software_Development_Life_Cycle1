@@ -1,0 +1,11 @@
+{
+  "actor": "owner",
+  "change_id": "CR-001",
+  "cycle": 1,
+  "decision": "APPROVED",
+  "digest": "73d5c00fee62809f89d8b8cc885e40ce9d05fca5f39dc12f8ab4ca4677b3c806",
+  "id": "M11",
+  "op": "approve",
+  "reason": "Decision",
+  "receipt": "DEMO"
+}

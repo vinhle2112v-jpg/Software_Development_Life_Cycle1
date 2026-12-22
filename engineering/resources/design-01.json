@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "design-01",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "ux",
+  "groups": [
+    "ux"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Discovery",
+  "source": "internal:packs/23.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ghi giả định có thể thay đổi quyết định và dữ liệu nghiên cứu xác nhận.",
+  "decision": {
+    "when": "ui web mobile",
+    "avoid": "Chốt khi thiếu nguồn đo unvalidatedAssumptions",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Nối nghiên cứu người dùng với hành trình, trạng thái và tiêu chí nghiệm thu quan sát được."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "unvalidatedAssumptions"
+    ],
+    "steps": [
+      "Ghi giả định có thể thay đổi quyết định và dữ liệu nghiên cứu xác nhận.",
+      "Nối nghiên cứu người dùng với hành trình, trạng thái và tiêu chí nghiệm thu quan sát được."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai unvalidatedAssumptions",
+    "checks": [
+      "unvalidatedAssumptions không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Bản thiết kế theo phiên bản, biên bản thử tác vụ và ảnh đã lọc"
+    ],
+    "outputs": [
+      "design-01",
+      "measurement.unvalidatedAssumptions"
+    ]
+  },
+  "references": [
+    "engineering/packs/design.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

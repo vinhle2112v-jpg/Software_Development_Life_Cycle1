@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "distributed-04",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "reliability",
+  "groups": [
+    "transaction"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Ordering",
+  "source": "internal:packs/26.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Xác định khóa thứ tự và kiểm tra hành vi khi sự kiện đến đảo thứ tự.",
+  "decision": {
+    "when": "distributed saga outbox shard replica",
+    "avoid": "Chốt khi thiếu nguồn đo outOfOrderEffects",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Xác định bất biến, quyền ghi, thứ tự và mô hình lỗi trước khi tách dịch vụ."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "outOfOrderEffects"
+    ],
+    "steps": [
+      "Xác định khóa thứ tự và kiểm tra hành vi khi sự kiện đến đảo thứ tự.",
+      "Xác định bất biến, quyền ghi, thứ tự và mô hình lỗi trước khi tách dịch vụ."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai outOfOrderEffects",
+    "checks": [
+      "outOfOrderEffects bằng 0"
+    ],
+    "evidence": [
+      "Sơ đồ message, timeline lab, kết quả đối soát và khôi phục"
+    ],
+    "outputs": [
+      "distributed-04",
+      "measurement.outOfOrderEffects"
+    ]
+  },
+  "references": [
+    "engineering/packs/distributed.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

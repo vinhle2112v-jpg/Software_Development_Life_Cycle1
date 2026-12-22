@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "platform-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "platform",
+  "groups": [
+    "config"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Công cụ dùng chung",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Công cụ dùng chung — Nhiều nhóm dùng cùng quy trình",
+  "decision": {
+    "when": "Nhiều nhóm dùng cùng quy trình",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Mẫu mã nguồn",
+      "Thư viện dùng chung"
+    ],
+    "tradeoff": "Thư viện giảm lặp nhưng tạo phụ thuộc nâng cấp"
+  },
+  "practice": {
+    "inputs": [
+      "config"
+    ],
+    "steps": [
+      "Tách API ổn định, ghi chính sách tương thích và đổi phiên bản"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Chạy thử trên repo mẫu mới và repo đang nâng cấp"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

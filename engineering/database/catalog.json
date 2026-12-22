@@ -1,0 +1,539 @@
+{
+  "db-01": {
+    "title": "Database Selection",
+    "owner": "sdlc-technology-selection",
+    "release": "16.1.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "engine",
+      "version",
+      "workload"
+    ],
+    "contract": "database"
+  },
+  "db-02": {
+    "title": "Data Modeling",
+    "owner": "sdlc-data-design",
+    "release": "16.1.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "identity",
+      "invariant",
+      "boundary"
+    ],
+    "contract": "entity"
+  },
+  "db-03": {
+    "title": "Entity & Relationship",
+    "owner": "sdlc-data-design",
+    "release": "16.1.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "cardinality",
+      "deleteRule"
+    ],
+    "contract": "relationship"
+  },
+  "db-04": {
+    "title": "Schema Design",
+    "owner": "sdlc-data-design",
+    "release": "16.1.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "namespace",
+      "naming",
+      "compatibility"
+    ],
+    "contract": "schema"
+  },
+  "db-05": {
+    "title": "Normalization & Denormalization",
+    "owner": "sdlc-data-design",
+    "release": "16.1.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "scale",
+      "analytics"
+    ],
+    "fields": [
+      "sourceOfTruth",
+      "refresh"
+    ],
+    "contract": "schema"
+  },
+  "db-06": {
+    "title": "Data Types",
+    "owner": "sdlc-data-design",
+    "release": "16.2.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "precision",
+      "timezone",
+      "encoding"
+    ],
+    "contract": "field"
+  },
+  "db-07": {
+    "title": "Keys & Identifiers",
+    "owner": "sdlc-data-design",
+    "release": "16.2.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "key",
+      "generation",
+      "scope"
+    ],
+    "contract": "entity"
+  },
+  "db-08": {
+    "title": "Constraints & Validation",
+    "owner": "sdlc-data-design",
+    "release": "16.2.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "nullPolicy",
+      "uniqueness",
+      "checkRule"
+    ],
+    "contract": "constraint"
+  },
+  "db-09": {
+    "title": "Data Integrity",
+    "owner": "sdlc-data-design",
+    "release": "16.2.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "invariant",
+      "reconciliation"
+    ],
+    "contract": "quality"
+  },
+  "db-10": {
+    "title": "Data Lifecycle",
+    "owner": "sdlc-data-design",
+    "release": "16.2.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "states",
+      "retention",
+      "archive"
+    ],
+    "contract": "lifecycle"
+  },
+  "db-11": {
+    "title": "Query Engineering",
+    "owner": "sdlc-data-design",
+    "release": "16.3.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "projection",
+      "predicates",
+      "ordering"
+    ],
+    "contract": "query"
+  },
+  "db-12": {
+    "title": "Indexing",
+    "owner": "sdlc-data-design",
+    "release": "16.3.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "keys",
+      "predicate",
+      "writeCost"
+    ],
+    "contract": "index"
+  },
+  "db-13": {
+    "title": "Query Optimization",
+    "owner": "sdlc-performance-optimization",
+    "release": "16.3.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "scale",
+      "analytics"
+    ],
+    "fields": [
+      "p95Ms",
+      "plan",
+      "queryCount"
+    ],
+    "contract": "query"
+  },
+  "db-14": {
+    "title": "ORM & Data Access",
+    "owner": "sdlc-data-design",
+    "release": "16.3.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "orm"
+    ],
+    "fields": [
+      "mapping",
+      "fetchPolicy"
+    ],
+    "contract": "access"
+  },
+  "db-15": {
+    "title": "Connection Management",
+    "owner": "sdlc-data-design",
+    "release": "16.3.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "scale",
+      "backend",
+      "api"
+    ],
+    "fields": [
+      "poolMax",
+      "acquireMs"
+    ],
+    "contract": "database"
+  },
+  "db-16": {
+    "title": "Transaction Management",
+    "owner": "sdlc-data-design",
+    "release": "16.4.0",
+    "groups": [
+      "data",
+      "transaction"
+    ],
+    "signals": [
+      "transaction",
+      "mutation",
+      "concurrent",
+      "finance",
+      "outbox",
+      "saga"
+    ],
+    "fields": [
+      "boundary",
+      "isolation",
+      "rollback"
+    ],
+    "contract": "transaction"
+  },
+  "db-17": {
+    "title": "Concurrency Control",
+    "owner": "sdlc-data-design",
+    "release": "16.4.0",
+    "groups": [
+      "data",
+      "transaction"
+    ],
+    "signals": [
+      "transaction",
+      "concurrent",
+      "mutation",
+      "finance"
+    ],
+    "fields": [
+      "lockOrder",
+      "conflict",
+      "retryLimit"
+    ],
+    "contract": "transaction"
+  },
+  "db-18": {
+    "title": "Consistency Models",
+    "owner": "sdlc-data-design",
+    "release": "16.4.0",
+    "groups": [
+      "data",
+      "transaction"
+    ],
+    "signals": [
+      "distributed",
+      "replica",
+      "shard",
+      "saga",
+      "outbox"
+    ],
+    "fields": [
+      "readAfterWrite",
+      "maxLagMs"
+    ],
+    "contract": "transaction"
+  },
+  "db-19": {
+    "title": "Replication & Partitioning",
+    "owner": "sdlc-data-design",
+    "release": "16.4.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "replica",
+      "shard",
+      "scale"
+    ],
+    "fields": [
+      "partitionKey",
+      "failover",
+      "rebalance"
+    ],
+    "contract": "database"
+  },
+  "db-20": {
+    "title": "Distributed Data Patterns",
+    "owner": "sdlc-integration-design",
+    "release": "16.4.0",
+    "groups": [
+      "data",
+      "transaction"
+    ],
+    "signals": [
+      "distributed",
+      "saga",
+      "outbox",
+      "cdc"
+    ],
+    "fields": [
+      "dedupKey",
+      "compensation",
+      "replay"
+    ],
+    "contract": "transaction"
+  },
+  "db-21": {
+    "title": "Data Classification",
+    "owner": "sdlc-data-design",
+    "release": "16.5.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "classification",
+      "purpose",
+      "owner"
+    ],
+    "contract": "privacy"
+  },
+  "db-22": {
+    "title": "Database Security",
+    "owner": "sdlc-security-design",
+    "release": "16.5.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "roles",
+      "transport",
+      "encryption"
+    ],
+    "contract": "access"
+  },
+  "db-23": {
+    "title": "Data Privacy",
+    "owner": "sdlc-security-design",
+    "release": "16.5.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "pii",
+      "regulated",
+      "credentials",
+      "auth",
+      "privacy"
+    ],
+    "fields": [
+      "minimization",
+      "masking",
+      "legalBasis"
+    ],
+    "contract": "privacy"
+  },
+  "db-24": {
+    "title": "Data Retention & Deletion",
+    "owner": "sdlc-data-design",
+    "release": "16.5.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "expiry",
+      "deletion",
+      "holds"
+    ],
+    "contract": "lifecycle"
+  },
+  "db-25": {
+    "title": "Data Audit & Lineage",
+    "owner": "sdlc-observability",
+    "release": "16.5.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "actor",
+      "lineage",
+      "redaction"
+    ],
+    "contract": "observability"
+  },
+  "db-26": {
+    "title": "Migration & Schema Evolution",
+    "owner": "sdlc-migration-management",
+    "release": "16.6.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "migration",
+      "storage"
+    ],
+    "fields": [
+      "compatibility",
+      "backfill",
+      "recovery"
+    ],
+    "contract": "migration"
+  },
+  "db-27": {
+    "title": "Backup & Disaster Recovery",
+    "owner": "sdlc-recovery-planning",
+    "release": "16.6.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "rpoSeconds",
+      "rtoSeconds",
+      "restorePlan"
+    ],
+    "contract": "recovery"
+  },
+  "db-28": {
+    "title": "Database Observability",
+    "owner": "sdlc-production-monitoring",
+    "release": "16.6.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "all"
+    ],
+    "fields": [
+      "metrics",
+      "alert",
+      "runbook"
+    ],
+    "contract": "observability"
+  },
+  "db-29": {
+    "title": "Data Pipeline & Quality",
+    "owner": "sdlc-integration-design",
+    "release": "16.6.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "pipeline",
+      "cdc",
+      "analytics"
+    ],
+    "fields": [
+      "watermark",
+      "dedup",
+      "quarantine"
+    ],
+    "contract": "quality"
+  },
+  "db-30": {
+    "title": "Capacity & Cost Planning",
+    "owner": "sdlc-architecture",
+    "release": "16.6.0",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "scale",
+      "analytics"
+    ],
+    "fields": [
+      "growth",
+      "horizon",
+      "costLimit"
+    ],
+    "contract": "database"
+  }
+}

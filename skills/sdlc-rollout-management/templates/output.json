@@ -1,0 +1,10 @@
+{
+  "rollout_record": {
+    "cohort": null,
+    "exposure": null,
+    "samples": null,
+    "window": null,
+    "decision": null,
+    "evidence": null
+  }
+}

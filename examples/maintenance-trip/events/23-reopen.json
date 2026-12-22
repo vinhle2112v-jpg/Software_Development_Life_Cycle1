@@ -1,0 +1,50 @@
+{
+  "actor": "owner",
+  "change_id": "CR-001",
+  "contract": {
+    "additional_phases": [],
+    "baseline_before": {
+      "design": "1.1.0",
+      "implementation": "1.1.0",
+      "plan": "1.1.0",
+      "release": "1.3.0",
+      "scope": "1",
+      "specification": "1.1.0"
+    },
+    "category": "BUSINESS_RULE_CHANGE",
+    "change_id": "CR-001",
+    "contract_version": "1.0",
+    "criteria": [
+      "AC-04",
+      "AC-07"
+    ],
+    "current": "Trưởng nhóm sửa số tiền và mô tả, bắt buộc nêu lý do và ghi lịch sử",
+    "desired": "Xác minh lại lịch sử khi chuyển trưởng nhóm",
+    "exclude": [
+      "Xóa khoản chi",
+      "Sửa khoản đã khóa hoặc nhóm đã đóng"
+    ],
+    "include": [
+      "Phân quyền",
+      "Lịch sử chỉnh sửa"
+    ],
+    "level": "L3",
+    "maintenance_type": "PERFECTIVE",
+    "origin_ref": "FB-002",
+    "owner": "product",
+    "project_id": "TRIP-APP",
+    "reason": "Điều chỉnh sai sót trong nhóm",
+    "release_required": true,
+    "scope_id": "TRIP-01",
+    "seeds": [
+      "BRL-01"
+    ],
+    "title": "Điều chỉnh quyền sửa khoản chi"
+  },
+  "cycle": 1,
+  "id": "M23",
+  "op": "reopen",
+  "previous_checksum": "b7b1a4e8588a3189b8e2cd47d905a5fc79bdb1f986b7a85a85b7b29f10d9b513",
+  "reason": "Mở lại theo phản hồi mới",
+  "receipt": "DEMO"
+}

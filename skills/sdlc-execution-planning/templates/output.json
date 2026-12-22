@@ -1,0 +1,15 @@
+{
+  "slots": 1,
+  "milestones": [
+    {
+      "id": "M1",
+      "exit": "API và UI đáp ứng contract",
+      "token_limit": 25000
+    },
+    {
+      "id": "M2",
+      "exit": "Kiểm tra tích hợp đạt",
+      "token_limit": 13000
+    }
+  ]
+}

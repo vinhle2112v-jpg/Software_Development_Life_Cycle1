@@ -1,0 +1,71 @@
+{
+  "contract": "1.0",
+  "id": "fe-13",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "verification"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "coverage-check"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Testing",
+  "source": "internal:frontend/15.7.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Testing · Lỗi nào cần trình duyệt thật để tái hiện?",
+  "decision": {
+    "when": "Giao diện có tín hiệu verification",
+    "avoid": "Dùng sleep cố định và tự động duyệt mọi ảnh mới",
+    "options": [
+      "Test component cho trạng thái cô lập",
+      "E2E cho điểm giao nhau quan trọng"
+    ],
+    "tradeoff": "Test component cho trạng thái cô lập · E2E cho điểm giao nhau quan trọng"
+  },
+  "practice": {
+    "inputs": [
+      "browsers",
+      "fixtures",
+      "flows",
+      "visualBaseline"
+    ],
+    "steps": [
+      "Lỗi nào cần trình duyệt thật để tái hiện?",
+      "Gắn rule với test ID, cố định dữ liệu, thời gian và font cho ảnh so sánh. Lưu trace lọc thông tin."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-13",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Dùng sleep cố định và tự động duyệt mọi ảnh mới",
+    "checks": [
+      "Kiểm luồng thành công, từ chối, mất mạng và phục hồi trên target"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-13",
+      "verification.fe-13"
+    ]
+  },
+  "references": [
+    "https://playwright.dev/docs/test-intro",
+    "engineering/frontend/fe-13.md",
+    "topic-digest:23c2b68809ea239ea550ab24759475953123fa65fe2fd3c8d580b6ee08b1b089"
+  ]
+}

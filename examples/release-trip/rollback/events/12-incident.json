@@ -1,0 +1,17 @@
+{
+  "actor": "ops",
+  "defect_ref": "DEF-002",
+  "digest": "75f286d5c377ff4990ea41f04e642edd600079fd5a9204425d80d4f395986ebc",
+  "environment": "prod",
+  "evidence": {
+    "observed_at": "2026-12-20T10:35:28.253050+00:00",
+    "path": "reports/REL-001-E12.json",
+    "valid_until": "2026-12-20T11:35:28.253058+00:00"
+  },
+  "id": "REL-001-E12",
+  "incident_id": "INC-01",
+  "op": "incident",
+  "owner": "ops",
+  "severity": "SEV-2",
+  "symptom": "legacy client"
+}

@@ -1,0 +1,74 @@
+{
+  "contract": "1.0",
+  "id": "example",
+  "version": "1.0.0",
+  "resources": [
+    {
+      "contract": "1.0",
+      "id": "demo-web",
+      "version": "1.0.0",
+      "kind": "guideline",
+      "domain": "frontend",
+      "groups": [
+        "ui",
+        "accessibility"
+      ],
+      "signals": [],
+      "exclude": [],
+      "depends": [
+        "semantic-html"
+      ],
+      "conflicts": [],
+      "stack": {
+        "web": "1.0.0"
+      },
+      "title": "HTML có ngữ nghĩa",
+      "source": "https://example.org/demo",
+      "license": "CC0-1.0",
+      "reviewer": "demo-only",
+      "reviewed": "2025-01-01",
+      "expires": "2099-01-01",
+      "status": "APPROVED",
+      "permissions": [
+        "read"
+      ],
+      "summary": "HTML có ngữ nghĩa — Điều khiển tương tác",
+      "decision": {
+        "when": "Điều khiển tương tác",
+        "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+        "options": [
+          "Phần tử chuẩn",
+          "Component tùy biến"
+        ],
+        "tradeoff": "Phải duy trì ngữ nghĩa khi tùy biến"
+      },
+      "practice": {
+        "inputs": [
+          "ui",
+          "accessibility"
+        ],
+        "steps": [
+          "Dùng nhãn liên kết với trường và nút có tên"
+        ],
+        "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+        "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+        "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+        "checks": [
+          "Kiểm tra focus và tên truy cập"
+        ],
+        "evidence": [
+          "test-id",
+          "revision",
+          "result"
+        ],
+        "outputs": [
+          "technical-decision",
+          "verification-record"
+        ]
+      },
+      "references": [
+        "https://html.spec.whatwg.org/"
+      ]
+    }
+  ]
+}

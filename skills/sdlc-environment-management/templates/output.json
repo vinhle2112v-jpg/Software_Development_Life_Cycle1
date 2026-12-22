@@ -1,0 +1,11 @@
+{
+  "environment_snapshot": {
+    "identity": null,
+    "region": null,
+    "resources": null,
+    "runtime": null,
+    "dependencies": null,
+    "drift": null,
+    "owner": null
+  }
+}

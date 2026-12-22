@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "performance-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "performance",
+  "groups": [
+    "performance"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Ngân sách hiệu năng",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ngân sách hiệu năng — Có mục tiêu đo được",
+  "decision": {
+    "when": "Có mục tiêu đo được",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Đo trong lab",
+      "Đo thực tế"
+    ],
+    "tradeoff": "Môi trường kiểm soát được và mức đại diện khác nhau"
+  },
+  "practice": {
+    "inputs": [
+      "performance"
+    ],
+    "steps": [
+      "Chốt tải, thiết bị, phân vị và thời lượng đo"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "So với mốc ban đầu trong cùng điều kiện"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

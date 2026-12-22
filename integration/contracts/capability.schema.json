@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "name": {
+      "type": "string",
+      "enum": [
+        "codex",
+        "claude-code",
+        "generic",
+        "copilot",
+        "cursor",
+        "gemini",
+        "opencode"
+      ]
+    },
+    "command": {
+      "type": "boolean"
+    },
+    "available": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "unknown": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    }
+  },
+  "required": [
+    "version",
+    "name",
+    "command",
+    "available",
+    "unknown"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

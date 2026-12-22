@@ -1,0 +1,610 @@
+{
+  "identity": {
+    "id": "FS-01",
+    "title": "Định danh",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-definition",
+    "phase": 2,
+    "required": [
+      "name",
+      "owner"
+    ],
+    "deep": [
+      "priority"
+    ]
+  },
+  "purpose": {
+    "id": "FS-02",
+    "title": "Mục tiêu",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-discovery",
+    "phase": 2,
+    "required": [
+      "outcome"
+    ],
+    "deep": [
+      "metric"
+    ]
+  },
+  "scope": {
+    "id": "FS-03",
+    "title": "Phạm vi",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-definition",
+    "phase": 2,
+    "required": [
+      "included",
+      "excluded"
+    ],
+    "deep": [
+      "boundary"
+    ]
+  },
+  "actors": {
+    "id": "FS-04",
+    "title": "Đối tượng và quyền",
+    "signals": [
+      "user",
+      "ui",
+      "auth",
+      "api"
+    ],
+    "owner": "sdlc-requirements",
+    "phase": 2,
+    "required": [
+      "allowed",
+      "denied"
+    ],
+    "deep": [
+      "revocation"
+    ]
+  },
+  "conditions": {
+    "id": "FS-05",
+    "title": "Điều kiện trước và sau",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-scenarios",
+    "phase": 2,
+    "required": [
+      "before",
+      "success",
+      "failure"
+    ],
+    "deep": [
+      "cleanup"
+    ]
+  },
+  "requirements": {
+    "id": "FS-06",
+    "title": "Yêu cầu chức năng",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-requirements",
+    "phase": 2,
+    "required": [
+      "actions"
+    ],
+    "deep": [
+      "constraints"
+    ]
+  },
+  "rules": {
+    "id": "FS-07",
+    "title": "Quy tắc nghiệp vụ",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-business-rules",
+    "phase": 2,
+    "required": [
+      "rules"
+    ],
+    "deep": [
+      "exceptions"
+    ]
+  },
+  "scenarios": {
+    "id": "FS-08",
+    "title": "Kịch bản",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-scenarios",
+    "phase": 2,
+    "required": [
+      "normal",
+      "alternate"
+    ],
+    "deep": [
+      "edge"
+    ]
+  },
+  "routing": {
+    "id": "FS-09",
+    "title": "Đường dẫn",
+    "signals": [
+      "web"
+    ],
+    "owner": "sdlc-ux-design",
+    "phase": 3,
+    "required": [
+      "path",
+      "access",
+      "redirect"
+    ],
+    "deep": [
+      "aliases"
+    ]
+  },
+  "api": {
+    "id": "FS-10",
+    "title": "Giao diện HTTP",
+    "signals": [
+      "api"
+    ],
+    "owner": "sdlc-api-design",
+    "phase": 3,
+    "required": [
+      "endpoint",
+      "method",
+      "contentType",
+      "status"
+    ],
+    "deep": [
+      "timeoutMs",
+      "retry",
+      "cache"
+    ]
+  },
+  "input": {
+    "id": "FS-11",
+    "title": "Đầu vào",
+    "signals": [
+      "api",
+      "input"
+    ],
+    "owner": "sdlc-api-design",
+    "phase": 3,
+    "required": [
+      "schema",
+      "required"
+    ],
+    "deep": [
+      "unknownFields"
+    ]
+  },
+  "output": {
+    "id": "FS-12",
+    "title": "Đầu ra",
+    "signals": [
+      "api",
+      "output"
+    ],
+    "owner": "sdlc-api-design",
+    "phase": 3,
+    "required": [
+      "schema",
+      "fields"
+    ],
+    "deep": [
+      "sensitive"
+    ]
+  },
+  "validation": {
+    "id": "FS-13",
+    "title": "Kiểm tra đầu vào",
+    "signals": [
+      "input",
+      "api"
+    ],
+    "owner": "sdlc-logic-design",
+    "phase": 3,
+    "required": [
+      "checks",
+      "failure"
+    ],
+    "deep": [
+      "normalization"
+    ]
+  },
+  "data": {
+    "id": "FS-14",
+    "title": "Dữ liệu",
+    "signals": [
+      "storage"
+    ],
+    "owner": "sdlc-data-design",
+    "phase": 3,
+    "required": [
+      "entities",
+      "operations",
+      "retention"
+    ],
+    "deep": [
+      "migration"
+    ]
+  },
+  "logic": {
+    "id": "FS-15",
+    "title": "Xử lý",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-logic-design",
+    "phase": 3,
+    "required": [
+      "steps"
+    ],
+    "deep": [
+      "branches"
+    ]
+  },
+  "state": {
+    "id": "FS-16",
+    "title": "Trạng thái",
+    "signals": [
+      "state",
+      "auth"
+    ],
+    "owner": "sdlc-logic-design",
+    "phase": 3,
+    "required": [
+      "states",
+      "transitions"
+    ],
+    "deep": [
+      "invalid"
+    ]
+  },
+  "transaction": {
+    "id": "FS-17",
+    "title": "Giao dịch và nhất quán",
+    "signals": [
+      "transaction",
+      "finance"
+    ],
+    "owner": "sdlc-data-design",
+    "phase": 3,
+    "required": [
+      "boundary",
+      "consistency",
+      "rollback"
+    ],
+    "deep": [
+      "isolation"
+    ]
+  },
+  "concurrency": {
+    "id": "FS-18",
+    "title": "Đồng thời và lặp",
+    "signals": [
+      "concurrent",
+      "finance",
+      "async"
+    ],
+    "owner": "sdlc-reliability-design",
+    "phase": 3,
+    "required": [
+      "duplicates",
+      "conflicts"
+    ],
+    "deep": [
+      "ordering"
+    ]
+  },
+  "ui": {
+    "id": "FS-19",
+    "title": "Giao diện",
+    "signals": [
+      "ui"
+    ],
+    "owner": "sdlc-ui-design",
+    "phase": 3,
+    "required": [
+      "components",
+      "states"
+    ],
+    "deep": [
+      "responsive"
+    ]
+  },
+  "ux": {
+    "id": "FS-20",
+    "title": "Tương tác",
+    "signals": [
+      "ui"
+    ],
+    "owner": "sdlc-ux-design",
+    "phase": 3,
+    "required": [
+      "actions",
+      "feedback"
+    ],
+    "deep": [
+      "focus"
+    ]
+  },
+  "accessibility": {
+    "id": "FS-21",
+    "title": "Khả năng tiếp cận",
+    "signals": [
+      "ui"
+    ],
+    "owner": "sdlc-ux-design",
+    "phase": 3,
+    "required": [
+      "keyboard",
+      "labels"
+    ],
+    "deep": [
+      "screenReader"
+    ]
+  },
+  "localization": {
+    "id": "FS-22",
+    "title": "Địa phương hóa",
+    "signals": [
+      "locale"
+    ],
+    "owner": "sdlc-ui-design",
+    "phase": 3,
+    "required": [
+      "languages",
+      "formats"
+    ],
+    "deep": [
+      "fallback"
+    ]
+  },
+  "errors": {
+    "id": "FS-23",
+    "title": "Xử lý lỗi",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-logic-design",
+    "phase": 3,
+    "required": [
+      "codes",
+      "behavior"
+    ],
+    "deep": [
+      "retry"
+    ]
+  },
+  "security": {
+    "id": "FS-24",
+    "title": "Bảo mật",
+    "signals": [
+      "auth",
+      "api",
+      "personal",
+      "finance"
+    ],
+    "owner": "sdlc-security-design",
+    "phase": 3,
+    "required": [
+      "controls",
+      "credentials"
+    ],
+    "deep": [
+      "threats"
+    ]
+  },
+  "privacy": {
+    "id": "FS-25",
+    "title": "Quyền riêng tư và tuân thủ",
+    "signals": [
+      "personal",
+      "regulated"
+    ],
+    "owner": "sdlc-risk",
+    "phase": 2,
+    "required": [
+      "purpose",
+      "basis",
+      "retention"
+    ],
+    "deep": [
+      "deletion"
+    ]
+  },
+  "quota": {
+    "id": "FS-26",
+    "title": "Giới hạn",
+    "signals": [
+      "public",
+      "auth",
+      "quota"
+    ],
+    "owner": "sdlc-security-design",
+    "phase": 3,
+    "required": [
+      "key",
+      "limit",
+      "windowSeconds",
+      "exceeded"
+    ],
+    "deep": [
+      "algorithm",
+      "recovery"
+    ]
+  },
+  "performance": {
+    "id": "FS-27",
+    "title": "Hiệu năng",
+    "signals": [
+      "perf",
+      "api"
+    ],
+    "owner": "sdlc-nfr",
+    "phase": 2,
+    "required": [
+      "target",
+      "load"
+    ],
+    "deep": [
+      "measurement"
+    ]
+  },
+  "recovery": {
+    "id": "FS-28",
+    "title": "Độ tin cậy và phục hồi",
+    "signals": [
+      "external",
+      "async",
+      "critical",
+      "finance"
+    ],
+    "owner": "sdlc-reliability-design",
+    "phase": 3,
+    "required": [
+      "failure",
+      "fallback"
+    ],
+    "deep": [
+      "recoveryTest"
+    ]
+  },
+  "dependencies": {
+    "id": "FS-29",
+    "title": "Phụ thuộc và tích hợp",
+    "signals": [
+      "external"
+    ],
+    "owner": "sdlc-integration-design",
+    "phase": 3,
+    "required": [
+      "services",
+      "versions",
+      "failure"
+    ],
+    "deep": [
+      "timeouts"
+    ]
+  },
+  "events": {
+    "id": "FS-30",
+    "title": "Sự kiện và thông báo",
+    "signals": [
+      "async",
+      "notify"
+    ],
+    "owner": "sdlc-integration-design",
+    "phase": 3,
+    "required": [
+      "triggers",
+      "payload"
+    ],
+    "deep": [
+      "delivery"
+    ]
+  },
+  "audit": {
+    "id": "FS-31",
+    "title": "Nhật ký và kiểm toán",
+    "signals": [
+      "auth",
+      "regulated",
+      "finance"
+    ],
+    "owner": "sdlc-security-design",
+    "phase": 3,
+    "required": [
+      "events",
+      "redaction"
+    ],
+    "deep": [
+      "retention"
+    ]
+  },
+  "monitoring": {
+    "id": "FS-32",
+    "title": "Theo dõi vận hành",
+    "signals": [
+      "critical",
+      "public"
+    ],
+    "owner": "sdlc-infrastructure-design",
+    "phase": 3,
+    "required": [
+      "metrics",
+      "alerts"
+    ],
+    "deep": [
+      "owner"
+    ]
+  },
+  "config": {
+    "id": "FS-33",
+    "title": "Cấu hình và môi trường",
+    "signals": [
+      "config"
+    ],
+    "owner": "sdlc-infrastructure-design",
+    "phase": 3,
+    "required": [
+      "keys",
+      "environments"
+    ],
+    "deep": [
+      "validation"
+    ]
+  },
+  "acceptance": {
+    "id": "FS-34",
+    "title": "Tiêu chí nghiệm thu",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-acceptance",
+    "phase": 2,
+    "required": [
+      "criteria"
+    ],
+    "deep": [
+      "negative"
+    ]
+  },
+  "verification": {
+    "id": "FS-35",
+    "title": "Kiểm thử",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-test-design",
+    "phase": 3,
+    "required": [
+      "tests",
+      "evidence"
+    ],
+    "deep": [
+      "regression"
+    ]
+  },
+  "change": {
+    "id": "FS-36",
+    "title": "Phiên bản và ảnh hưởng",
+    "signals": [
+      "*"
+    ],
+    "owner": "sdlc-change-impact-analysis",
+    "phase": 2,
+    "required": [
+      "reason",
+      "impact"
+    ],
+    "deep": [
+      "rollback"
+    ]
+  }
+}

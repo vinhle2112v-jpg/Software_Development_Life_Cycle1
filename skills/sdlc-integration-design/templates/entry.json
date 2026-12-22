@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "type": "integrations",
+  "owner_skill": "sdlc-integration-design",
+  "version": "",
+  "path": "artifacts/integrations.json",
+  "status": "draft",
+  "freshness": "CURRENT",
+  "depends_on": [],
+  "checks": [],
+  "refs": [],
+  "decision_ids": []
+}

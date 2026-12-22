@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "requirement": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "metric": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "alert": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "runbook": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "requirement",
+    "metric",
+    "alert",
+    "owner",
+    "runbook"
+  ],
+  "additionalProperties": false
+}

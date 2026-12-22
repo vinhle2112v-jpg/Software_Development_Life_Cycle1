@@ -1,0 +1,23 @@
+[
+  {
+    "id": "FR-01",
+    "kind": "requirement",
+    "text": "Có kết luận đối với câu hỏi đã chốt",
+    "check": "spec",
+    "skill": "sdlc-research"
+  },
+  {
+    "id": "BR-01",
+    "kind": "rule",
+    "text": "Mỗi kết luận có nguồn đối chiếu",
+    "check": "sources",
+    "skill": "sdlc-research"
+  },
+  {
+    "id": "AC-01",
+    "kind": "acceptance",
+    "text": "Nêu rõ giới hạn của kết quả",
+    "check": "limitations",
+    "skill": "sdlc-research"
+  }
+]

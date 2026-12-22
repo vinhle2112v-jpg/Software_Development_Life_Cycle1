@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-17",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Input Validation & Output Encoding",
+  "source": "internal:security/17.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đặc tả kiểu, đơn vị, chuẩn hóa và biểu diễn an toàn theo ngữ cảnh đầu ra.",
+  "decision": {
+    "when": "input api web",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-17",
+    "options": [
+      "Schema dùng chung",
+      "Adapter theo giao thức"
+    ],
+    "tradeoff": "Đặc tả kiểu, đơn vị, chuẩn hóa và biểu diễn an toàn theo ngữ cảnh đầu ra."
+  },
+  "practice": {
+    "inputs": [
+      "SC-11",
+      "risk"
+    ],
+    "steps": [
+      "Đặc tả kiểu, đơn vị, chuẩn hóa và biểu diễn an toàn theo ngữ cảnh đầu ra.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-17",
+    "checks": [
+      "Đối chiếu ca biên, rỗng và sai kiểu với contract"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-17",
+      "verification.sec-17"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-17.md",
+    "engineering/security/contracts/api.schema.json"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "name": "Generic",
+  "identity": "agent",
+  "actions": [
+    "read"
+  ],
+  "verified": true,
+  "tools": [
+    "local"
+  ],
+  "external": false
+}

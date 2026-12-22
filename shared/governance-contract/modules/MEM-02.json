@@ -1,0 +1,55 @@
+{
+  "id": "MEM-02",
+  "name": "Knowledge Management",
+  "version": "1.0",
+  "responsibility": "Ghi kết luận đã xác minh cùng nguồn và hạn rà soát. Hết hạn thì chuyển research trước khi sử dụng lại.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "source",
+    "finding",
+    "expires"
+  ],
+  "outputs": [
+    "knowledge_ref"
+  ],
+  "operations": {
+    "knowledge": [
+      "source",
+      "finding",
+      "expires"
+    ]
+  },
+  "dependencies": [
+    "GOV-02"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "knowledge.recorded"
+  ],
+  "hooks": [
+    "before_skill"
+  ],
+  "validation": "Ghi kết luận đã xác minh cùng nguồn và hạn rà soát. Hết hạn thì chuyển research trước khi sử dụng lại.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

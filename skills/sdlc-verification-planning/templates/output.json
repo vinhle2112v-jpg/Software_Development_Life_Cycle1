@@ -1,0 +1,17 @@
+{
+  "verification": [
+    {
+      "id": "V01",
+      "case": "TD-AC-01",
+      "method": "functional",
+      "expected": "Dữ liệu sau cập nhật khớp tiêu chí nghiệm thu",
+      "evidence": "Test report"
+    }
+  ],
+  "ready": [
+    "Đúng baseline và môi trường test"
+  ],
+  "done": [
+    "Xác minh đạt, kiểm tra diff và review độc lập"
+  ]
+}

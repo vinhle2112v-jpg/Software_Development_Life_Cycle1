@@ -1,0 +1,65 @@
+{
+  "type": "object",
+  "properties": {
+    "feature": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "decision_digest": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "results": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "test": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "result": {
+            "type": "string",
+            "enum": [
+              "PASS",
+              "FAIL",
+              "UNKNOWN"
+            ]
+          },
+          "file": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "sha256": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          }
+        },
+        "required": [
+          "test",
+          "result",
+          "file",
+          "sha256"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "feature",
+    "decision_digest",
+    "revision",
+    "results"
+  ],
+  "additionalProperties": false
+}

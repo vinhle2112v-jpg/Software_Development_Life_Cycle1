@@ -1,0 +1,47 @@
+# Sao chép vào dự án. Dùng ID ổn định, thay trường trống và bỏ phần không cần.
+workflow_version: "31.12.0"
+revision: null
+requested_by_step: null
+scope_id: null
+scope_type: null # project | module | feature | change
+baseline_spec: null
+context:
+  known: []
+  unknown: []
+  changed: []
+  excluded_with_reason: []
+budget:
+  tier: null
+  limits: {searches: null, documents: null, rounds: null}
+  used: {searches: 0, documents: 0, rounds: 0, tokens: null, token_basis: unknown}
+questions:
+  - id: RQ-001
+    question: null
+    decision_needed: null
+    priority: null
+    depth: null
+    stop_when: null
+    status: open # open | resolved | unresolved | deferred | skipped
+    evidence_ids: []
+    decision_ids: []
+    next_step_owner_due: null
+evidence: []
+# - {id: EV-001, kind: source, locator: null, checked_at: null, applies_to: null, finding: null, recheck_when: null}
+assumptions: []
+decisions: []
+# - {id: DEC-001, choice: null, reason: null, confirmed_by: null, confirmed_at: null, confirmation_ref: null, supersedes: null}
+trace: []
+# - {question: RQ-001, evidence: [], decision: DEC-001, requirements: [FR-001], acceptance: [AC-001]}
+readiness:
+  status: DRAFT
+  blockers: []
+  deferred: []
+approval:
+  status: pending
+  spec_version: null
+  approved_by: null
+  approved_at: null
+  confirmation_ref: null
+history: []
+# Thêm sự kiện mới cho mỗi lần sửa. Giữ bản cũ trong lịch sử phiên bản.
+# - {change_id: CR-001, at: null, actor: null, reason: null, before: null, after: null, affected_ids: []}

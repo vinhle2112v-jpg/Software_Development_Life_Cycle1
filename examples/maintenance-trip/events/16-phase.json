@@ -1,0 +1,15 @@
+{
+  "actor": "maintainer",
+  "change_id": "CR-001",
+  "cycle": 1,
+  "id": "M16",
+  "op": "phase",
+  "phase": 4,
+  "receipt": "DEMO-4",
+  "report": "reports/M16.json",
+  "revision": "1.1.0",
+  "usage": {
+    "minutes": 10,
+    "tokens": 100
+  }
+}

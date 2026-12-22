@@ -1,0 +1,11 @@
+{
+  "deprecation_plan": {
+    "consumer": null,
+    "alternative": null,
+    "notice": null,
+    "migration": null,
+    "sunset": null,
+    "removal": null,
+    "recovery": null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "qa",
+  "change_id": "CR-001",
+  "cycle": 1,
+  "id": "M19",
+  "op": "evaluate",
+  "outcome": "EFFECTIVE",
+  "report": "reports/M19.json",
+  "results": {
+    "AC-04": {
+      "after": "Cho phép đúng trường",
+      "before": "Từ chối",
+      "evidence_ref": "EV-04",
+      "verdict": "PASS"
+    },
+    "AC-07": {
+      "after": "Đối chiếu lịch sử",
+      "before": "Không ghi",
+      "evidence_ref": "EV-07",
+      "verdict": "PASS"
+    }
+  }
+}

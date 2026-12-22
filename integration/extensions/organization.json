@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "id": "sample-organization",
+  "kind": "organization",
+  "framework_major": 11,
+  "hints": [
+    "Yêu cầu biên nhận trước khi phát hành"
+  ],
+  "denied": [
+    "release"
+  ],
+  "requires": []
+}

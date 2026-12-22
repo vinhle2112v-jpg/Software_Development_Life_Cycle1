@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "reliability-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "reliability",
+  "groups": [
+    "recovery",
+    "concurrency"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "bounded-retry"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Phục hồi lỗi",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Phục hồi lỗi — Có lỗi phụ thuộc tạm thời",
+  "decision": {
+    "when": "Có lỗi phụ thuộc tạm thời",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Dừng và báo lỗi",
+      "Thử lại giới hạn"
+    ],
+    "tradeoff": "Thử lại có thể tăng tải và lặp tác động"
+  },
+  "practice": {
+    "inputs": [
+      "recovery",
+      "concurrency"
+    ],
+    "steps": [
+      "Xác minh tính an toàn khi lặp, tổng thời hạn và số lần"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Mô phỏng timeout và xác minh tác động cuối cùng"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

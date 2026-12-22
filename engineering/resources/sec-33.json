@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-33",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "privacy",
+  "groups": [
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Retention & Deletion",
+  "source": "internal:security/17.7.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt thời điểm bắt đầu tính hạn, xóa, legal hold và xử lý sau restore.",
+  "decision": {
+    "when": "personal storage",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-33",
+    "options": [
+      "Xóa theo lịch",
+      "Ẩn danh được xác nhận"
+    ],
+    "tradeoff": "Chốt thời điểm bắt đầu tính hạn, xóa, legal hold và xử lý sau restore."
+  },
+  "practice": {
+    "inputs": [
+      "SC-19",
+      "risk"
+    ],
+    "steps": [
+      "Chốt thời điểm bắt đầu tính hạn, xóa, legal hold và xử lý sau restore.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-33",
+    "checks": [
+      "Đối chiếu dữ liệu hết hạn ở kho chính, cache và bản sao lab"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-33",
+      "verification.sec-33"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-33.md",
+    "engineering/security/contracts/retention.schema.json"
+  ]
+}

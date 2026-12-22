@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "steps": true,
+    "branches": true
+  },
+  "required": [
+    "steps"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,57 @@
+{
+  "id": "OBS-01",
+  "name": "Audit Trail",
+  "version": "1.0",
+  "responsibility": "Ghi hành động, tác nhân, kết quả và tham chiếu đã lọc. Đính chính bằng sự kiện mới.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "action",
+    "outcome",
+    "source"
+  ],
+  "outputs": [
+    "audit_ref"
+  ],
+  "operations": {
+    "audit": [
+      "action",
+      "outcome",
+      "source"
+    ]
+  },
+  "dependencies": [
+    "GOV-04"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "audit.recorded"
+  ],
+  "hooks": [
+    "on_request",
+    "after_tool",
+    "on_failure"
+  ],
+  "validation": "Ghi hành động, tác nhân, kết quả và tham chiếu đã lọc. Đính chính bằng sự kiện mới.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

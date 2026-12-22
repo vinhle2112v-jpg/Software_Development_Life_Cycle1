@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "type": "api_contracts",
+  "owner_skill": "sdlc-api-design",
+  "version": "",
+  "path": "artifacts/api_contracts.json",
+  "status": "draft",
+  "freshness": "CURRENT",
+  "depends_on": [],
+  "checks": [],
+  "refs": [],
+  "decision_ids": []
+}

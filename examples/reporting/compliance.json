@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "baseline": "BL",
+  "baseline_valid": true,
+  "rows": [
+    {
+      "check": "spec",
+      "id": "FR-01",
+      "kind": "requirement",
+      "skill": "sdlc-research",
+      "text": "Có kết luận đối với câu hỏi đã chốt",
+      "status": "SATISFIED",
+      "targets": [
+        "OUTR2"
+      ],
+      "evidence": [
+        "R2FR-01"
+      ],
+      "observed": "OUTR2 SATISFIED"
+    },
+    {
+      "check": "sources",
+      "id": "BR-01",
+      "kind": "rule",
+      "skill": "sdlc-research",
+      "text": "Mỗi kết luận có nguồn đối chiếu",
+      "status": "SATISFIED",
+      "targets": [
+        "OUTR2"
+      ],
+      "evidence": [
+        "R2BR-01"
+      ],
+      "observed": "OUTR2 SATISFIED"
+    },
+    {
+      "check": "limitations",
+      "id": "AC-01",
+      "kind": "acceptance",
+      "skill": "sdlc-research",
+      "text": "Nêu rõ giới hạn của kết quả",
+      "status": "SATISFIED",
+      "targets": [
+        "OUTR2"
+      ],
+      "evidence": [
+        "R2AC-01"
+      ],
+      "observed": "OUTR2 SATISFIED"
+    }
+  ],
+  "blockers": [],
+  "coverage": {
+    "SATISFIED": 3,
+    "total": 3,
+    "applicable": 3
+  }
+}

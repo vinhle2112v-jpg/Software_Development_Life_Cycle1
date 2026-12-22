@@ -1,0 +1,55 @@
+{
+  "id": "MEM-05",
+  "name": "Assumption & Uncertainty",
+  "version": "1.0",
+  "responsibility": "Ghi nhận giả định chưa rõ. Hỏi chủ nghiệp vụ hoặc nghiên cứu và lập bản RESOLVED có nguồn trước khi qua gate.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "statement",
+    "status",
+    "resolution"
+  ],
+  "outputs": [
+    "assumption_ref"
+  ],
+  "operations": {
+    "assumption": [
+      "statement",
+      "status",
+      "resolution"
+    ]
+  },
+  "dependencies": [
+    "MEM-02"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "assumption.recorded"
+  ],
+  "hooks": [
+    "before_route"
+  ],
+  "validation": "Ghi nhận giả định chưa rõ. Hỏi chủ nghiệp vụ hoặc nghiên cứu và lập bản RESOLVED có nguồn trước khi qua gate.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

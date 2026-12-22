@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-25",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Audit & Lineage",
+  "source": "internal:database/16.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Gắn ID tác vụ và phiên bản nguồn tới đích, loại bí mật khỏi nhật ký.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-25",
+    "options": [
+      "Sổ sự kiện",
+      "Metadata theo batch"
+    ],
+    "tradeoff": "Gắn ID tác vụ và phiên bản nguồn tới đích, loại bí mật khỏi nhật ký."
+  },
+  "practice": {
+    "inputs": [
+      "actor",
+      "lineage",
+      "redaction"
+    ],
+    "steps": [
+      "Gắn ID tác vụ và phiên bản nguồn tới đích, loại bí mật khỏi nhật ký.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai observability",
+    "checks": [
+      "Lần ngược một thay đổi từ báo cáo tới tác nhân và nguồn"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "observability",
+      "verification.db-25"
+    ]
+  },
+  "references": [
+    "engineering/database/db-25.md",
+    "engineering/database/contracts/observability.schema.json"
+  ]
+}

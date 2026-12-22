@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "id": "sample-agent",
+  "kind": "agent",
+  "framework_major": 11,
+  "hints": [
+    "Đối chiếu quyền của host tiếp nhận"
+  ],
+  "denied": [],
+  "requires": []
+}

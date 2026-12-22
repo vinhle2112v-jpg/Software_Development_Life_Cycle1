@@ -1,0 +1,59 @@
+{
+  "id": "QUA-04",
+  "name": "Evidence Management",
+  "version": "1.0",
+  "responsibility": "Gắn kết quả với chính xác bản kiểm tra và digest báo cáo. Thu lại bằng chứng sau thay đổi.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "check",
+    "result",
+    "source",
+    "digest"
+  ],
+  "outputs": [
+    "evidence_ref"
+  ],
+  "operations": {
+    "evidence": [
+      "target",
+      "check",
+      "result",
+      "source",
+      "digest"
+    ]
+  },
+  "dependencies": [
+    "ART-01"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "evidence.recorded"
+  ],
+  "hooks": [
+    "after_tool"
+  ],
+  "validation": "Gắn kết quả với chính xác bản kiểm tra và digest báo cáo. Thu lại bằng chứng sau thay đổi.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

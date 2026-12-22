@@ -1,0 +1,15 @@
+{
+  "context": [
+    "Dùng chung UI và API"
+  ],
+  "alternatives": [
+    "Kiểm tra riêng từng kênh",
+    "Kiểm tra tại service"
+  ],
+  "consequences": [
+    "UI vẫn phải nhận và hiển thị lỗi quyền"
+  ],
+  "revisit": [
+    "Thêm đường ghi khác"
+  ]
+}

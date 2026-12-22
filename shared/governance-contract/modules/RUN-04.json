@@ -1,0 +1,57 @@
+{
+  "id": "RUN-04",
+  "name": "Token & Budget",
+  "version": "1.0",
+  "responsibility": "Cộng dồn token, chi phí và lượt gọi trong scope và dự án. Phân biệt ước tính với đo thực tế.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "tokens",
+    "cost",
+    "calls",
+    "basis"
+  ],
+  "outputs": [
+    "usage_ref"
+  ],
+  "operations": {
+    "usage": [
+      "tokens",
+      "cost",
+      "calls",
+      "basis"
+    ]
+  },
+  "dependencies": [
+    "GOV-03"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "usage.recorded"
+  ],
+  "hooks": [
+    "after_tool"
+  ],
+  "validation": "Cộng dồn token, chi phí và lượt gọi trong scope và dự án. Phân biệt ước tính với đo thực tế.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

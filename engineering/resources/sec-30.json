@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-30",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "privacy",
+  "groups": [
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Purpose & Data Minimization",
+  "source": "internal:security/17.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Gắn từng trường với mục đích đã duyệt và đánh giá khả năng bỏ thu thập.",
+  "decision": {
+    "when": "personal",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-30",
+    "options": [
+      "Bỏ trường",
+      "Thu muộn hơn"
+    ],
+    "tradeoff": "Gắn từng trường với mục đích đã duyệt và đánh giá khả năng bỏ thu thập."
+  },
+  "practice": {
+    "inputs": [
+      "SC-17",
+      "risk"
+    ],
+    "steps": [
+      "Gắn từng trường với mục đích đã duyệt và đánh giá khả năng bỏ thu thập.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-30",
+    "checks": [
+      "Xác minh luồng chính vẫn hoạt động khi bỏ dữ liệu tùy chọn"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-30",
+      "verification.sec-30"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-30.md",
+    "engineering/security/contracts/purpose.schema.json"
+  ]
+}

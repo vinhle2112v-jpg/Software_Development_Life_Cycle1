@@ -1,0 +1,64 @@
+{
+  "contract": "1.0",
+  "id": "data-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "data",
+  "groups": [
+    "data",
+    "events"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Nạp dữ liệu",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Nạp dữ liệu — Có pipeline nhập",
+  "decision": {
+    "when": "Có pipeline nhập",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Theo lô",
+      "Theo luồng"
+    ],
+    "tradeoff": "Độ trễ thấp tăng chi phí xử lý sự kiện muộn"
+  },
+  "practice": {
+    "inputs": [
+      "data",
+      "events"
+    ],
+    "steps": [
+      "Quy định định danh bản ghi, watermark và điểm chạy lại"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Chạy lại một lô và so số bản ghi, tổng kiểm tra"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

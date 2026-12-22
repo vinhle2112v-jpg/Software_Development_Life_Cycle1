@@ -1,0 +1,79 @@
+1699 5573447
+SIMULATION MATCHED
+BLOCKED architecture-09 STALE
+SIMULATION MATCHED
+BLOCKED sec-06 STALE
+SIMULATION MATCHED
+BLOCKED db-06 STALE
+{"engine": "3.53.1", "maxLength": 100, "accepted": 100, "rejected": 101, "unique": true, "notNull": true, "rollback": true, "migration": true, "restore": true}
+SIMULATION MATCHED
+BLOCKED fe-18 STALE
+SIMULATION MATCHED
+BLOCKED be-08 STALE
+SIMULATION LIVE ADR-LOGIN local 199
+L2 ['http-semantics', 'api-guide', 'semantic-html', 'be-01', 'be-02', 'be-05', 'fe-06', 'fe-10', 'fe-18', 'sec-17', 'sec-18', 'sec-19', 'api-01', 'api-02', 'api-03', 'api-04', 'api-05']
+BLOCKED stale or blocked route
+SIMULATION COMPLETED {'counts': Counter({'state': 3, 'constitution': 1, 'profile': 1, 'policy': 1, 'workflow': 1, 'authorize': 1, 'lock': 1, 'knowledge': 1, 'context': 1, 'decision': 1, 'assumption': 1, 'risk': 1, 'security': 1, 'artifact': 1, 'change': 1, 'impact': 1, 'revision': 1, 'depends': 1, 'link': 1, 'checkpoint': 1, 'audit': 1, 'resume': 1, 'evidence': 1, 'waiver': 1, 'gate': 1, 'approve': 1, 'baseline': 1, 'usage': 1, 'unlock': 1, 'memory': 1, 'metric': 1, 'improvement': 1}), 'blockers': [], 'usage': {'estimated': {'tokens': 1100, 'calls': 3, 'cost': 80}, 'measured': {'tokens': 0, 'calls': 0, 'cost': 0}}}
+{
+  "skills": 121,
+  "modules": 30,
+  "contracts": 6,
+  "cases": 18,
+  "optimizations": 15
+}
+SIMULATION {'id': 'N1', 'skill': 'sdlc-research', 'action': 'read', 'needs': [], 'reason': 'direct goal'} ['ART-01', 'ART-06', 'GOV-01', 'GOV-02', 'GOV-03', 'GOV-04', 'MEM-01', 'MEM-02', 'MEM-03', 'MEM-04', 'MEM-05', 'OBS-01', 'QUA-01', 'QUA-02', 'QUA-03', 'QUA-04', 'RUN-01', 'RUN-02', 'RUN-04']
+{'run': {'actor': 'agent', 'calls': 19, 'cost': 190, 'cursor': 1, 'dispatch': 'none', 'history': ['Eda5446eb2b534dc3aa6044729390d4ce', 'E492eab5cd38840b3b8d56d533b41aeea', 'E2b21921c6cc1460bb8ba207bac9c0601'], 'id': 'R1', 'lock': 'none', 'refs': {'N1.alternatives': '0', 'N1.attempts': '1', 'N1.last': '656319fe6ca5d1d0424e003c58a9c21db8bcd024d5b2bc0229b009f8738243d6', 'N1.questions': '0', 'N1.research_questions': '0', 'N1.research_rounds': '1', 'N1.reviews': '0', 'N1.sources': '0', 'controls': '7b6e9638548192708d62e0ddef9c37ebe4772da56de1e682ea1e18847b222ad8', 'estimate': 'Ee21495cb3a75424cb20cd2d845de9ba7', 'input.question_or_idea': 'K', 'input_key': '5d49852a21773d4fb2e857e05ade098f837122501baf3d698e9143c91f6c718a', 'memory': '[]', 'reuse_key': 'e2389ed1001e290e9e12830fb066290bf861fcdb38161b67eef6fe19d5e8df7e', 'run.expansions': '0', 'run.replans': '0', 'run.tools': '0', 'seen.8997a83d7676c52f531117d4565d249c26675d63fc7dc4aa3eb17942948a8d91': '1', 'started': '1797903342', 'N1': 'RES'}, 'scope': 'TRIP-01', 'stamp': 'a7255cdcff69e186188aae610f2aa50d736f0402520c60bb74bb36ba7efb74f4', 'status': 'COMPLETED', 'tokens': 900, 'version': '1.0'}, 'reason': 'OBJECTIVE_MET', 'report': {'report_id': 'R1', 'revision': 1, 'digest': 'a761163ff3b0651fe5b3f3ea69d9d1107dd3d33812d0ab170a3f7ec77ba79b35', 'execution_status': 'COMPLETED', 'compliance_status': 'UNVERIFIED', 'acceptance_status': 'PENDING_REVIEW'}}
+1 COMPLETED NON_COMPLIANT PENDING_REVIEW
+2 COMPLETED NON_COMPLIANT CHANGES_REQUESTED
+3 COMPLETED COMPLIANT CHANGES_REQUESTED
+4 COMPLETED COMPLIANT PENDING_REVIEW
+5 COMPLETED COMPLIANT ACCEPTED
+{
+  "skills": 121,
+  "modules": 30,
+  "contracts": 6,
+  "cases": 18,
+  "optimizations": 15,
+  "engineering_domains": 20,
+  "engineering_resources": 273,
+  "engineering_bindings": 121,
+  "resource_types": 8,
+  "backend_groups": 24,
+  "backend_topics": 30,
+  "specialty_packs": 13,
+  "specialty_topics": 120,
+  "security_groups": 48,
+  "security_controls": 48,
+  "security_contracts": 24,
+  "security_cross_checks": 16,
+  "database_groups": 30,
+  "data_contracts": 16,
+  "frontend_groups": 24,
+  "frontend_topics": 180,
+  "version": "30.0.0",
+  "installation": {
+    "installed": false
+  },
+  "health": "OK",
+  "agent": "codex",
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "feature_groups": 36,
+  "feature_mechanisms": 24,
+  "feature_bindings": 121,
+  "integrations": 30,
+  "integration_contracts": 10,
+  "configuration": {
+    "version": "1.0",
+    "language": "vi",
+    "profile": "STANDARD",
+    "mode": "minimal",
+    "notifications": "standard",
+    "denied": [],
+    "limits": {},
+    "hints": []
+  },
+  "external_hooks": "host verification required"
+}
+3630 1984
+work/tested30.zip d56bef5dda6ad67074c2b1ccabdfe1df0e7633d2b32c022c0dfc9d90334dc465

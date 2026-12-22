@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-10",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Lifecycle",
+  "source": "internal:database/16.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ánh xạ vòng đời sang quyền đọc, sửa và quy tắc lưu trữ.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-10",
+    "options": [
+      "Lưu trữ lạnh",
+      "Xóa có kiểm soát"
+    ],
+    "tradeoff": "Ánh xạ vòng đời sang quyền đọc, sửa và quy tắc lưu trữ."
+  },
+  "practice": {
+    "inputs": [
+      "states",
+      "retention",
+      "archive"
+    ],
+    "steps": [
+      "Ánh xạ vòng đời sang quyền đọc, sửa và quy tắc lưu trữ.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai lifecycle",
+    "checks": [
+      "Đẩy đồng hồ qua hạn, kiểm tra ngoại lệ giữ dữ liệu"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "lifecycle",
+      "verification.db-10"
+    ]
+  },
+  "references": [
+    "engineering/database/db-10.md",
+    "engineering/database/contracts/lifecycle.schema.json"
+  ]
+}

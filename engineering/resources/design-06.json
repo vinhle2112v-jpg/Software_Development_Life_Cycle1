@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "design-06",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "ux",
+  "groups": [
+    "ux"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Responsive design",
+  "source": "internal:packs/23.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Thử màn hình nhỏ, zoom, chuỗi dịch dài và phông chữ hệ thống.",
+  "decision": {
+    "when": "ui web mobile",
+    "avoid": "Chốt khi thiếu nguồn đo overflowCases",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Nối nghiên cứu người dùng với hành trình, trạng thái và tiêu chí nghiệm thu quan sát được."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "overflowCases"
+    ],
+    "steps": [
+      "Thử màn hình nhỏ, zoom, chuỗi dịch dài và phông chữ hệ thống.",
+      "Nối nghiên cứu người dùng với hành trình, trạng thái và tiêu chí nghiệm thu quan sát được."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai overflowCases",
+    "checks": [
+      "overflowCases bằng 0"
+    ],
+    "evidence": [
+      "Bản thiết kế theo phiên bản, biên bản thử tác vụ và ảnh đã lọc"
+    ],
+    "outputs": [
+      "design-06",
+      "measurement.overflowCases"
+    ]
+  },
+  "references": [
+    "engineering/packs/design.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

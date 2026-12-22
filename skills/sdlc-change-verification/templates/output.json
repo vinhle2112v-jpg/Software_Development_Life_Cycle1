@@ -1,0 +1,11 @@
+{
+  "outcome_assessment": {
+    "criteria": null,
+    "before": null,
+    "after": null,
+    "guardrails": null,
+    "gaps": null,
+    "confidence": null,
+    "outcome": null
+  }
+}

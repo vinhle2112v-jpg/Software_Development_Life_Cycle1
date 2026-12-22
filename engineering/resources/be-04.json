@@ -1,0 +1,75 @@
+{
+  "contract": "1.0",
+  "id": "be-04",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "actors",
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "be-21"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Authorization",
+  "source": "internal:backend/14.1.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Authorization · Ai được thao tác trên bản ghi thuộc đơn vị nào?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện actors security",
+    "avoid": "Tránh luật theo thuộc tính không đáng tin.",
+    "options": [
+      "RBAC cho quyền ổn định",
+      "ABAC khi quyền phụ thuộc thuộc tính và sở hữu"
+    ],
+    "tradeoff": "ABAC chính xác hơn khi có thuộc tính ổn định nhưng tốn công kiểm tra dữ liệu. Tránh luật theo thuộc tính không đáng tin."
+  },
+  "practice": {
+    "inputs": [
+      "principal",
+      "actions",
+      "resources",
+      "tenant",
+      "denyPolicy"
+    ],
+    "steps": [
+      "Ai được thao tác trên bản ghi thuộc đơn vị nào?",
+      "Lập ma trận đối tượng, hành động, chủ sở hữu và tenant. Lọc ngay khi truy vấn, kiểm tra lại lúc ghi và mặc định từ chối nếu thiếu dữ kiện."
+    ],
+    "security": "Ghi quyết định cấp quyền bằng ID đã lọc và phiên bản policy",
+    "performance": "Số lần tra quyền mỗi request",
+    "failure": "Điểm cần tránh — Chỉ kiểm tra ở UI hoặc lấy tenant từ body làm căn cứ cấp quyền",
+    "checks": [
+      "Thử ma trận quyền với hai tenant giả lập, kể cả danh sách, cập nhật và tác vụ nền. Đối chiếu không có ghi ngoài phạm vi.",
+      "Thử token thử nghiệm hết hạn, sai đối tượng nhận và tài khoản bị thu hồi quyền.",
+      "Kiểm tra độc lập quyền đọc, ghi và xuất dữ liệu bằng hai vai trò thử nghiệm."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Số lần tra quyền mỗi request",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-04",
+      "decision.be-04",
+      "verification.be-04"
+    ]
+  },
+  "references": [
+    "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+    "engineering/backend/topics.json#3",
+    "engineering/backend/topics.json#28"
+  ]
+}

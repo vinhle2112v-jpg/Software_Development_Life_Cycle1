@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "db-03",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Entity & Relationship",
+  "source": "internal:database/16.1.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Xác định đầu bắt buộc, đầu tùy chọn và phạm vi tenant. Chốt hành vi khi xóa cha.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-03",
+    "options": [
+      "Khóa ngoại",
+      "Bảng liên kết"
+    ],
+    "tradeoff": "Xác định đầu bắt buộc, đầu tùy chọn và phạm vi tenant. Chốt hành vi khi xóa cha."
+  },
+  "practice": {
+    "inputs": [
+      "cardinality",
+      "deleteRule"
+    ],
+    "steps": [
+      "Xác định đầu bắt buộc, đầu tùy chọn và phạm vi tenant. Chốt hành vi khi xóa cha.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai relationship",
+    "checks": [
+      "Thử tạo bản ghi mồ côi và xóa cha còn con"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "relationship",
+      "verification.db-03"
+    ]
+  },
+  "references": [
+    "engineering/database/db-03.md",
+    "engineering/database/contracts/relationship.schema.json"
+  ]
+}

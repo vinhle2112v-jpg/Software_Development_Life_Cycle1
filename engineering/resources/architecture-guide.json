@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "architecture-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "architecture",
+  "groups": [
+    "dependencies"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Ranh giới hệ thống",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ranh giới hệ thống — Có thay đổi chủ sở hữu hoặc giao diện tích hợp",
+  "decision": {
+    "when": "Có thay đổi chủ sở hữu hoặc giao diện tích hợp",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Module nội bộ",
+      "Dịch vụ độc lập"
+    ],
+    "tradeoff": "Tách triển khai tăng chi phí vận hành và lỗi mạng"
+  },
+  "practice": {
+    "inputs": [
+      "dependencies"
+    ],
+    "steps": [
+      "Vẽ chiều phụ thuộc, xác định nơi sở hữu dữ liệu và đường phục hồi"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Kiểm tra chu trình phụ thuộc và lỗi một thành phần"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

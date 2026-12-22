@@ -1,0 +1,94 @@
+{
+  "project": {
+    "tokens": 2000,
+    "cost": 5000,
+    "calls": 20
+  },
+  "scope": {
+    "tokens": 2000,
+    "cost": 5000,
+    "calls": 20
+  },
+  "skills": [
+    "sdlc",
+    "sdlc-research"
+  ],
+  "actions": [
+    "read",
+    "draft"
+  ],
+  "checks": [
+    "spec"
+  ],
+  "waivable": [
+    "docs"
+  ],
+  "actors": {
+    "owner": {
+      "scopes": [
+        "TRIP-01",
+        "TRIP-02"
+      ],
+      "skills": [
+        "sdlc-definition"
+      ],
+      "actions": [
+        "read",
+        "draft"
+      ],
+      "human": true,
+      "operations": [
+        "constitution",
+        "profile",
+        "policy",
+        "approve",
+        "revoke",
+        "waiver"
+      ]
+    },
+    "agent": {
+      "scopes": [
+        "TRIP-01",
+        "TRIP-02"
+      ],
+      "skills": [
+        "sdlc",
+        "sdlc-research"
+      ],
+      "actions": [
+        "read",
+        "draft"
+      ],
+      "human": false,
+      "operations": [
+        "authorize",
+        "context",
+        "knowledge",
+        "memory",
+        "decision",
+        "assumption",
+        "artifact",
+        "revision",
+        "baseline",
+        "change",
+        "impact",
+        "link",
+        "depends",
+        "gate",
+        "risk",
+        "security",
+        "evidence",
+        "workflow",
+        "state",
+        "checkpoint",
+        "resume",
+        "usage",
+        "lock",
+        "unlock",
+        "audit",
+        "metric",
+        "improvement"
+      ]
+    }
+  }
+}

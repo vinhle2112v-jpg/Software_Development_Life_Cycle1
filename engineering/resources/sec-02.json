@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Security Requirements",
+  "source": "internal:security/17.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chuyển mục tiêu bảo mật thành hành vi được phép, bị từ chối và tiêu chí đo.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-02",
+    "options": [
+      "Baseline chung",
+      "Bổ sung theo chức năng"
+    ],
+    "tradeoff": "Chuyển mục tiêu bảo mật thành hành vi được phép, bị từ chối và tiêu chí đo."
+  },
+  "practice": {
+    "inputs": [
+      "SC-01",
+      "risk"
+    ],
+    "steps": [
+      "Chuyển mục tiêu bảo mật thành hành vi được phép, bị từ chối và tiêu chí đo.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-02",
+    "checks": [
+      "Mỗi yêu cầu bắt buộc có test và chủ sở hữu"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-02",
+      "verification.sec-02"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-02.md",
+    "engineering/security/contracts/profile.schema.json"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "actor": "dev",
+  "base_ref": "demo-commit",
+  "id": "E9",
+  "op": "start",
+  "profile": "qa",
+  "readiness_ref": "demo",
+  "task": "T03",
+  "workspace": "../source"
+}

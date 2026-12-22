@@ -1,0 +1,95 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "new",
+        "existing",
+        "partial",
+        "legacy"
+      ]
+    },
+    "profile": {
+      "type": "string",
+      "enum": [
+        "EXPLORATORY",
+        "LIGHTWEIGHT",
+        "STANDARD",
+        "HIGH_ASSURANCE",
+        "REGULATED"
+      ]
+    },
+    "risk": {
+      "type": "string",
+      "enum": [
+        "EXPLORATORY",
+        "LIGHTWEIGHT",
+        "STANDARD",
+        "HIGH_ASSURANCE",
+        "REGULATED"
+      ]
+    },
+    "baselines": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "risk_terms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 128
+      }
+    }
+  },
+  "required": [
+    "id",
+    "scope",
+    "environment",
+    "revision",
+    "kind",
+    "profile",
+    "risk",
+    "baselines",
+    "observations",
+    "version"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

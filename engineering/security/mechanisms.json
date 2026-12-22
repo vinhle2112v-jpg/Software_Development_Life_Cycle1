@@ -1,0 +1,22 @@
+{
+  "SM-01": "Profile",
+  "SM-02": "Applicability",
+  "SM-03": "Risk classification",
+  "SM-04": "Assets",
+  "SM-05": "Controls",
+  "SM-06": "Inheritance",
+  "SM-07": "Threat model",
+  "SM-08": "Classification",
+  "SM-09": "Privacy impact",
+  "SM-10": "Compliance",
+  "SM-11": "Contracts",
+  "SM-12": "Cross-pack",
+  "SM-13": "Evidence",
+  "SM-14": "Exceptions",
+  "SM-15": "Risk acceptance",
+  "SM-16": "Drift",
+  "SM-17": "Impact",
+  "SM-18": "Gates",
+  "SM-19": "Freshness",
+  "SM-20": "Budget"
+}

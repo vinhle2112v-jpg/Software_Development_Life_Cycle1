@@ -1,0 +1,55 @@
+{
+  "id": "RUN-02",
+  "name": "State Management",
+  "version": "1.0",
+  "responsibility": "Chuyển trạng thái run theo thứ tự hợp lệ. Giữ trạng thái task và release ở sổ phase.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "status"
+  ],
+  "outputs": [
+    "state_ref"
+  ],
+  "operations": {
+    "state": [
+      "target",
+      "status"
+    ]
+  },
+  "dependencies": [
+    "RUN-01"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "state.recorded"
+  ],
+  "hooks": [
+    "after_skill",
+    "on_failure",
+    "on_complete"
+  ],
+  "validation": "Chuyển trạng thái run theo thứ tự hợp lệ. Giữ trạng thái task và release ở sổ phase.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

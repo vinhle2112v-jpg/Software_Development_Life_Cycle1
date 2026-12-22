@@ -1,0 +1,72 @@
+{
+  "contract": "1.0",
+  "id": "be-15",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Async Processing",
+  "source": "internal:backend/14.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Async Processing · Tác vụ có phải hoàn tất trước khi trả kết quả không?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện @async @jobs",
+    "avoid": "Hoãn nếu tác vụ nằm trong deadline và không cần tách tiến trình.",
+    "options": [
+      "Đồng bộ cho việc ngắn có kết quả ngay",
+      "Queue và worker cho tác vụ dài",
+      "Scheduler cho công việc theo kỳ"
+    ],
+    "tradeoff": "Queue tách tải nhưng tăng thời gian hoàn tất và yêu cầu đối soát. Hoãn nếu tác vụ nằm trong deadline và không cần tách tiến trình."
+  },
+  "practice": {
+    "inputs": [
+      "queue",
+      "worker",
+      "concurrency",
+      "timeout",
+      "retry",
+      "deadLetter"
+    ],
+    "steps": [
+      "Tác vụ có phải hoàn tất trước khi trả kết quả không?",
+      "Trả mã công việc sau khi lưu bền. Giới hạn concurrency, lease và số lần thử. Chỉ xác nhận sau khi lưu kết quả, chuyển lỗi kéo dài sang hàng đợi riêng có quy trình xử lý."
+    ],
+    "security": "Ràng buộc quyền xem hoặc hủy job với chủ sở hữu",
+    "performance": "Tuổi job lâu nhất, độ sâu hàng đợi và tốc độ xử lý",
+    "failure": "Điểm cần tránh — ACK trước hiệu ứng hoặc để các lượt lịch chạy chồng ngoài chủ đích",
+    "checks": [
+      "Dừng worker sau ghi trước ACK rồi chạy lại. Đối soát một kết quả cuối, theo dõi job lỗi và hủy.",
+      "Đo thời gian xả backlog sau đỉnh tải và xác nhận giới hạn tiếp nhận.",
+      "Dừng giữa tác vụ, kiểm tra nhận lại sau timeout và không nhân đôi hiệu ứng."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Tuổi job lâu nhất, độ sâu hàng đợi và tốc độ xử lý",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-15",
+      "decision.be-15",
+      "verification.be-15"
+    ]
+  },
+  "references": [
+    "https://www.rabbitmq.com/docs/confirms",
+    "engineering/backend/topics.json#16",
+    "engineering/backend/topics.json#19"
+  ]
+}

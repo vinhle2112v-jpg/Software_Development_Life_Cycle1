@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "requirement": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "idleTimeout": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "absoluteTimeout": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "revocation": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "owner",
+    "requirement",
+    "idleTimeout",
+    "absoluteTimeout",
+    "revocation"
+  ],
+  "additionalProperties": false
+}

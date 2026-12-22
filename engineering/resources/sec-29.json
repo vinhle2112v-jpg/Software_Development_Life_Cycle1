@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-29",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "privacy",
+  "groups": [
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Personal Data Inventory",
+  "source": "internal:security/17.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Kiểm kê trường, nguồn, nơi nhận, bản sao và chủ thể liên quan.",
+  "decision": {
+    "when": "personal",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-29",
+    "options": [
+      "Theo trường",
+      "Theo luồng xử lý"
+    ],
+    "tradeoff": "Kiểm kê trường, nguồn, nơi nhận, bản sao và chủ thể liên quan."
+  },
+  "practice": {
+    "inputs": [
+      "SC-16",
+      "risk"
+    ],
+    "steps": [
+      "Kiểm kê trường, nguồn, nơi nhận, bản sao và chủ thể liên quan.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-29",
+    "checks": [
+      "Đối chiếu inventory với Data Contract, SDK, dữ liệu dẫn xuất"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-29",
+      "verification.sec-29"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-29.md",
+    "engineering/security/contracts/personal-data.schema.json"
+  ]
+}

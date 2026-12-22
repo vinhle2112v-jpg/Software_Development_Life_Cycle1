@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-06",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Authentication",
+  "source": "internal:security/17.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chọn phương thức theo mức đảm bảo và khả năng tiếp cận, quy định khi cần xác thực lại.",
+  "decision": {
+    "when": "auth",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-06",
+    "options": [
+      "Passkey",
+      "Dịch vụ danh tính"
+    ],
+    "tradeoff": "Chọn phương thức theo mức đảm bảo và khả năng tiếp cận, quy định khi cần xác thực lại."
+  },
+  "practice": {
+    "inputs": [
+      "SC-05",
+      "risk"
+    ],
+    "steps": [
+      "Chọn phương thức theo mức đảm bảo và khả năng tiếp cận, quy định khi cần xác thực lại.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-06",
+    "checks": [
+      "Đối chiếu trạng thái thành công, thất bại, hủy với đặc tả"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-06",
+      "verification.sec-06"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-06.md",
+    "engineering/security/contracts/authentication.schema.json"
+  ]
+}

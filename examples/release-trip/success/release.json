@@ -1,0 +1,64 @@
+{
+  "contract_version": "1.0",
+  "release_id": "REL-001",
+  "scope_id": "TRIP-01",
+  "version": "1.2.0",
+  "release_type": "FEATURE",
+  "previous_release": "REL-000",
+  "plan_ref": "PLAN",
+  "impact_ref": "IMPACT",
+  "implementation_checksum": "8f601d47c44abfc5195fee58241ce16123ae6f442c4bdc70b2a742d12f1cd731",
+  "risk_level": "L3",
+  "artifacts": [
+    {
+      "id": "A1",
+      "path": "artifacts/app.txt",
+      "provenance_ref": "BUILD",
+      "digest": "edecea312be6f6319b80460a7aa69ef42160549e7fee1b37f0ebf56eeb52ee58"
+    }
+  ],
+  "targets": [
+    {
+      "id": "prod",
+      "identity": "demo/project/prod",
+      "owner": "team",
+      "configuration_ref": "CFG-01",
+      "previous_version": "1.1.0",
+      "snapshot_ref": "SNAP-0",
+      "recovery_ref": "RP-0",
+      "stages": [
+        {
+          "percent": 5,
+          "samples": 10,
+          "seconds": 0
+        },
+        {
+          "percent": 25,
+          "samples": 10,
+          "seconds": 0
+        },
+        {
+          "percent": 100,
+          "samples": 10,
+          "seconds": 0
+        }
+      ]
+    }
+  ],
+  "migration": false,
+  "limits": {
+    "max_error_percent": 1,
+    "max_p95_ms": 500,
+    "max_integrity_errors": 0,
+    "max_cost": 100,
+    "max_age_seconds": 600
+  },
+  "requirements": [
+    "FR-01"
+  ],
+  "changes": [
+    "E2",
+    "E6",
+    "E10"
+  ]
+}

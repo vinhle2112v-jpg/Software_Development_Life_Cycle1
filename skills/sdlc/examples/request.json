@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "id": "R1",
+  "scope": "TRIP-01",
+  "text": "Chỉ nghiên cứu quy tắc chia tiền",
+  "intent": "auto",
+  "mode": "read",
+  "calls": 20,
+  "tokens": 1500,
+  "cost": 200,
+  "change": {}
+}

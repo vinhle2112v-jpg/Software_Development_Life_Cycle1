@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "cloud-04",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "platform",
+  "groups": [
+    "config"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Network topology",
+  "source": "internal:packs/21.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đối chiếu luồng vào ra trong cấu hình với tài nguyên được phép.",
+  "decision": {
+    "when": "cloud",
+    "avoid": "Chốt khi thiếu nguồn đo unexpectedConnections",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chốt khu vực dữ liệu, mô hình dịch vụ và chia sẻ trách nhiệm với nhà cung cấp."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "unexpectedConnections"
+    ],
+    "steps": [
+      "Đối chiếu luồng vào ra trong cấu hình với tài nguyên được phép.",
+      "Chốt khu vực dữ liệu, mô hình dịch vụ và chia sẻ trách nhiệm với nhà cung cấp."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai unexpectedConnections",
+    "checks": [
+      "unexpectedConnections bằng 0"
+    ],
+    "evidence": [
+      "Bản đồ vùng, quyền dịch vụ, dự toán và báo cáo phục hồi"
+    ],
+    "outputs": [
+      "cloud-04",
+      "measurement.unexpectedConnections"
+    ]
+  },
+  "references": [
+    "engineering/packs/cloud.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ART-01",
+  "name": "Artifact Management",
+  "version": "1.0",
+  "responsibility": "Đăng ký đầu ra được khai báo theo skill, phiên bản và mã băm. Đối soát tệp nguồn khi đọc.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "skill",
+    "output",
+    "revision",
+    "digest",
+    "source"
+  ],
+  "outputs": [
+    "artifact_ref"
+  ],
+  "operations": {
+    "artifact": [
+      "skill",
+      "output",
+      "revision",
+      "digest",
+      "source"
+    ]
+  },
+  "dependencies": [
+    "GOV-04"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "artifact.recorded"
+  ],
+  "hooks": [
+    "after_skill"
+  ],
+  "validation": "Đăng ký đầu ra được khai báo theo skill, phiên bản và mã băm. Đối soát tệp nguồn khi đọc.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

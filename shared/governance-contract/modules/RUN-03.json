@@ -1,0 +1,64 @@
+{
+  "id": "RUN-03",
+  "name": "Checkpoint & Recovery",
+  "version": "1.0",
+  "responsibility": "So lại revision và quyền trước khi tiếp tục. Đối soát tác động ngoài chưa rõ trước khi thử lại.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "digest",
+    "next_step",
+    "external"
+  ],
+  "outputs": [
+    "checkpoint_ref"
+  ],
+  "operations": {
+    "checkpoint": [
+      "target",
+      "digest",
+      "next_step",
+      "external"
+    ],
+    "resume": [
+      "target",
+      "digest",
+      "receipt"
+    ]
+  },
+  "dependencies": [
+    "RUN-02"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "checkpoint.recorded",
+    "resume.recorded"
+  ],
+  "hooks": [
+    "on_pause",
+    "on_resume"
+  ],
+  "validation": "So lại revision và quyền trước khi tiếp tục. Đối soát tác động ngoài chưa rõ trước khi thử lại.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "id": "BRL-001",
+      "text": "",
+      "when": "",
+      "then": "",
+      "exceptions": [],
+      "precedence": [],
+      "table": [],
+      "status": "proposed",
+      "refs": []
+    }
+  ]
+}

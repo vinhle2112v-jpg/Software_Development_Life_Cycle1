@@ -1,0 +1,12 @@
+{
+  "actor": "dev",
+  "defect": "DEF-001",
+  "diff_ref": "diff",
+  "documentation_ref": "docs",
+  "id": "E21",
+  "kind": "IMPLEMENTATION",
+  "op": "implement",
+  "reason": "demo",
+  "scope_check_ref": "scope",
+  "task": "T01"
+}

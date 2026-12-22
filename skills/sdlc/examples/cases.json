@@ -1,0 +1,325 @@
+[
+  {
+    "id": "1",
+    "request": {
+      "text": "Ý tưởng app chia tiền"
+    },
+    "expected": [
+      "sdlc-inception"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "2",
+    "request": {
+      "text": "Nghiên cứu giao diện"
+    },
+    "expected": [
+      "sdlc-research"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "3",
+    "request": {
+      "text": "Phân tích ảnh hưởng, chưa sửa code"
+    },
+    "expected": [
+      "sdlc-change-impact-analysis"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "4",
+    "request": {
+      "text": "Chỉ phân tích ảnh hưởng",
+      "mode": "write"
+    },
+    "expected": "BLOCK",
+    "error": "analysis only",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "5",
+    "request": {
+      "text": "Viết code",
+      "mode": "write"
+    },
+    "expected": [
+      "sdlc-design",
+      "sdlc-planning",
+      "sdlc-implementation"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {
+        "1": "BL1",
+        "2": "BL2"
+      }
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "6",
+    "request": {
+      "text": "Lập kế hoạch"
+    },
+    "expected": [
+      "sdlc-planning"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {
+        "1": "BL1",
+        "2": "BL2",
+        "3": "BL3"
+      }
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "7",
+    "request": {
+      "text": "Tại sao đổi quyền?"
+    },
+    "expected": [],
+    "error": "",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "8",
+    "request": {
+      "text": "Sự cố production sai số dư"
+    },
+    "expected": [
+      "sdlc-incident-management"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "9",
+    "request": {
+      "text": "Truy vết"
+    },
+    "expected": [],
+    "error": "",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "10",
+    "request": {
+      "text": "Sửa lỗi chính tả",
+      "change": {
+        "level": "L1",
+        "category": "LOCAL_FIX",
+        "criteria": "UI"
+      }
+    },
+    "expected": [
+      "sdlc-maintenance",
+      "sdlc-planning",
+      "sdlc-implementation",
+      "sdlc-change-closure"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {
+        "1": "BL1",
+        "2": "BL2",
+        "3": "BL3",
+        "4": "BL4"
+      }
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "11",
+    "request": {
+      "text": "Tiếp tục"
+    },
+    "expected": [],
+    "error": "",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "12",
+    "request": {
+      "text": "Thêm tính năng"
+    },
+    "expected": [
+      "sdlc-maintenance"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "13",
+    "request": {
+      "text": "Phát hành"
+    },
+    "expected": [
+      "sdlc-release"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {
+        "1": "BL1",
+        "2": "BL2",
+        "3": "BL3",
+        "4": "BL4",
+        "5": "BL5"
+      }
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "14",
+    "request": {
+      "text": "Kiểm thử"
+    },
+    "expected": [
+      "sdlc-test-execution"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "15",
+    "request": {
+      "text": "???"
+    },
+    "expected": "BLOCK",
+    "error": "NEEDS_INPUT",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "16",
+    "request": {
+      "text": "Đặc tả"
+    },
+    "expected": [],
+    "error": "",
+    "project": {
+      "baselines": {
+        "1": "BL1",
+        "2": "BL2"
+      }
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "17",
+    "request": {
+      "text": "Bảo trì"
+    },
+    "expected": [
+      "sdlc-maintenance"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {}
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  },
+  {
+    "id": "18",
+    "request": {
+      "text": "Đổi quyền",
+      "change": {
+        "category": "BUSINESS_RULE_CHANGE",
+        "level": "L3",
+        "criteria": "FR-01"
+      }
+    },
+    "expected": [
+      "sdlc-maintenance",
+      "sdlc-definition",
+      "sdlc-design",
+      "sdlc-planning",
+      "sdlc-implementation",
+      "sdlc-change-closure"
+    ],
+    "error": "",
+    "project": {
+      "baselines": {
+        "1": "BL1",
+        "2": "BL2",
+        "3": "BL3"
+      }
+    },
+    "forbidden": [
+      "sdlc-deployment"
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "id": "GOV-03",
+  "name": "Policy Management",
+  "version": "1.0",
+  "responsibility": "Hợp nhất ràng buộc tổ chức, dự án và môi trường. Chặn nếu quy định mâu thuẫn hoặc chưa rõ hiệu lực.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "rule",
+    "owner"
+  ],
+  "outputs": [
+    "policy_ref"
+  ],
+  "operations": {
+    "policy": [
+      "rule",
+      "owner"
+    ]
+  },
+  "dependencies": [
+    "GOV-01",
+    "GOV-02"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "human",
+  "events": [
+    "policy.recorded"
+  ],
+  "hooks": [
+    "before_skill"
+  ],
+  "validation": "Hợp nhất ràng buộc tổ chức, dự án và môi trường. Chặn nếu quy định mâu thuẫn hoặc chưa rõ hiệu lực.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-27",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Key Management",
+  "source": "internal:security/17.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Xác định dịch vụ giữ khóa, phân quyền sử dụng và trách nhiệm khi luân chuyển.",
+  "decision": {
+    "when": "keys sensitive-data",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-27",
+    "options": [
+      "KMS",
+      "HSM được quản lý"
+    ],
+    "tradeoff": "Xác định dịch vụ giữ khóa, phân quyền sử dụng và trách nhiệm khi luân chuyển."
+  },
+  "practice": {
+    "inputs": [
+      "SC-14",
+      "risk"
+    ],
+    "steps": [
+      "Xác định dịch vụ giữ khóa, phân quyền sử dụng và trách nhiệm khi luân chuyển.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-27",
+    "checks": [
+      "Diễn tập thay tham chiếu khóa trong lab và xác nhận đọc dữ liệu cũ theo chính sách"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-27",
+      "verification.sec-27"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-27.md",
+    "engineering/security/contracts/cryptography.schema.json"
+  ]
+}

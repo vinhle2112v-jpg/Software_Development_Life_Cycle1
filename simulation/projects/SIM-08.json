@@ -1,0 +1,33 @@
+{
+  "id": "SIM-08",
+  "name": "Chat",
+  "signals": [
+    "web",
+    "api",
+    "realtime",
+    "pubsub",
+    "auth",
+    "personal"
+  ],
+  "risk": "standard",
+  "brief": "Thông báo thời gian thực và xác thực kết nối.",
+  "change": "Đổi quyền khi đang kết nối",
+  "impact": "phiên, thu hồi, thông báo",
+  "required": [
+    "api",
+    "design"
+  ],
+  "excluded": [
+    "ai",
+    "cloud",
+    "mobile",
+    "maintenance"
+  ],
+  "controls": [
+    "sec-13",
+    "sec-29"
+  ],
+  "avoid": [
+    "db-26"
+  ]
+}

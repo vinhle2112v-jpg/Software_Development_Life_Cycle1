@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "id": "sample-tool",
+  "kind": "tool",
+  "framework_major": 11,
+  "hints": [
+    "Chỉ dùng công cụ Git đã xác minh"
+  ],
+  "denied": [],
+  "requires": [
+    "git"
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "project": "DEMO",
+  "version": "1.0",
+  "environment": "sandbox",
+  "scope": "DEMO-01",
+  "features": {
+    "LOGIN": {
+      "module": "AUTH",
+      "kind": "login",
+      "version": "1.0.0",
+      "risk": "high",
+      "signals": [
+        "credentials",
+        "web",
+        "api",
+        "personal",
+        "storage",
+        "concurrent",
+        "public"
+      ],
+      "include": [],
+      "depends": [],
+      "parent": "",
+      "groups": {
+        "identity": {
+          "name": "Đăng nhập",
+          "owner": "Product Owner",
+          "priority": "high"
+        },
+        "purpose": {
+          "outcome": "Tạo phiên cho người hợp lệ",
+          "metric": "Đúng cả 3 kịch bản AC"
+        },
+        "scope": {
+          "included": "Email và mật khẩu",
+          "excluded": "OAuth, đăng ký",
+          "boundary": "Chỉ web"
+        },
+        "actors": {
+          "allowed": "Khách có tài khoản hoạt động",
+          "denied": "Tài khoản vô hiệu",
+          "revocation": "Thu hồi phiên khi khóa"
+        },
+        "conditions": {
+          "before": "Chưa đăng nhập",
+          "success": "Phiên mới",
+          "failure": "Không có phiên mới",
+          "cleanup": "Không giữ mật khẩu"
+        },
+        "requirements": {
+          "actions": "Xác thực và chuyển trang",
+          "constraints": "Chỉ HTTPS"
+        },
+        "rules": {
+          "rules": {
+            "BR1": "Chỉ tài khoản hoạt động",
+            "BR2": "Không lộ lý do từ chối",
+            "BR3": "Giới hạn theo quota"
+          },
+          "exceptions": "Không miễn giới hạn"
+        },
+        "scenarios": {
+          "normal": "Đăng nhập đúng",
+          "alternate": "Sai thông tin",
+          "edge": "Chạm ngưỡng thử"
+        },
+        "routing": {
+          "path": "/dang-nhap",
+          "access": "Khách",
+          "redirect": "/dashboard",
+          "aliases": "Không có"
+        },
+        "api": {
+          "endpoint": "/api/v1/auth/login",
+          "method": "POST",
+          "status": "200/401/422/429/503",
+          "timeoutMs": 5000,
+          "retry": "Không tự động",
+          "cache": "no-store"
+        },
+        "input": {
+          "schema": "email:string, password:string",
+          "required": "email,password",
+          "unknownFields": "Từ chối"
+        },
+        "output": {
+          "schema": "user.id:string hoặc error.code:string",
+          "fields": "user.id, error.code",
+          "sensitive": "Phiên chỉ qua cookie bảo mật"
+        },
+        "validation": {
+          "checks": "Email hợp lệ, mật khẩu không rỗng",
+          "failure": "422",
+          "normalization": "Trim email, giữ mật khẩu nguyên gốc"
+        },
+        "data": {
+          "entities": "User, Session",
+          "operations": "Đọc User và ghi Session",
+          "retention": "Phiên tối đa 8 giờ",
+          "migration": "Không cần đổi schema"
+        },
+        "logic": {
+          "steps": "Kiểm tra, xác thực, tạo phiên",
+          "branches": "Từ chối nếu dịch vụ lỗi"
+        },
+        "state": {
+          "states": "Guest, Authenticated",
+          "transitions": "Guest sang Authenticated sau 200",
+          "invalid": "Giữ Guest khi thất bại"
+        },
+        "concurrency": {
+          "duplicates": "Chặn submit trùng",
+          "conflicts": "Tuần tự hóa tạo phiên",
+          "ordering": "Theo thời gian nhận"
+        },
+        "ui": {
+          "components": "Email, mật khẩu, nút đăng nhập",
+          "states": "Rảnh, chờ, lỗi",
+          "responsive": "Từ 320px"
+        },
+        "ux": {
+          "actions": "Enter gửi form",
+          "feedback": "Thông báo tại form",
+          "focus": "Lỗi đầu tiên"
+        },
+        "accessibility": {
+          "keyboard": "Tab và Enter",
+          "labels": "Nhãn cho mọi input",
+          "screenReader": "aria-live cho lỗi"
+        },
+        "errors": {
+          "codes": "401/422/429/503",
+          "behavior": "Thông báo chung khi sai thông tin",
+          "retry": "Người dùng chủ động thử lại"
+        },
+        "security": {
+          "controls": "TLS, CSRF, cookie Secure HttpOnly SameSite=Lax",
+          "credentials": "Dịch vụ xác thực đã duyệt",
+          "threats": "Không tiết lộ tài khoản tồn tại"
+        },
+        "privacy": {
+          "purpose": "Tạo phiên",
+          "basis": "Chính sách giả lập P1",
+          "retention": "8 giờ",
+          "deletion": "Xóa phiên khi hết hạn"
+        },
+        "quota": {
+          "key": "account",
+          "limit": 5,
+          "windowSeconds": 900,
+          "exceeded": "429",
+          "algorithm": "sliding-window",
+          "recovery": "Cho thử lại sau cửa sổ"
+        },
+        "performance": {
+          "target": "p95 <= 500ms",
+          "load": "50 yêu cầu/giây",
+          "measurement": "Đo 10 phút trên staging"
+        },
+        "recovery": {
+          "failure": "Kho phiên lỗi",
+          "fallback": "503 không cấp phiên",
+          "recoveryTest": "Mô phỏng kho ngừng hoạt động"
+        },
+        "audit": {
+          "events": "Thành công và từ chối",
+          "redaction": "Ẩn email, mật khẩu, cookie",
+          "retention": "30 ngày theo P1"
+        },
+        "monitoring": {
+          "metrics": "p95, tỉ lệ lỗi",
+          "alerts": "5xx trên 1% trong 5 phút",
+          "owner": "Ops"
+        },
+        "config": {
+          "keys": "SESSION_TTL",
+          "environments": "staging, production",
+          "validation": "TTL tối đa 8 giờ"
+        },
+        "acceptance": {
+          "criteria": {
+            "AC1": "Đúng thông tin tạo phiên và trả 200",
+            "AC2": "Sai thông tin trả 401 chung",
+            "AC3": "Đạt ngưỡng thì lần tiếp theo trả 429"
+          },
+          "negative": "Không tạo phiên khi bị từ chối"
+        },
+        "verification": {
+          "tests": {
+            "T1": {
+              "rules": "BR1",
+              "criteria": "AC1",
+              "scenario": "Đăng nhập đúng"
+            },
+            "T2": {
+              "rules": "BR2",
+              "criteria": "AC2",
+              "scenario": "Sai thông tin"
+            },
+            "T3": {
+              "rules": "BR3",
+              "criteria": "AC3",
+              "scenario": "Chạm ngưỡng thử"
+            }
+          },
+          "evidence": "Báo cáo kiểm thử kèm mã bản dựng",
+          "regression": "Đăng xuất, thu hồi phiên"
+        },
+        "change": {
+          "reason": "Chức năng mới",
+          "impact": "Màn hình và API đăng nhập",
+          "rollback": "Tắt route và thu hồi phiên mới"
+        }
+      },
+      "issues": [],
+      "overrides": {},
+      "seals": {}
+    }
+  },
+  "standards": {
+    "api": {
+      "version": "1.0",
+      "locked": [
+        "contentType"
+      ],
+      "values": {
+        "contentType": "application/json"
+      }
+    }
+  }
+}

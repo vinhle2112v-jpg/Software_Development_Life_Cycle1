@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-07",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Keys & Identifiers",
+  "source": "internal:database/16.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt phạm vi duy nhất, độ ổn định và nơi sinh ID. Tách ID công khai khi cần.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-07",
+    "options": [
+      "Khóa tự nhiên",
+      "Khóa thay thế"
+    ],
+    "tradeoff": "Chốt phạm vi duy nhất, độ ổn định và nơi sinh ID. Tách ID công khai khi cần."
+  },
+  "practice": {
+    "inputs": [
+      "key",
+      "generation",
+      "scope"
+    ],
+    "steps": [
+      "Chốt phạm vi duy nhất, độ ổn định và nơi sinh ID. Tách ID công khai khi cần.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai entity",
+    "checks": [
+      "Sinh đồng thời trên các tenant và kiểm tra trùng"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "entity",
+      "verification.db-07"
+    ]
+  },
+  "references": [
+    "engineering/database/db-07.md",
+    "engineering/database/contracts/entity.schema.json"
+  ]
+}

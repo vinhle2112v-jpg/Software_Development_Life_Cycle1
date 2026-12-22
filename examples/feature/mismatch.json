@@ -1,0 +1,16 @@
+{
+  "feature": "LOGIN",
+  "revision": "r1",
+  "digest": "9e622e0da0af4e0abb388a28de64af523d544f9c9ffbf69c8ff8ff2e8f879b68",
+  "observations": {
+    "quota.limit": {
+      "value": 10
+    },
+    "api.method": {
+      "value": "POST"
+    },
+    "extra.field": {
+      "value": true
+    }
+  }
+}

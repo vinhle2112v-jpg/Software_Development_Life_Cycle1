@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-46",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Security Monitoring & Detection",
+  "source": "internal:security/17.10.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Xác định tín hiệu, ngưỡng, người trực và thời gian phản hồi.",
+  "decision": {
+    "when": "production monitoring",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-46",
+    "options": [
+      "Theo ngưỡng",
+      "Theo chuỗi sự kiện"
+    ],
+    "tradeoff": "Xác định tín hiệu, ngưỡng, người trực và thời gian phản hồi."
+  },
+  "practice": {
+    "inputs": [
+      "SC-23",
+      "risk"
+    ],
+    "steps": [
+      "Xác định tín hiệu, ngưỡng, người trực và thời gian phản hồi.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-46",
+    "checks": [
+      "Dùng sự kiện mô phỏng xác nhận cảnh báo đến đúng vai trò"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-46",
+      "verification.sec-46"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-46.md",
+    "engineering/security/contracts/audit.schema.json"
+  ]
+}

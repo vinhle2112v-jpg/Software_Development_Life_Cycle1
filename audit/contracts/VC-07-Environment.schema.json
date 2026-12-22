@@ -1,0 +1,19 @@
+{
+  "title": "Environment",
+  "type": "object",
+  "properties": {
+    "python": {
+      "type": "string",
+      "minLength": 1
+    },
+    "platform": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "python",
+    "platform"
+  ],
+  "additionalProperties": false
+}

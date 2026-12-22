@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "bounded-retry",
+  "version": "1.0.0",
+  "kind": "pattern",
+  "domain": "reliability",
+  "groups": [
+    "recovery"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Thử lại có giới hạn",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Thử lại có giới hạn — Lỗi tạm thời và tác động có thể lặp an toàn",
+  "decision": {
+    "when": "Lỗi tạm thời và tác động có thể lặp an toàn",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Không lặp",
+      "Lùi thời gian có giới hạn"
+    ],
+    "tradeoff": "Tổng thời hạn có thể vượt ngân sách"
+  },
+  "practice": {
+    "inputs": [
+      "recovery"
+    ],
+    "steps": [
+      "Chốt thời hạn toàn lượt và ngưỡng dừng"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Kiểm tra ca luôn thất bại và số lần thử"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

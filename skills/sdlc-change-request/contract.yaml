@@ -1,0 +1,415 @@
+id: sdlc-change-request
+phase: 7
+trigger: Chuẩn hóa một đề xuất thành Change Contract 1.0
+inputs:
+  required: &id003
+  - origin_ref
+  - baseline_refs
+  optional: &id004
+  - changed_ids
+  - previous_cycle
+  - budget
+  - checkpoint_ref
+calls:
+  sdlc-discovery: Tra discovery, open_questions
+  sdlc-handoff: Tra handoff, assessment
+  sdlc-risk: Tra risks, conditions
+  sdlc-requirements: Tra requirements
+  sdlc-business-rules: Tra rules
+  sdlc-specification: Tra spec, trace
+  sdlc-clarification: Tra decisions, questions
+  sdlc-architecture-decision: Tra architecture_decisions
+  sdlc-design-approval: Tra design_baseline
+  sdlc-task-definition: Tra task_contracts
+  sdlc-replanning: Tra plan_delta
+  sdlc-change-tracking: Tra change_set
+  sdlc-defect-resolution: Tra resolution
+  sdlc-implementation-approval: Tra implementation_baseline
+  sdlc-release-closure: Tra release_baseline
+  sdlc-incident-management: Tra incident_record
+  sdlc-operational-handoff: Tra operational_handoff
+  sdlc-maintenance-analysis: Tra maintenance_assessment
+  sdlc-change-impact-analysis: Tra change_impact
+outputs: &id001
+- change_request
+writes: *id001
+return_status:
+- COMPLETED
+- NEEDS_INPUT
+- NEEDS_RESEARCH
+- BLOCKED
+invalidated_by: &id005
+- scope_revision
+- spec_digest
+- design_digest
+- workspace_revision
+- changed_refs
+- authority_policy
+- plan_checksum
+- source_manifest
+- environment_change
+- evidence_digest
+- implementation_checksum
+- release_digest
+- target_identity
+- authorization_revoked
+- evidence_expiry
+- change_digest
+- cycle
+- knowledge_expiry
+- baseline_delta
+approval_authority: human_only
+requires_human_approval: false
+reuse_when: current_inputs_and_scope
+on_cycle: return_to_caller
+execution:
+  supports_incremental: true
+  supports_standalone: true
+  parallelizable: false
+  isolation: distinct_artifacts_only
+  resumable: true
+  checkpoint_supported: true
+  execution_contract: '1.0'
+approval:
+  policy: change-policy.json
+  required_for:
+  - external_effect
+  unknown: approval
+artifacts:
+  reads: &id002
+  - origin_ref
+  - baseline_refs
+  - changed_ids
+  - previous_cycle
+  - budget
+  - checkpoint_ref
+  writes: *id001
+  produces: *id001
+contract_version: '1.8'
+version: 31.12.0
+context:
+  strategy: progressive
+  budget_policy: inherited
+  retrieval: artifact_registry
+resources:
+  read: *id002
+  write: *id001
+  exclusive: *id001
+dependencies:
+  required: *id003
+  optional: *id004
+verification:
+  required: true
+  checks:
+  - schema
+  - references
+  - scope
+  - evidence
+recovery:
+  retry_policy: bounded_idempotent_only
+  resume_from_checkpoint: true
+  on_failure: return_to_coordinator
+  plan_required: false
+events:
+  emits:
+  - CHANGE_REQUEST_COMPLETED
+  - CHANGE_REQUEST_BLOCKED
+  - CHANGE_REQUEST_INVALIDATED
+reference_modes:
+  sdlc-discovery: READ
+  sdlc-handoff: READ
+  sdlc-risk: READ
+  sdlc-requirements: READ
+  sdlc-business-rules: READ
+  sdlc-specification: READ
+  sdlc-clarification: ESCALATE
+  sdlc-architecture-decision: READ
+  sdlc-design-approval: VERIFY
+  sdlc-task-definition: READ
+  sdlc-replanning: CALL
+  sdlc-change-tracking: READ
+  sdlc-defect-resolution: READ
+  sdlc-implementation-approval: VERIFY
+  sdlc-release-closure: VERIFY
+  sdlc-incident-management: ESCALATE
+  sdlc-operational-handoff: READ
+  sdlc-maintenance-analysis: CALL
+  sdlc-change-impact-analysis: CALL
+workspace:
+  scope: declared_artifacts
+  preserve_existing: true
+side_effects:
+  source: none
+  external: approval
+  deploy: out_of_scope
+change_tracking:
+  mode: append_only
+  required: true
+evidence:
+  bind_to: change_cycle_and_revision
+  reuse: verify_dependencies
+quality_gates:
+  entry:
+  - input_current
+  - authorized
+  exit:
+  - output_verified
+  - traceable
+  phase_checks:
+  - G7.1
+  - G7.2
+defect_handling:
+  route: sdlc-incident-management
+retry_policy:
+  limit: remaining_budget
+  stop: no_new_evidence
+rollback:
+  scope: approved_recovery_plan
+  requires_diff: true
+independence:
+  required: false
+  identity: host
+invalidation:
+  'on': *id005
+  action: recheck
+environment:
+  required: false
+  verify_identity: true
+release:
+  contract_version: '1.0'
+  applicable: false
+deployment:
+  contract_version: '1.0'
+  required: false
+authorization:
+  scope: actor_action_target_digest
+  verify_expiry: true
+  unknown: block
+external_effects:
+  mode: none
+  production: requires_explicit_scope
+risk_classification:
+  source: change_impact
+reversibility: preserve_history
+preconditions:
+- verified_inputs
+- permissions
+- budget
+postconditions:
+- verified_output
+- evidence_refs
+idempotency:
+  key: event_id
+  reconcile_before_retry: true
+reconciliation:
+  unknown: hold
+  source: artifact_registry
+observability:
+  redact: true
+  record: action_and_result
+concurrency:
+  conflict: block
+  reservation_required: false
+data_handling:
+  store_secrets: false
+  personal_data: minimize_redact
+cost_control:
+  limit: inherited
+  excess: stop_and_escalate
+change:
+  contract_version: '1.0'
+  bind: change_id_and_cycle
+  when: change_context
+maintenance:
+  contract_version: '1.0'
+  when: scheduled_or_planned
+origin:
+  required_if_change: true
+  trace: origin_refs
+classification:
+  source: issue_and_impact
+routing:
+  adaptive: true
+  decision: route_ref
+  on_cycle: return_to_caller
+baseline_before:
+  verify: true
+  source: approved_refs
+baseline_after:
+  immutable: true
+  include_delta: true
+revision_policy:
+  mode: new_draft
+  preserve_history: true
+impact_scope:
+  phases:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  unknown: review
+compatibility:
+  check: affected_versions
+history:
+  append_only: true
+  link_origin: true
+knowledge:
+  strategy: progressive
+  verify_source: true
+lifecycle:
+  owner: registry
+  separate_outcome: true
+schedule:
+  trigger: on_demand_or_due
+  scheduler: host
+outcome:
+  verify_objectives: true
+closure:
+  require_evidence: true
+  branch_by_outcome: true
+reopen:
+  new_cycle: true
+  preserve_prior_closure: true
+retention:
+  policy: project_and_legal_hold
+  raw_personal_data: false
+governance:
+  conditional:
+  - GOV-05
+  - MEM-05
+  - QUA-05
+  contract: ../../shared/governance-contract/schema.json
+  human: false
+  phase: 7
+  reads:
+  - origin_ref
+  - baseline_refs
+  required:
+  - ART-01
+  - ART-02
+  - ART-03
+  - ART-04
+  - ART-05
+  - ART-06
+  - ART-07
+  - GOV-01
+  - GOV-02
+  - GOV-03
+  - GOV-04
+  - MEM-01
+  - MEM-02
+  - MEM-03
+  - MEM-04
+  - OBS-01
+  - OBS-02
+  - OBS-03
+  - QUA-01
+  - QUA-02
+  - QUA-03
+  - QUA-04
+  - RUN-01
+  - RUN-02
+  - RUN-03
+  - RUN-04
+  - RUN-05
+  runtime: ../../shared/governance-contract/govern.py
+  skill: sdlc-change-request
+  version: '1.0'
+  writes:
+  - change_request
+invocation_policy:
+  max_depth: 5
+  remaining_calls: 20
+  cycle: BLOCK
+  inherit_budget: true
+termination:
+- goal
+- missing_input
+- budget
+- denied
+- cycle
+- unknown_effect
+runtime_requirements:
+- governance-1.0
+- host_verified_identity
+evaluation:
+- domain_status
+- evidence_refs
+- budget
+- gate
+context_requirements:
+- policy
+- scope
+- revision
+- input_refs
+role: specialist
+capabilities:
+- change-request
+- sdlc-change-request.change_request
+supported_intents:
+- sdlc-change-request
+activation: Chuẩn hóa một đề xuất thành Change Contract 1.0
+applicability:
+  required: *id003
+  phase: 7
+artifact_namespace: sdlc-change-request
+producer_rules:
+  change_request: sdlc-change-request.change_request
+reference_resolution: {}
+routing_hints:
+  entry: sdlc-maintenance
+cost_hints:
+  unit: calls
+  minimum: 1
+extends: 1.8/defaults
+
+optimization_policy: ../sdlc/core/limits.json
+reporting:
+  version: '1.0'
+  catalog: ../../shared/reporting/catalog.json
+  level: skill
+  hooks:
+  - return
+  - pause
+  - cancel
+  - abandon
+  - reuse
+  outputs:
+  - change_request
+  states:
+  - execution_status
+  - compliance_status
+  - acceptance_status
+  human_acceptance: true
+integration:
+  version: '1.0'
+  host_contract: '1.1'
+  required:
+  - file_read
+  conditional:
+  - file_write
+  - shell
+  - git
+  modes:
+  - standalone
+  - orchestrated
+  - interactive
+  scope: verified workspace
+  write: grant and policy
+  external: explicit grant
+  hooks:
+  - before_skill
+  - before_tool
+  - after_execution
+  - on_workflow_complete
+  missing: BLOCKED or explicitly limited draft
+  handoff: true
+  preflight: true
+  evidence: true
+  reporting: true
+
+feature: {"version": "1.0", "phase": 7, "focus": ["change", "dependencies"], "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng", "gate": "impact"}
+
+engineering: {"contract": "1.0", "domains": ["architecture", "infrastructure", "reliability"], "level": 2, "purpose": "reassess", "backend": ["be-19"], "frontend": ["fe-06"], "database": [], "security": [], "specialties": ["architecture-01", "architecture-02", "architecture-03", "architecture-04", "architecture-05", "architecture-06", "architecture-07", "architecture-08", "architecture-09", "architecture-10", "architecture-11", "architecture-12", "architecture-13", "architecture-14", "architecture-15", "architecture-16", "architecture-17", "architecture-18", "architecture-19", "architecture-20", "architecture-21", "architecture-22", "architecture-23", "architecture-24", "distributed-01", "distributed-02", "distributed-03", "distributed-04", "distributed-05", "distributed-06", "distributed-07", "distributed-08", "ai-01", "ai-02", "ai-03", "ai-04", "ai-05", "ai-06", "ai-07", "ai-08", "maintenance-01", "maintenance-02", "maintenance-03", "maintenance-04", "maintenance-05", "maintenance-06", "maintenance-07", "maintenance-08", "orchestration-01", "orchestration-02", "orchestration-03", "orchestration-04", "orchestration-05", "orchestration-06", "orchestration-07", "orchestration-08"]}

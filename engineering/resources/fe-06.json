@@ -1,0 +1,71 @@
+{
+  "contract": "1.0",
+  "id": "fe-06",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "api",
+    "dependencies"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Networking",
+  "source": "internal:frontend/15.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Networking · Hành động nào có thể thử lại và làm sao xác định kết quả chưa rõ?",
+  "decision": {
+    "when": "Giao diện có tín hiệu api dependencies @network @realtime",
+    "avoid": "Tự động lặp mọi POST hoặc nhận phản hồi sai thứ tự",
+    "options": [
+      "Tải theo yêu cầu giảm tải ban đầu",
+      "Tải trước đường nóng khi có ngân sách"
+    ],
+    "tradeoff": "Tải theo yêu cầu giảm tải ban đầu · Tải trước đường nóng khi có ngân sách"
+  },
+  "practice": {
+    "inputs": [
+      "endpoint",
+      "method",
+      "timeoutMs",
+      "cancellation",
+      "retry"
+    ],
+    "steps": [
+      "Hành động nào có thể thử lại và làm sao xác định kết quả chưa rõ?",
+      "Đặt deadline, ràng buộc request với phiên, hủy khi cần và xử lý 429 theo hợp đồng. Đối soát thao tác ghi trước khi lặp."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-06",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Tự động lặp mọi POST hoặc nhận phản hồi sai thứ tự",
+    "checks": [
+      "Làm chậm hai yêu cầu, trả ngược thứ tự và xác minh giao diện cuối"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-06",
+      "verification.fe-06"
+    ]
+  },
+  "references": [
+    "https://fetch.spec.whatwg.org/",
+    "engineering/frontend/fe-06.md",
+    "topic-digest:59d12a0629802c4c32a12c66fd89c29aaf172a2461029baa6ee1aa00feee418d"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "backlog_item": {
+    "category": null,
+    "value": null,
+    "effort": null,
+    "urgency": null,
+    "priority": null,
+    "owner": null,
+    "review_due": null,
+    "dependencies": null
+  }
+}

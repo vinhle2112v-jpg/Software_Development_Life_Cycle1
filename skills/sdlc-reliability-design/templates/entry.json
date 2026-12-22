@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "type": "reliability",
+  "owner_skill": "sdlc-reliability-design",
+  "version": "",
+  "path": "artifacts/reliability.json",
+  "status": "draft",
+  "freshness": "CURRENT",
+  "depends_on": [],
+  "checks": [],
+  "refs": [],
+  "decision_ids": []
+}

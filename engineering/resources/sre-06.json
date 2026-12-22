@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "sre-06",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "observability",
+  "groups": [
+    "monitoring"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Metrics",
+  "source": "internal:packs/22.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Hạn chế nhãn cardinality cao, gắn cảnh báo chi phí và theo dõi số chuỗi.",
+  "decision": {
+    "when": "production monitoring",
+    "avoid": "Chốt khi thiếu nguồn đo activeSeries",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chọn chỉ số gắn trải nghiệm thực, phạm vi đo, cửa sổ và người trực."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "activeSeries"
+    ],
+    "steps": [
+      "Hạn chế nhãn cardinality cao, gắn cảnh báo chi phí và theo dõi số chuỗi.",
+      "Chọn chỉ số gắn trải nghiệm thực, phạm vi đo, cửa sổ và người trực."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai activeSeries",
+    "checks": [
+      "activeSeries không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "SLI đã lọc, dashboard, runbook và timeline sự cố"
+    ],
+    "outputs": [
+      "sre-06",
+      "measurement.activeSeries"
+    ]
+  },
+  "references": [
+    "engineering/packs/sre.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

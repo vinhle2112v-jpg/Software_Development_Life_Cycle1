@@ -1,0 +1,53 @@
+{
+  "actor": "dev",
+  "id": "E23",
+  "op": "verify",
+  "reports": {
+    "@quality": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "method": "demo",
+      "report": "reports/22-@quality.json",
+      "result": "PASSED",
+      "revision": "58be4054e4781cad735d000c11fd26b1288576fc4ba9d6b9fa64feb5530036cb"
+    },
+    "@regression": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "method": "demo",
+      "report": "reports/22-@regression.json",
+      "result": "PASSED",
+      "revision": "58be4054e4781cad735d000c11fd26b1288576fc4ba9d6b9fa64feb5530036cb"
+    },
+    "@scope": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "method": "demo",
+      "report": "reports/22-@scope.json",
+      "result": "PASSED",
+      "revision": "58be4054e4781cad735d000c11fd26b1288576fc4ba9d6b9fa64feb5530036cb"
+    },
+    "@security": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "method": "demo",
+      "report": "reports/22-@security.json",
+      "result": "PASSED",
+      "revision": "58be4054e4781cad735d000c11fd26b1288576fc4ba9d6b9fa64feb5530036cb"
+    },
+    "V01": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "Số tiền mới xuất hiện khi đọc lại",
+      "method": "demo",
+      "report": "reports/22-V01.json",
+      "result": "PASSED",
+      "revision": "58be4054e4781cad735d000c11fd26b1288576fc4ba9d6b9fa64feb5530036cb"
+    }
+  },
+  "task": "T01"
+}

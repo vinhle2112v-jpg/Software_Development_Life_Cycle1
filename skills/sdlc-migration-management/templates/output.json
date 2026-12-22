@@ -1,0 +1,10 @@
+{
+  "migration_report": {
+    "version": null,
+    "compatibility": null,
+    "checkpoints": null,
+    "reconciliation": null,
+    "recovery": null,
+    "evidence": null
+  }
+}

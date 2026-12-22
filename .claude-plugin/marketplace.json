@@ -1,0 +1,16 @@
+{
+  "name": "sdlc-local",
+  "owner": {
+    "name": "SDLC Framework"
+  },
+  "plugins": [
+    {
+      "name": "sdlc-framework",
+      "source": "./plugins/claude-code",
+      "description": "Local lifecycle, governance and acceptance"
+    }
+  ],
+  "metadata": {
+    "description": "Local SDLC skills and lifecycle integration"
+  }
+}

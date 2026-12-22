@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "id": "R1",
+  "scope": "TRIP-01",
+  "text": "Nghiên cứu cách tương thích định dạng cũ",
+  "intent": "auto",
+  "mode": "read",
+  "calls": 20,
+  "tokens": 1500,
+  "cost": 200,
+  "change": {},
+  "process": {
+    "targets": [
+      "FORMAT"
+    ],
+    "dependencies": [
+      "PARSER"
+    ],
+    "excluded": [
+      "EXPORT"
+    ],
+    "uncertainty": 3,
+    "limits": {
+      "calls": 6,
+      "questions": 2
+    }
+  }
+}

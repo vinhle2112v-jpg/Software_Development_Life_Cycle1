@@ -1,0 +1,149 @@
+{
+  "CP-01": {
+    "field": "authentication",
+    "signal": "auth",
+    "mode": "EXACT",
+    "layers": [
+      "frontend",
+      "backend"
+    ]
+  },
+  "CP-02": {
+    "field": "permissions",
+    "signal": "auth",
+    "mode": "SUBSET",
+    "layers": [
+      "frontend",
+      "backend"
+    ]
+  },
+  "CP-03": {
+    "field": "idleSeconds",
+    "signal": "auth",
+    "mode": "AT_MOST",
+    "layers": [
+      "frontend",
+      "backend"
+    ]
+  },
+  "CP-04": {
+    "field": "tokenStorage",
+    "signal": "token",
+    "mode": "EXACT",
+    "layers": [
+      "frontend",
+      "backend"
+    ]
+  },
+  "CP-05": {
+    "field": "credentialLogging",
+    "signal": "credentials",
+    "mode": "PROHIBITED",
+    "layers": [
+      "backend",
+      "database"
+    ]
+  },
+  "CP-06": {
+    "field": "validation",
+    "signal": "input",
+    "mode": "EXACT",
+    "layers": [
+      "frontend",
+      "backend"
+    ]
+  },
+  "CP-07": {
+    "field": "responseFields",
+    "signal": "api",
+    "mode": "SUBSET",
+    "layers": [
+      "frontend",
+      "backend"
+    ]
+  },
+  "CP-08": {
+    "field": "classification",
+    "signal": "storage",
+    "mode": "EXACT",
+    "layers": [
+      "backend",
+      "database"
+    ]
+  },
+  "CP-09": {
+    "field": "protection",
+    "signal": "storage",
+    "mode": "REQUIRED",
+    "layers": [
+      "backend",
+      "database"
+    ]
+  },
+  "CP-10": {
+    "field": "secretLogging",
+    "signal": "all",
+    "mode": "PROHIBITED",
+    "layers": [
+      "frontend",
+      "backend",
+      "database"
+    ]
+  },
+  "CP-11": {
+    "field": "retentionSeconds",
+    "signal": "storage",
+    "mode": "AT_MOST",
+    "layers": [
+      "backend",
+      "database"
+    ]
+  },
+  "CP-12": {
+    "field": "deletion",
+    "signal": "storage",
+    "mode": "REQUIRED",
+    "layers": [
+      "backend",
+      "database"
+    ]
+  },
+  "CP-13": {
+    "field": "consent",
+    "signal": "consent",
+    "mode": "REQUIRED",
+    "layers": [
+      "frontend",
+      "backend"
+    ]
+  },
+  "CP-14": {
+    "field": "sharedFields",
+    "signal": "third-party",
+    "mode": "SUBSET",
+    "layers": [
+      "frontend",
+      "backend"
+    ]
+  },
+  "CP-15": {
+    "field": "environment",
+    "signal": "all",
+    "mode": "EXACT",
+    "layers": [
+      "frontend",
+      "backend",
+      "database"
+    ]
+  },
+  "CP-16": {
+    "field": "verification",
+    "signal": "all",
+    "mode": "EVIDENCE_REQUIRED",
+    "layers": [
+      "frontend",
+      "backend",
+      "database"
+    ]
+  }
+}

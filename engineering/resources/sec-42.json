@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-42",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Dependency Security",
+  "source": "internal:security/17.9.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ghi nguồn, giấy phép, phiên bản ghim và thông báo bảo mật liên quan.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-42",
+    "options": [
+      "Danh sách cho phép",
+      "Phê duyệt từng thay đổi"
+    ],
+    "tradeoff": "Ghi nguồn, giấy phép, phiên bản ghim và thông báo bảo mật liên quan."
+  },
+  "practice": {
+    "inputs": [
+      "SC-22",
+      "risk"
+    ],
+    "steps": [
+      "Ghi nguồn, giấy phép, phiên bản ghim và thông báo bảo mật liên quan.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-42",
+    "checks": [
+      "So lockfile và bản kê đã duyệt với thay đổi thực tế"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-42",
+      "verification.sec-42"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-42.md",
+    "engineering/security/contracts/verification.schema.json"
+  ]
+}

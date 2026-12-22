@@ -1,0 +1,74 @@
+{
+  "contract": "1.0",
+  "id": "be-01",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "api"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "http-semantics"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "HTTP & Protocols",
+  "source": "internal:backend/14.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "HTTP & Protocols · Đâu là nơi kết thúc TLS và thành phần nào giới hạn thời gian đầu tiên?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện api",
+    "avoid": "Tránh streaming nếu client luôn cần toàn bộ tài liệu.",
+    "options": [
+      "Phản hồi đầy đủ cho dữ liệu nhỏ",
+      "Gửi luồng khi dữ liệu lớn và client xử lý dần"
+    ],
+    "tradeoff": "Streaming giảm bộ nhớ đệm nhưng sau khi gửi header khó thay mã lỗi. Tránh streaming nếu client luôn cần toàn bộ tài liệu."
+  },
+  "practice": {
+    "inputs": [
+      "method",
+      "path",
+      "headers",
+      "bodyLimit",
+      "timeoutMs"
+    ],
+    "steps": [
+      "Đâu là nơi kết thúc TLS và thành phần nào giới hạn thời gian đầu tiên?",
+      "Theo dõi request từ gateway qua middleware, handler và phản hồi. Thống nhất Accept, Content-Type, mã 201, 202, 204 và quy tắc đóng luồng. Kiểm tra khả năng HTTP/2 hoặc HTTP/3 tại từng chặng."
+    ],
+    "security": "Chỉ tin header chuyển tiếp từ proxy đã khai báo",
+    "performance": "Thời gian từng chặng và byte phản hồi",
+    "failure": "Điểm cần tránh — Gửi body sau 204 hoặc để proxy hết thời gian trước upstream mà vẫn xử lý ngầm",
+    "checks": [
+      "Kiểm tra 406, 413, 415 theo hợp đồng. Ngắt client giữa luồng và xác nhận tài nguyên được giải phóng.",
+      "Theo dấu qua proxy tới handler và xác nhận thời điểm giải phóng kết nối khi client ngắt.",
+      "Đối chiếu chính sách cache theo tenant, Vary và cách làm mới tài nguyên."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Thời gian từng chặng và byte phản hồi",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-01",
+      "decision.be-01",
+      "verification.be-01"
+    ]
+  },
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc9110",
+    "engineering/backend/topics.json#1",
+    "engineering/backend/topics.json#12"
+  ]
+}

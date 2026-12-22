@@ -1,0 +1,1278 @@
+{
+  "sdlc-acceptance": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "acceptance"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-adaptive-maintenance": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-agent-assignment": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-api-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "api",
+      "input",
+      "output"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-architecture": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "logic",
+      "dependencies"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-architecture-decision": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "logic",
+      "dependencies"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-backlog-management": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-business-rules": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "rules"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-change-approval": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-change-classification": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-change-closure": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-change-impact-analysis": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-change-orchestration": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-change-request": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-change-tracking": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-change-verification": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-checkpoint-planning": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-clarification": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "requirements",
+      "rules",
+      "acceptance"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-code-review": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-codebase-analysis": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-coding": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-component-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "logic",
+      "dependencies"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-configuration-management": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-context-planning": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-data-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "data",
+      "transaction"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-debugging": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-defect-resolution": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-definition": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "identity",
+      "scope"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-dependency-lifecycle": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-dependency-planning": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-deployment": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-deployment-rehearsal": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-deployment-verification": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-deprecation": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "logic",
+      "dependencies"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-design-approval": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "logic",
+      "dependencies"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-design-review": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "logic",
+      "dependencies"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-discovery": {
+    "version": "1.0",
+    "phase": 1,
+    "focus": [
+      "purpose"
+    ],
+    "action": "Gắn nguồn và quyết định cần nghiên cứu",
+    "gate": "research"
+  },
+  "sdlc-domain-modeling": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "requirements",
+      "rules",
+      "acceptance"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-environment-management": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-environment-readiness": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-estimation": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-execution-planning": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-feasibility": {
+    "version": "1.0",
+    "phase": 1,
+    "focus": [
+      "purpose",
+      "scope",
+      "privacy"
+    ],
+    "action": "Gắn nguồn và quyết định cần nghiên cứu",
+    "gate": "research"
+  },
+  "sdlc-feedback-management": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-handoff": {
+    "version": "1.0",
+    "phase": 1,
+    "focus": [
+      "purpose",
+      "scope",
+      "privacy"
+    ],
+    "action": "Gắn nguồn và quyết định cần nghiên cứu",
+    "gate": "research"
+  },
+  "sdlc-hotfix-management": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-implementation": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-implementation-approval": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-implementation-documentation": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-inception": {
+    "version": "1.0",
+    "phase": 1,
+    "focus": [
+      "purpose",
+      "scope",
+      "privacy"
+    ],
+    "action": "Gắn nguồn và quyết định cần nghiên cứu",
+    "gate": "research"
+  },
+  "sdlc-incident-management": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-infrastructure-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "monitoring",
+      "config"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-integration": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-integration-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "dependencies",
+      "events"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-issue-triage": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-knowledge-management": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-logic-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "validation",
+      "logic",
+      "state",
+      "errors"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-maintenance": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-maintenance-analysis": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-maintenance-planning": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-migration-management": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-nfr": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "performance"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-observability": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-operational-handoff": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-performance-optimization": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-pipeline-management": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-plan-approval": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-plan-review": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-planning": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-planning-analysis": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-postmortem": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-preventive-maintenance": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-prioritization": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-problem-management": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-product-improvement": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-production-monitoring": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-quality-verification": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-recovery-planning": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-refactoring": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-regression-testing": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-release": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-release-approval": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-release-closure": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-release-documentation": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-release-impact-analysis": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-release-intake": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-release-packaging": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-release-planning": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-release-readiness": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-reliability-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "concurrency",
+      "recovery"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-replanning": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-requirements": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "actors",
+      "requirements"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-research": {
+    "version": "1.0",
+    "phase": 1,
+    "focus": [
+      "purpose",
+      "scope",
+      "privacy"
+    ],
+    "action": "Gắn nguồn và quyết định cần nghiên cứu",
+    "gate": "research"
+  },
+  "sdlc-risk": {
+    "version": "1.0",
+    "phase": 1,
+    "focus": [
+      "privacy"
+    ],
+    "action": "Gắn nguồn và quyết định cần nghiên cứu",
+    "gate": "research"
+  },
+  "sdlc-rollback": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-rollout-management": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-scenarios": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "conditions",
+      "scenarios"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-security-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "security",
+      "quota",
+      "audit"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-security-verification": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-service-recovery": {
+    "version": "1.0",
+    "phase": 6,
+    "focus": [
+      "config",
+      "monitoring",
+      "recovery"
+    ],
+    "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+    "gate": "release"
+  },
+  "sdlc-spec-approval": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "requirements",
+      "rules",
+      "acceptance"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-spec-compliance": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-spec-review": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "requirements",
+      "rules",
+      "acceptance"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-specification": {
+    "version": "1.0",
+    "phase": 2,
+    "focus": [
+      "requirements",
+      "rules",
+      "acceptance"
+    ],
+    "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+    "gate": "functional"
+  },
+  "sdlc-system-analysis": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "logic",
+      "dependencies"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-system-retirement": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-task-completion": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-task-definition": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-task-intake": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-technical-debt": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-technology-selection": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "logic",
+      "dependencies"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-test-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "verification"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-test-execution": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-test-implementation": {
+    "version": "1.0",
+    "phase": 5,
+    "focus": [
+      "requirements",
+      "acceptance",
+      "verification"
+    ],
+    "action": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+    "gate": "implementation"
+  },
+  "sdlc-ui-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "ui",
+      "localization"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-ux-design": {
+    "version": "1.0",
+    "phase": 3,
+    "focus": [
+      "routing",
+      "ux",
+      "accessibility"
+    ],
+    "action": "Đối chiếu thiết kế với hành vi đã duyệt",
+    "gate": "technical"
+  },
+  "sdlc-verification-planning": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc-version-lifecycle": {
+    "version": "1.0",
+    "phase": 7,
+    "focus": [
+      "change",
+      "dependencies"
+    ],
+    "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+    "gate": "impact"
+  },
+  "sdlc-work-breakdown": {
+    "version": "1.0",
+    "phase": 4,
+    "focus": [
+      "scope",
+      "verification",
+      "change"
+    ],
+    "action": "Gắn trường đặc tả với task, test và phụ thuộc",
+    "gate": "plan"
+  },
+  "sdlc": {
+    "version": "1.0",
+    "phase": 0,
+    "focus": [
+      "identity",
+      "scope"
+    ],
+    "action": "Chọn chức năng và kiểm tra phạm vi trước khi điều phối",
+    "gate": "route"
+  }
+}

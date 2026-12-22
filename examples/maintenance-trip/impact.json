@@ -1,0 +1,63 @@
+{
+  "affected": {
+    "BRL-01": {
+      "status": "STALE",
+      "path": [
+        "BRL-01"
+      ],
+      "reason": "change seed"
+    },
+    "AC-02": {
+      "status": "REVIEW_REQUIRED",
+      "path": [
+        "BRL-01",
+        "AC-02"
+      ],
+      "reason": "Demo trace"
+    },
+    "SEC-D-01": {
+      "status": "REVIEW_REQUIRED",
+      "path": [
+        "BRL-01",
+        "AC-02",
+        "SEC-D-01"
+      ],
+      "reason": "Demo trace"
+    },
+    "T01": {
+      "status": "REVIEW_REQUIRED",
+      "path": [
+        "BRL-01",
+        "AC-02",
+        "SEC-D-01",
+        "T01"
+      ],
+      "reason": "Demo trace"
+    },
+    "EV-01": {
+      "status": "REVIEW_REQUIRED",
+      "path": [
+        "BRL-01",
+        "AC-02",
+        "SEC-D-01",
+        "T01",
+        "EV-01"
+      ],
+      "reason": "Demo trace"
+    },
+    "REL-OLD": {
+      "status": "REVIEW_REQUIRED",
+      "path": [
+        "BRL-01",
+        "AC-02",
+        "SEC-D-01",
+        "T01",
+        "EV-01",
+        "REL-OLD"
+      ],
+      "reason": "Demo trace"
+    }
+  },
+  "unmapped": [],
+  "unlisted": "UNKNOWN"
+}

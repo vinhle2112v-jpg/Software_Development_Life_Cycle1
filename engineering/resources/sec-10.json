@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-10",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Permission Management",
+  "source": "internal:security/17.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Định nghĩa quyền theo thao tác và trường, giới hạn thời gian cấp quyền.",
+  "decision": {
+    "when": "auth privileged",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-10",
+    "options": [
+      "Cấp theo vai trò",
+      "Cấp có thời hạn"
+    ],
+    "tradeoff": "Định nghĩa quyền theo thao tác và trường, giới hạn thời gian cấp quyền."
+  },
+  "practice": {
+    "inputs": [
+      "SC-06",
+      "risk"
+    ],
+    "steps": [
+      "Định nghĩa quyền theo thao tác và trường, giới hạn thời gian cấp quyền.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-10",
+    "checks": [
+      "Xác nhận thu hồi quyền có hiệu lực cả ở API"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-10",
+      "verification.sec-10"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-10.md",
+    "engineering/security/contracts/authorization.schema.json"
+  ]
+}

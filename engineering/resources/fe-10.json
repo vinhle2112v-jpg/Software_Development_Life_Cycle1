@@ -1,0 +1,71 @@
+{
+  "contract": "1.0",
+  "id": "fe-10",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "accessibility"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "semantic-html"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Accessibility",
+  "source": "internal:frontend/15.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Accessibility · Phiên bản WCAG, mức và công nghệ hỗ trợ nào được yêu cầu?",
+  "decision": {
+    "when": "Giao diện có tín hiệu accessibility",
+    "avoid": "Suy ra đạt WCAG chỉ từ công cụ quét",
+    "options": [
+      "Dùng native control khi đủ hành vi",
+      "Widget tùy biến cần hợp đồng focus và phím rõ"
+    ],
+    "tradeoff": "Dùng native control khi đủ hành vi · Widget tùy biến cần hợp đồng focus và phím rõ"
+  },
+  "practice": {
+    "inputs": [
+      "standard",
+      "keyboard",
+      "labels",
+      "screenReader"
+    ],
+    "steps": [
+      "Phiên bản WCAG, mức và công nghệ hỗ trợ nào được yêu cầu?",
+      "Chốt tên truy cập, thứ tự tab, focus và cách thông báo lỗi. Kết hợp quét tự động với kiểm tra thủ công."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-10",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Suy ra đạt WCAG chỉ từ công cụ quét",
+    "checks": [
+      "Thực hiện luồng không chuột, phóng to và kiểm tra với trình đọc mục tiêu"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-10",
+      "verification.fe-10"
+    ]
+  },
+  "references": [
+    "https://www.w3.org/TR/WCAG22/",
+    "engineering/frontend/fe-10.md",
+    "topic-digest:fdce608b4db4145ce6384d7c5f7b25b666491030098f3ffa7066cbeb189c0b6b"
+  ]
+}

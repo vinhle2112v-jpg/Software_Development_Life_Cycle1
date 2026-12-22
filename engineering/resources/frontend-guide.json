@@ -1,0 +1,68 @@
+{
+  "contract": "1.0",
+  "id": "frontend-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "ui",
+    "ux",
+    "accessibility"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "semantic-html"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Giao diện tương tác",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Giao diện tương tác — Có thao tác người dùng",
+  "decision": {
+    "when": "Có thao tác người dùng",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Phần tử HTML chuẩn",
+      "Component đã duyệt"
+    ],
+    "tradeoff": "Tự dựng tăng công sức kiểm tra bàn phím và trình đọc màn hình"
+  },
+  "practice": {
+    "inputs": [
+      "ui",
+      "ux",
+      "accessibility"
+    ],
+    "steps": [
+      "Liệt kê trạng thái chờ, lỗi, thành công và chuyển focus"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Thử chỉ dùng bàn phím, nhãn và hiển thị lỗi"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

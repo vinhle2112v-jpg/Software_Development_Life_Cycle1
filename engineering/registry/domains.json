@@ -1,0 +1,175 @@
+{
+  "fundamentals": {
+    "id": "ENG-01",
+    "name": "Software Engineering",
+    "groups": [
+      "logic"
+    ],
+    "explicit": false
+  },
+  "architecture": {
+    "id": "ENG-02",
+    "name": "System Architecture",
+    "groups": [
+      "dependencies"
+    ],
+    "explicit": false
+  },
+  "backend": {
+    "id": "ENG-03",
+    "name": "Backend",
+    "groups": [
+      "logic",
+      "quota"
+    ],
+    "explicit": false
+  },
+  "frontend": {
+    "id": "ENG-04",
+    "name": "Frontend",
+    "groups": [
+      "ui",
+      "ux",
+      "accessibility"
+    ],
+    "explicit": false
+  },
+  "database": {
+    "id": "ENG-05",
+    "name": "Database",
+    "groups": [
+      "data",
+      "transaction"
+    ],
+    "explicit": false
+  },
+  "api": {
+    "id": "ENG-06",
+    "name": "API & Integration",
+    "groups": [
+      "api",
+      "input",
+      "output"
+    ],
+    "explicit": false
+  },
+  "security": {
+    "id": "ENG-07",
+    "name": "Security",
+    "groups": [
+      "security",
+      "actors"
+    ],
+    "explicit": false
+  },
+  "privacy": {
+    "id": "ENG-08",
+    "name": "Privacy",
+    "groups": [
+      "privacy"
+    ],
+    "explicit": false
+  },
+  "ux": {
+    "id": "ENG-09",
+    "name": "UI & UX",
+    "groups": [
+      "ux",
+      "ui"
+    ],
+    "explicit": false
+  },
+  "quality": {
+    "id": "ENG-10",
+    "name": "Quality Engineering",
+    "groups": [
+      "verification",
+      "acceptance"
+    ],
+    "explicit": false
+  },
+  "performance": {
+    "id": "ENG-11",
+    "name": "Performance",
+    "groups": [
+      "performance"
+    ],
+    "explicit": false
+  },
+  "reliability": {
+    "id": "ENG-12",
+    "name": "Reliability",
+    "groups": [
+      "recovery",
+      "concurrency"
+    ],
+    "explicit": false
+  },
+  "devops": {
+    "id": "ENG-13",
+    "name": "DevOps",
+    "groups": [
+      "config"
+    ],
+    "explicit": false
+  },
+  "infrastructure": {
+    "id": "ENG-14",
+    "name": "Cloud & Infrastructure",
+    "groups": [
+      "config",
+      "dependencies"
+    ],
+    "explicit": false
+  },
+  "observability": {
+    "id": "ENG-15",
+    "name": "Observability",
+    "groups": [
+      "monitoring",
+      "audit"
+    ],
+    "explicit": false
+  },
+  "mobile": {
+    "id": "ENG-16",
+    "name": "Mobile",
+    "groups": [
+      "ui"
+    ],
+    "explicit": true
+  },
+  "desktop": {
+    "id": "ENG-17",
+    "name": "Desktop",
+    "groups": [
+      "ui"
+    ],
+    "explicit": true
+  },
+  "data": {
+    "id": "ENG-18",
+    "name": "Data Engineering",
+    "groups": [
+      "data",
+      "events"
+    ],
+    "explicit": true
+  },
+  "ai": {
+    "id": "ENG-19",
+    "name": "AI & ML",
+    "groups": [
+      "verification"
+    ],
+    "explicit": true
+  },
+  "platform": {
+    "id": "ENG-20",
+    "name": "Platform Engineering",
+    "groups": [
+      "config"
+    ],
+    "explicit": true
+  }
+}

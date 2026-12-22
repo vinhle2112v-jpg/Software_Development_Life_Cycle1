@@ -1,0 +1,13 @@
+{
+  "op": "dispatch",
+  "seq": 1,
+  "inputs": {
+    "question_or_idea": "K"
+  },
+  "estimate": {
+    "calls": 1,
+    "tokens": 600,
+    "cost": 10,
+    "basis": "estimated"
+  }
+}

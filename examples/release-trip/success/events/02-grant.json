@@ -1,0 +1,17 @@
+{
+  "actions": [
+    "deploy",
+    "rollout",
+    "recover",
+    "rollback"
+  ],
+  "actor": "owner",
+  "cap": 100,
+  "digest": "75f286d5c377ff4990ea41f04e642edd600079fd5a9204425d80d4f395986ebc",
+  "environment": "prod",
+  "id": "REL-001-E2",
+  "op": "grant",
+  "operator": "ops",
+  "receipt": "DEMO",
+  "until": "2026-12-20T11:35:26.159067+00:00"
+}

@@ -1,0 +1,2335 @@
+{
+  "id": "AR-03",
+  "title": "Skill",
+  "data": {
+    "sdlc-acceptance": {
+      "phase": 2,
+      "dispatch": "sdlc-acceptance",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-adaptive-maintenance": {
+      "phase": 7,
+      "dispatch": "sdlc-adaptive-maintenance",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-agent-assignment": {
+      "phase": 4,
+      "dispatch": "sdlc-agent-assignment",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-api-design": {
+      "phase": 3,
+      "dispatch": "sdlc-api-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-architecture": {
+      "phase": 3,
+      "dispatch": "sdlc-architecture",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-architecture-decision": {
+      "phase": 3,
+      "dispatch": "sdlc-architecture-decision",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-backlog-management": {
+      "phase": 7,
+      "dispatch": "sdlc-backlog-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-business-rules": {
+      "phase": 2,
+      "dispatch": "sdlc-business-rules",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-change-approval": {
+      "phase": 7,
+      "dispatch": "sdlc-change-approval",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-change-classification": {
+      "phase": 7,
+      "dispatch": "sdlc-change-classification",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-change-closure": {
+      "phase": 7,
+      "dispatch": "sdlc-change-closure",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-change-impact-analysis": {
+      "phase": 7,
+      "dispatch": "sdlc-change-impact-analysis",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-change-orchestration": {
+      "phase": 7,
+      "dispatch": "sdlc-change-orchestration",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-change-request": {
+      "phase": 7,
+      "dispatch": "sdlc-change-request",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-change-tracking": {
+      "phase": 5,
+      "dispatch": "sdlc-change-tracking",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-change-verification": {
+      "phase": 7,
+      "dispatch": "sdlc-change-verification",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-checkpoint-planning": {
+      "phase": 4,
+      "dispatch": "sdlc-checkpoint-planning",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-clarification": {
+      "phase": 2,
+      "dispatch": "sdlc-clarification",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-code-review": {
+      "phase": 5,
+      "dispatch": "sdlc-code-review",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-codebase-analysis": {
+      "phase": 5,
+      "dispatch": "sdlc-codebase-analysis",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-coding": {
+      "phase": 5,
+      "dispatch": "sdlc-coding",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-component-design": {
+      "phase": 3,
+      "dispatch": "sdlc-component-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-configuration-management": {
+      "phase": 6,
+      "dispatch": "sdlc-configuration-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-context-planning": {
+      "phase": 4,
+      "dispatch": "sdlc-context-planning",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-data-design": {
+      "phase": 3,
+      "dispatch": "sdlc-data-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-debugging": {
+      "phase": 5,
+      "dispatch": "sdlc-debugging",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-defect-resolution": {
+      "phase": 5,
+      "dispatch": "sdlc-defect-resolution",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-definition": {
+      "phase": 2,
+      "dispatch": "sdlc-definition",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-dependency-lifecycle": {
+      "phase": 7,
+      "dispatch": "sdlc-dependency-lifecycle",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-dependency-planning": {
+      "phase": 4,
+      "dispatch": "sdlc-dependency-planning",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-deployment": {
+      "phase": 6,
+      "dispatch": "sdlc-deployment",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-deployment-rehearsal": {
+      "phase": 6,
+      "dispatch": "sdlc-deployment-rehearsal",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-deployment-verification": {
+      "phase": 6,
+      "dispatch": "sdlc-deployment-verification",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-deprecation": {
+      "phase": 7,
+      "dispatch": "sdlc-deprecation",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-design": {
+      "phase": 3,
+      "dispatch": "sdlc-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-design-approval": {
+      "phase": 3,
+      "dispatch": "sdlc-design-approval",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-design-review": {
+      "phase": 3,
+      "dispatch": "sdlc-design-review",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-discovery": {
+      "phase": 1,
+      "dispatch": "sdlc-discovery",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-domain-modeling": {
+      "phase": 2,
+      "dispatch": "sdlc-domain-modeling",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-environment-management": {
+      "phase": 6,
+      "dispatch": "sdlc-environment-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-environment-readiness": {
+      "phase": 5,
+      "dispatch": "sdlc-environment-readiness",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-estimation": {
+      "phase": 4,
+      "dispatch": "sdlc-estimation",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-execution-planning": {
+      "phase": 4,
+      "dispatch": "sdlc-execution-planning",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-feasibility": {
+      "phase": 1,
+      "dispatch": "sdlc-feasibility",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-feedback-management": {
+      "phase": 7,
+      "dispatch": "sdlc-feedback-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-handoff": {
+      "phase": 1,
+      "dispatch": "sdlc-handoff",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-hotfix-management": {
+      "phase": 7,
+      "dispatch": "sdlc-hotfix-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-implementation": {
+      "phase": 5,
+      "dispatch": "sdlc-implementation",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-implementation-approval": {
+      "phase": 5,
+      "dispatch": "sdlc-implementation-approval",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-implementation-documentation": {
+      "phase": 5,
+      "dispatch": "sdlc-implementation-documentation",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-inception": {
+      "phase": 1,
+      "dispatch": "sdlc-inception",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-incident-management": {
+      "phase": 6,
+      "dispatch": "sdlc-incident-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-infrastructure-design": {
+      "phase": 3,
+      "dispatch": "sdlc-infrastructure-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-integration": {
+      "phase": 5,
+      "dispatch": "sdlc-integration",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-integration-design": {
+      "phase": 3,
+      "dispatch": "sdlc-integration-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-issue-triage": {
+      "phase": 7,
+      "dispatch": "sdlc-issue-triage",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-knowledge-management": {
+      "phase": 7,
+      "dispatch": "sdlc-knowledge-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-logic-design": {
+      "phase": 3,
+      "dispatch": "sdlc-logic-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-maintenance": {
+      "phase": 7,
+      "dispatch": "sdlc-maintenance",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-maintenance-analysis": {
+      "phase": 7,
+      "dispatch": "sdlc-maintenance-analysis",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-maintenance-planning": {
+      "phase": 7,
+      "dispatch": "sdlc-maintenance-planning",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-migration-management": {
+      "phase": 6,
+      "dispatch": "sdlc-migration-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-nfr": {
+      "phase": 2,
+      "dispatch": "sdlc-nfr",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-observability": {
+      "phase": 6,
+      "dispatch": "sdlc-observability",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-operational-handoff": {
+      "phase": 6,
+      "dispatch": "sdlc-operational-handoff",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-performance-optimization": {
+      "phase": 7,
+      "dispatch": "sdlc-performance-optimization",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-pipeline-management": {
+      "phase": 6,
+      "dispatch": "sdlc-pipeline-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-plan-approval": {
+      "phase": 4,
+      "dispatch": "sdlc-plan-approval",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-plan-review": {
+      "phase": 4,
+      "dispatch": "sdlc-plan-review",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-planning": {
+      "phase": 4,
+      "dispatch": "sdlc-planning",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-planning-analysis": {
+      "phase": 4,
+      "dispatch": "sdlc-planning-analysis",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-postmortem": {
+      "phase": 7,
+      "dispatch": "sdlc-postmortem",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-preventive-maintenance": {
+      "phase": 7,
+      "dispatch": "sdlc-preventive-maintenance",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-prioritization": {
+      "phase": 4,
+      "dispatch": "sdlc-prioritization",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-problem-management": {
+      "phase": 7,
+      "dispatch": "sdlc-problem-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-product-improvement": {
+      "phase": 7,
+      "dispatch": "sdlc-product-improvement",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-production-monitoring": {
+      "phase": 6,
+      "dispatch": "sdlc-production-monitoring",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-quality-verification": {
+      "phase": 5,
+      "dispatch": "sdlc-quality-verification",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-recovery-planning": {
+      "phase": 6,
+      "dispatch": "sdlc-recovery-planning",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-refactoring": {
+      "phase": 5,
+      "dispatch": "sdlc-refactoring",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-regression-testing": {
+      "phase": 5,
+      "dispatch": "sdlc-regression-testing",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-release": {
+      "phase": 6,
+      "dispatch": "sdlc-release",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-release-approval": {
+      "phase": 6,
+      "dispatch": "sdlc-release-approval",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-release-closure": {
+      "phase": 6,
+      "dispatch": "sdlc-release-closure",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-release-documentation": {
+      "phase": 6,
+      "dispatch": "sdlc-release-documentation",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-release-impact-analysis": {
+      "phase": 6,
+      "dispatch": "sdlc-release-impact-analysis",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-release-intake": {
+      "phase": 6,
+      "dispatch": "sdlc-release-intake",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-release-packaging": {
+      "phase": 6,
+      "dispatch": "sdlc-release-packaging",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-release-planning": {
+      "phase": 6,
+      "dispatch": "sdlc-release-planning",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-release-readiness": {
+      "phase": 6,
+      "dispatch": "sdlc-release-readiness",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-reliability-design": {
+      "phase": 3,
+      "dispatch": "sdlc-reliability-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-replanning": {
+      "phase": 4,
+      "dispatch": "sdlc-replanning",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-requirements": {
+      "phase": 2,
+      "dispatch": "sdlc-requirements",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-research": {
+      "phase": 1,
+      "dispatch": "sdlc-research",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-risk": {
+      "phase": 1,
+      "dispatch": "sdlc-risk",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-rollback": {
+      "phase": 6,
+      "dispatch": "sdlc-rollback",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-rollout-management": {
+      "phase": 6,
+      "dispatch": "sdlc-rollout-management",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-scenarios": {
+      "phase": 2,
+      "dispatch": "sdlc-scenarios",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-security-design": {
+      "phase": 3,
+      "dispatch": "sdlc-security-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-security-verification": {
+      "phase": 5,
+      "dispatch": "sdlc-security-verification",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-service-recovery": {
+      "phase": 6,
+      "dispatch": "sdlc-service-recovery",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-spec-approval": {
+      "phase": 2,
+      "dispatch": "sdlc-spec-approval",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-spec-compliance": {
+      "phase": 5,
+      "dispatch": "sdlc-spec-compliance",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-spec-review": {
+      "phase": 2,
+      "dispatch": "sdlc-spec-review",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-specification": {
+      "phase": 2,
+      "dispatch": "sdlc-specification",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-system-analysis": {
+      "phase": 3,
+      "dispatch": "sdlc-system-analysis",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-system-retirement": {
+      "phase": 7,
+      "dispatch": "sdlc-system-retirement",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-task-completion": {
+      "phase": 5,
+      "dispatch": "sdlc-task-completion",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-task-definition": {
+      "phase": 4,
+      "dispatch": "sdlc-task-definition",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-task-intake": {
+      "phase": 5,
+      "dispatch": "sdlc-task-intake",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-technical-debt": {
+      "phase": 7,
+      "dispatch": "sdlc-technical-debt",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-technology-selection": {
+      "phase": 3,
+      "dispatch": "sdlc-technology-selection",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-test-design": {
+      "phase": 3,
+      "dispatch": "sdlc-test-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-test-execution": {
+      "phase": 5,
+      "dispatch": "sdlc-test-execution",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-test-implementation": {
+      "phase": 5,
+      "dispatch": "sdlc-test-implementation",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-ui-design": {
+      "phase": 3,
+      "dispatch": "sdlc-ui-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-ux-design": {
+      "phase": 3,
+      "dispatch": "sdlc-ux-design",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-verification-planning": {
+      "phase": 4,
+      "dispatch": "sdlc-verification-planning",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-version-lifecycle": {
+      "phase": 7,
+      "dispatch": "sdlc-version-lifecycle",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc-work-breakdown": {
+      "phase": 4,
+      "dispatch": "sdlc-work-breakdown",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    },
+    "sdlc": {
+      "phase": 0,
+      "dispatch": "orchestrator",
+      "checks": {
+        "identity": true,
+        "version": true,
+        "contract": true,
+        "route": true,
+        "outputs": true,
+        "modes": true,
+        "references": true,
+        "governance": true,
+        "engineering": true,
+        "features": true,
+        "phase": true,
+        "recovery": true,
+        "approval": true
+      }
+    }
+  },
+  "rules": {
+    "AUD-05": {
+      "id": "AUD-05",
+      "area": "Skill",
+      "title": "Contract",
+      "probe": "governance.all_bindings",
+      "status": "PASS"
+    },
+    "AUD-06": {
+      "id": "AUD-06",
+      "area": "Skill",
+      "title": "Trách nhiệm",
+      "probe": "core.every_skill",
+      "status": "PASS"
+    },
+    "AUD-07": {
+      "id": "AUD-07",
+      "area": "Skill",
+      "title": "Đầu vào ra",
+      "probe": "core.gaps",
+      "status": "PASS"
+    },
+    "AUD-08": {
+      "id": "AUD-08",
+      "area": "Skill",
+      "title": "Thực thi",
+      "probe": "core.completed",
+      "status": "PASS"
+    }
+  }
+}

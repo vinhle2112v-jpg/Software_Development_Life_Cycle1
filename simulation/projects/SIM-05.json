@@ -1,0 +1,36 @@
+{
+  "id": "SIM-05",
+  "name": "Authentication",
+  "signals": [
+    "credentials",
+    "web",
+    "api",
+    "personal",
+    "storage",
+    "concurrent",
+    "public"
+  ],
+  "risk": "high",
+  "brief": "Email, phiên máy chủ, hạn tối đa và log đã lọc.",
+  "change": "Đổi idle timeout",
+  "impact": "client, API, session, duyệt lại",
+  "required": [
+    "design",
+    "api"
+  ],
+  "excluded": [
+    "ai",
+    "mobile",
+    "distributed",
+    "maintenance"
+  ],
+  "controls": [
+    "sec-06",
+    "sec-13",
+    "db-23",
+    "fe-09"
+  ],
+  "avoid": [
+    "sec-08"
+  ]
+}

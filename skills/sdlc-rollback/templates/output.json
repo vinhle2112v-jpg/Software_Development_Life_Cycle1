@@ -1,0 +1,10 @@
+{
+  "rollback_record": {
+    "from_version": null,
+    "target": null,
+    "strategy": null,
+    "compatibility": null,
+    "evidence": null,
+    "result": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-36",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "privacy",
+  "groups": [
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Third-Party Data Processing",
+  "source": "internal:security/17.7.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Giới hạn dữ liệu gửi, thời gian giữ, nhà thầu phụ và trách nhiệm kết thúc hợp đồng.",
+  "decision": {
+    "when": "external third-party analytics ai-processing",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-36",
+    "options": [
+      "Xử lý tại chỗ",
+      "Nhà cung cấp đã duyệt"
+    ],
+    "tradeoff": "Giới hạn dữ liệu gửi, thời gian giữ, nhà thầu phụ và trách nhiệm kết thúc hợp đồng."
+  },
+  "practice": {
+    "inputs": [
+      "SC-20",
+      "risk"
+    ],
+    "steps": [
+      "Giới hạn dữ liệu gửi, thời gian giữ, nhà thầu phụ và trách nhiệm kết thúc hợp đồng.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-36",
+    "checks": [
+      "So mẫu payload đã lọc với phụ lục xử lý được duyệt"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-36",
+      "verification.sec-36"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-36.md",
+    "engineering/security/contracts/third-party.schema.json"
+  ]
+}

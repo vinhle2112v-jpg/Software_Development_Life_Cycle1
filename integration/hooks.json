@@ -1,0 +1,146 @@
+{
+  "on_install": {
+    "version": "1.0",
+    "name": "on_install",
+    "enforcement": "HARD",
+    "operation": "local bridge only"
+  },
+  "on_session_start": {
+    "version": "1.0",
+    "name": "on_session_start",
+    "enforcement": "OBSERVE",
+    "operation": "host callback"
+  },
+  "on_user_request": {
+    "version": "1.0",
+    "name": "on_user_request",
+    "enforcement": "OBSERVE",
+    "operation": "host callback"
+  },
+  "before_route": {
+    "version": "1.0",
+    "name": "before_route",
+    "enforcement": "HARD",
+    "operation": "local bridge only"
+  },
+  "before_skill": {
+    "version": "1.0",
+    "name": "before_skill",
+    "enforcement": "HARD",
+    "operation": "local bridge only"
+  },
+  "before_context_load": {
+    "version": "1.0",
+    "name": "before_context_load",
+    "enforcement": "HARD",
+    "operation": "local bridge only"
+  },
+  "before_tool": {
+    "version": "1.0",
+    "name": "before_tool",
+    "enforcement": "SOFT",
+    "operation": "host callback"
+  },
+  "before_file_write": {
+    "version": "1.0",
+    "name": "before_file_write",
+    "enforcement": "SOFT",
+    "operation": "host callback"
+  },
+  "after_file_write": {
+    "version": "1.0",
+    "name": "after_file_write",
+    "enforcement": "OBSERVE",
+    "operation": "host callback"
+  },
+  "before_execution": {
+    "version": "1.0",
+    "name": "before_execution",
+    "enforcement": "HARD",
+    "operation": "local bridge only"
+  },
+  "after_execution": {
+    "version": "1.0",
+    "name": "after_execution",
+    "enforcement": "OBSERVE",
+    "operation": "host callback"
+  },
+  "before_commit": {
+    "version": "1.0",
+    "name": "before_commit",
+    "enforcement": "SOFT",
+    "operation": "host callback"
+  },
+  "before_deployment": {
+    "version": "1.0",
+    "name": "before_deployment",
+    "enforcement": "SOFT",
+    "operation": "host callback"
+  },
+  "on_approval_required": {
+    "version": "1.0",
+    "name": "on_approval_required",
+    "enforcement": "OBSERVE",
+    "operation": "host callback"
+  },
+  "on_budget_threshold": {
+    "version": "1.0",
+    "name": "on_budget_threshold",
+    "enforcement": "HARD",
+    "operation": "local bridge only"
+  },
+  "on_context_limit": {
+    "version": "1.0",
+    "name": "on_context_limit",
+    "enforcement": "OBSERVE",
+    "operation": "host callback"
+  },
+  "on_failure": {
+    "version": "1.0",
+    "name": "on_failure",
+    "enforcement": "OBSERVE",
+    "operation": "host callback"
+  },
+  "on_pause": {
+    "version": "1.0",
+    "name": "on_pause",
+    "enforcement": "HARD",
+    "operation": "local bridge only"
+  },
+  "on_resume": {
+    "version": "1.0",
+    "name": "on_resume",
+    "enforcement": "HARD",
+    "operation": "local bridge only"
+  },
+  "on_task_complete": {
+    "version": "1.0",
+    "name": "on_task_complete",
+    "enforcement": "OBSERVE",
+    "operation": "host callback"
+  },
+  "on_phase_complete": {
+    "version": "1.0",
+    "name": "on_phase_complete",
+    "enforcement": "OBSERVE",
+    "operation": "host callback"
+  },
+  "on_workflow_complete": {
+    "version": "1.0",
+    "name": "on_workflow_complete",
+    "enforcement": "HARD",
+    "operation": "local bridge only"
+  },
+  "on_session_end": {
+    "version": "1.0",
+    "name": "on_session_end",
+    "enforcement": "OBSERVE",
+    "operation": "host callback"
+  },
+  "on_update": {
+    "version": "1.0",
+    "name": "on_update",
+    "enforcement": "HARD",
+    "operation": "local bridge only"
+  }
+}

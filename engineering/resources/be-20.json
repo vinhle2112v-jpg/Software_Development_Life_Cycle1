@@ -1,0 +1,77 @@
+{
+  "contract": "1.0",
+  "id": "be-20",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Scalability",
+  "source": "internal:backend/14.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Scalability · Nút thắt là CPU, kết nối, I/O hay giới hạn phụ thuộc?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện @scale @gateway @cdn",
+    "avoid": "Chỉ triển khai phân tải phức tạp sau khi xác định nút thắt và nhu cầu dự phòng.",
+    "options": [
+      "Tăng tài nguyên một máy khi còn dư địa",
+      "Thêm replica sau cân bằng tải khi có thể chia tải",
+      "CDN cho nội dung được phép cache"
+    ],
+    "tradeoff": "Thêm replica không giải quyết giới hạn DB. Chỉ triển khai phân tải phức tạp sau khi xác định nút thắt và nhu cầu dự phòng."
+  },
+  "practice": {
+    "inputs": [
+      "peakRps",
+      "serviceTime",
+      "capacity",
+      "headroom",
+      "bottleneck"
+    ],
+    "steps": [
+      "Nút thắt là CPU, kết nối, I/O hay giới hạn phụ thuộc?",
+      "Đo tải đỉnh, ước lượng đồng thời từ thông lượng nhân thời gian trung bình ở trạng thái ổn định. Chốt routing gateway, health check và khoảng dự phòng khi mất một replica."
+    ],
+    "security": "Tách nội dung riêng tư khỏi cache dùng chung tại biên",
+    "performance": "Thông lượng bền vững mỗi replica và chi phí mỗi yêu cầu",
+    "failure": "Điểm cần tránh — Autoscale theo CPU dù hàng đợi database mới là giới hạn",
+    "checks": [
+      "Tăng tải có kiểm soát, rút một replica và đo p95, tỷ lệ lỗi và thời gian cấp thêm năng lực.",
+      "So round robin với ít kết nối nhất khi có cả tác vụ dài và ngắn.",
+      "Đối chiếu chính sách cache theo tenant, Vary và cách làm mới tài nguyên.",
+      "Mô phỏng khách hàng lớn, đo tỷ lệ truy vấn nhiều shard và diễn tập tái cân bằng.",
+      "Đối chiếu ước lượng với tải đo ở mức bão hòa, công bố giả định và khoảng sai số.",
+      "Vẽ sơ đồ một luồng thành công và một luồng lỗi, chỉ rõ nút thắt, điểm commit, phương án phục hồi và bằng chứng."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Thông lượng bền vững mỗi replica và chi phí mỗi yêu cầu",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-20",
+      "decision.be-20",
+      "verification.be-20"
+    ]
+  },
+  "references": [
+    "https://sre.google/sre-book/handling-overload/",
+    "engineering/backend/topics.json#11",
+    "engineering/backend/topics.json#12",
+    "engineering/backend/topics.json#14",
+    "engineering/backend/topics.json#29",
+    "engineering/backend/topics.json#30"
+  ]
+}

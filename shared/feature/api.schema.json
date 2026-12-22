@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "properties": {
+    "endpoint": true,
+    "method": {
+      "type": "string",
+      "enum": [
+        "GET",
+        "POST",
+        "PATCH",
+        "PUT",
+        "DELETE",
+        "HEAD",
+        "OPTIONS"
+      ]
+    },
+    "contentType": true,
+    "status": true,
+    "timeoutMs": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "retry": true,
+    "cache": true
+  },
+  "required": [
+    "endpoint",
+    "method",
+    "contentType",
+    "status"
+  ],
+  "additionalProperties": false
+}

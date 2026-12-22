@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "api-05",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "api",
+  "groups": [
+    "api"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Idempotency",
+  "source": "internal:packs/25.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Thử yêu cầu lặp trong fixture và xác nhận chỉ có một tác dụng đã chốt.",
+  "decision": {
+    "when": "api external",
+    "avoid": "Chốt khi thiếu nguồn đo duplicatedEffects",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Định nghĩa consumer, operation, phiên bản, quyền, trạng thái lỗi và chiến lược tương thích."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "duplicatedEffects"
+    ],
+    "steps": [
+      "Thử yêu cầu lặp trong fixture và xác nhận chỉ có một tác dụng đã chốt.",
+      "Định nghĩa consumer, operation, phiên bản, quyền, trạng thái lỗi và chiến lược tương thích."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai duplicatedEffects",
+    "checks": [
+      "duplicatedEffects bằng 0"
+    ],
+    "evidence": [
+      "Schema máy đọc được, contract test và biên bản tương thích"
+    ],
+    "outputs": [
+      "api-05",
+      "measurement.duplicatedEffects"
+    ]
+  },
+  "references": [
+    "engineering/packs/api.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

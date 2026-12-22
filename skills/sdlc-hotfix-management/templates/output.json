@@ -1,0 +1,11 @@
+{
+  "hotfix_plan": {
+    "mitigation": null,
+    "source": null,
+    "fix": null,
+    "regression": null,
+    "approval": null,
+    "rollout": null,
+    "reconciliation": null
+  }
+}

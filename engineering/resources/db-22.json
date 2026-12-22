@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-22",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Database Security",
+  "source": "internal:database/16.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Tách vai trò đọc, ghi, migration và sao lưu. Ghi tham chiếu quản lý khóa.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-22",
+    "options": [
+      "Quyền theo vai trò",
+      "Chính sách theo hàng"
+    ],
+    "tradeoff": "Tách vai trò đọc, ghi, migration và sao lưu. Ghi tham chiếu quản lý khóa."
+  },
+  "practice": {
+    "inputs": [
+      "roles",
+      "transport",
+      "encryption"
+    ],
+    "steps": [
+      "Tách vai trò đọc, ghi, migration và sao lưu. Ghi tham chiếu quản lý khóa.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai access",
+    "checks": [
+      "Xác nhận vai trò chỉ đọc bị từ chối ghi và cách ly tenant"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "access",
+      "verification.db-22"
+    ]
+  },
+  "references": [
+    "engineering/database/db-22.md",
+    "engineering/database/contracts/access.schema.json"
+  ]
+}

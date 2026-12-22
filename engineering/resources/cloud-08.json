@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "cloud-08",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "platform",
+  "groups": [
+    "config"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Portability",
+  "source": "internal:packs/21.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Xác minh quy trình xuất dữ liệu, phục hồi và gỡ phụ thuộc nhà cung cấp.",
+  "decision": {
+    "when": "cloud",
+    "avoid": "Chốt khi thiếu nguồn đo unexportableDatasets",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chốt khu vực dữ liệu, mô hình dịch vụ và chia sẻ trách nhiệm với nhà cung cấp."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "unexportableDatasets"
+    ],
+    "steps": [
+      "Xác minh quy trình xuất dữ liệu, phục hồi và gỡ phụ thuộc nhà cung cấp.",
+      "Chốt khu vực dữ liệu, mô hình dịch vụ và chia sẻ trách nhiệm với nhà cung cấp."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai unexportableDatasets",
+    "checks": [
+      "unexportableDatasets bằng 0"
+    ],
+    "evidence": [
+      "Bản đồ vùng, quyền dịch vụ, dự toán và báo cáo phục hồi"
+    ],
+    "outputs": [
+      "cloud-08",
+      "measurement.unexportableDatasets"
+    ]
+  },
+  "references": [
+    "engineering/packs/cloud.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

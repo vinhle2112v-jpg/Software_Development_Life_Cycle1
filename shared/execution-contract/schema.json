@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Execution Contract 1.0",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "execution_id",
+    "scope_id",
+    "plan_version",
+    "plan_checksum",
+    "task_id",
+    "attempt",
+    "actor",
+    "profile",
+    "workspace",
+    "before",
+    "after",
+    "changes",
+    "evidence",
+    "usage",
+    "event_refs",
+    "status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "contract_version": {
+      "const": "1.0"
+    },
+    "execution_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plan_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plan_checksum": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "actor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "workspace": {
+      "type": "string",
+      "minLength": 1
+    },
+    "before": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "after": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "usage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "tokens",
+          "tool_calls",
+          "basis"
+        ],
+        "properties": {
+          "tokens": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "tool_calls": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "basis": {
+            "enum": [
+              "estimated",
+              "measured"
+            ]
+          }
+        }
+      }
+    },
+    "event_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "status": {
+      "enum": [
+        "IN_PROGRESS",
+        "IMPLEMENTED",
+        "VERIFYING",
+        "REVIEWING",
+        "PAUSED",
+        "BLOCKED",
+        "VERIFICATION_FAILED",
+        "CHANGES_REQUESTED",
+        "COMPLETED"
+      ]
+    }
+  }
+}

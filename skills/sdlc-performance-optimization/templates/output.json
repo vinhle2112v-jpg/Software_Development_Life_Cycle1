@@ -1,0 +1,11 @@
+{
+  "optimization_report": {
+    "workload": null,
+    "bottleneck": null,
+    "baseline": null,
+    "target": null,
+    "cost": null,
+    "regression": null,
+    "results": null
+  }
+}

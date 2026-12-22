@@ -1,0 +1,15 @@
+{
+  "nfr": [
+    {
+      "id": "NFR-001",
+      "text": "",
+      "context": "",
+      "metric": "",
+      "threshold": "",
+      "method": "",
+      "priority": "must",
+      "status": "proposed",
+      "refs": []
+    }
+  ]
+}

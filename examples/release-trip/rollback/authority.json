@@ -1,0 +1,11 @@
+{
+  "operators": [
+    "ops"
+  ],
+  "reviewers": [
+    "qa"
+  ],
+  "approvers": [
+    "owner"
+  ]
+}

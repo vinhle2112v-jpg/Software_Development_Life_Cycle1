@@ -1,0 +1,61 @@
+{
+  "id": "QUA-05",
+  "name": "Exception & Waiver",
+  "version": "1.0",
+  "responsibility": "Chỉ miễn tiêu chí được liệt kê với hạn, phê duyệt và công việc bù đắp. Hết hạn phải đánh giá lại.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "check",
+    "reason",
+    "receipt",
+    "expires",
+    "follow_up"
+  ],
+  "outputs": [
+    "waiver_ref"
+  ],
+  "operations": {
+    "waiver": [
+      "target",
+      "check",
+      "reason",
+      "receipt",
+      "expires",
+      "follow_up"
+    ]
+  },
+  "dependencies": [
+    "GOV-05"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "human",
+  "events": [
+    "waiver.recorded"
+  ],
+  "hooks": [
+    "on_approval"
+  ],
+  "validation": "Chỉ miễn tiêu chí được liệt kê với hạn, phê duyệt và công việc bù đắp. Hết hạn phải đánh giá lại.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

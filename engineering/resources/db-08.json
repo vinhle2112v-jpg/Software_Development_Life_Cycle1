@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-08",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Constraints & Validation",
+  "source": "internal:database/16.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ánh xạ quy tắc đã duyệt sang ràng buộc lưu trữ, nêu rõ cách so sánh chuỗi.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-08",
+    "options": [
+      "Ràng buộc khai báo",
+      "Kiểm tra trong giao dịch"
+    ],
+    "tradeoff": "Ánh xạ quy tắc đã duyệt sang ràng buộc lưu trữ, nêu rõ cách so sánh chuỗi."
+  },
+  "practice": {
+    "inputs": [
+      "nullPolicy",
+      "uniqueness",
+      "checkRule"
+    ],
+    "steps": [
+      "Ánh xạ quy tắc đã duyệt sang ràng buộc lưu trữ, nêu rõ cách so sánh chuỗi.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai constraint",
+    "checks": [
+      "Gửi hai ghi trùng song song và xác nhận chỉ số bản ghi được phép"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "constraint",
+      "verification.db-08"
+    ]
+  },
+  "references": [
+    "engineering/database/db-08.md",
+    "engineering/database/contracts/constraint.schema.json"
+  ]
+}

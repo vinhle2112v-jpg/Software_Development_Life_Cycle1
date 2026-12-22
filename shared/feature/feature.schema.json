@@ -1,0 +1,140 @@
+{
+  "type": "object",
+  "properties": {
+    "module": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "risk": {
+      "type": "string",
+      "enum": [
+        "low",
+        "standard",
+        "high"
+      ]
+    },
+    "signals": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "include": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "parent": {
+      "type": "string"
+    },
+    "depends": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "groups": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "DRAFT",
+              "PARTIAL",
+              "NEEDS_RESEARCH",
+              "NEEDS_CLARIFICATION",
+              "PROPOSED",
+              "CONFLICTING",
+              "STALE"
+            ]
+          },
+          "detail": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "path",
+          "status",
+          "detail"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "overrides": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "base": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "base",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "seals": {
+      "type": "object",
+      "properties": {
+        "2": {
+          "type": "string",
+          "minLength": 1
+        },
+        "3": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "module",
+    "kind",
+    "version",
+    "risk",
+    "signals",
+    "include",
+    "parent",
+    "depends",
+    "groups",
+    "issues",
+    "overrides",
+    "seals"
+  ],
+  "additionalProperties": false
+}

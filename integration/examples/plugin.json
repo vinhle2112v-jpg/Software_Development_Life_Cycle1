@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "sdlc-framework",
+  "framework": "31.12.0",
+  "entry": "sdlc",
+  "skills": 121,
+  "python": "3.10",
+  "agents": [
+    "codex",
+    "claude-code",
+    "generic",
+    "copilot",
+    "cursor",
+    "gemini",
+    "opencode"
+  ]
+}

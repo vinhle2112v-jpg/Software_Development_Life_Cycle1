@@ -1,0 +1,11 @@
+{
+  "controls": [
+    "Xác thực thành viên tại service, kiểm tra quyền theo khoản chi trong transaction."
+  ],
+  "permissions": [
+    "Nhóm mở, khoản chưa khóa, đúng người tạo mới được ghi."
+  ],
+  "verification": [
+    "Thử UI và API, kiểm tra dữ liệu giữ nguyên khi từ chối."
+  ]
+}

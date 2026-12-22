@@ -1,0 +1,77 @@
+{
+  "contract": "1.0",
+  "id": "be-18",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Distributed Systems",
+  "source": "internal:backend/14.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Distributed Systems · Khi mạng phân vùng, thao tác nào có thể từ chối hoặc chấp nhận đọc cũ?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện @distributed @saga @replica @shard",
+    "avoid": "Không dùng khi một giao dịch cục bộ đáp ứng bất biến.",
+    "options": [
+      "Giao dịch cục bộ nếu có một chủ dữ liệu",
+      "Đồng thuận cho cập nhật cần thứ tự",
+      "Saga cho chuỗi commit liên dịch vụ có bù trừ"
+    ],
+    "tradeoff": "Saga cho phép commit tại nhiều chủ thể nhưng có trạng thái trung gian. Không dùng khi một giao dịch cục bộ đáp ứng bất biến."
+  },
+  "practice": {
+    "inputs": [
+      "partitionKey",
+      "consistency",
+      "ownership",
+      "compensation",
+      "reconciliation"
+    ],
+    "steps": [
+      "Khi mạng phân vùng, thao tác nào có thể từ chối hoặc chấp nhận đọc cũ?",
+      "Chốt hành vi CAP theo thao tác, phân biệt replica và shard. Ưu tiên ràng buộc tại nguồn. Nếu dùng lease, tài nguyên phải từ chối fencing token cũ. Lưu tiến độ và đường đối soát bù trừ."
+    ],
+    "security": "Xác thực danh tính dịch vụ và giới hạn quyền theo phân vùng",
+    "performance": "Replication lag, lệch tải shard và thời gian hội tụ",
+    "failure": "Điểm cần tránh — Xem khóa hết hạn là bằng chứng tiến trình cũ đã dừng, hoặc coi bù trừ như rollback ACID",
+    "checks": [
+      "Thử lag replica, mất liên lạc giữa các bên, hết lease và lỗi bù trừ. Xác minh chủ ghi và số thao tác chưa đối soát.",
+      "Đo lag và thử chuyển lần đọc cần thấy dữ liệu mới về nguồn có cam kết phù hợp.",
+      "Mô phỏng khách hàng lớn, đo tỷ lệ truy vấn nhiều shard và diễn tập tái cân bằng.",
+      "Ghi riêng thao tác được phép đọc cũ và thao tác cần từ chối khi mất quorum.",
+      "Xác minh tài nguyên từ chối thứ tự ghi cũ ngay cả khi tiến trình cũ chạy lại.",
+      "Cho bước giữa thất bại và chạy lại bước bù để xác nhận số dư cuối và luồng xử lý thủ công."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Replication lag, lệch tải shard và thời gian hội tụ",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-18",
+      "decision.be-18",
+      "verification.be-18"
+    ]
+  },
+  "references": [
+    "https://microservices.io/patterns/data/saga.html",
+    "engineering/backend/topics.json#13",
+    "engineering/backend/topics.json#14",
+    "engineering/backend/topics.json#15",
+    "engineering/backend/topics.json#23",
+    "engineering/backend/topics.json#24"
+  ]
+}

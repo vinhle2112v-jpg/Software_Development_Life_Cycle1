@@ -1,0 +1,12 @@
+{
+  "actor": "maintainer",
+  "id": "M5",
+  "op": "links",
+  "record": {
+    "id": "LINK-2",
+    "reason": "Demo trace",
+    "relation": "HARD",
+    "source": "SEC-D-01",
+    "target": "T01"
+  }
+}

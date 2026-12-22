@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "devops-07",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "devops",
+  "groups": [
+    "config"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Rollback",
+  "source": "internal:packs/20.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Diễn tập quay về bản tương thích dữ liệu trong lab. Đo đến khi dịch vụ ổn định.",
+  "decision": {
+    "when": "production config",
+    "avoid": "Chốt khi thiếu nguồn đo rollbackSeconds",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chốt môi trường, trách nhiệm thay đổi, điều kiện dừng và cách khôi phục trước triển khai."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "rollbackSeconds"
+    ],
+    "steps": [
+      "Diễn tập quay về bản tương thích dữ liệu trong lab. Đo đến khi dịch vụ ổn định.",
+      "Chốt môi trường, trách nhiệm thay đổi, điều kiện dừng và cách khôi phục trước triển khai."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai rollbackSeconds",
+    "checks": [
+      "rollbackSeconds không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Pipeline manifest, kế hoạch IaC, digest và kết quả diễn tập"
+    ],
+    "outputs": [
+      "devops-07",
+      "measurement.rollbackSeconds"
+    ]
+  },
+  "references": [
+    "engineering/packs/devops.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

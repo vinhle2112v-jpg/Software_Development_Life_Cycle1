@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "type": "architecture",
+  "owner_skill": "sdlc-architecture",
+  "version": "",
+  "path": "artifacts/architecture.json",
+  "status": "draft",
+  "freshness": "CURRENT",
+  "depends_on": [],
+  "checks": [],
+  "refs": [],
+  "decision_ids": []
+}

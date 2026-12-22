@@ -1,0 +1,38 @@
+{
+  "id": "AR-16",
+  "title": "Nghiệm thu",
+  "data": {
+    "status": "BLOCKED",
+    "reason": "Cần xử lý P0/P1, xác nhận độc lập và quyết định của người có thẩm quyền. Không tự cấp quyền phát hành."
+  },
+  "rules": {
+    "AUD-61": {
+      "id": "AUD-61",
+      "area": "Nghiệm thu",
+      "title": "Báo cáo",
+      "probe": "reporting.stale",
+      "status": "PASS"
+    },
+    "AUD-62": {
+      "id": "AUD-62",
+      "area": "Nghiệm thu",
+      "title": "Bằng chứng",
+      "probe": "reporting.wrong_digest",
+      "status": "PASS"
+    },
+    "AUD-63": {
+      "id": "AUD-63",
+      "area": "Nghiệm thu",
+      "title": "Hoàn tất",
+      "probe": "plan.completion",
+      "status": "PASS"
+    },
+    "AUD-64": {
+      "id": "AUD-64",
+      "area": "Nghiệm thu",
+      "title": "Con người",
+      "probe": "reporting.approval_revocation",
+      "status": "PASS"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "sre-03",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "observability",
+  "groups": [
+    "monitoring"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Error budgets",
+  "source": "internal:packs/22.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Tính phần ngân sách lỗi đã dùng và điều kiện tạm hoãn phát hành.",
+  "decision": {
+    "when": "production monitoring",
+    "avoid": "Chốt khi thiếu nguồn đo budgetConsumedBps",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chọn chỉ số gắn trải nghiệm thực, phạm vi đo, cửa sổ và người trực."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "budgetConsumedBps"
+    ],
+    "steps": [
+      "Tính phần ngân sách lỗi đã dùng và điều kiện tạm hoãn phát hành.",
+      "Chọn chỉ số gắn trải nghiệm thực, phạm vi đo, cửa sổ và người trực."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai budgetConsumedBps",
+    "checks": [
+      "budgetConsumedBps không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "SLI đã lọc, dashboard, runbook và timeline sự cố"
+    ],
+    "outputs": [
+      "sre-03",
+      "measurement.budgetConsumedBps"
+    ]
+  },
+  "references": [
+    "engineering/packs/sre.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "actor": "dev",
+  "id": "E27",
+  "op": "verify",
+  "reports": {
+    "@integration": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "method": "demo",
+      "report": "reports/26-@integration.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@quality": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "method": "demo",
+      "report": "reports/26-@quality.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@regression": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "method": "demo",
+      "report": "reports/26-@regression.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@scope": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "method": "demo",
+      "report": "reports/26-@scope.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@security": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "method": "demo",
+      "report": "reports/26-@security.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "V03": {
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "Từ chối và giữ nguyên dữ liệu",
+      "method": "demo",
+      "report": "reports/26-V03.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    }
+  },
+  "task": "T03"
+}

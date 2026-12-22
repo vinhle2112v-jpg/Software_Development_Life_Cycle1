@@ -1,0 +1,14 @@
+{
+  "allowed": {
+    "core": [],
+    "adapter": [
+      "core"
+    ]
+  },
+  "actual": {
+    "core": [],
+    "adapter": [
+      "core"
+    ]
+  }
+}

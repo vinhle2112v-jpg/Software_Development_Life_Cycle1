@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "maintenance-03",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "quality",
+  "groups": [
+    "change"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Impact analysis",
+  "source": "internal:packs/29.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Truy vết consumer trực tiếp, gián tiếp và tác vụ nền theo đồ thị phụ thuộc.",
+  "decision": {
+    "when": "legacy migration",
+    "avoid": "Chốt khi thiếu nguồn đo unreviewedConsumers",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Lập bản đồ hành vi hiện có, điểm phụ thuộc và phạm vi thay đổi nhỏ nhất có thể đảo ngược."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "unreviewedConsumers"
+    ],
+    "steps": [
+      "Truy vết consumer trực tiếp, gián tiếp và tác vụ nền theo đồ thị phụ thuộc.",
+      "Lập bản đồ hành vi hiện có, điểm phụ thuộc và phạm vi thay đổi nhỏ nhất có thể đảo ngược."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai unreviewedConsumers",
+    "checks": [
+      "unreviewedConsumers bằng 0"
+    ],
+    "evidence": [
+      "Baseline cũ, diff hành vi, biên bản di chuyển và kiểm thử hồi quy"
+    ],
+    "outputs": [
+      "maintenance-03",
+      "measurement.unreviewedConsumers"
+    ]
+  },
+  "references": [
+    "engineering/packs/maintenance.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "requirement": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "fromVersion": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "toVersion": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "rollout": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "rollback": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "verification": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "requirement",
+    "fromVersion",
+    "toVersion",
+    "rollout",
+    "rollback",
+    "verification"
+  ],
+  "additionalProperties": false
+}

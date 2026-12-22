@@ -1,0 +1,10 @@
+{
+  "release_plan": {
+    "strategy": null,
+    "schedule": null,
+    "tasks": null,
+    "stages": null,
+    "recovery": null,
+    "communications": null
+  }
+}

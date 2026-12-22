@@ -1,0 +1,67 @@
+{
+  "contract": "1.0",
+  "id": "fe-20",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "SEO & Metadata",
+  "source": "internal:frontend/15.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "SEO & Metadata · Nội dung nào được công khai và URL chính tắc là gì?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @seo",
+    "avoid": "Dùng noindex thay kiểm soát truy cập",
+    "options": [
+      "HTML tĩnh cho nội dung ít đổi",
+      "Render động khi metadata phụ thuộc dữ liệu mới"
+    ],
+    "tradeoff": "HTML tĩnh cho nội dung ít đổi · Render động khi metadata phụ thuộc dữ liệu mới"
+  },
+  "practice": {
+    "inputs": [
+      "indexability",
+      "canonical",
+      "metadata",
+      "structuredData"
+    ],
+    "steps": [
+      "Nội dung nào được công khai và URL chính tắc là gì?",
+      "Đặt title, mô tả, canonical, robots và dữ liệu cấu trúc khớp nội dung. Bảo vệ trang riêng bằng xác thực."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-20",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Dùng noindex thay kiểm soát truy cập",
+    "checks": [
+      "Kiểm status, HTML gốc, URL chính tắc và metadata của hai trang khác nhau"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-20",
+      "verification.fe-20"
+    ]
+  },
+  "references": [
+    "https://developers.google.com/search/docs",
+    "engineering/frontend/fe-20.md",
+    "topic-digest:344851232550c99bed3f4fa3341e73798787032fe22fe9f10c46076263729eb7"
+  ]
+}

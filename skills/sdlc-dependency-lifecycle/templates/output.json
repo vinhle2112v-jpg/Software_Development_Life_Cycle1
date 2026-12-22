@@ -1,0 +1,11 @@
+{
+  "dependency_assessment": {
+    "version": null,
+    "usage": null,
+    "source": null,
+    "support": null,
+    "compatibility": null,
+    "migration": null,
+    "rollback": null
+  }
+}

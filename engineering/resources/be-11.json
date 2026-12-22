@@ -1,0 +1,72 @@
+{
+  "contract": "1.0",
+  "id": "be-11",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "be-10"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Query Optimization",
+  "source": "internal:backend/14.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Query Optimization · Độ chọn lọc, phân bố khóa và truy vấn nóng thực tế là gì?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện data",
+    "avoid": "Bỏ qua khi chi phí đo thấp trên tải đại diện.",
+    "options": [
+      "Index ghép theo lọc và sắp xếp",
+      "Đọc tuần tự cho tập nhỏ hoặc truy vấn lấy phần lớn dữ liệu"
+    ],
+    "tradeoff": "Index phủ có thể giảm truy cập bảng nhưng tăng khuếch đại ghi. Bỏ qua khi chi phí đo thấp trên tải đại diện."
+  },
+  "practice": {
+    "inputs": [
+      "queryShape",
+      "cardinality",
+      "index",
+      "pagination",
+      "batchSize"
+    ],
+    "steps": [
+      "Độ chọn lọc, phân bố khóa và truy vấn nóng thực tế là gì?",
+      "Đọc kế hoạch truy vấn với dữ liệu đại diện. Đếm truy vấn do lazy loading để nhận biết N+1. Dùng batch có giới hạn hoặc join phù hợp, chọn cursor ổn định khi trang sâu."
+    ],
+    "security": "Dùng tham số cho giá trị và danh sách cho phép cho cột sắp xếp",
+    "performance": "p95 truy vấn, số dòng đọc và dung lượng index",
+    "failure": "Điểm cần tránh — Tạo index cho mọi cột hoặc join làm nhân số dòng ngoài dự kiến",
+    "checks": [
+      "So kết quả, số câu truy vấn, kế hoạch và chi phí ghi trước sau trên cùng dữ liệu.",
+      "So kế hoạch truy vấn và độ trễ ghi ở nhiều độ chọn lọc trước khi giữ chỉ mục."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "p95 truy vấn, số dòng đọc và dung lượng index",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-11",
+      "decision.be-11",
+      "verification.be-11"
+    ]
+  },
+  "references": [
+    "https://www.postgresql.org/docs/current/using-explain.html",
+    "engineering/backend/topics.json#7"
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "install": {
+    "version": "1.0",
+    "name": "install",
+    "group": "installation",
+    "side_effect": "local",
+    "description": "installation / install"
+  },
+  "update": {
+    "version": "1.0",
+    "name": "update",
+    "group": "installation",
+    "side_effect": "local",
+    "description": "installation / update"
+  },
+  "uninstall": {
+    "version": "1.0",
+    "name": "uninstall",
+    "group": "installation",
+    "side_effect": "local",
+    "description": "installation / uninstall"
+  },
+  "rollback": {
+    "version": "1.0",
+    "name": "rollback",
+    "group": "installation",
+    "side_effect": "local",
+    "description": "installation / rollback"
+  },
+  "migrate": {
+    "version": "1.0",
+    "name": "migrate",
+    "group": "installation",
+    "side_effect": "local",
+    "description": "installation / migrate"
+  },
+  "event": {
+    "version": "1.0",
+    "name": "event",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / event"
+  },
+  "run": {
+    "version": "1.0",
+    "name": "run",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / run"
+  },
+  "pause": {
+    "version": "1.0",
+    "name": "pause",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / pause"
+  },
+  "resume": {
+    "version": "1.0",
+    "name": "resume",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / resume"
+  },
+  "checkpoint": {
+    "version": "1.0",
+    "name": "checkpoint",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / checkpoint"
+  },
+  "cancel": {
+    "version": "1.0",
+    "name": "cancel",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / cancel"
+  },
+  "feedback": {
+    "version": "1.0",
+    "name": "feedback",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / feedback"
+  },
+  "acceptance": {
+    "version": "1.0",
+    "name": "acceptance",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / acceptance"
+  },
+  "accept": {
+    "version": "1.0",
+    "name": "accept",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / accept"
+  },
+  "reject": {
+    "version": "1.0",
+    "name": "reject",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / reject"
+  },
+  "reopen": {
+    "version": "1.0",
+    "name": "reopen",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / reopen"
+  },
+  "request-changes": {
+    "version": "1.0",
+    "name": "request-changes",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / request-changes"
+  },
+  "rework": {
+    "version": "1.0",
+    "name": "rework",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / rework"
+  },
+  "aggregate": {
+    "version": "1.0",
+    "name": "aggregate",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / aggregate"
+  },
+  "report": {
+    "version": "1.0",
+    "name": "report",
+    "group": "runtime",
+    "side_effect": "governed",
+    "description": "runtime / report"
+  },
+  "doctor": {
+    "version": "1.0",
+    "name": "doctor",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / doctor"
+  },
+  "version": {
+    "version": "1.0",
+    "name": "version",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / version"
+  },
+  "agent": {
+    "version": "1.0",
+    "name": "agent",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / agent"
+  },
+  "skill": {
+    "version": "1.0",
+    "name": "skill",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / skill"
+  },
+  "config": {
+    "version": "1.0",
+    "name": "config",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / config"
+  },
+  "git": {
+    "version": "1.0",
+    "name": "git",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / git"
+  },
+  "workspace": {
+    "version": "1.0",
+    "name": "workspace",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / workspace"
+  },
+  "commands": {
+    "version": "1.0",
+    "name": "commands",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / commands"
+  },
+  "handoff": {
+    "version": "1.0",
+    "name": "handoff",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / handoff"
+  },
+  "verify-handoff": {
+    "version": "1.0",
+    "name": "verify-handoff",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / verify-handoff"
+  },
+  "hook": {
+    "version": "1.0",
+    "name": "hook",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / hook"
+  },
+  "status": {
+    "version": "1.0",
+    "name": "status",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / status"
+  },
+  "history": {
+    "version": "1.0",
+    "name": "history",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / history"
+  },
+  "metrics": {
+    "version": "1.0",
+    "name": "metrics",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / metrics"
+  },
+  "trace": {
+    "version": "1.0",
+    "name": "trace",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / trace"
+  },
+  "live": {
+    "version": "1.0",
+    "name": "live",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / live"
+  },
+  "report-history": {
+    "version": "1.0",
+    "name": "report-history",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / report-history"
+  },
+  "revision-report": {
+    "version": "1.0",
+    "name": "revision-report",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / revision-report"
+  },
+  "benchmark": {
+    "version": "1.0",
+    "name": "benchmark",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / benchmark"
+  },
+  "evaluate": {
+    "version": "1.0",
+    "name": "evaluate",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / evaluate"
+  },
+  "approval-key": {
+    "version": "1.0",
+    "name": "approval-key",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / approval-key"
+  },
+  "reference": {
+    "version": "1.0",
+    "name": "reference",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / reference"
+  },
+  "contract": {
+    "version": "1.0",
+    "name": "contract",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / contract"
+  },
+  "check": {
+    "version": "1.0",
+    "name": "check",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / check"
+  },
+  "analyze": {
+    "version": "1.0",
+    "name": "analyze",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / analyze"
+  },
+  "scope": {
+    "version": "1.0",
+    "name": "scope",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / scope"
+  },
+  "questions": {
+    "version": "1.0",
+    "name": "questions",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / questions"
+  },
+  "delta": {
+    "version": "1.0",
+    "name": "delta",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / delta"
+  },
+  "stop": {
+    "version": "1.0",
+    "name": "stop",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / stop"
+  },
+  "compress": {
+    "version": "1.0",
+    "name": "compress",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / compress"
+  },
+  "producer": {
+    "version": "1.0",
+    "name": "producer",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / producer"
+  },
+  "lookup": {
+    "version": "1.0",
+    "name": "lookup",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / lookup"
+  },
+  "revision": {
+    "version": "1.0",
+    "name": "revision",
+    "group": "query",
+    "side_effect": "read",
+    "description": "query / revision"
+  },
+  "init": {
+    "version": "1.0",
+    "name": "init",
+    "group": "project",
+    "side_effect": "local",
+    "description": "project / init"
+  },
+  "extension": {
+    "version": "1.0",
+    "name": "extension",
+    "group": "project",
+    "side_effect": "local",
+    "description": "project / extension"
+  },
+  "onboard": {
+    "version": "1.0",
+    "name": "onboard",
+    "group": "project",
+    "side_effect": "local",
+    "description": "project / onboard"
+  },
+  "mcp": {
+    "version": "1.0",
+    "name": "mcp",
+    "group": "project",
+    "side_effect": "local",
+    "description": "project / mcp"
+  },
+  "ask": {
+    "version": "1.0",
+    "name": "ask",
+    "group": "planning",
+    "side_effect": "preview",
+    "description": "planning / ask"
+  },
+  "plan": {
+    "version": "1.0",
+    "name": "plan",
+    "group": "planning",
+    "side_effect": "preview",
+    "description": "planning / plan"
+  },
+  "optimize": {
+    "version": "1.0",
+    "name": "optimize",
+    "group": "planning",
+    "side_effect": "preview",
+    "description": "planning / optimize"
+  },
+  "specify": {
+    "version": "1.0",
+    "name": "specify",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-definition"
+  },
+  "design": {
+    "version": "1.0",
+    "name": "design",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-design"
+  },
+  "implement": {
+    "version": "1.0",
+    "name": "implement",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-implementation"
+  },
+  "release": {
+    "version": "1.0",
+    "name": "release",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-release"
+  },
+  "change": {
+    "version": "1.0",
+    "name": "change",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-maintenance"
+  },
+  "research": {
+    "version": "1.0",
+    "name": "research",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-research"
+  },
+  "review": {
+    "version": "1.0",
+    "name": "review",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-code-review"
+  },
+  "test": {
+    "version": "1.0",
+    "name": "test",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-test-execution"
+  },
+  "impact": {
+    "version": "1.0",
+    "name": "impact",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-change-impact-analysis"
+  },
+  "incident": {
+    "version": "1.0",
+    "name": "incident",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-incident-management"
+  },
+  "fix": {
+    "version": "1.0",
+    "name": "fix",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-maintenance"
+  },
+  "retire": {
+    "version": "1.0",
+    "name": "retire",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-system-retirement"
+  },
+  "clarify": {
+    "version": "1.0",
+    "name": "clarify",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-clarification"
+  },
+  "feasibility": {
+    "version": "1.0",
+    "name": "feasibility",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-feasibility"
+  },
+  "verify": {
+    "version": "1.0",
+    "name": "verify",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-spec-compliance"
+  },
+  "maintain": {
+    "version": "1.0",
+    "name": "maintain",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-maintenance"
+  },
+  "feature": {
+    "version": "1.0",
+    "name": "feature",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-maintenance"
+  },
+  "audit": {
+    "version": "1.0",
+    "name": "audit",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc-spec-review"
+  },
+  "explain": {
+    "version": "1.0",
+    "name": "explain",
+    "group": "intent",
+    "side_effect": "preview",
+    "description": "sdlc"
+  },
+  "progress": {
+    "version": "1.0",
+    "name": "progress",
+    "description": "Bridge progress",
+    "group": "runtime",
+    "side_effect": "read"
+  },
+  "host-hook": {
+    "version": "1.0",
+    "name": "host-hook",
+    "description": "Bridge host-hook",
+    "group": "runtime",
+    "side_effect": "read"
+  },
+  "integration-check": {
+    "version": "1.0",
+    "name": "integration-check",
+    "description": "Bridge integration-check",
+    "group": "runtime",
+    "side_effect": "read"
+  },
+  "preflight": {
+    "version": "1.0",
+    "name": "preflight",
+    "description": "Bridge preflight",
+    "group": "runtime",
+    "side_effect": "read"
+  },
+  "help": {
+    "version": "1.0",
+    "name": "help",
+    "description": "Bridge help",
+    "group": "runtime",
+    "side_effect": "read"
+  }
+}

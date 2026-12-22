@@ -1,0 +1,37 @@
+{
+  "id": "AR-05",
+  "title": "Quản trị",
+  "data": {
+    "modules": 30
+  },
+  "rules": {
+    "AUD-13": {
+      "id": "AUD-13",
+      "area": "Quản trị",
+      "title": "Chính sách",
+      "probe": "integration.policy",
+      "status": "PASS"
+    },
+    "AUD-14": {
+      "id": "AUD-14",
+      "area": "Quản trị",
+      "title": "Quyền",
+      "probe": "governance.human",
+      "status": "PASS"
+    },
+    "AUD-15": {
+      "id": "AUD-15",
+      "area": "Quản trị",
+      "title": "Liên kết",
+      "probe": "governance.all",
+      "status": "PASS"
+    },
+    "AUD-16": {
+      "id": "AUD-16",
+      "area": "Quản trị",
+      "title": "Lịch sử",
+      "probe": "governance.log",
+      "status": "PASS"
+    }
+  }
+}

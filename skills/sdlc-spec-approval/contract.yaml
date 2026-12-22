@@ -1,0 +1,378 @@
+contract_version: '1.8'
+id: sdlc-spec-approval
+version: 31.12.0
+phase: 2
+trigger: Trình người có thẩm quyền duyệt đúng phiên bản đặc tả, lưu baseline và kiểm
+  tra thay đổi trước khi chuyển sang thiết kế.
+inputs:
+  required: &id004
+  - dossier
+  - spec
+  - review
+  optional: &id005
+  - baseline_spec
+  - confirmation
+calls:
+  sdlc-handoff: điều kiện đổi
+  sdlc-risk: rủi ro mới
+  sdlc-research: bằng chứng hết hạn
+  sdlc-feasibility: giới hạn thay đổi
+  sdlc-spec-review: review lại
+outputs: &id002
+- approval
+- baseline
+writes: &id001
+- approval.json
+- baseline/
+return_status:
+- COMPLETED
+- NEEDS_INPUT
+- NEEDS_RESEARCH
+- BLOCKED
+invalidated_by: &id006
+- scope_revision
+- linked_evidence
+- upstream_decision
+- linked_artifact
+- authority_policy
+- source_revision
+approval_authority: human_only
+execution:
+  supports_incremental: true
+  supports_standalone: true
+  parallelizable: false
+  isolation: distinct_artifacts_only
+  resumable: true
+  checkpoint_supported: true
+  execution_contract: null
+requires_human_approval: true
+reuse_when: same_scope_revision_and_current_evidence
+on_cycle: return_to_caller
+artifacts:
+  reads: &id003
+  - dossier
+  - spec
+  - review
+  - baseline_spec
+  - confirmation
+  writes: *id001
+  produces: *id002
+approval:
+  policy: authority.json
+  required_for:
+  - human_confirmation
+  unknown: approval
+context:
+  strategy: progressive
+  budget_policy: inherited
+  retrieval: artifact_registry
+resources:
+  read: *id003
+  write: *id001
+  exclusive: *id001
+dependencies:
+  required: *id004
+  optional: *id005
+verification:
+  required: true
+  checks:
+  - schema
+  - references
+  - scope
+  - evidence
+recovery:
+  retry_policy: bounded_idempotent_only
+  resume_from_checkpoint: true
+  on_failure: return_to_coordinator
+  plan_required: false
+events:
+  emits:
+  - SPEC_APPROVAL_COMPLETED
+  - SPEC_APPROVAL_BLOCKED
+  - SPEC_APPROVAL_INVALIDATED
+reference_modes:
+  sdlc-handoff: READ
+  sdlc-risk: READ
+  sdlc-research: CALL
+  sdlc-feasibility: READ
+  sdlc-spec-review: CALL
+workspace:
+  scope: declared_artifacts
+  preserve_existing: true
+side_effects:
+  source: none
+  external: approval
+  deploy: out_of_scope
+change_tracking:
+  mode: append_only
+  required: true
+evidence:
+  bind_to: input_revision
+  reuse: verify_dependencies
+quality_gates:
+  entry:
+  - input_current
+  - authorized
+  exit:
+  - output_verified
+  - traceable
+defect_handling:
+  route: return_to_owner
+retry_policy:
+  limit: remaining_budget
+  stop: no_new_evidence
+rollback:
+  scope: own_changes_only
+  requires_diff: true
+independence:
+  required: false
+  identity: host
+invalidation:
+  'on': *id006
+  action: recheck
+environment:
+  required: false
+  verify_identity: true
+release:
+  contract_version: '1.0'
+  applicable: false
+deployment:
+  contract_version: '1.0'
+  required: false
+authorization:
+  scope: actor_action_target_digest
+  verify_expiry: true
+  unknown: block
+external_effects:
+  mode: none
+  production: requires_explicit_scope
+risk_classification:
+  source: inherited
+reversibility: preserve_history
+preconditions:
+- verified_inputs
+- permissions
+- budget
+postconditions:
+- verified_output
+- evidence_refs
+idempotency:
+  key: event_id
+  reconcile_before_retry: true
+reconciliation:
+  unknown: hold
+  source: artifact_registry
+observability:
+  redact: true
+  record: action_and_result
+concurrency:
+  conflict: block
+  reservation_required: false
+data_handling:
+  store_secrets: false
+  personal_data: minimize_redact
+cost_control:
+  limit: inherited
+  excess: stop_and_escalate
+change:
+  contract_version: '1.0'
+  bind: change_id_and_cycle
+  when: change_context
+maintenance:
+  contract_version: '1.0'
+  when: scheduled_or_planned
+origin:
+  required_if_change: true
+  trace: origin_refs
+classification:
+  source: issue_and_impact
+routing:
+  adaptive: true
+  decision: route_ref
+  on_cycle: return_to_caller
+baseline_before:
+  verify: true
+  source: approved_refs
+baseline_after:
+  immutable: true
+  include_delta: true
+revision_policy:
+  mode: new_draft
+  preserve_history: true
+impact_scope:
+  phases:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  unknown: review
+compatibility:
+  check: affected_versions
+history:
+  append_only: true
+  link_origin: true
+knowledge:
+  strategy: progressive
+  verify_source: true
+lifecycle:
+  owner: registry
+  separate_outcome: true
+schedule:
+  trigger: on_demand_or_due
+  scheduler: host
+outcome:
+  verify_objectives: true
+closure:
+  require_evidence: true
+  branch_by_outcome: true
+reopen:
+  new_cycle: true
+  preserve_prior_closure: true
+retention:
+  policy: project_and_legal_hold
+  raw_personal_data: false
+governance:
+  conditional:
+  - ART-04
+  - ART-05
+  - OBS-02
+  - OBS-03
+  - QUA-05
+  - RUN-03
+  - RUN-05
+  contract: ../../shared/governance-contract/schema.json
+  human: true
+  phase: 2
+  reads:
+  - dossier
+  - spec
+  - review
+  required:
+  - ART-01
+  - ART-02
+  - ART-03
+  - ART-06
+  - ART-07
+  - GOV-01
+  - GOV-02
+  - GOV-03
+  - GOV-04
+  - GOV-05
+  - MEM-01
+  - MEM-02
+  - MEM-03
+  - MEM-04
+  - MEM-05
+  - OBS-01
+  - QUA-01
+  - QUA-02
+  - QUA-03
+  - QUA-04
+  - RUN-01
+  - RUN-02
+  - RUN-04
+  runtime: ../../shared/governance-contract/govern.py
+  skill: sdlc-spec-approval
+  version: '1.0'
+  writes:
+  - approval
+  - baseline
+invocation_policy:
+  max_depth: 5
+  remaining_calls: 20
+  cycle: BLOCK
+  inherit_budget: true
+termination:
+- goal
+- missing_input
+- budget
+- denied
+- cycle
+- unknown_effect
+runtime_requirements:
+- governance-1.0
+- host_verified_identity
+evaluation:
+- domain_status
+- evidence_refs
+- budget
+- gate
+context_requirements:
+- policy
+- scope
+- revision
+- input_refs
+role: specialist
+capabilities:
+- spec-approval
+- sdlc-spec-approval.approval
+- sdlc-spec-approval.baseline
+supported_intents:
+- sdlc-spec-approval
+activation: Trình người có thẩm quyền duyệt đúng phiên bản đặc tả, lưu baseline và
+  kiểm tra thay đổi trước khi chuyển sang thiết kế.
+applicability:
+  required: *id004
+  phase: 2
+artifact_namespace: sdlc-spec-approval
+producer_rules:
+  approval: sdlc-spec-approval.approval
+  baseline: sdlc-spec-approval.baseline
+reference_resolution: {}
+routing_hints:
+  entry: sdlc-definition
+cost_hints:
+  unit: calls
+  minimum: 1
+extends: 1.8/defaults
+
+optimization_policy: ../sdlc/core/limits.json
+reporting:
+  version: '1.0'
+  catalog: ../../shared/reporting/catalog.json
+  level: skill
+  hooks:
+  - return
+  - pause
+  - cancel
+  - abandon
+  - reuse
+  outputs:
+  - approval
+  - baseline
+  states:
+  - execution_status
+  - compliance_status
+  - acceptance_status
+  human_acceptance: true
+integration:
+  version: '1.0'
+  host_contract: '1.1'
+  required:
+  - file_read
+  conditional:
+  - file_write
+  - research
+  modes:
+  - standalone
+  - orchestrated
+  - interactive
+  scope: verified workspace
+  write: grant and policy
+  external: explicit grant
+  hooks:
+  - before_skill
+  - before_tool
+  - after_execution
+  - on_workflow_complete
+  missing: BLOCKED or explicitly limited draft
+  handoff: true
+  preflight: true
+  evidence: true
+  reporting: true
+
+feature: {"version": "1.0", "phase": 2, "focus": ["requirements", "rules", "acceptance"], "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu", "gate": "functional"}
+
+engineering: {"contract": "1.0", "domains": ["quality"], "level": 2, "purpose": "specify", "backend": [], "frontend": [], "database": [], "security": [], "specialties": ["testing-01", "testing-02", "testing-03", "testing-04", "testing-05", "testing-06", "testing-07", "testing-08", "maintenance-01", "maintenance-02", "maintenance-03", "maintenance-04", "maintenance-05", "maintenance-06", "maintenance-07", "maintenance-08"]}

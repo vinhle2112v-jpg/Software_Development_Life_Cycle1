@@ -1,0 +1,645 @@
+{
+  "fe-01": {
+    "title": "Web Fundamentals",
+    "owner": "sdlc-ui-design",
+    "release": "15.0.0",
+    "groups": [],
+    "signals": [
+      "web"
+    ],
+    "fields": [
+      "landmarks",
+      "documentLanguage",
+      "sourceOrder"
+    ],
+    "topics": [
+      "A11Y-01"
+    ],
+    "question": "Nội dung nào phải dùng được ngay khi HTML tới trình duyệt?"
+  },
+  "fe-02": {
+    "title": "Modern Web Guidance",
+    "owner": "sdlc-ui-design",
+    "release": "15.0.0",
+    "groups": [],
+    "signals": [
+      "web"
+    ],
+    "fields": [
+      "targets",
+      "capability",
+      "fallback"
+    ],
+    "topics": [
+      "A11Y-01",
+      "PRF-09",
+      "SEC-16"
+    ],
+    "question": "Trình duyệt mục tiêu và yêu cầu tối thiểu của tác vụ là gì?"
+  },
+  "fe-03": {
+    "title": "Rendering",
+    "owner": "sdlc-architecture",
+    "release": "15.1.0",
+    "groups": [],
+    "signals": [
+      "web"
+    ],
+    "fields": [
+      "strategy",
+      "freshness",
+      "personalized",
+      "hydration"
+    ],
+    "topics": [
+      "RND-01",
+      "RND-02",
+      "RND-03",
+      "RND-04",
+      "RND-05",
+      "RND-06",
+      "RND-07",
+      "RND-08",
+      "RND-09",
+      "RND-16",
+      "RND-17",
+      "RND-19",
+      "RND-20"
+    ],
+    "question": "Tuyến có cần HTML lập chỉ mục hoặc dữ liệu riêng từng người không?"
+  },
+  "fe-04": {
+    "title": "Performance",
+    "owner": "sdlc-performance-optimization",
+    "release": "15.1.0",
+    "groups": [
+      "performance"
+    ],
+    "signals": [
+      "web"
+    ],
+    "fields": [
+      "lcpMs",
+      "inpMs",
+      "cls",
+      "cohort",
+      "conditions"
+    ],
+    "topics": [
+      "RND-10",
+      "RND-11",
+      "RND-14",
+      "PRF-01",
+      "PRF-02",
+      "PRF-03",
+      "PRF-04",
+      "PRF-05",
+      "PRF-08",
+      "PRF-09",
+      "PRF-10",
+      "PRF-12",
+      "PRF-13",
+      "PRF-16",
+      "PRF-17",
+      "PRF-18"
+    ],
+    "question": "Người dùng thực có thiết bị và mạng nào, dữ liệu đo đủ chưa?"
+  },
+  "fe-05": {
+    "title": "State Management",
+    "owner": "sdlc-logic-design",
+    "release": "15.2.0",
+    "groups": [
+      "state"
+    ],
+    "signals": [
+      "form",
+      "interactive"
+    ],
+    "fields": [
+      "owner",
+      "lifetime",
+      "persistence",
+      "reset"
+    ],
+    "topics": [
+      "PRF-14",
+      "PRF-15",
+      "STA-01",
+      "STA-02",
+      "STA-03",
+      "STA-04",
+      "STA-05",
+      "STA-06",
+      "STA-07",
+      "STA-08",
+      "STA-09",
+      "STA-10",
+      "STA-14",
+      "STA-15",
+      "STA-17",
+      "STA-19",
+      "STA-20"
+    ],
+    "question": "Ai sở hữu dữ liệu và thời điểm phải xóa?"
+  },
+  "fe-06": {
+    "title": "Networking",
+    "owner": "sdlc-integration-design",
+    "release": "15.2.0",
+    "groups": [
+      "api",
+      "dependencies"
+    ],
+    "signals": [
+      "network",
+      "realtime"
+    ],
+    "fields": [
+      "endpoint",
+      "method",
+      "timeoutMs",
+      "cancellation",
+      "retry"
+    ],
+    "topics": [
+      "NET-01",
+      "NET-03",
+      "NET-04",
+      "NET-06",
+      "NET-07",
+      "NET-08",
+      "NET-09",
+      "NET-10",
+      "NET-11",
+      "NET-12",
+      "NET-15",
+      "NET-17",
+      "NET-18",
+      "NET-19",
+      "NET-20"
+    ],
+    "question": "Hành động nào có thể thử lại và làm sao xác định kết quả chưa rõ?"
+  },
+  "fe-07": {
+    "title": "Caching & Storage",
+    "owner": "sdlc-data-design",
+    "release": "15.2.0",
+    "groups": [],
+    "signals": [
+      "web",
+      "offline",
+      "client-cache"
+    ],
+    "fields": [
+      "storage",
+      "keys",
+      "expiry",
+      "invalidation"
+    ],
+    "topics": [
+      "STA-11",
+      "STA-18",
+      "NET-02",
+      "CHE-01",
+      "CHE-03",
+      "CHE-04",
+      "CHE-05",
+      "CHE-06",
+      "CHE-07",
+      "CHE-08",
+      "CHE-15",
+      "CHE-17"
+    ],
+    "question": "Dữ liệu nào được giữ sau đăng xuất và trong bao lâu?"
+  },
+  "fe-08": {
+    "title": "Architecture",
+    "owner": "sdlc-architecture",
+    "release": "15.3.0",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "fields": [
+      "module",
+      "boundary",
+      "dependencies"
+    ],
+    "topics": [
+      "RND-12",
+      "RND-13",
+      "STA-16",
+      "NET-13",
+      "ARC-01",
+      "ARC-04",
+      "ARC-05",
+      "ARC-06",
+      "ARC-07",
+      "ARC-08",
+      "ARC-10",
+      "ARC-13",
+      "ARC-15",
+      "ARC-16",
+      "ARC-17",
+      "ARC-18",
+      "ARC-19",
+      "ARC-20"
+    ],
+    "question": "Nhóm nào sở hữu interface và nhịp phát hành nào cần độc lập?"
+  },
+  "fe-09": {
+    "title": "Security",
+    "owner": "sdlc-security-design",
+    "release": "15.5.0",
+    "groups": [
+      "security",
+      "privacy"
+    ],
+    "signals": [
+      "web"
+    ],
+    "fields": [
+      "trustBoundary",
+      "session",
+      "secrets",
+      "thirdParty"
+    ],
+    "topics": [
+      "NET-14",
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07",
+      "SEC-08",
+      "SEC-09",
+      "SEC-10",
+      "SEC-12",
+      "SEC-13",
+      "SEC-14",
+      "SEC-15",
+      "SEC-16",
+      "SEC-17",
+      "SEC-18",
+      "SEC-19",
+      "SEC-20"
+    ],
+    "question": "Thông tin nào được phép xuất hiện ở client?"
+  },
+  "fe-10": {
+    "title": "Accessibility",
+    "owner": "sdlc-ux-design",
+    "release": "15.5.0",
+    "groups": [
+      "accessibility"
+    ],
+    "signals": [],
+    "fields": [
+      "standard",
+      "keyboard",
+      "labels",
+      "screenReader"
+    ],
+    "topics": [
+      "A11Y-02",
+      "A11Y-03",
+      "A11Y-04",
+      "A11Y-05",
+      "A11Y-07",
+      "A11Y-09",
+      "A11Y-11",
+      "A11Y-12",
+      "A11Y-14"
+    ],
+    "question": "Phiên bản WCAG, mức và công nghệ hỗ trợ nào được yêu cầu?"
+  },
+  "fe-11": {
+    "title": "Internationalization",
+    "owner": "sdlc-ui-design",
+    "release": "15.5.0",
+    "groups": [
+      "localization"
+    ],
+    "signals": [],
+    "fields": [
+      "languages",
+      "formats",
+      "direction",
+      "fallback"
+    ],
+    "topics": [
+      "A11Y-15",
+      "A11Y-16",
+      "A11Y-17",
+      "A11Y-18",
+      "A11Y-20"
+    ],
+    "question": "Hỗ trợ locale nào và lấy múi giờ theo nguồn nào?"
+  },
+  "fe-12": {
+    "title": "Observability",
+    "owner": "sdlc-observability",
+    "release": "15.7.0",
+    "groups": [
+      "monitoring",
+      "audit"
+    ],
+    "signals": [
+      "analytics"
+    ],
+    "fields": [
+      "metrics",
+      "redaction",
+      "sampling",
+      "alertOwner"
+    ],
+    "topics": [
+      "PRF-20",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "OBS-04",
+      "OBS-05",
+      "OBS-06",
+      "OBS-07",
+      "OBS-08",
+      "OBS-16",
+      "OBS-18",
+      "OBS-19",
+      "OBS-20"
+    ],
+    "question": "Dữ liệu nào thực sự cần thiết và có căn cứ thu thập?"
+  },
+  "fe-13": {
+    "title": "Testing",
+    "owner": "sdlc-test-design",
+    "release": "15.7.0",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "fields": [
+      "browsers",
+      "fixtures",
+      "flows",
+      "visualBaseline"
+    ],
+    "topics": [
+      "PRF-19",
+      "A11Y-13",
+      "OBS-09",
+      "OBS-10",
+      "OBS-11",
+      "OBS-12",
+      "OBS-13",
+      "OBS-14"
+    ],
+    "question": "Lỗi nào cần trình duyệt thật để tái hiện?"
+  },
+  "fe-14": {
+    "title": "UI Engineering",
+    "owner": "sdlc-ui-design",
+    "release": "15.4.0",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "fields": [
+      "components",
+      "states",
+      "hierarchy",
+      "contrast"
+    ],
+    "topics": [
+      "ARC-14",
+      "A11Y-06"
+    ],
+    "question": "Đâu là tác vụ chính ở từng kích thước hiển thị?"
+  },
+  "fe-15": {
+    "title": "UX Engineering",
+    "owner": "sdlc-ux-design",
+    "release": "15.4.0",
+    "groups": [
+      "ux"
+    ],
+    "signals": [],
+    "fields": [
+      "actions",
+      "feedback",
+      "focus",
+      "recovery"
+    ],
+    "topics": [
+      "NET-05"
+    ],
+    "question": "Khi bị gián đoạn, người dùng cần tiếp tục từ đâu?"
+  },
+  "fe-16": {
+    "title": "Design Systems",
+    "owner": "sdlc-ui-design",
+    "release": "15.3.0",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "fields": [
+      "library",
+      "tokens",
+      "variants",
+      "theme"
+    ],
+    "topics": [
+      "ARC-02",
+      "ARC-03",
+      "ARC-11",
+      "ARC-12"
+    ],
+    "question": "Hệ thống thiết kế nào có thẩm quyền và đang ở phiên bản nào?"
+  },
+  "fe-17": {
+    "title": "Responsive Design",
+    "owner": "sdlc-ui-design",
+    "release": "15.4.0",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "fields": [
+      "widths",
+      "zoom",
+      "overflow",
+      "inputModes"
+    ],
+    "topics": [
+      "PRF-04",
+      "PRF-09",
+      "A11Y-16"
+    ],
+    "question": "Nội dung vỡ ở đâu với font và bản dịch thực?"
+  },
+  "fe-18": {
+    "title": "Forms & Validation",
+    "owner": "sdlc-ux-design",
+    "release": "15.4.0",
+    "groups": [
+      "input",
+      "validation"
+    ],
+    "signals": [
+      "form",
+      "credentials"
+    ],
+    "fields": [
+      "fields",
+      "autocomplete",
+      "errors",
+      "submit"
+    ],
+    "topics": [
+      "STA-12",
+      "A11Y-08"
+    ],
+    "question": "Trường nào bắt buộc và khi nào lỗi được thông báo?"
+  },
+  "fe-19": {
+    "title": "Routing & Navigation",
+    "owner": "sdlc-ux-design",
+    "release": "15.6.0",
+    "groups": [
+      "routing"
+    ],
+    "signals": [],
+    "fields": [
+      "path",
+      "access",
+      "redirect",
+      "history"
+    ],
+    "topics": [
+      "STA-13",
+      "ARC-09",
+      "A11Y-19"
+    ],
+    "question": "Liên kết nào cần mở trực tiếp và trạng thái nào tồn tại khi quay lại?"
+  },
+  "fe-20": {
+    "title": "SEO & Metadata",
+    "owner": "sdlc-ui-design",
+    "release": "15.6.0",
+    "groups": [],
+    "signals": [
+      "seo"
+    ],
+    "fields": [
+      "indexability",
+      "canonical",
+      "metadata",
+      "structuredData"
+    ],
+    "topics": [
+      "RND-18"
+    ],
+    "question": "Nội dung nào được công khai và URL chính tắc là gì?"
+  },
+  "fe-21": {
+    "title": "Animation & Motion",
+    "owner": "sdlc-ui-design",
+    "release": "15.4.0",
+    "groups": [],
+    "signals": [
+      "motion"
+    ],
+    "fields": [
+      "purpose",
+      "durationMs",
+      "reducedMotion",
+      "interruption"
+    ],
+    "topics": [
+      "RND-15",
+      "A11Y-10"
+    ],
+    "question": "Chuyển động giải thích thay đổi nào cho người dùng?"
+  },
+  "fe-22": {
+    "title": "Browser Compatibility",
+    "owner": "sdlc-technology-selection",
+    "release": "15.6.0",
+    "groups": [],
+    "signals": [
+      "web"
+    ],
+    "fields": [
+      "matrix",
+      "unsupported",
+      "fallback"
+    ],
+    "topics": [
+      "CHE-12",
+      "NET-20",
+      "SEC-15"
+    ],
+    "question": "Phiên bản thực tế nào nằm trong chính sách hỗ trợ?"
+  },
+  "fe-23": {
+    "title": "Build & Tooling",
+    "owner": "sdlc-pipeline-management",
+    "release": "15.6.0",
+    "groups": [],
+    "signals": [
+      "web"
+    ],
+    "fields": [
+      "runtime",
+      "lockfile",
+      "checks",
+      "budget",
+      "rollback"
+    ],
+    "topics": [
+      "PRF-06",
+      "PRF-07",
+      "PRF-11",
+      "CHE-09",
+      "CHE-16",
+      "SEC-11",
+      "OBS-15",
+      "OBS-17"
+    ],
+    "question": "Bản dựng có tái lập được từ nguồn đã chốt không?"
+  },
+  "fe-24": {
+    "title": "Progressive Web Apps",
+    "owner": "sdlc-architecture",
+    "release": "15.6.0",
+    "groups": [],
+    "signals": [
+      "pwa",
+      "offline"
+    ],
+    "fields": [
+      "manifest",
+      "scope",
+      "offline",
+      "update",
+      "sync"
+    ],
+    "topics": [
+      "NET-16",
+      "CHE-02",
+      "CHE-10",
+      "CHE-11",
+      "CHE-12",
+      "CHE-13",
+      "CHE-14",
+      "CHE-18",
+      "CHE-19",
+      "CHE-20"
+    ],
+    "question": "Tác vụ nào vẫn phải hoạt động khi không kết nối?"
+  }
+}

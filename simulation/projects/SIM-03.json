@@ -1,0 +1,31 @@
+{
+  "id": "SIM-03",
+  "name": "Todo",
+  "signals": [
+    "web",
+    "form",
+    "storage",
+    "mutation"
+  ],
+  "risk": "standard",
+  "brief": "Ứng dụng lưu việc cần làm, kiểm tra cập nhật đồng thời.",
+  "change": "Thêm ngày hết hạn",
+  "impact": "form, dữ liệu, timezone",
+  "required": [
+    "design"
+  ],
+  "excluded": [
+    "ai",
+    "distributed",
+    "mobile",
+    "cloud",
+    "maintenance"
+  ],
+  "controls": [
+    "db-17",
+    "fe-18"
+  ],
+  "avoid": [
+    "sec-08"
+  ]
+}

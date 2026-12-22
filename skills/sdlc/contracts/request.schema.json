@@ -1,0 +1,236 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "intent": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "read",
+        "draft",
+        "write",
+        "release"
+      ]
+    },
+    "calls": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "cost": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "change": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "process": {
+      "type": "object",
+      "properties": {
+        "targets": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "excluded": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "mandatory": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "changed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "complexity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "impact": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "uncertainty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "novelty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "calls": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20
+            },
+            "depth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "retries": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "research_rounds": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3
+            },
+            "reviews": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "replans": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "alternatives": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "parallel": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1
+            },
+            "expansions": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "questions": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3
+            },
+            "seconds": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3600
+            },
+            "tools": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 40
+            },
+            "reserve_percent": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "context_bytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 8192
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "feature": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "feature_digest": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64
+    },
+    "engineering_digest": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    }
+  },
+  "required": [
+    "id",
+    "scope",
+    "text",
+    "intent",
+    "mode",
+    "calls",
+    "tokens",
+    "cost",
+    "change",
+    "version"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

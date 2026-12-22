@@ -1,0 +1,4681 @@
+{
+  "fundamentals-guide": {
+    "id": "fundamentals-guide",
+    "kind": "technical-skill",
+    "title": "Tách trách nhiệm",
+    "version": "1.0.0",
+    "domain": "fundamentals",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b3b3a426b2019db3db38d8d2ecfa35372b823823ad4f7861c940c96cb64a8092",
+    "file_sha256": "80b3b1f0b00de1500a66fc7f090e10ff66b3a15de909d8f2124b9545dcd878f1"
+  },
+  "architecture-guide": {
+    "id": "architecture-guide",
+    "kind": "technical-skill",
+    "title": "Ranh giới hệ thống",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "0cde158eab4415c3c6efa4568b9a49f492002f164a39477311180f39921aa1a3",
+    "file_sha256": "98a77179eec1b9d754564a72b1cd49fc670deed4a2875cfa5874062a63752dd4"
+  },
+  "backend-guide": {
+    "id": "backend-guide",
+    "kind": "technical-skill",
+    "title": "Giới hạn xử lý",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "logic",
+      "quota"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "5471cd00788ae43ae1faeba028eb09167be02443bbd983e91301f514f5f6c650",
+    "file_sha256": "c813fff1e573819a280ee8f8069026c5a997615a69c93cd229891a3d26dad652"
+  },
+  "frontend-guide": {
+    "id": "frontend-guide",
+    "kind": "technical-skill",
+    "title": "Giao diện tương tác",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "ui",
+      "ux",
+      "accessibility"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "semantic-html"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "35c3c5141a49db47220f7654282b146b2432620be57ead923f1c43a9900bfd97",
+    "file_sha256": "1549492977015026650a16dd138ba54033880604b2266f6e6a8b1ec751eab71e"
+  },
+  "database-guide": {
+    "id": "database-guide",
+    "kind": "technical-skill",
+    "title": "Thiết kế truy vấn",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data",
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "88feb70d15c815e83cefff1fcc0cc2afa2983a52952a5d08007b6c7aaa663449",
+    "file_sha256": "65e946a98c16856afc227661175e9cb6b5b0838a85d2656e5490cf542efc7f87"
+  },
+  "api-guide": {
+    "id": "api-guide",
+    "kind": "technical-skill",
+    "title": "Hợp đồng HTTP",
+    "version": "1.0.0",
+    "domain": "api",
+    "groups": [
+      "api",
+      "input",
+      "output"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "http-semantics"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "43721e1bd29a67b9691b110a9119b098b1b4487bd4d7e46279dded7db4980fde",
+    "file_sha256": "113837e629be75698c0cd2f8d7e9214e6d3b8b00801fb66b6301d6bf63815dcf"
+  },
+  "security-guide": {
+    "id": "security-guide",
+    "kind": "technical-skill",
+    "title": "Quyền truy cập",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security",
+      "actors"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "fb2ec96bbf83f05978b01c41aeecea5899719f2287918a806f2628fcfd97a9f6",
+    "file_sha256": "9151eb3029b9c88e968522ef93478cad46acdf372e4a37a4e5abb49200ae81a7"
+  },
+  "privacy-guide": {
+    "id": "privacy-guide",
+    "kind": "technical-skill",
+    "title": "Tối thiểu hóa dữ liệu",
+    "version": "1.0.0",
+    "domain": "privacy",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "10a4ca22a7c72158052e5fd5a91704a23956c91db741743c91e0792963d66f30",
+    "file_sha256": "538e29fffa9cf716efcbf2ebf61201e49d840c0187edf3fba99cccc07d394591"
+  },
+  "ux-guide": {
+    "id": "ux-guide",
+    "kind": "technical-skill",
+    "title": "Phản hồi tương tác",
+    "version": "1.0.0",
+    "domain": "ux",
+    "groups": [
+      "ux",
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "1992131dfea3b2434e89233cdb486975b4886694442e42094b9e430fc0c97422",
+    "file_sha256": "fa24d6ddb5bce7a7500ec96730506eae8feddc514994ce4b2415e5f5dad03ad9"
+  },
+  "quality-guide": {
+    "id": "quality-guide",
+    "kind": "technical-skill",
+    "title": "Bao phủ quy tắc",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "verification",
+      "acceptance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "coverage-check"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "64b0da759baf07fb7e2f3d2667fbdd91ec811c1cdc0de56564a28f4b16168cb5",
+    "file_sha256": "93876dceec2c2c245de461f15902f2998f2a1b47c2fe0b290bfb1f554098b77b"
+  },
+  "performance-guide": {
+    "id": "performance-guide",
+    "kind": "technical-skill",
+    "title": "Ngân sách hiệu năng",
+    "version": "1.0.0",
+    "domain": "performance",
+    "groups": [
+      "performance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b98cfcf9587abb0ef61117c01dca82c3b14cb5450690b675242558ae08360f4f",
+    "file_sha256": "a6cf77f71959188d99d39c9a2af90893b85e9620c8c086d9986e74f8dbbc2ebb"
+  },
+  "reliability-guide": {
+    "id": "reliability-guide",
+    "kind": "technical-skill",
+    "title": "Phục hồi lỗi",
+    "version": "1.0.0",
+    "domain": "reliability",
+    "groups": [
+      "recovery",
+      "concurrency"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "bounded-retry"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "14838a34cefe1bf62c59db5bf53e87863cfb8fabecae88a9fc7e3165544abd9d",
+    "file_sha256": "de3f1bbdfd4ad8d648367903db0b106d8ec174840faf4527de4a0291d75b979f"
+  },
+  "devops-guide": {
+    "id": "devops-guide",
+    "kind": "technical-skill",
+    "title": "Phát hành thay đổi",
+    "version": "1.0.0",
+    "domain": "devops",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "99b1c76767c8e5cef53764234efa141fae3d7cf1caef760822e35ba75299187f",
+    "file_sha256": "cfdf9967d1d99041f7f5628e12011d5c910ebfe159975c99b047d25c13f5acdb"
+  },
+  "infrastructure-guide": {
+    "id": "infrastructure-guide",
+    "kind": "technical-skill",
+    "title": "Năng lực hạ tầng",
+    "version": "1.0.0",
+    "domain": "infrastructure",
+    "groups": [
+      "config",
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "eb7cd022012f13e52787110d61c9c778081a6d720ef835645665074d7d443d8a",
+    "file_sha256": "21e4b6d173a926a44aada64d6b64ced0e35da1e5acccdf84b9cfba2c6c23c59d"
+  },
+  "observability-guide": {
+    "id": "observability-guide",
+    "kind": "technical-skill",
+    "title": "Dấu vết vận hành",
+    "version": "1.0.0",
+    "domain": "observability",
+    "groups": [
+      "monitoring",
+      "audit"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "bc5633276ab1f3b651f05b60e57c75f2a0e0a6c1f23a2c70c35d724736cfbc21",
+    "file_sha256": "e27951910471ddccf4905532d75d513e63c0a38bc2db4917e0fc52a4eab8660e"
+  },
+  "mobile-guide": {
+    "id": "mobile-guide",
+    "kind": "technical-skill",
+    "title": "Vòng đời ứng dụng",
+    "version": "1.0.0",
+    "domain": "mobile",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "f8f16f9466edaf8f9138ec81dcbeaf7eb70d3a98e5b228c458febf13a6f0b6fe",
+    "file_sha256": "faea076d7d8d984614bb6857ab1f77a6e32f5424fbc64e8f506983e485d1032c"
+  },
+  "desktop-guide": {
+    "id": "desktop-guide",
+    "kind": "technical-skill",
+    "title": "Lưu tài liệu",
+    "version": "1.0.0",
+    "domain": "desktop",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "f74b20ac1b133a3a059bb14848a4e0ae3a0916d2ce0cd5a6b63d29a3fb14ccb5",
+    "file_sha256": "594748999529582dec76dfd2cce243046e73f66cfada07fadf4e0319f7adc71d"
+  },
+  "data-guide": {
+    "id": "data-guide",
+    "kind": "technical-skill",
+    "title": "Nạp dữ liệu",
+    "version": "1.0.0",
+    "domain": "data",
+    "groups": [
+      "data",
+      "events"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e10774c6d589d966c63e96d3c8d9de63380b8a53089db223cf3d8a4eed4366a8",
+    "file_sha256": "e1ac23a0209c75b401f18671f6c9b9d404fdf28e1673c068541722c46a943230"
+  },
+  "ai-guide": {
+    "id": "ai-guide",
+    "kind": "technical-skill",
+    "title": "Đánh giá mô hình",
+    "version": "1.0.0",
+    "domain": "ai",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "8748a32b219a76e8f57ba3f3cc7d8baccedcc13c1357736ba9e8e58e8b1c7ffe",
+    "file_sha256": "7e5b6a7f1ed036cabfb2106cf611f1379194e245d45228bb81ab2a3eb8f63968"
+  },
+  "platform-guide": {
+    "id": "platform-guide",
+    "kind": "technical-skill",
+    "title": "Công cụ dùng chung",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "d4561ecc655b679e448af212c86fe06846c7a775943743ca93cd5c4d59191a37",
+    "file_sha256": "d772f7f051ac9db36582e17e0ad98d50b545b8f40643a4c653fd0d050b86e6d6"
+  },
+  "semantic-html": {
+    "id": "semantic-html",
+    "kind": "guideline",
+    "title": "HTML có ngữ nghĩa",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "ui",
+      "accessibility"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9f543fd0c424a1dd60486676d1fcfa4b7efccab8f616e1e59346472571ef78ef",
+    "file_sha256": "f5cfa8ce1b5b3df3e49990c1439c3384b9be8ce7e436985fe5f445ffa1998cf9"
+  },
+  "http-semantics": {
+    "id": "http-semantics",
+    "kind": "standard",
+    "title": "Ngữ nghĩa HTTP",
+    "version": "1.0.0",
+    "domain": "api",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9eac5fca96453d0b321ae494923f4f3d1231bd02cb8371d8ad90fbad471f0f18",
+    "file_sha256": "09c1caf877c701a6610dfd9219bd2e30d227f696293a37955e84ae2548728f85"
+  },
+  "bounded-retry": {
+    "id": "bounded-retry",
+    "kind": "pattern",
+    "title": "Thử lại có giới hạn",
+    "version": "1.0.0",
+    "domain": "reliability",
+    "groups": [
+      "recovery"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "a86221ded9f3aa972b9c01d4378a0b26f39d4023ec6ca1fbfa29093ac17ba897",
+    "file_sha256": "56b07cb165630e8da7c31aaa66294e5c4372d0ade22f6870c5498ffbce49ad56"
+  },
+  "shared-secret": {
+    "id": "shared-secret",
+    "kind": "anti-pattern",
+    "title": "Bí mật ở client",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "cf5da02667025961812bf6f2d3129d47c5f2e0aa5abd5970fdf805b2f490ffc9",
+    "file_sha256": "c41c05da74c26ffdf959a3881c118378e7169e7d0b918555017b2b3863f26cec"
+  },
+  "coverage-check": {
+    "id": "coverage-check",
+    "kind": "checklist",
+    "title": "Bằng chứng nghiệm thu",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "37327f544e643bfdcdac1029d4d8e4508b66cd5de62c1a30a2e20682811bc0db",
+    "file_sha256": "0e2e7623f0fe8a8b81baa29232c1fa422a2eea84da9e9fb2877c728bae7b5b2d"
+  },
+  "source-of-truth": {
+    "id": "source-of-truth",
+    "kind": "concept",
+    "title": "Nguồn trạng thái",
+    "version": "1.0.0",
+    "domain": "fundamentals",
+    "groups": [
+      "state"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "a778cee18cc47e8c5d4669e4c63100751c9d854b70855c08b64acdc495507902",
+    "file_sha256": "5c2b747661a3d372d97bb5b50a27a011cfd089f579ce0ce402d7a5ef77384d14"
+  },
+  "browser-trace": {
+    "id": "browser-trace",
+    "kind": "tool-guide",
+    "title": "Đo bằng trình duyệt",
+    "version": "1.0.0",
+    "domain": "performance",
+    "groups": [
+      "performance"
+    ],
+    "signals": [
+      "web"
+    ],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ded2ebdafceefc44665c9607129bcf20056a30f1e26256d1fafef180847a4cad",
+    "file_sha256": "0e816a61fae718ff31412f7facb70a0cb096e26a33c53d82b7dfc1c9e0c9a3ab"
+  },
+  "be-01": {
+    "id": "be-01",
+    "kind": "technical-skill",
+    "title": "HTTP & Protocols",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "http-semantics"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "314c85aefb55427bc3fe5c3ff15a708efa6ca6f8a74b2e70baf4dff2127df67c",
+    "file_sha256": "fc407027fcfefd61158ddb976d3aeb197bbdb2fac4f70a84f4374681753da851"
+  },
+  "be-02": {
+    "id": "be-02",
+    "kind": "technical-skill",
+    "title": "API Engineering",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "be-01"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "0fe83937bed40741d2ba5da391fb21bc276b987f1da03792d9342d693337c164",
+    "file_sha256": "bf24ac4b2e92e3f8d76183e0f2f51c1c7e6c7cade58d3559964db0a0ffb4828f"
+  },
+  "be-03": {
+    "id": "be-03",
+    "kind": "technical-skill",
+    "title": "Authentication",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "be-21"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "aa506c405bd4211cd9560cfc72b607e37f753e30ef9326e7b4bd8cb37c853b54",
+    "file_sha256": "40c87d3805cda9b6f6cae0f3d060cd44ef27e9a5d80bfb23f4e2536bccd3a715"
+  },
+  "be-04": {
+    "id": "be-04",
+    "kind": "technical-skill",
+    "title": "Authorization",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "actors",
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "be-21"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9dc3758e0042f2537c6e097f15c778291d8f0e3ad366ddb41de8942792cffdb2",
+    "file_sha256": "5f0de2cbda0a494631ef5d30335d816ae37027efb7a69faa2f0974d29db28e2f"
+  },
+  "be-05": {
+    "id": "be-05",
+    "kind": "technical-skill",
+    "title": "Input & Validation",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "input",
+      "validation",
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "5225360ff9f0bcf63fa0a74a4a08ec68daa988c241fd8850b077b6151dda4909",
+    "file_sha256": "41bd609270c17b999befc080824ee76acf89bfbeeb7b5c6a329d292f33063f17"
+  },
+  "be-06": {
+    "id": "be-06",
+    "kind": "technical-skill",
+    "title": "Business Logic",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "3b4023c7056faf4ed3503e7c124144cad109ad20f6253d4f314a06d812a20ec2",
+    "file_sha256": "19a5dd97baa882729a670c4baa92b8059ffc111113d7fc3fc0bb13f2472f6938"
+  },
+  "be-07": {
+    "id": "be-07",
+    "kind": "technical-skill",
+    "title": "Error Handling",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "errors"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "4b2a6e1ce3c9070b0d1bf6c1fd9019fcdae7989db2c7a8a6570ed3b0f80f1a4e",
+    "file_sha256": "2e906315c3ca182416922fc4f81b02fc7e24504aed7d4684b1e2fbff211789e9"
+  },
+  "be-08": {
+    "id": "be-08",
+    "kind": "technical-skill",
+    "title": "Rate Limit & Quota",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "quota"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "d8043a646cde78efdcc5404fda41f6d89ca850b288a312265d162afa5d501ad9",
+    "file_sha256": "87d2c97b9ccfc017085fb0a921810a3d6025fb7b0fbbed58fd1ee35c0b1b8a54"
+  },
+  "be-09": {
+    "id": "be-09",
+    "kind": "technical-skill",
+    "title": "Idempotency",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "concurrency",
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "dc7a78f501311c172910c403d72ade3a3bc88b91a92370fa7d332fac93214e7f",
+    "file_sha256": "b3b43e5d74dbc5fe871022b0c311d6d99660263c711743ad9b7c6aed06f2aac0"
+  },
+  "be-10": {
+    "id": "be-10",
+    "kind": "technical-skill",
+    "title": "Database Engineering",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2fc502d696201c62a9942c7b168f27ec5c3242d9ce4da597bb49aa45879783d1",
+    "file_sha256": "8dbd147e4eb99401cdc31b65804d324d51eb89f2b6d9c0a5733a673c0de4ddcb"
+  },
+  "be-11": {
+    "id": "be-11",
+    "kind": "technical-skill",
+    "title": "Query Optimization",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "be-10"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "7d61c42eb5675da2a2e97684b72279e9af18e96268834435667e9d4d16dcfd77",
+    "file_sha256": "87aceeca9d70dc1f3ee00a241b8649cfa23c6a27d32a67af7b62420dd9ee23fb"
+  },
+  "be-12": {
+    "id": "be-12",
+    "kind": "technical-skill",
+    "title": "Transactions",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "transaction",
+      "concurrency"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "0da7032f87e993ace7c02b1e2af1419cfbe1d2ff219140c786136aae0922880e",
+    "file_sha256": "e56bc630ab3632ead08fa687efd17843d8fe052e060bcbb69ecda1241797a560"
+  },
+  "be-13": {
+    "id": "be-13",
+    "kind": "technical-skill",
+    "title": "Connection Management",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "be-10"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "71655d94215ce7156f60ff4415b4e46165362ceb5df9acdce4f2f53ccf6025fd",
+    "file_sha256": "eccc5cc33d44fa015fc8c07a528a61a601af50d94cdf65504d4e9baec50df85a"
+  },
+  "be-14": {
+    "id": "be-14",
+    "kind": "technical-skill",
+    "title": "Caching",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c261e79872727d35f0653788bc28b323db0a01193d09d85e027ee101f8d40d6d",
+    "file_sha256": "4ae624da47b79348e4245e217bdf7255fe52a8f2b6e899e779ea371629c2e123"
+  },
+  "be-15": {
+    "id": "be-15",
+    "kind": "technical-skill",
+    "title": "Async Processing",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "1d7b3f28f5987e846d5fe4cbe4ae223e86ccae107f790aa39fc897e6df1e2314",
+    "file_sha256": "8635173adfbbd5461d0d45af8b66fa553425efecd36b1c45ab315d476e085e7c"
+  },
+  "be-16": {
+    "id": "be-16",
+    "kind": "technical-skill",
+    "title": "Event-Driven Architecture",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "events"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "355e33177bc696c836b54d61fb4b06700829288663e730ab7f53e5ebe1b557ac",
+    "file_sha256": "f294fb4a0b3ff9c7bc92f2681580a14894861d2380e1b9bb51b0dca5428aa92f"
+  },
+  "be-17": {
+    "id": "be-17",
+    "kind": "technical-skill",
+    "title": "Real-Time Communication",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "6e534782dd574443ad8c2c0eb307fe2c0bc08e2e9f830f68c6160bd09710029a",
+    "file_sha256": "0f0573f5d1f736202f2fc26af4a3b7a46eda76e89438235b0ad0ce48d417679f"
+  },
+  "be-18": {
+    "id": "be-18",
+    "kind": "technical-skill",
+    "title": "Distributed Systems",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "01a30dc56b4e78996787cfa22bb34a0180256cf67f227ace0d2c3d21df12b6cf",
+    "file_sha256": "e24a7dc5a07d2e36cf2f8e61b5fc478e54cb2404f911474fded57a7ce7559bb8"
+  },
+  "be-19": {
+    "id": "be-19",
+    "kind": "technical-skill",
+    "title": "Resilience",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "recovery",
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "bounded-retry"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "167280cb363cfb06a76acf223cf0ce2d21e80f08163a8dcbab40a93d1f74d8af",
+    "file_sha256": "dfcd155bc4990676aded77b759abf8f7f1ec499183c576c3953ce9b015c334c0"
+  },
+  "be-20": {
+    "id": "be-20",
+    "kind": "technical-skill",
+    "title": "Scalability",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9bd7d0447f59b75606464b89fe5a7017e5c2d9da6fe2580fe885599c7b541874",
+    "file_sha256": "f3b8d5791f09bdc3d12c3e92018e661bfba2e108184432269a123cf1408d49c1"
+  },
+  "be-21": {
+    "id": "be-21",
+    "kind": "technical-skill",
+    "title": "Application Security",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "security",
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "8c75c75dd76f0bbd56001be3936eed61a9eed030ac62d1e2cd8956f8516196fb",
+    "file_sha256": "cd7de6b85f11b8f79e56171c3af351c2d1c2d0cf8ad9b27411f13464351cb63d"
+  },
+  "be-22": {
+    "id": "be-22",
+    "kind": "technical-skill",
+    "title": "Observability",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [
+      "audit",
+      "monitoring"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "1e053edbdf765982a8be4d6d673be425582e72f0215e44606327ff8bbd150471",
+    "file_sha256": "445fca41dedf9495d209d07546c8148873f06459637fdc5774e90b5f0980ed23"
+  },
+  "be-23": {
+    "id": "be-23",
+    "kind": "technical-skill",
+    "title": "Application Architecture",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "f11b8d3f938ca48621c524d1359ee70555ceb0605fcf8c9c92f3d5ada9eb2f69",
+    "file_sha256": "1acfd62cc5e5b710f0d02ad898b04a7a5b800db6aaf2ca8949c01d85ca3267b0"
+  },
+  "be-24": {
+    "id": "be-24",
+    "kind": "technical-skill",
+    "title": "Production Readiness",
+    "version": "1.0.0",
+    "domain": "backend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "afd0997ee6ad4030722e3f1137c72479ba6761c23a840c16f031d62ba2799c0a",
+    "file_sha256": "78095d0e4babde863a6f1c655feabc50e82d4ab2f8fd09becc73a7a2b33ae944"
+  },
+  "fe-01": {
+    "id": "fe-01",
+    "kind": "technical-skill",
+    "title": "Web Fundamentals",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "semantic-html"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b7a11b8bb18c16053269d37fa6878d703dd41a3437f6a410cf1cd446a5b789e3",
+    "file_sha256": "31382763bf58f47b49c320870f2bb4d7d2d73e93c656c82ba3b7a0d80dd83a1e"
+  },
+  "fe-02": {
+    "id": "fe-02",
+    "kind": "technical-skill",
+    "title": "Modern Web Guidance",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "fe-01"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "8be9e66a14a45a39a9c612d24c9b0d0a30825ffbfb769ae5d3e19146db1f6f84",
+    "file_sha256": "2fa45a47c32bfce8636d1f0646c30739fccd8a1a9e61f565117b19add56a71ba"
+  },
+  "fe-03": {
+    "id": "fe-03",
+    "kind": "technical-skill",
+    "title": "Rendering",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "fe-02"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "d16e65a4b6ffa7dea975cb2c9723a6617b794bd8f3f1f21c6f848e46a6c748bc",
+    "file_sha256": "f4d388252ef65db9febc242626a26b23b3d999dff7d14e10c3e23ec04ceb0bd6"
+  },
+  "fe-04": {
+    "id": "fe-04",
+    "kind": "technical-skill",
+    "title": "Performance",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "performance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "34083a6b1ded179d3b874ce7ad908214b833cc9e947dac5f4def37c158d38530",
+    "file_sha256": "76eb846d370e04569810eeb04e10df7bebbcd2d5f5b4fda3d840f3f29baffca1"
+  },
+  "fe-05": {
+    "id": "fe-05",
+    "kind": "technical-skill",
+    "title": "State Management",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "state"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "a9e02767cdeacb0ba7380c9baaf296e8862af434d5a46ae18907e1b2de2ea253",
+    "file_sha256": "cb49a91f808bb7c247b9cf7689f8ddc4125a6918d08157f1a47f816007fd0b49"
+  },
+  "fe-06": {
+    "id": "fe-06",
+    "kind": "technical-skill",
+    "title": "Networking",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "api",
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e302f96138c56c0215f4e6b50d17cff61d632c3ea4c0a2156db3c21c486902b3",
+    "file_sha256": "849bf2c486072e61d09da6b9a4daa5d84a7d264f97692629d1dd133c36ede4e1"
+  },
+  "fe-07": {
+    "id": "fe-07",
+    "kind": "technical-skill",
+    "title": "Caching & Storage",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "5675e96b1baebc89055113ba1cf63d6a1390171386cd5b66de27ef21aa5c0158",
+    "file_sha256": "a24b26f59102b138fba337d826fa0f806cc2936ac6e510e19313606561e23a59"
+  },
+  "fe-08": {
+    "id": "fe-08",
+    "kind": "technical-skill",
+    "title": "Architecture",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ac204c7a8f7aa9da6b93769d265649c20aad5af943913edbdea29d872105ea26",
+    "file_sha256": "50d425a2f12d4666f00f7b910a51e3bf72e752c2a2717f0d2dbf689735f35329"
+  },
+  "fe-09": {
+    "id": "fe-09",
+    "kind": "technical-skill",
+    "title": "Security",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "security",
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "87571f6956e7e794819dba20c5ca954928270ffc7915224c32c34e75be67037c",
+    "file_sha256": "2970d792589c422c3fe7e10befce34741a0dc5ebd5b45d157c617b1f0577f749"
+  },
+  "fe-10": {
+    "id": "fe-10",
+    "kind": "technical-skill",
+    "title": "Accessibility",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "accessibility"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "semantic-html"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9a04a9280e37f74a1dcc3112b39b52fb8b3fb9144b572f9f4863d5f1d5b091c3",
+    "file_sha256": "853f1b7ce413fe8d9fa57e088a4c378bb3405dbd07c62f3d274c86199e58696f"
+  },
+  "fe-11": {
+    "id": "fe-11",
+    "kind": "technical-skill",
+    "title": "Internationalization",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "localization"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "641f339476be0f8a4d59b18dd6cc771cc160780543e49a9b9fdbda9cc0e435b4",
+    "file_sha256": "46f0bb6234b3b49a4825b8337e83c778c87dd756d9d36ed40ecb0f502b57d6b9"
+  },
+  "fe-12": {
+    "id": "fe-12",
+    "kind": "technical-skill",
+    "title": "Observability",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "monitoring",
+      "audit"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9730e60cf24b8521e324aad67589571760feb260ca9e73d4d7030693155bac91",
+    "file_sha256": "d07d252c550b8227a080f2b86083cde0d0916885f397e6e1fbe29f777b7fc9e7"
+  },
+  "fe-13": {
+    "id": "fe-13",
+    "kind": "technical-skill",
+    "title": "Testing",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "coverage-check"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "fe34afef823d16b668df9517a01fb1c84766466119def216fd5dc99f44b90983",
+    "file_sha256": "7322c9c4bda3a2af30504be1d92a5f387353b813167e432f15671b26e978ba66"
+  },
+  "fe-14": {
+    "id": "fe-14",
+    "kind": "technical-skill",
+    "title": "UI Engineering",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "00db2305e00855f3b1e4d04cc4208ebe137700774903e227ec732063acde61f2",
+    "file_sha256": "f74865c2fccb7f599877f1ac144b60512076db6ee7bf853d11e7f422bf797bcd"
+  },
+  "fe-15": {
+    "id": "fe-15",
+    "kind": "technical-skill",
+    "title": "UX Engineering",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "ux"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e45019921f69644731fc99a17dac58c183faa22325aa40f8bd3fe39dbb962e72",
+    "file_sha256": "7a60b4e7ea0e69179fc5b949b10b810b93b528a84aa355fdb2721487006190ad"
+  },
+  "fe-16": {
+    "id": "fe-16",
+    "kind": "technical-skill",
+    "title": "Design Systems",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b37b292867c2db294bd204db185fbe537cde78580b365f5b756dc8bcf2e57d77",
+    "file_sha256": "c562ddfe9ae38f3b0e3706db094ba61b512cad44d607bbd81080c93fb9722c56"
+  },
+  "fe-17": {
+    "id": "fe-17",
+    "kind": "technical-skill",
+    "title": "Responsive Design",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "fe-14"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2a8d2334bc561b683da4d955df499df933ca16486cfa1c65e4e007eb3d40af20",
+    "file_sha256": "4a07635a8d8bdcd0de1111c93666f2821c2f521b2b02dad19dfd6d9fd5a6fa9d"
+  },
+  "fe-18": {
+    "id": "fe-18",
+    "kind": "technical-skill",
+    "title": "Forms & Validation",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "input",
+      "validation"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "fe-10"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b634bf335f00e9400d75fe4e85df7fb491a39c1f979d952946f36ed232fe57ec",
+    "file_sha256": "6ec59e6487fb9d4c78cc9461e3d7d1f3c61e8035cde627042531def22b80b580"
+  },
+  "fe-19": {
+    "id": "fe-19",
+    "kind": "technical-skill",
+    "title": "Routing & Navigation",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [
+      "routing"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "db6bd77a9c580bbcd528f1583827d80c459c74ca8f3ee87f9d5a25f091ae97bd",
+    "file_sha256": "628da8a4ccd5b2c08e43f49acce91fb26d748e419d3e10cd72c90e862ac614da"
+  },
+  "fe-20": {
+    "id": "fe-20",
+    "kind": "technical-skill",
+    "title": "SEO & Metadata",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "6b67cf239937bb55ff78fbd0a55a13c113c25c2ea83513d21dd13bdf530077ca",
+    "file_sha256": "f084c185ff94aa5de020d61e71c460486da478bba5cea738318c18ed77a4fcbd"
+  },
+  "fe-21": {
+    "id": "fe-21",
+    "kind": "technical-skill",
+    "title": "Animation & Motion",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e7ade2811b03c2730ef5678c77db170b0c05e3bbd9c75ff3efd84eeaafe4dcdb",
+    "file_sha256": "538de6dbb85fb1626dbc1be824aac6f513944e94c01b28982589b6d952fb94d0"
+  },
+  "fe-22": {
+    "id": "fe-22",
+    "kind": "technical-skill",
+    "title": "Browser Compatibility",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "fe31e324197f9c8a6ba54cb522bf924bd926689a3c5663f60ee4db8c09158f0e",
+    "file_sha256": "f13f8f5c8b2e55a5972e889a29902331ee94b4e4ab0a2a79ecc14c29478c5301"
+  },
+  "fe-23": {
+    "id": "fe-23",
+    "kind": "technical-skill",
+    "title": "Build & Tooling",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ab7be189faf0461e9a829e45305e54773f456dcb8e18b39c82dff83072f72965",
+    "file_sha256": "f1502c1c43e3361ce8de2473b2349cfc207a759318dff59bfe16b5a77206fa7c"
+  },
+  "fe-24": {
+    "id": "fe-24",
+    "kind": "technical-skill",
+    "title": "Progressive Web Apps",
+    "version": "1.0.0",
+    "domain": "frontend",
+    "groups": [],
+    "signals": [],
+    "exclude": [],
+    "depends": [
+      "fe-07"
+    ],
+    "conflicts": [],
+    "stack": {},
+    "digest": "d6ee4ae88e19e23d6b20b1d1a3f243b6171b7525f85cd96e26288299cbb1141c",
+    "file_sha256": "69fb7f267b94dc5c10083941366649d5b6720a915e55c95fc1c644243f2e88c5"
+  },
+  "db-01": {
+    "id": "db-01",
+    "kind": "technical-skill",
+    "title": "Database Selection",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "710ecb65af89a422b0d4df65fdab8149c27b971af7115c997ddb9704b88e3fe8",
+    "file_sha256": "4a982b9316db3511387f6036f8270fc2efebe4310a7818e4926dd18dc8428a96"
+  },
+  "db-02": {
+    "id": "db-02",
+    "kind": "technical-skill",
+    "title": "Data Modeling",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "518bffe188c20e59ce846f1de519ec869cce68e3a78f118878b0f22cc1644ced",
+    "file_sha256": "ad5086f1d2388bf39a09f281d12259a4f7d24d6fdfbeaab97b98212bc1632c96"
+  },
+  "db-03": {
+    "id": "db-03",
+    "kind": "technical-skill",
+    "title": "Entity & Relationship",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "f73bb50e88416c145f2c1f9643eb94d64d6d7c7ec67aaa33335949672b2828d4",
+    "file_sha256": "ab97530b283c5948bf6772060a6f03142afe34c6d0414f6b4deeb7249c1a9e23"
+  },
+  "db-04": {
+    "id": "db-04",
+    "kind": "technical-skill",
+    "title": "Schema Design",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "18c4d05325f4156dd2d1120c02714beb6f04af6555336fdc86a39f66db080f42",
+    "file_sha256": "c576069748b541e047633bf2e01546692cf1d67b46dbb6378377abbeafbd0504"
+  },
+  "db-05": {
+    "id": "db-05",
+    "kind": "technical-skill",
+    "title": "Normalization & Denormalization",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "58ecb51c75e1347ad3053a6903c37725f8c457df1b80b08122bbf4fdb82dee00",
+    "file_sha256": "7b7d1dc9289565f2cdd4c984d05c8116167f62c4cb21bab6d2de35a2ca1dd592"
+  },
+  "db-06": {
+    "id": "db-06",
+    "kind": "technical-skill",
+    "title": "Data Types",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "56124d5b96c4e203e77b96448a92a12f49cca8019a3c2bb4137fd48cd41d9ae9",
+    "file_sha256": "612d720421f11cc6e083d1187a057539f48a706941ba1af1152c4a5d7cf6e1a4"
+  },
+  "db-07": {
+    "id": "db-07",
+    "kind": "technical-skill",
+    "title": "Keys & Identifiers",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "366bce2e9e5e312f5d9470fcb3df1e778d42555cc7e9b04b8c66fbf8ddf9897a",
+    "file_sha256": "bc4c6c9786d3b01919a86b0f0a9812745e5f6f42f77b20227f833c235499a0f7"
+  },
+  "db-08": {
+    "id": "db-08",
+    "kind": "technical-skill",
+    "title": "Constraints & Validation",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "3dae7c3edee7a680b7336bd5179a1427fcbeaf4a44fd9d047898a8390e5195a1",
+    "file_sha256": "e25c81f5d07b4b29ca82927bdce696a6735ad296fc91f1eb5b70409b2d4fc1b0"
+  },
+  "db-09": {
+    "id": "db-09",
+    "kind": "technical-skill",
+    "title": "Data Integrity",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "28eb0d7d7ec28dfc6a1ca592267c7c0b9f94fcff3198b562dda781799292e71e",
+    "file_sha256": "483bc3d83ac55fe858d351e41d758cfe583b6b7a3847273fa79f20bbdbc9e261"
+  },
+  "db-10": {
+    "id": "db-10",
+    "kind": "technical-skill",
+    "title": "Data Lifecycle",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ffa443ff7e6825272518d041511a3664019e60ce30056c6c83de82233bc1f646",
+    "file_sha256": "413dc9457e9f473fac46d0ac0cdc266b4c6d2db9cfe8683abedfa87564b35cb6"
+  },
+  "db-11": {
+    "id": "db-11",
+    "kind": "technical-skill",
+    "title": "Query Engineering",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "a08f141763035f578ffbe089846b87fb3afc5b4606dec8d3d5e2e5dc8aa8eefd",
+    "file_sha256": "416b60c8692fbd090d3c833285e8a80d91867e4b7ce185b35f894eebfbe8baf2"
+  },
+  "db-12": {
+    "id": "db-12",
+    "kind": "technical-skill",
+    "title": "Indexing",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "58e03b9093408d4596598c043125cf94e1c2eba17c4cbc9b7086ac0591ccef94",
+    "file_sha256": "b5b4fef376816c24099da3fd6d1a927d20d5afe8ea4794a6c03cfe70e77681ac"
+  },
+  "db-13": {
+    "id": "db-13",
+    "kind": "technical-skill",
+    "title": "Query Optimization",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2cf5228ee46ef29e007cafae531e35288ba71a09c50e3b89b0a7b9fc11e4d2ea",
+    "file_sha256": "f99cbf4b8168cd82e62216b239eae34e03dcd0204df50c63714fdc884c771a9f"
+  },
+  "db-14": {
+    "id": "db-14",
+    "kind": "technical-skill",
+    "title": "ORM & Data Access",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "3d39bc4b29b91ebc9ea211750e45771a3944b7f0d92ec4fdc6cfa1c15833d7a7",
+    "file_sha256": "5ee33957d56902b13b4e1ed1d429939d6afc1cac0ae56477966c339fa9df9d85"
+  },
+  "db-15": {
+    "id": "db-15",
+    "kind": "technical-skill",
+    "title": "Connection Management",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2eb9a51cee09f5e73f278ab55d3c7a0d8d9ccd57e155dfe43af6967859ec2cc6",
+    "file_sha256": "a0d358550734d6c6f8c227be5f7a8787c0d3a1db69155f996ac91054ac618812"
+  },
+  "db-16": {
+    "id": "db-16",
+    "kind": "technical-skill",
+    "title": "Transaction Management",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data",
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "70061fb65f92a7f8d59c33478cef0b1073233480639b476963ddb4eb421c72dc",
+    "file_sha256": "9b1fe5da03d92232b93e24f25d5cb935049462fd405e268efb78f9a364b996ce"
+  },
+  "db-17": {
+    "id": "db-17",
+    "kind": "technical-skill",
+    "title": "Concurrency Control",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data",
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "3b28ace3d4ec4b10d05687ffc8a7f0575dd319d1aa5c7105ee1ac0e9a51f5043",
+    "file_sha256": "f400a17f50d8f8848160820379e7e51283a606554412fe47ad8f895298542e3a"
+  },
+  "db-18": {
+    "id": "db-18",
+    "kind": "technical-skill",
+    "title": "Consistency Models",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data",
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c7bba9f96a91200e0de45e35ab34009c089005e7b5f76f04644f7339a6c72437",
+    "file_sha256": "b9170116e527e0ce9b310e8b86e0441c0bb18f9927703df2aba5da51b8fe5ef8"
+  },
+  "db-19": {
+    "id": "db-19",
+    "kind": "technical-skill",
+    "title": "Replication & Partitioning",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "cb36f7a7dace4afa0b3583a0b0c80d0b36f0b28b562eb4197a8ae3f4114b1b86",
+    "file_sha256": "97519c525cf592e7a5092485ddf892f56710bccfd31c04f92511463e01f3e361"
+  },
+  "db-20": {
+    "id": "db-20",
+    "kind": "technical-skill",
+    "title": "Distributed Data Patterns",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data",
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c1fb7e30b61140825661fc295347aea849e3ce2ec2149b5f2c0d4f48e9bcdf12",
+    "file_sha256": "af98ce525344c7a863e3cf1f7e726c915415b65f1d1e769a08c151e6725c9af5"
+  },
+  "db-21": {
+    "id": "db-21",
+    "kind": "technical-skill",
+    "title": "Data Classification",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "de5f05b6e6dfbb18a052aa1f2624509f0f4bad4505d024efc4c9a6006f6d6f1c",
+    "file_sha256": "6031b63a731b66ae43b7d0087db3a80e84b09b92e5afdbb29dfa8ee3bc350395"
+  },
+  "db-22": {
+    "id": "db-22",
+    "kind": "technical-skill",
+    "title": "Database Security",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "fba55252ad7111fcfc98a809f4bdd6e0b1d447e374f728651c1b3a935be265cc",
+    "file_sha256": "6606eff60a13beb02f0d3ded0e317623f5d49849e017958c1a2d27bbe702d31f"
+  },
+  "db-23": {
+    "id": "db-23",
+    "kind": "technical-skill",
+    "title": "Data Privacy",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2fd33d9fc839b26def140234aaec1941d4d66d17bb3f266b20fa65575fc654ae",
+    "file_sha256": "b142de1d35ce286c2366c66057500d4b8b7de84f91e6fac5411db98d30ff9504"
+  },
+  "db-24": {
+    "id": "db-24",
+    "kind": "technical-skill",
+    "title": "Data Retention & Deletion",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "a38fd0b8b0eba1bda1546829bd20e60f840645c3d08dff8dc058133ecacd6c85",
+    "file_sha256": "ec7b419e8cadc5e45a0fdbf9ad40f66f584ba55724b02e12b0a323f7efac9600"
+  },
+  "db-25": {
+    "id": "db-25",
+    "kind": "technical-skill",
+    "title": "Data Audit & Lineage",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "68643936dd13502dbca73c64f96bf7c2ba93adf8c17560d4f8227823340c4a98",
+    "file_sha256": "96e99cc1f15a77d56327f88cb2e554e871f178299ab85a9b7935a3c01b980938"
+  },
+  "db-26": {
+    "id": "db-26",
+    "kind": "technical-skill",
+    "title": "Migration & Schema Evolution",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "66ca6171e541c29fa8a2afb08bfe2bb796f8eb7f3354521005f3f83f98d2be82",
+    "file_sha256": "b9158ffc8706ca3c8f2ed2a1f60cc76f314be582c5c5ebf173164ee7844d0e01"
+  },
+  "db-27": {
+    "id": "db-27",
+    "kind": "technical-skill",
+    "title": "Backup & Disaster Recovery",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "858e592e75d717b15d7562cf74e31979da6f7431686dfe49012fceafd4a0d76c",
+    "file_sha256": "b827aeb563ab32c6b68b143a9d22b23e48dc88924312d25f579832fd81b928ea"
+  },
+  "db-28": {
+    "id": "db-28",
+    "kind": "technical-skill",
+    "title": "Database Observability",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2f2b90537038ced7b1fc2a64094c3f6e8672f73022bcb1bd3f8da08dde4a9c1c",
+    "file_sha256": "37c8540df1ed3e9bfb11d1b568a544b9db92f67372786c7b7f9fe2f9d474060f"
+  },
+  "db-29": {
+    "id": "db-29",
+    "kind": "technical-skill",
+    "title": "Data Pipeline & Quality",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b1087a01c4fbdfa3fa5b4481eb622ee4e53744a92faebb4e7154f0dc85e4daf0",
+    "file_sha256": "3fba492098c2885aaf5d48553bdcb7e783d75005e39356f72a9fd93beaf01d0e"
+  },
+  "db-30": {
+    "id": "db-30",
+    "kind": "technical-skill",
+    "title": "Capacity & Cost Planning",
+    "version": "1.0.0",
+    "domain": "database",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c8f0a5998baee36d8ccf8a0d40af6c824218b36f57a7acd2b6e923a6ecf1d90d",
+    "file_sha256": "c7e36124d6aa35759628091adbc956c2645fb3c162bac2335f0e6ca0a4878edb"
+  },
+  "sec-01": {
+    "id": "sec-01",
+    "kind": "technical-skill",
+    "title": "Security Fundamentals",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "950f50aef1671470d07b6e19d528c2caac496ef8db7df2dc9b6e7b840f59cbd9",
+    "file_sha256": "cb0929584a25cf7a28051b81661eccba4cbd6c3288c12fb4ed8ba2ffdac003b8"
+  },
+  "sec-02": {
+    "id": "sec-02",
+    "kind": "technical-skill",
+    "title": "Security Requirements",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "cbd653de9ca673cb4a31684b59cc8f110e17cdccb3945310afdc69cfd15cab41",
+    "file_sha256": "817f18530c96901e5ade0abc1124d4da1e18e7ded59ba38a848e558319c5cf89"
+  },
+  "sec-03": {
+    "id": "sec-03",
+    "kind": "technical-skill",
+    "title": "Risk Assessment",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e604d7aa79f72f305c23807ce5d815dfc3ba52dad7874d359fdf132ad2e9dff5",
+    "file_sha256": "3424c32c4a744b7c00290fa595f60b8ee2c9319c3382703e3ba79f1dfaea0175"
+  },
+  "sec-04": {
+    "id": "sec-04",
+    "kind": "technical-skill",
+    "title": "Threat Modeling",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "75d42a4e365d6186ba97cb286285adcd6402a324c3c806c951a56d4b2efc4261",
+    "file_sha256": "be713f7599601ee57c8e0d3c251aec7d6c1110177393020d3b8ae05f8a4849c1"
+  },
+  "sec-05": {
+    "id": "sec-05",
+    "kind": "technical-skill",
+    "title": "Identity Management",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c989051a09af284f24bbcf3a6a01837f68c443800e1f1c92d745604ed31d8d5d",
+    "file_sha256": "2a044b8a2dd715f8a5514105d8e98cc3b402675b8bfae8d1ee358f31c0967e25"
+  },
+  "sec-06": {
+    "id": "sec-06",
+    "kind": "technical-skill",
+    "title": "Authentication",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "68bf608c560b5df9d0235cc57395a5991315c6d397e5a8238f362dc426382272",
+    "file_sha256": "0c86ad250be32d17c510c9f705a921da6809c9b25a6d255c363a4eec66f97c18"
+  },
+  "sec-07": {
+    "id": "sec-07",
+    "kind": "technical-skill",
+    "title": "Multi-Factor Authentication",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "f446681bc5e5a585c5f29def1690f6a3b4c817e57480257b1724c2b167fa77ef",
+    "file_sha256": "261902bd3bfd5a45329d37a442d7642534e2be0cdaf8666adee5d8a3d1fdef86"
+  },
+  "sec-08": {
+    "id": "sec-08",
+    "kind": "technical-skill",
+    "title": "Federation & SSO",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "8be4fcce486397c4cbd4e64922f2beaa41af136e0ab487497bbef8bb36218f7f",
+    "file_sha256": "4d6e59b48a6e5840e464ed482fbc1c3603af6920b47c80db3982d14e924dfd89"
+  },
+  "sec-09": {
+    "id": "sec-09",
+    "kind": "technical-skill",
+    "title": "Authorization Models",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "482448c6c702f19297d2afb2b59d08b6ec2c3887c9371a9dd9cea2028dcac0cd",
+    "file_sha256": "a38a0cdc9afb6951536b988b9584c691bc2a62cb48b2798dd52b5a744bc92482"
+  },
+  "sec-10": {
+    "id": "sec-10",
+    "kind": "technical-skill",
+    "title": "Permission Management",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "412c23a1454cc030f0ac86cab612c5d1165783ab00f43f02b9ed001fd2ed964b",
+    "file_sha256": "9dd5ba0499a1146fddc4ba218aa17af24c9918527a66350af8cde58b4b15f052"
+  },
+  "sec-11": {
+    "id": "sec-11",
+    "kind": "technical-skill",
+    "title": "Resource Ownership",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "1c3c7f44c6dd7fcaa77327d8eb32d946e67abac6e849d6ecdc49810bcc5122f5",
+    "file_sha256": "a9b5e2b526d3ad3d98ba41e5290a3a67b4f584a0539490888e58b04718bb015a"
+  },
+  "sec-12": {
+    "id": "sec-12",
+    "kind": "technical-skill",
+    "title": "Privileged Access Management",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "fd51ae2f2e626dd89dabf81816af63491d75fe9e45e7a0599a3a349b869179ba",
+    "file_sha256": "8938bf07294422ea68106876143dc3f6b0c786581158de81d67c4349fe400421"
+  },
+  "sec-13": {
+    "id": "sec-13",
+    "kind": "technical-skill",
+    "title": "Session Management",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "bca9b2268555adee2b0725d197447cd0319ca1e6888272e617b8a3ba3f73d02c",
+    "file_sha256": "c5c689ba7e32371aa9e9ce82596782f84803bb50e9b358db10d3051bba47b037"
+  },
+  "sec-14": {
+    "id": "sec-14",
+    "kind": "technical-skill",
+    "title": "Token Management",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "bf6337283fd7604f0cbca0a4064fbd31daf9b76e6830eb3e5ec7320c2e90731a",
+    "file_sha256": "6e565cc4f766d600e81172f9f74189af8e1631e4ca2029e8cd67e0facfc1598a"
+  },
+  "sec-15": {
+    "id": "sec-15",
+    "kind": "technical-skill",
+    "title": "Credential Protection",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "04b9b71ae8d12a3b3489a5357365d24ca3807034548eb7571bc825b6e2011032",
+    "file_sha256": "8542009cc0713430e33a76ebdcc5da0edd13a5200d0b4cc4203113863a46b1df"
+  },
+  "sec-16": {
+    "id": "sec-16",
+    "kind": "technical-skill",
+    "title": "Account Recovery & Revocation",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "68607c42e8adf7146fc2973e453bf0c0b194fdfccd3672c72350c4157df877bf",
+    "file_sha256": "25b71848698cc18d5c08d5a791841f305a3460f1d8e5f827ccacc102e8764cc9"
+  },
+  "sec-17": {
+    "id": "sec-17",
+    "kind": "technical-skill",
+    "title": "Input Validation & Output Encoding",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c50842bef9f9a66ca8f542de01a3f3ff395d1ce4b1a1dac3ec7d4ca959a13be4",
+    "file_sha256": "6cb03e22713db5ca4b8299f495a6ff80726f869483679506c625d43503270fbb"
+  },
+  "sec-18": {
+    "id": "sec-18",
+    "kind": "technical-skill",
+    "title": "API Security",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "dca6604319e57a4b53162108cec0e77657c816353eaafd819ef5063d106ce6ba",
+    "file_sha256": "7d35cf98f22aae811fe42a8bde54722b8571a5accd4477db28cc674f34fc7399"
+  },
+  "sec-19": {
+    "id": "sec-19",
+    "kind": "technical-skill",
+    "title": "Abuse Prevention",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "8d9b4c2144f491042638ca1995ccef347251959da94fa6ce23dc5c4f3a18b87f",
+    "file_sha256": "878061d8f86a76cdc20823bc54ffa3ae6778104f2d75a413a42a09ec701cd655"
+  },
+  "sec-20": {
+    "id": "sec-20",
+    "kind": "technical-skill",
+    "title": "File & Content Security",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "d806e10b8bee2d09987ee3f2bd206d0abf229ffb73f2491e167b99eab13fedad",
+    "file_sha256": "a3bdf1c943f0bdc443c3091131a93b696690d0aaa0498a606bb304019a038c8c"
+  },
+  "sec-21": {
+    "id": "sec-21",
+    "kind": "technical-skill",
+    "title": "Browser Security",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "4e756f197c736a0ce2473aeb54dc3885eecb30ac437ac3e1841a835441d71836",
+    "file_sha256": "48bf5e233fd4ec3750dfdfaeb3c2a9a175585df715e5a27f0d8c0a724d5884e1"
+  },
+  "sec-22": {
+    "id": "sec-22",
+    "kind": "technical-skill",
+    "title": "Client-Side Data Protection",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "7102054c8be1814407d1bb4524d418b35698ca4e2061b667de73a4960e0cb63c",
+    "file_sha256": "58c6faf189e091c1ded97e83c7f0d0e1be403689e568cf57b16b4d81e34c20c7"
+  },
+  "sec-23": {
+    "id": "sec-23",
+    "kind": "technical-skill",
+    "title": "UI & Interaction Security",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9ce201f9927f66a407adf0b7a48c34000363f7598fad872630b694db732d291d",
+    "file_sha256": "e637e9f032557b4acdeca7a9cbdba6891ff4b070247a7a9a4a0d5953f54a17a5"
+  },
+  "sec-24": {
+    "id": "sec-24",
+    "kind": "technical-skill",
+    "title": "Third-Party Client Security",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "1ccf26038310960633e7c9f5afd2fcc1fe6034685a8d7f0f9bb3adc875dc614f",
+    "file_sha256": "064d70c8e5573a5dccf5b2266de96f5406e15e8f9c1f6d21fd99083cbdac937a"
+  },
+  "sec-25": {
+    "id": "sec-25",
+    "kind": "technical-skill",
+    "title": "Data Classification & Handling",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "53d9e8ae73ec276649c867f3448802ae0090d47032bf630a5b36c209b8c3674d",
+    "file_sha256": "9c2d9e9d5286f22700983172ae651b36a84d69e3ce7ecac52ebd855388ce844d"
+  },
+  "sec-26": {
+    "id": "sec-26",
+    "kind": "technical-skill",
+    "title": "Encryption & Transport Security",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "bc495c479750e1216fd6d4593f0c5b1f168f712d1a13207092ef823f00217033",
+    "file_sha256": "7eee894196d402fcc133ce2b1a42efba1cce0402d737a40ca1fabb70fb0a0f01"
+  },
+  "sec-27": {
+    "id": "sec-27",
+    "kind": "technical-skill",
+    "title": "Key Management",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "72363d2c69614b1700d921711926456932e6e48a96347c432d4af5cba49b0cb2",
+    "file_sha256": "9b1aa2d3fbc06344fefa21f42c08f0f0681b9e81e5e197928872535d7fbaf1c8"
+  },
+  "sec-28": {
+    "id": "sec-28",
+    "kind": "technical-skill",
+    "title": "Data Masking & Pseudonymization",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c1f37ecf129f754a921bed253a5040769655f9b5be05ae4baebb4cc3e65d203b",
+    "file_sha256": "c70de4a426797f4d809ceb0977f7c1bfa4c44776eb806ebf12184e2e42308a83"
+  },
+  "sec-29": {
+    "id": "sec-29",
+    "kind": "technical-skill",
+    "title": "Personal Data Inventory",
+    "version": "1.0.0",
+    "domain": "privacy",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "805fd45be060aa72b14298d8c3c52a251d5d886f492b2b6ff1d3d5be5a93a280",
+    "file_sha256": "9abea2b25f2b77f8858de25b13bc9fcd9810fa77dc3ca112780719185a07ced2"
+  },
+  "sec-30": {
+    "id": "sec-30",
+    "kind": "technical-skill",
+    "title": "Purpose & Data Minimization",
+    "version": "1.0.0",
+    "domain": "privacy",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "6a9cbae172d94f99a48fcbccd38a1da03d734fd93ebbc42fb8b254842ea762ef",
+    "file_sha256": "adf1c4b963bf80082c48502d570dc4ee50d568803ac610ce4a805ebdb353813a"
+  },
+  "sec-31": {
+    "id": "sec-31",
+    "kind": "technical-skill",
+    "title": "Consent & Preference Management",
+    "version": "1.0.0",
+    "domain": "privacy",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "394ff39201f1127e5818c4c3a6e2b50e5c5810664ce13d0a55083108de873a31",
+    "file_sha256": "2cfdf23d305820575a30fbccd549b4440355e62a4daeb39432964232300337f5"
+  },
+  "sec-32": {
+    "id": "sec-32",
+    "kind": "technical-skill",
+    "title": "Data Subject Rights",
+    "version": "1.0.0",
+    "domain": "privacy",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "fb7f2166d6bfc929c00ad5c5db573276b377c977cca2f3a1e07c79ca99375670",
+    "file_sha256": "998d83fee40f91350cca0604acb57df85ab61a80dee9fcd9a81e01c5b5595702"
+  },
+  "sec-33": {
+    "id": "sec-33",
+    "kind": "technical-skill",
+    "title": "Data Retention & Deletion",
+    "version": "1.0.0",
+    "domain": "privacy",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "5bcf1adfb8fe7f1eb5ed345112b309002976ed164e404b04dd649f0f088d79bd",
+    "file_sha256": "f91e2628729ea6c0f49ac6db73f0a07588819847ade66893c7e411dd399446b4"
+  },
+  "sec-34": {
+    "id": "sec-34",
+    "kind": "technical-skill",
+    "title": "Data Residency & Transfer",
+    "version": "1.0.0",
+    "domain": "privacy",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "0c0aaf7963643f273e53d1534c6da8da2cc839ddc9d922f43fe2b7c5a4a5857b",
+    "file_sha256": "c546e01b1e0bbe0f94b942ab617dfae3a69ce29be6429920fa72a4bf64ae9d11"
+  },
+  "sec-35": {
+    "id": "sec-35",
+    "kind": "technical-skill",
+    "title": "Regulatory Compliance",
+    "version": "1.0.0",
+    "domain": "privacy",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9099bf2b49b4f88c627d40f4b21d716a95c351273a6572fa3d3e6ffe689b6b03",
+    "file_sha256": "909372f8031cd1bbf53387748af0b72edaa171d264f902b85ea09b237e68ec68"
+  },
+  "sec-36": {
+    "id": "sec-36",
+    "kind": "technical-skill",
+    "title": "Third-Party Data Processing",
+    "version": "1.0.0",
+    "domain": "privacy",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c1ccb9e203f21f174ba979eea722b3662668eebc9f286bcd4114b536383f7b8f",
+    "file_sha256": "dd4c82cce0f818315e64ad8d328a96303f4684ecc8ceece4c3d3f61f00abfb27"
+  },
+  "sec-37": {
+    "id": "sec-37",
+    "kind": "technical-skill",
+    "title": "Infrastructure Security",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2d1db714dd1ae55ee63fce3c98e647ae06aff9b39b58e2b09fd958039e9600b6",
+    "file_sha256": "7624a19c1bd6a32743da3a21d004af3e2572fc4ca36af18bdf3a208dcec372b9"
+  },
+  "sec-38": {
+    "id": "sec-38",
+    "kind": "technical-skill",
+    "title": "Secrets Management",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b500a210e3c2a941651f47de191a2c6de91809e8ce92413acb698557fde8459f",
+    "file_sha256": "18276bd39568a3ae50fcb7495dbdff651dc88cb1f812afe1b4c19fddb99c3dc9"
+  },
+  "sec-39": {
+    "id": "sec-39",
+    "kind": "technical-skill",
+    "title": "Environment Isolation",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2d4e962c5df09051fe126f5539977c0b58e8ec11d64dcdd9393d6dd2f4096b91",
+    "file_sha256": "218e2d51a005db6d720019959827eddf466ab286f3c69a61ce83429cfc120e1d"
+  },
+  "sec-40": {
+    "id": "sec-40",
+    "kind": "technical-skill",
+    "title": "Secure Configuration",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "7647b0bc3eeba89aa913ef6c194dae7bc156de8956175cad2f1500ca2f87a064",
+    "file_sha256": "a298040be63fe13a2da3b97249d4bf5c5bd27b49beaeadfbc31df4b971c1ac2a"
+  },
+  "sec-41": {
+    "id": "sec-41",
+    "kind": "technical-skill",
+    "title": "Secure Coding Standards",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ec6eba2933de8a1723b32791aec1eae45b3874720cd739a245adb5d783dc9337",
+    "file_sha256": "e48c0132764f6b3a8e8b511c306115e536bd4ade877a68f1ffd5ffa91f9dac1e"
+  },
+  "sec-42": {
+    "id": "sec-42",
+    "kind": "technical-skill",
+    "title": "Dependency Security",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "0c6f40c895ceeabeab18b8068afc74958255e812ecfee2c5924f2045552c0ea7",
+    "file_sha256": "f8fb40d77fd87e0a4e1b857b877503d63a3ba7f9312aafb2fd3d8f21a9152afd"
+  },
+  "sec-43": {
+    "id": "sec-43",
+    "kind": "technical-skill",
+    "title": "Build & Supply Chain Security",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b296fdcc34cb1698095eea20e5db7a5f2e75bdd8b691066c309395bd83da98f3",
+    "file_sha256": "f42a52c2de8ec152590c97d9b5ef274c337568a5a17cc6b8b495ab3f85dc77b3"
+  },
+  "sec-44": {
+    "id": "sec-44",
+    "kind": "technical-skill",
+    "title": "Security Testing & Verification",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e6256cb2d4ae5f838515cdc47d11779b64064867ea6879bea674ae787af802ab",
+    "file_sha256": "f39efdfe2f8dae45abf151a4e3a9a44f89c2806ed7308dca6202c6a3cbe961db"
+  },
+  "sec-45": {
+    "id": "sec-45",
+    "kind": "technical-skill",
+    "title": "Security Logging & Audit",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "91acbfb6467dbb8af5a75cacd027a9c4c048be0d19843bc3bdec23f3d9249a6d",
+    "file_sha256": "094ea1f87e2e49843ec9a5c757e36f7afabbeb3d251845afb17ee0f1bed8c6a4"
+  },
+  "sec-46": {
+    "id": "sec-46",
+    "kind": "technical-skill",
+    "title": "Security Monitoring & Detection",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "17f0a758b4559ef3fb5ff78a2726ffea6e9cfb721ba2d06f02c12dafb6d92d2f",
+    "file_sha256": "54eb8c9a1bc3d5e583514358452f56c81aa04a03ebf6c1208f98075879502383"
+  },
+  "sec-47": {
+    "id": "sec-47",
+    "kind": "technical-skill",
+    "title": "Incident Response",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "3500f17135e1582bf4ede45434e05eb9924054b387f243149a9d8639578e3483",
+    "file_sha256": "70f9109acb1586c3ecb471f8b42ad73ae72d9866ecc2b5d7d261e55dbb4d45db"
+  },
+  "sec-48": {
+    "id": "sec-48",
+    "kind": "technical-skill",
+    "title": "Security Maintenance & Continuous Review",
+    "version": "1.0.0",
+    "domain": "security",
+    "groups": [
+      "security"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "893091f0fc6e913a0f5efb382d391f47a3196b52176d530effa6b3b7ba55c47f",
+    "file_sha256": "9f8cf73f565931c7d80a5f85c0d962927cd30a0e91e64607eaa28a9cfb3ce9cd"
+  },
+  "architecture-01": {
+    "id": "architecture-01",
+    "kind": "technical-skill",
+    "title": "Architecture Fundamentals",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "0cb6c06a3fbc2c432d90189050c643b8e65baef5d920e95fb10a953b6320fd5d",
+    "file_sha256": "2dc28303983dc782aec56a297902e97be93138e079ffa7b8102647dd50c4f6ce"
+  },
+  "architecture-02": {
+    "id": "architecture-02",
+    "kind": "technical-skill",
+    "title": "Architecture Styles",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "f4663109528c7c77ee3037e6dbb7177d50e76eedb5000df76cfef24b62768bd1",
+    "file_sha256": "28aade2c35a279f68e14983943154100f1406f198a21379fc4b4e7124de104cf"
+  },
+  "architecture-03": {
+    "id": "architecture-03",
+    "kind": "technical-skill",
+    "title": "Architecture Patterns",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9e687a4d0c78383d6eacaf0d0d2b7cba22843f5a1ff1c55c0a2a7b84d0aed35b",
+    "file_sha256": "293f8fbd69dfc85dd4d686987498c99ab196d9c07fdd35d6a8a8ee8ef6c16929"
+  },
+  "architecture-04": {
+    "id": "architecture-04",
+    "kind": "technical-skill",
+    "title": "Domain-Driven Design",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "49f7cec91a3425d251d3a1bc08fa7ac2a0b8f89ac07d348e7930b69318e5220b",
+    "file_sha256": "ee8e0d013af433ed1dce3fc652ac657209459a4830928b3c55ceb00186193d1d"
+  },
+  "architecture-05": {
+    "id": "architecture-05",
+    "kind": "technical-skill",
+    "title": "Design Principles",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "cd7f432a03e7e9f61c106a5f13d3217e510df573aad79f2fbca310601ad34f7e",
+    "file_sha256": "4275966a1562a668636bb8ecd16c2bf111bbf9281e9b103fbd3a309222a3847b"
+  },
+  "architecture-06": {
+    "id": "architecture-06",
+    "kind": "technical-skill",
+    "title": "Design Patterns",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "87b27f4bded6a8501d1e4e351ee7926bc6c661355d5676df2cec008203d86a81",
+    "file_sha256": "56d12d204d3a90e426c58439f677455901a915a1d525002696a02e1df4eff2e9"
+  },
+  "architecture-07": {
+    "id": "architecture-07",
+    "kind": "technical-skill",
+    "title": "System Decomposition",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "4fa540886a00c8e3af871a5412485ee94c4593dcfe716a6e795e43f055db1a7e",
+    "file_sha256": "ffdf8a406a16e85bedd614f7acaf4f24167bdddfa646c657c4a9732dd5abca7c"
+  },
+  "architecture-08": {
+    "id": "architecture-08",
+    "kind": "technical-skill",
+    "title": "Codebase Architecture",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "cf63c6606e550759b8594aeb1afc53a414c262ab131cea2ccf0ca8bdd155e98d",
+    "file_sha256": "f199df0ef5dfc74a9922a3f659610f0d4daaeb0c47c6f97726f992720ff298d9"
+  },
+  "architecture-09": {
+    "id": "architecture-09",
+    "kind": "technical-skill",
+    "title": "Dependency Management",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "cc0b4c6652e2c0b15b5ddef422a2365cedad16b54d4833e9405df38999ddbf79",
+    "file_sha256": "ef658dbc671d6700fad1dba187945e00aeef28f7ec9aa9517244b4d440f5faf3"
+  },
+  "architecture-10": {
+    "id": "architecture-10",
+    "kind": "technical-skill",
+    "title": "Communication Architecture",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "43e61734e51a9404e8edeeb66aa5187181f45ed4fd6160194baec791270c5261",
+    "file_sha256": "ee97bfd9b907efbe1bf0593576071cf11162bd0bc415c31e0f2b223d4652716b"
+  },
+  "architecture-11": {
+    "id": "architecture-11",
+    "kind": "technical-skill",
+    "title": "Data Architecture",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "62d763dae03cb2d993f57351e775036142127d896b74bb5eae1bc759b7659b71",
+    "file_sha256": "e2ada07c563edcc9d8fb9e72639d21ceacfbe8bfff8254960d53d6f1b2299efb"
+  },
+  "architecture-12": {
+    "id": "architecture-12",
+    "kind": "technical-skill",
+    "title": "Integration Architecture",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "8ccf54578795fddaa8fa9f7abc22810a3f02d0781ec2eccf3f8d609e3082bd57",
+    "file_sha256": "4e2c5023c347aad3f6fa10d30b96799c8600bee73ddf03f5917e79c90e3ca8a8"
+  },
+  "architecture-13": {
+    "id": "architecture-13",
+    "kind": "technical-skill",
+    "title": "Event-Driven Architecture",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "35a4ada579d0f1e158f3b8181011e76aca528238e19e9d0b212b20c54c80b4cb",
+    "file_sha256": "4d9dbd779458c13c7584532eb3c695822519835c33b1078c74a5bdbfb973bcb3"
+  },
+  "architecture-14": {
+    "id": "architecture-14",
+    "kind": "technical-skill",
+    "title": "Scalability Architecture",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "36651b1820ef482d80d5fdba0480f4d74c149e9d71a623d2216441e37fbb2c38",
+    "file_sha256": "7b4092b735fc46e47dfa7bd73d7a03db8205f6ef2d140e6f5e4b909c1e049c40"
+  },
+  "architecture-15": {
+    "id": "architecture-15",
+    "kind": "technical-skill",
+    "title": "Reliability Architecture",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "efbcaec2c336a236c2804069b11a890b4ed4370ba2877ea9e2627ae0d02c0b86",
+    "file_sha256": "9194566f151e005d4d8e2ef12bc4b53a9b0b59c0b53fbb8b4ce9ca3ff962f621"
+  },
+  "architecture-16": {
+    "id": "architecture-16",
+    "kind": "technical-skill",
+    "title": "Security Architecture",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "0c5363df85b15c38cedb5e209331964c3bac56b9a18e2bff3de057974fdd4008",
+    "file_sha256": "8e57fa44fc940a517fd7b86aafcf8e738109bc7720be63e5e0c04b293d2de1f3"
+  },
+  "architecture-17": {
+    "id": "architecture-17",
+    "kind": "technical-skill",
+    "title": "Deployment Architecture",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "fa646796236c115b984d5d7651c904cbc6b98b24862c4dfa442d41e0e7e35d99",
+    "file_sha256": "d515e8f017ae69ab4c59a9ed240b72ccd50d89cddd84e10e60edc0f4b432413f"
+  },
+  "architecture-18": {
+    "id": "architecture-18",
+    "kind": "technical-skill",
+    "title": "Architecture Documentation",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e5948e3b2c963c857dacd7d66cf0ab61e748399b2b66cd4509fa00da376cb878",
+    "file_sha256": "27f4625b5e1f8042397235f0a50fbd7fdd5bbc0504808e767456a38e7555f3ec"
+  },
+  "architecture-19": {
+    "id": "architecture-19",
+    "kind": "technical-skill",
+    "title": "Architecture Decision",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "8b68f3fbc281b7933160c557eda2c030e88152e45f5c89b25a91bfeca9bb711f",
+    "file_sha256": "1ce95d73d3065992ab31553af19466dd1ab435867bb38dae77a8fe9193770c57"
+  },
+  "architecture-20": {
+    "id": "architecture-20",
+    "kind": "technical-skill",
+    "title": "Architecture Evolution",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "d251deb2bdc8391b77f09310ee3d0771c15e7c3260e8a84f4964e9a90ac0c009",
+    "file_sha256": "219e7424b256efbf435079572750343a8d454dbcfaecda782770c9cc49f7127c"
+  },
+  "architecture-21": {
+    "id": "architecture-21",
+    "kind": "technical-skill",
+    "title": "Architecture Validation",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "3156f5bbeb72c00935b09936d1de51f72d47ab8c2238bd240b6e68bf765b6a8e",
+    "file_sha256": "67b771ada9907436cf99dc11b9a682a48c97c36e229f9f6f95d5077b5c84b807"
+  },
+  "architecture-22": {
+    "id": "architecture-22",
+    "kind": "technical-skill",
+    "title": "Technical Debt Management",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "7f40cf4f2e4dc1d8837e05a02250f11f9a1672e2282451ed1ff0402b16406e08",
+    "file_sha256": "dcfdd3c99dee416fc4b5f93be2247cba88fe14a1b319ac4f7a639964c6630081"
+  },
+  "architecture-23": {
+    "id": "architecture-23",
+    "kind": "technical-skill",
+    "title": "Architecture Cost Analysis",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "d4531b14ec9b0d383974f10128e0326e2128aea1e1bffc99df088e39d256d1df",
+    "file_sha256": "031fc228656fffb45e5a688de7abde91a16b5c6195da974e3e69177c60440b83"
+  },
+  "architecture-24": {
+    "id": "architecture-24",
+    "kind": "technical-skill",
+    "title": "Architecture Fitness Functions",
+    "version": "1.0.0",
+    "domain": "architecture",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "418e098e46221d4356480a44a4e45665d6c88682fba9579bb7ec2b6679e57410",
+    "file_sha256": "b84c6202b5eacb1c88e7073526d8c1cecac5921269590785a25e68384b2580aa"
+  },
+  "testing-01": {
+    "id": "testing-01",
+    "kind": "technical-skill",
+    "title": "Test strategy",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "a839bd4e1e6fb3758c0b0b00a977a1b98cddd83e39e991fda7ca81ee562a5883",
+    "file_sha256": "0ce65dcf3adb83452f4c7650493678676e6fd48be313380274aa6d653e75cb3a"
+  },
+  "testing-02": {
+    "id": "testing-02",
+    "kind": "technical-skill",
+    "title": "Unit & property tests",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "3b8cbae601ba0cfb47bc4c3b0a0054ecfa410d7c1a125167f1bc14500c5fa94f",
+    "file_sha256": "7b07f54838d6b88ba2b7428b46c7dbb0de6fe8b1f0c69c00da1a1c2f0f6dce40"
+  },
+  "testing-03": {
+    "id": "testing-03",
+    "kind": "technical-skill",
+    "title": "Integration fixtures",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "76aa43ff329c3d76bc8ed978406072d0de585621312ebf2a83518163587f5c69",
+    "file_sha256": "e3db41405a65d4668fa500ecec792ea4518799bbf9b8bdeaa37b91c4005aab55"
+  },
+  "testing-04": {
+    "id": "testing-04",
+    "kind": "technical-skill",
+    "title": "Contract tests",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "d46bba5b4da4c98664d5259f907ca2a2c7bda1e0779c7f66bed324eb87168024",
+    "file_sha256": "1a770c231941047928d9271603ad5b9b58ae591dacf6d4bfbaea258040b7f632"
+  },
+  "testing-05": {
+    "id": "testing-05",
+    "kind": "technical-skill",
+    "title": "End-to-end",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "78792ee5dc7508ae23173dacf104fb33f2aad859da841b7f223d7a6e27e4fd9e",
+    "file_sha256": "c83562687b7f995f237549c3a6da98d4e7a5445aeef1b3ae1bbac86be5af6e31"
+  },
+  "testing-06": {
+    "id": "testing-06",
+    "kind": "technical-skill",
+    "title": "Regression management",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "481c135156b5c205c8978a8ba298dc656c3f6b6c6dae711e00d86acf8915a3a5",
+    "file_sha256": "0c4df59a836159bed0f41f487640f044a23358353ce86a8469330d26697a8bc8"
+  },
+  "testing-07": {
+    "id": "testing-07",
+    "kind": "technical-skill",
+    "title": "Flaky tests",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e8d64a2329aa764208756b08e60a9b5ba5b3a1f28e6dc2ce82f52418bccf8ee8",
+    "file_sha256": "3e43fc2f5070d242066fc292081656595121d56c4c43ef45d2a609413ee87bb2"
+  },
+  "testing-08": {
+    "id": "testing-08",
+    "kind": "technical-skill",
+    "title": "Quality acceptance",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "verification"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c7db70e3a398ae3000c5afe8c90b2ac51a1b39e78953438a954e9884754fc8de",
+    "file_sha256": "e6e235a83b54fdd2b53203c5279a9aea5b1437a83af086f8a5631aa6558c2e72"
+  },
+  "devops-01": {
+    "id": "devops-01",
+    "kind": "technical-skill",
+    "title": "Build reproducibility",
+    "version": "1.0.0",
+    "domain": "devops",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "a7b5ec041885491037f8358f00f5f3c6ab46e446278e541a83e3524633850734",
+    "file_sha256": "d61d0124ee20570ea6c9cfc86face9c091c5983c69d15d7252bd29e2a9f624a6"
+  },
+  "devops-02": {
+    "id": "devops-02",
+    "kind": "technical-skill",
+    "title": "Continuous integration",
+    "version": "1.0.0",
+    "domain": "devops",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "230f8ac9131ca75b2f94ce0f513ed78719ba3f00c52839e05ce77948f75ef294",
+    "file_sha256": "3dd55a006625a6e4d92329f2d13ba7690e409199b935d0df334ab4716fd3a01b"
+  },
+  "devops-03": {
+    "id": "devops-03",
+    "kind": "technical-skill",
+    "title": "Infrastructure as code",
+    "version": "1.0.0",
+    "domain": "devops",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9c2b76a0e583515947870f13e490dd5fb149492cf503d6e4fb10ddb6d4fcad8e",
+    "file_sha256": "1fadc7ff16c6b7906c8ec37605d8113b8ce7e5599d549196389111c1b0c9b143"
+  },
+  "devops-04": {
+    "id": "devops-04",
+    "kind": "technical-skill",
+    "title": "Configuration",
+    "version": "1.0.0",
+    "domain": "devops",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "13394578b41d175de1eb6c80359dece80a7fa55bfe2ef2f1b3e42ecd6de795b4",
+    "file_sha256": "a38afd2c5455aac0f04c7904ff44f2c14a78a55aee54d78bd94078e1c07844ca"
+  },
+  "devops-05": {
+    "id": "devops-05",
+    "kind": "technical-skill",
+    "title": "Artifact promotion",
+    "version": "1.0.0",
+    "domain": "devops",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "6f248a1478535b2a1390ecc2a218a9482fb3b606a4438ecc20d0d6b2592ed5d4",
+    "file_sha256": "10bc7d12d586d0632c8c670ad20dd67905c161388757b3f215f41fa31b6c21a7"
+  },
+  "devops-06": {
+    "id": "devops-06",
+    "kind": "technical-skill",
+    "title": "Deployment strategy",
+    "version": "1.0.0",
+    "domain": "devops",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "f08beaf1812eac86e28e50e3f8b96aaf0a1c45b4fa91583e8aab2470b4c6a05b",
+    "file_sha256": "a8c449be70f85491474139c2c43448626ac09f82f5a050abf07feeac0162e816"
+  },
+  "devops-07": {
+    "id": "devops-07",
+    "kind": "technical-skill",
+    "title": "Rollback",
+    "version": "1.0.0",
+    "domain": "devops",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "5306a763c4afb4a8bbca45e1cccd5259e85d946524494d248798c4016775ccba",
+    "file_sha256": "864a8c989d5876603440d257f1c3a3b83506e860da79b2931876e46c63659aa6"
+  },
+  "devops-08": {
+    "id": "devops-08",
+    "kind": "technical-skill",
+    "title": "Operational handover",
+    "version": "1.0.0",
+    "domain": "devops",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "9c18e3aacb00c592e122d7e746fd5ccb959b2067efb414e3f5dbcf48cca4412f",
+    "file_sha256": "b0f7c6e9d4aba93f7a166ab0e7035ed06d632472042e25bdb8a4fed6388f4d69"
+  },
+  "cloud-01": {
+    "id": "cloud-01",
+    "kind": "technical-skill",
+    "title": "Service selection",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "d9c043c8ada8aaf3793ddd87d56a182f56cd6b2746ce6e339aa65cf7c1a1504b",
+    "file_sha256": "33c95fe23333c196c5d6e605cca8a74806a510f9c50a22ce7b78270a92100057"
+  },
+  "cloud-02": {
+    "id": "cloud-02",
+    "kind": "technical-skill",
+    "title": "Region & residency",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "7f9f261730dc4c978261e23822a17128a7604924fba486a5deefadb31e9e188a",
+    "file_sha256": "0d0b58ec5edddc5b7a733f2b71bc16a6fd0477f9ba78cb437084da11d7a698eb"
+  },
+  "cloud-03": {
+    "id": "cloud-03",
+    "kind": "technical-skill",
+    "title": "Identity & tenancy",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "0ba4b952adbe7312ae0247e68a42c34d3aa7cd9fa63465f40ee147595a63e2fb",
+    "file_sha256": "0710b5e449819eea3da73b02ebcc1da53bc3b6fa8fcd1010d59e7cd3da1953e8"
+  },
+  "cloud-04": {
+    "id": "cloud-04",
+    "kind": "technical-skill",
+    "title": "Network topology",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "a415ec1f7102be80a63297d98f2fd1f5e91b575bd7fe9bc42c7b124b3cb2ce2c",
+    "file_sha256": "e4207807f5169b9985ece18c42408b439638e708aa1417f76b780e7d1fad9a34"
+  },
+  "cloud-05": {
+    "id": "cloud-05",
+    "kind": "technical-skill",
+    "title": "Capacity & quotas",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "be6d0655d2ed3fe421be32c6bc228c2ce583f2008bee3d90978b74e11fce8813",
+    "file_sha256": "edbd22bd37afd54e87aa61404a9af76b9be59bdf70d84c1d00ac7dd5cfab0453"
+  },
+  "cloud-06": {
+    "id": "cloud-06",
+    "kind": "technical-skill",
+    "title": "Resilience",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "95b9dd0e000907fae306d71fbed81930584657e3bd2e083c09e3d8c69d847299",
+    "file_sha256": "7074b11d9aba5411ead933720122c766679d42069d08ef1aa3a4e57fbec0b012"
+  },
+  "cloud-07": {
+    "id": "cloud-07",
+    "kind": "technical-skill",
+    "title": "FinOps",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e4aab58546f1ab1ba66e0b62fceaac936b4ab2902224bfd2221a57f7e9082c30",
+    "file_sha256": "29139c93e84ab686c6eb8e7692fe981740f351c0794511759ebfc71665123675"
+  },
+  "cloud-08": {
+    "id": "cloud-08",
+    "kind": "technical-skill",
+    "title": "Portability",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "config"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ab560a6c4a2c2ddbde48b954419d38f353e238dc1e828898fca13da18d4211fa",
+    "file_sha256": "1206ff42064dcfedaaa2fd201ceaaa11f5351b9e4f1b7f870eb8d0315759d600"
+  },
+  "sre-01": {
+    "id": "sre-01",
+    "kind": "technical-skill",
+    "title": "Service indicators",
+    "version": "1.0.0",
+    "domain": "observability",
+    "groups": [
+      "monitoring"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "cfc87fcb3c6edfc73b33ffd70dff6cc2c30b7355040311d7a11cec5d5936c0f6",
+    "file_sha256": "9b97a3831647b35bc79c8fa4c9d6e7ac779dadf661d609090c2029f4038ef5b5"
+  },
+  "sre-02": {
+    "id": "sre-02",
+    "kind": "technical-skill",
+    "title": "Objectives",
+    "version": "1.0.0",
+    "domain": "observability",
+    "groups": [
+      "monitoring"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "15bfff17efbed1d136ff6d00ace4992767090bfb3125c5bbea711279cabf746d",
+    "file_sha256": "6391637a825ecbca40526832b3ca965cd7fc0d2fb6cdbc8623600088f382aeb7"
+  },
+  "sre-03": {
+    "id": "sre-03",
+    "kind": "technical-skill",
+    "title": "Error budgets",
+    "version": "1.0.0",
+    "domain": "observability",
+    "groups": [
+      "monitoring"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "82cdaf3f2838f50dc1fe83449c967d1c58a1a08ee1b75226683462220341379a",
+    "file_sha256": "45bb97626b410aef0ebe9f4c4849f57211a48147241249408f4dc24972514fba"
+  },
+  "sre-04": {
+    "id": "sre-04",
+    "kind": "technical-skill",
+    "title": "Structured logs",
+    "version": "1.0.0",
+    "domain": "observability",
+    "groups": [
+      "monitoring"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "f8616458ae9a74e66ccf14a1a60943d48e3d3378723ba0d3580553797fbfb5fb",
+    "file_sha256": "4323f7ca576fce405407e060172177f2f17a3c4bd8ec8c2240298ffcc15cc899"
+  },
+  "sre-05": {
+    "id": "sre-05",
+    "kind": "technical-skill",
+    "title": "Distributed traces",
+    "version": "1.0.0",
+    "domain": "observability",
+    "groups": [
+      "monitoring"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "886af4f3df24fb113701ebb73cec16c37e25091f6c8dd308bdb4469581f41c96",
+    "file_sha256": "085c8b7ef7ada7342189ba058737d64f470ccb76fbc242f258e07babc362dbe0"
+  },
+  "sre-06": {
+    "id": "sre-06",
+    "kind": "technical-skill",
+    "title": "Metrics",
+    "version": "1.0.0",
+    "domain": "observability",
+    "groups": [
+      "monitoring"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "071f98cdd6c22c435fa22fa969302bbe68aa3878c5254cab4f6ee7db80866936",
+    "file_sha256": "c674473956d5ab7ed18ac00fca04aa86652865f022738ea7c63625d2ac43a284"
+  },
+  "sre-07": {
+    "id": "sre-07",
+    "kind": "technical-skill",
+    "title": "Alerting",
+    "version": "1.0.0",
+    "domain": "observability",
+    "groups": [
+      "monitoring"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "14ef0dbb34a9d6cbaff924109b53335e85cb181d5488625ea6db2991f3ff6cac",
+    "file_sha256": "83281d3f12713f9e947b4abfb2ba1cbaa1cb49a731ba5d06b6c0c31cf6ddbd3b"
+  },
+  "sre-08": {
+    "id": "sre-08",
+    "kind": "technical-skill",
+    "title": "Incident review",
+    "version": "1.0.0",
+    "domain": "observability",
+    "groups": [
+      "monitoring"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "0422f756811ccc68e299d75097dbf9fa2247b53f5031b5a7181eb832b0e3e614",
+    "file_sha256": "5cb22e51237f0618ca9352efde1ea4f0960ff0fcfa77f9b946e8b31b5c0772e5"
+  },
+  "design-01": {
+    "id": "design-01",
+    "kind": "technical-skill",
+    "title": "Discovery",
+    "version": "1.0.0",
+    "domain": "ux",
+    "groups": [
+      "ux"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "24b312e9c338198553982a3666bb6786be29df3750c5df1272320d69fb887d73",
+    "file_sha256": "2d71c017c31a55921f89844fc8c821461cc4b60177778c1335087304145bff49"
+  },
+  "design-02": {
+    "id": "design-02",
+    "kind": "technical-skill",
+    "title": "Information architecture",
+    "version": "1.0.0",
+    "domain": "ux",
+    "groups": [
+      "ux"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2f1d6b6a2c0532c938888a6ff8d6ce071ecaed2b47c479b6f3e8b0fe36f0fb64",
+    "file_sha256": "aba5cf47d490049030956821d3930ab3f7967829a3a3106364afb1f3ba8f7112"
+  },
+  "design-03": {
+    "id": "design-03",
+    "kind": "technical-skill",
+    "title": "Task flow",
+    "version": "1.0.0",
+    "domain": "ux",
+    "groups": [
+      "ux"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "8f21f3c4c4231abb9dcd4fddc2e2f194b691fcf161750a63a4bb1a654775ee43",
+    "file_sha256": "cbc71d96641fb63e8a1289db19216a4e784e35faa95d66dbf535e23af3af40c8"
+  },
+  "design-04": {
+    "id": "design-04",
+    "kind": "technical-skill",
+    "title": "Interaction states",
+    "version": "1.0.0",
+    "domain": "ux",
+    "groups": [
+      "ux"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2b4db42b50c73f905d2d7fac42f46f620d52c6d2e8c7f14586d81c932edd6d68",
+    "file_sha256": "07007f1745741f6f5935675a7d4b08683c3b92f5deca692b3d86da1b665e305c"
+  },
+  "design-05": {
+    "id": "design-05",
+    "kind": "technical-skill",
+    "title": "Design systems",
+    "version": "1.0.0",
+    "domain": "ux",
+    "groups": [
+      "ux"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "16228583d30ad9d816f28d04938a270b4e786c3d72f47e8f06d6bcd77a21b9a1",
+    "file_sha256": "816192408697abe58c9084516539aaa1768e9de6120324ef78dd7911cefc923c"
+  },
+  "design-06": {
+    "id": "design-06",
+    "kind": "technical-skill",
+    "title": "Responsive design",
+    "version": "1.0.0",
+    "domain": "ux",
+    "groups": [
+      "ux"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "f16a8b63f6c76448628b4c29d7c92d5265be7426e07d378aebd52505d6e7dcd5",
+    "file_sha256": "1fdfe8b1da70cebbd09f8e05c805061a3a600f1d19bab1754ebde74d792d6f0c"
+  },
+  "design-07": {
+    "id": "design-07",
+    "kind": "technical-skill",
+    "title": "Inclusive design",
+    "version": "1.0.0",
+    "domain": "ux",
+    "groups": [
+      "ux"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "530390f6cc19ddcedb174bfd6cccf8191f61aa0445e42aca39fac5f9d272935a",
+    "file_sha256": "b313f0c613111726f7888afe4e8b37e1f26a3bc3ac8b751fc256e2760be7e52e"
+  },
+  "design-08": {
+    "id": "design-08",
+    "kind": "technical-skill",
+    "title": "Handoff",
+    "version": "1.0.0",
+    "domain": "ux",
+    "groups": [
+      "ux"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "61591ea0de7e0c67aa3ee29b5f8740ba336e3df7251d0fa1a151a1dd6f7a83c8",
+    "file_sha256": "02c45cb1426fb29ab848d948df8d156e720dcb51fcecd0c6b599bb6177065627"
+  },
+  "mobile-01": {
+    "id": "mobile-01",
+    "kind": "technical-skill",
+    "title": "Platform selection",
+    "version": "1.0.0",
+    "domain": "mobile",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "db8900712cbd88c37543fe57ab4f89bdde6c3ae59894f95ee46d6c1925a95da2",
+    "file_sha256": "7f9ca73ba679d85f106463f66bccdca3cc805785b12bebb8d966209a02183e09"
+  },
+  "mobile-02": {
+    "id": "mobile-02",
+    "kind": "technical-skill",
+    "title": "App lifecycle",
+    "version": "1.0.0",
+    "domain": "mobile",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ef881735f7aa38ae56655dba6b9988e4c1d9888348cebeecfc06bb47b08f39dd",
+    "file_sha256": "003b0ec4dc1a7bf5393189fe3049ef63d47f53837018a7e1648902fe599810d8"
+  },
+  "mobile-03": {
+    "id": "mobile-03",
+    "kind": "technical-skill",
+    "title": "Permissions",
+    "version": "1.0.0",
+    "domain": "mobile",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "963fbc541ef76832b3694396e3e53c748f1f15bb5e7ef587de6e025e9cff6cf1",
+    "file_sha256": "b11bbac0cd2c1dc2be25cc352a3a05029f7903cd238a2786cc43fc073ddf765f"
+  },
+  "mobile-04": {
+    "id": "mobile-04",
+    "kind": "technical-skill",
+    "title": "Offline sync",
+    "version": "1.0.0",
+    "domain": "mobile",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b6b7e97947e5d4848fca3f142dbcad9f027ec8ff8de6439a7cb40cb8b1edaf32",
+    "file_sha256": "0c17e8defaaf9832f1ceb07c94c9012d72d729937f40da5ef50a25420320e4d0"
+  },
+  "mobile-05": {
+    "id": "mobile-05",
+    "kind": "technical-skill",
+    "title": "Local storage",
+    "version": "1.0.0",
+    "domain": "mobile",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b87824e8c39ea94d360e71fbe0923aa5e51cedd0b598ed498d05fcdeb4812084",
+    "file_sha256": "0b356b1a410de153004f2d0d6652d324a4e561301819cd37d24b05c2748f8b29"
+  },
+  "mobile-06": {
+    "id": "mobile-06",
+    "kind": "technical-skill",
+    "title": "Deep links",
+    "version": "1.0.0",
+    "domain": "mobile",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "6c77f8e8e880d8c146945a003ae1cf526e8c5d6abfb2e808394d3baa618faa33",
+    "file_sha256": "5e802209203390fcf7654d33257869927f8beda723ffca8894768536b11b17ef"
+  },
+  "mobile-07": {
+    "id": "mobile-07",
+    "kind": "technical-skill",
+    "title": "Device performance",
+    "version": "1.0.0",
+    "domain": "mobile",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "3ebfeb90d2d3859ba3b64446322a2a1b35abab3ca1e266004884d37b36872d0e",
+    "file_sha256": "2061a4c4c2cfc9c7dedb6caae8c46d7f95e8961a6158cc3c5b8e3e8f945ae21b"
+  },
+  "mobile-08": {
+    "id": "mobile-08",
+    "kind": "technical-skill",
+    "title": "Store release",
+    "version": "1.0.0",
+    "domain": "mobile",
+    "groups": [
+      "ui"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2ad97a3ab5e0fae06cbb6b2a97c201201c47d44db0fc45562f0c9ad2d7e1ec6e",
+    "file_sha256": "0259bcc28f2598de99ec741ca21c24512fa634ad6a4c5ee9cfcf8a94545968f5"
+  },
+  "api-01": {
+    "id": "api-01",
+    "kind": "technical-skill",
+    "title": "Protocol choice",
+    "version": "1.0.0",
+    "domain": "api",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ca34f175e0d23857303907f944cf665c21078fbb1075ec53fd167170af411768",
+    "file_sha256": "b6a30842879f02b80af650ad6de8c14c324047b43448e6663ea7663b3263b546"
+  },
+  "api-02": {
+    "id": "api-02",
+    "kind": "technical-skill",
+    "title": "Schema design",
+    "version": "1.0.0",
+    "domain": "api",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "dfbc00c79046c683766c83316790467e16153e1db1da190422e0885294bc9a56",
+    "file_sha256": "0b13fee725176474faf33b3893dc590b6939e8fb5f406b2f6985f98f90036040"
+  },
+  "api-03": {
+    "id": "api-03",
+    "kind": "technical-skill",
+    "title": "Error semantics",
+    "version": "1.0.0",
+    "domain": "api",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "4742702afb9203e3dd5b0844039aebd515ef672605dfe91fb73dd2d28e810b9e",
+    "file_sha256": "c28466a931323fc98d3f076ac79523912a014ab3b319cf5de3b39543db9ed783"
+  },
+  "api-04": {
+    "id": "api-04",
+    "kind": "technical-skill",
+    "title": "Pagination",
+    "version": "1.0.0",
+    "domain": "api",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "1a3683e22a2ed31708fca6aad8c0f64567d5a04a1345ae917feee05ff80bb306",
+    "file_sha256": "4f787765e227f5bee9a41e6c32a88dde35e59824dabd2c7ec04ac0e48caabe2d"
+  },
+  "api-05": {
+    "id": "api-05",
+    "kind": "technical-skill",
+    "title": "Idempotency",
+    "version": "1.0.0",
+    "domain": "api",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "12943cead446b81b08894f06abf25a9120d6879c1f4691410c985f9c5c42206d",
+    "file_sha256": "0dd0862145b8085c4d08c345cb9787bd4036d11426b53f9214806787df516898"
+  },
+  "api-06": {
+    "id": "api-06",
+    "kind": "technical-skill",
+    "title": "Compatibility",
+    "version": "1.0.0",
+    "domain": "api",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2ef83cc2da177b844ad7095e569169e406fb3602c613b67a64a5b5429fec26a5",
+    "file_sha256": "33e2887373cdf4af7cf08ddb0627753cca4b28eab66152034eb82d635922cc04"
+  },
+  "api-07": {
+    "id": "api-07",
+    "kind": "technical-skill",
+    "title": "Provider integration",
+    "version": "1.0.0",
+    "domain": "api",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "37831f3cd7185d2ecc28050642752b8619d354101ab167398f040ce1749d9a5a",
+    "file_sha256": "c9f077188f8550751b4c35f373e5f0408d6bc4c1d57d52dbc5634ac27b72887a"
+  },
+  "api-08": {
+    "id": "api-08",
+    "kind": "technical-skill",
+    "title": "Webhooks",
+    "version": "1.0.0",
+    "domain": "api",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "104a14353fb348329551518958c6af35c5494e2b8adc3984f54f64ddfdee4106",
+    "file_sha256": "a41b7eeb6ecd6202a9d117ca97fc1179cf933ffec1278219c0345d1fb23fbbb3"
+  },
+  "distributed-01": {
+    "id": "distributed-01",
+    "kind": "technical-skill",
+    "title": "Consistency",
+    "version": "1.0.0",
+    "domain": "reliability",
+    "groups": [
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "5a360ceb1d9f9e8d643dd6b6288438d96d74b5b83a8376d202c57c2f3cc4e300",
+    "file_sha256": "f0885c9de28aae55a2125ff3e33a6d959cdd17b18905bdb22e0fe84abb63ab4d"
+  },
+  "distributed-02": {
+    "id": "distributed-02",
+    "kind": "technical-skill",
+    "title": "Partition tolerance",
+    "version": "1.0.0",
+    "domain": "reliability",
+    "groups": [
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "333144cab517f75386d22dc673fcf4accde790e8f4b3489e7b46b6897b787941",
+    "file_sha256": "1c6f6198addeca4045cc6575f76bd2c13e178f3ff286fc084850be4124b8f0c3"
+  },
+  "distributed-03": {
+    "id": "distributed-03",
+    "kind": "technical-skill",
+    "title": "Messaging",
+    "version": "1.0.0",
+    "domain": "reliability",
+    "groups": [
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "a0c2cc205ef0e573d18cddf8d0a8e65532a8ffb87d4e58aeee363ce0d8c83dad",
+    "file_sha256": "6a3eefc297a7e23bf28ea8728fa0cb3ec50081cb341bf93f9b391485a89ea53a"
+  },
+  "distributed-04": {
+    "id": "distributed-04",
+    "kind": "technical-skill",
+    "title": "Ordering",
+    "version": "1.0.0",
+    "domain": "reliability",
+    "groups": [
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "fff44124f623ebd707113a775cbae10d7cce6a1c1790c3c6a30ec1bad47c971d",
+    "file_sha256": "9803df1b03cc335ed525670cb159b62d715e25388cb333ec85bd116339fb3378"
+  },
+  "distributed-05": {
+    "id": "distributed-05",
+    "kind": "technical-skill",
+    "title": "Outbox & deduplication",
+    "version": "1.0.0",
+    "domain": "reliability",
+    "groups": [
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "70eb025d4fc08c9748990c12a3e0895cf066ae3d80342979dadfb3f908e429cb",
+    "file_sha256": "8cdd1f4f7cb0193cf1f85e42b3e7b7daa10f533d3b9bd441b951456e6b2ca61e"
+  },
+  "distributed-06": {
+    "id": "distributed-06",
+    "kind": "technical-skill",
+    "title": "Saga compensation",
+    "version": "1.0.0",
+    "domain": "reliability",
+    "groups": [
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c59039f03527a28557911f1cc4ca2186815c1d6580480a1c008d409ffe88dd62",
+    "file_sha256": "a62c8bf4f3f187a2761dd9e9c27361a2b329d6dfabc5599a00a4b80b064bcb81"
+  },
+  "distributed-07": {
+    "id": "distributed-07",
+    "kind": "technical-skill",
+    "title": "Backpressure",
+    "version": "1.0.0",
+    "domain": "reliability",
+    "groups": [
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "108272b1f6b0f6421802375ca0f33d34fc7614287be735f8e19fcec726d1f043",
+    "file_sha256": "8500b032930b215da6ce2c0bd3ceda11aed58d6bb803376d6b75b03af1ac1daf"
+  },
+  "distributed-08": {
+    "id": "distributed-08",
+    "kind": "technical-skill",
+    "title": "Reconciliation",
+    "version": "1.0.0",
+    "domain": "reliability",
+    "groups": [
+      "transaction"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "f489e81f442ab60617b10de333c868aaffa671637401e989d199c8b2f89d0d43",
+    "file_sha256": "f3198db64127fbf5e1749724bf03e4daf8a7647da4f854ecbb1c2a68dd664ffa"
+  },
+  "ai-01": {
+    "id": "ai-01",
+    "kind": "technical-skill",
+    "title": "Use case suitability",
+    "version": "1.0.0",
+    "domain": "ai",
+    "groups": [
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "a6959abc86dfca46f865a2fc6702e40b9a3ead9936a9eaccaf2a979fe764aa4c",
+    "file_sha256": "d86c86feeefd4db9ba070cdae51a5fc6b9ba21c47b97d68b2806a19d15414a30"
+  },
+  "ai-02": {
+    "id": "ai-02",
+    "kind": "technical-skill",
+    "title": "Dataset governance",
+    "version": "1.0.0",
+    "domain": "ai",
+    "groups": [
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "97500ae3ed874907d6d9a5cc451ece6e73f65bbb923dd9224fa5529f044a5ac8",
+    "file_sha256": "685e51ea9de81870935c73c176047908b06164828a2be17c296998f96d623330"
+  },
+  "ai-03": {
+    "id": "ai-03",
+    "kind": "technical-skill",
+    "title": "Evaluation design",
+    "version": "1.0.0",
+    "domain": "ai",
+    "groups": [
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e279447d0e149b7c5f3e9d7350220eea79bbee83bda07706c9ed0e4c378d032c",
+    "file_sha256": "9a47fb68544ef00d553df6e3104c562fc966a2fe983f857dd9a5d82de974c73f"
+  },
+  "ai-04": {
+    "id": "ai-04",
+    "kind": "technical-skill",
+    "title": "Model quality",
+    "version": "1.0.0",
+    "domain": "ai",
+    "groups": [
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c0f50f8b69aad1a95fdad51bbaadf1f43aa3157c575872ffa61ca8927513529c",
+    "file_sha256": "7701f0e6b7377c611043581e5ba78f0ebb12ad18d05200039faa63f93bc06716"
+  },
+  "ai-05": {
+    "id": "ai-05",
+    "kind": "technical-skill",
+    "title": "Retrieval quality",
+    "version": "1.0.0",
+    "domain": "ai",
+    "groups": [
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c32e825f82376e029bb752c16e3f9046c43a2c6e5aecb9e7a876921f0132b406",
+    "file_sha256": "d9d8c718c27ecdb25c1fd2a9a687a75608e61b7cb8d7c836b9030d0157a7ae58"
+  },
+  "ai-06": {
+    "id": "ai-06",
+    "kind": "technical-skill",
+    "title": "Tool safety",
+    "version": "1.0.0",
+    "domain": "ai",
+    "groups": [
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "62cd7ba3921b4ad9a03d2fdc939e8645ffc79c8c35e0608bd6228ebec37c3a9d",
+    "file_sha256": "9ce8ed11583490b202d936bbd0b226ee3462ffcaf45b7e2ae97cd52bd7f7bf35"
+  },
+  "ai-07": {
+    "id": "ai-07",
+    "kind": "technical-skill",
+    "title": "Inference budget",
+    "version": "1.0.0",
+    "domain": "ai",
+    "groups": [
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "5403f77466c5dd8a38d0c4f8c314f1144b8228111e93e6114a3bc533e161bc53",
+    "file_sha256": "24f54c02619a1c96ac9cabb54cee253f5a1c02517b7c7f404ccbf6fcf2b554b2"
+  },
+  "ai-08": {
+    "id": "ai-08",
+    "kind": "technical-skill",
+    "title": "Drift & fallback",
+    "version": "1.0.0",
+    "domain": "ai",
+    "groups": [
+      "dependencies"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "40bf7120c77abf5d10c3ae9edebfe3ca6f39f98b01a56d6f4dd81fe441b09eda",
+    "file_sha256": "f19cf28a1a2fa57fa731cd7685bde0245d7275f7da96ba5a5b8c2f75dcfc5bb7"
+  },
+  "performance-01": {
+    "id": "performance-01",
+    "kind": "technical-skill",
+    "title": "Workload modeling",
+    "version": "1.0.0",
+    "domain": "performance",
+    "groups": [
+      "performance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "975560f89a9fa50c20b4666d5bbd97d79f2f18fd30a4f078044fdb2a57ecddce",
+    "file_sha256": "6e0031d069cf16af2afba8f23d86cf380c4d1a4d8ada0772faaad3545e872e39"
+  },
+  "performance-02": {
+    "id": "performance-02",
+    "kind": "technical-skill",
+    "title": "Latency",
+    "version": "1.0.0",
+    "domain": "performance",
+    "groups": [
+      "performance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "442e4da6de6bcf2c5f75beb54fe9bed5b5f64530a8cc49d3852692c329cba778",
+    "file_sha256": "5c627bcef3b84c95065e39a8ba83432560cdb6645cec9569b6a2ef0ec6a77fcc"
+  },
+  "performance-03": {
+    "id": "performance-03",
+    "kind": "technical-skill",
+    "title": "Throughput",
+    "version": "1.0.0",
+    "domain": "performance",
+    "groups": [
+      "performance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ea4e4f7f074073062ee7f117064e0996b23f90c98731407a2ef18cd4afa7e929",
+    "file_sha256": "514af78f6b5fdb9dae826e68fde9500ae3b40de8244905d37ad1ff1c49c61624"
+  },
+  "performance-04": {
+    "id": "performance-04",
+    "kind": "technical-skill",
+    "title": "Resource efficiency",
+    "version": "1.0.0",
+    "domain": "performance",
+    "groups": [
+      "performance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e35fea04b9f0cff3f4c69842e1ed75d899a8231b54a497af64f1a9e9d8ecddaa",
+    "file_sha256": "5f16ad679f713286f0125fe9cc74243e2de39a42fef795f13e57a3d76009d5e9"
+  },
+  "performance-05": {
+    "id": "performance-05",
+    "kind": "technical-skill",
+    "title": "Frontend budgets",
+    "version": "1.0.0",
+    "domain": "performance",
+    "groups": [
+      "performance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "7a6f2d0f9654003a1029f052e340ed565ee58ac6ddfdeb359b8889b3a53cd1d0",
+    "file_sha256": "91768a1765ca6d8e8d540e5aed5d787bd5a64840d33c3d470ca9b35ab62c6d3e"
+  },
+  "performance-06": {
+    "id": "performance-06",
+    "kind": "technical-skill",
+    "title": "Database budgets",
+    "version": "1.0.0",
+    "domain": "performance",
+    "groups": [
+      "performance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "fa3bfe6a65e073e4f3bd874017d6be518e476b9927cd2d16919afc7b27f13c63",
+    "file_sha256": "702c0d436d40dd32c894af67942d736de9aaaf288bcb283a95225a9aaadde459"
+  },
+  "performance-07": {
+    "id": "performance-07",
+    "kind": "technical-skill",
+    "title": "Elasticity",
+    "version": "1.0.0",
+    "domain": "performance",
+    "groups": [
+      "performance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "64205c9bac79b7d8f8c749f4b789dc494373a3cc57739840f1e5e0cc4eb90ee8",
+    "file_sha256": "759c9bef3e6b0c9e543393b116d4a1cd5b6230f7530aa802b100a202fd6c0934"
+  },
+  "performance-08": {
+    "id": "performance-08",
+    "kind": "technical-skill",
+    "title": "Regression",
+    "version": "1.0.0",
+    "domain": "performance",
+    "groups": [
+      "performance"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "578d0cb6aaf20c54847008957b6fa117fde2f7f89fabee30e3803de4578aee0d",
+    "file_sha256": "0f5cee03d102d7f0005a21cef7648d89c82e83e865db898b1d7cb987d77d55fe"
+  },
+  "maintenance-01": {
+    "id": "maintenance-01",
+    "kind": "technical-skill",
+    "title": "Legacy inventory",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2246c760e8feef1b0f902551c721d4469e79ee13ba50fc595fcf3ab21e46a633",
+    "file_sha256": "6fd49fbc389e86e97919cbcb03f3987a6c4c4d4e69bbd62f9337629d0ed406f9"
+  },
+  "maintenance-02": {
+    "id": "maintenance-02",
+    "kind": "technical-skill",
+    "title": "Characterization tests",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "d777e8ac7ba8c256e1a2212dda74ad3b164bc85fdd3d2d184d04f7d0b5d0d444",
+    "file_sha256": "4a1e30c12cd3df687f81765ea634c72c527d7387b727505b73cd7e39db9473bd"
+  },
+  "maintenance-03": {
+    "id": "maintenance-03",
+    "kind": "technical-skill",
+    "title": "Impact analysis",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ef88cc7ed2ca9d307b364081653c942b31da4fb53ea6478aa83e681d0d8394be",
+    "file_sha256": "1d15784f667842a43e7852aab5912279a2f31c1b82e02c03a506937c705d35f3"
+  },
+  "maintenance-04": {
+    "id": "maintenance-04",
+    "kind": "technical-skill",
+    "title": "Refactoring",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "2946f573cd939db7c76da1ff52bee26ca4da53329a570d0382b83f47b06ddabc",
+    "file_sha256": "da51366fdcbbf4b921fa67f92536b57f1e5e7450d45fbe3451be020b215fb2a4"
+  },
+  "maintenance-05": {
+    "id": "maintenance-05",
+    "kind": "technical-skill",
+    "title": "Incremental migration",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "3535b7eec8e7b35548fd778e918dbb7aac8190f5096dbb8c9c8b658a08f65227",
+    "file_sha256": "0d699572e5bab41bca8d7d6faefacb55cb332e1280fec3f78fa6582b8b3cb117"
+  },
+  "maintenance-06": {
+    "id": "maintenance-06",
+    "kind": "technical-skill",
+    "title": "Deprecation",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "48dd5487855d904f5ec1a56a8fdc2c86c03f3f94a5bf3e20870045c8a03d0c2d",
+    "file_sha256": "ae948f1f5ab53d52b75ea7549f9e23a4f703daa3ac31850a9668961194f0635a"
+  },
+  "maintenance-07": {
+    "id": "maintenance-07",
+    "kind": "technical-skill",
+    "title": "Dependency upgrades",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "b069acf89fdb96b8fdc84a679cdb7af030a4ed76247c466f37b525fa7d7853c8",
+    "file_sha256": "e1b63ee8a890b983c519503395e375a0d5038ad1d483cc80dc65649de595a903"
+  },
+  "maintenance-08": {
+    "id": "maintenance-08",
+    "kind": "technical-skill",
+    "title": "Change closure",
+    "version": "1.0.0",
+    "domain": "quality",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "e2ee942b9a4de06398b58190c2c836bd3016e0cff1254490e389ead1b3a60202",
+    "file_sha256": "ee51e4ae376e4a1911e8f58e991a984553fda6d4ecf88bf6aee2f7f6a1db52ba"
+  },
+  "orchestration-01": {
+    "id": "orchestration-01",
+    "kind": "technical-skill",
+    "title": "Routing",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "dcdc3e551549ebf2be807ea4aa4c8a636356484acf764a9770d59c66c95cf7f6",
+    "file_sha256": "cde34e94bd8d1fc4326de7c67b5c26db7956186bb2c1ac60d42d7886039fb605"
+  },
+  "orchestration-02": {
+    "id": "orchestration-02",
+    "kind": "technical-skill",
+    "title": "Dependency closure",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "59e8b249322869a7b9be59e37a1a69de3a936879c4fb0dfe0c6c0b5f14990f05",
+    "file_sha256": "be861e4cca5bd02a86f4892b3cd0f901d8e9942805654a609e3829f408063979"
+  },
+  "orchestration-03": {
+    "id": "orchestration-03",
+    "kind": "technical-skill",
+    "title": "Context budget",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "c6be41dcbd243902473d5036c0fbde6195efed4cb03f9935c3d6aa894cb5a6b9",
+    "file_sha256": "b2306883e636f28e97a1bce8b42299d79cf2c56e0db901af5c655730bc19476c"
+  },
+  "orchestration-04": {
+    "id": "orchestration-04",
+    "kind": "technical-skill",
+    "title": "Knowledge reuse",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ecf753773c5197e99b2e6bf509bc1edc8e372861a52c2e18193c3e1f0d0a4f88",
+    "file_sha256": "168c83fb7ae1209bc7e89f5e295f378b88c07b3dc13bc10b463ad84cafb8bb91"
+  },
+  "orchestration-05": {
+    "id": "orchestration-05",
+    "kind": "technical-skill",
+    "title": "Cross-pack traceability",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "4a7790580d6eaa02b863a454b91a27c598111aac8a260b4b56246cd61466080a",
+    "file_sha256": "d0bb90f024f1c647704e40beae37952b694bb3472727ea644e62a0860799ad81"
+  },
+  "orchestration-06": {
+    "id": "orchestration-06",
+    "kind": "technical-skill",
+    "title": "Scheduling",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "84578d63ccf4763161752ae6214910dc3001cac9af8a85cad8b28790da703dfd",
+    "file_sha256": "72676002b3d6114688fc5ccff2b61d8b617d0d0bfa96aa8a955f6f806b546f42"
+  },
+  "orchestration-07": {
+    "id": "orchestration-07",
+    "kind": "technical-skill",
+    "title": "Consolidated acceptance",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "ed215756de344a750c5c62399ca29eec739bca8f259341197067fe4fd8e85b86",
+    "file_sha256": "5417fdee0db7cdd5764edba69ab9a1f9d81a8a5528120abe333f19f1a9eec15b"
+  },
+  "orchestration-08": {
+    "id": "orchestration-08",
+    "kind": "technical-skill",
+    "title": "Optimization feedback",
+    "version": "1.0.0",
+    "domain": "platform",
+    "groups": [
+      "change"
+    ],
+    "signals": [],
+    "exclude": [],
+    "depends": [],
+    "conflicts": [],
+    "stack": {},
+    "digest": "54571a88faa1e6281dff0a39fbc29dd712095a964f5d6556785c0d9d75ed9c89",
+    "file_sha256": "929eff4a730d21d29762a74e40583cc0f7d89695a405613a9306678ff8c49af2"
+  }
+}

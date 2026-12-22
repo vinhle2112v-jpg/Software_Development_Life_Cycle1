@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "devops-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "devops",
+  "groups": [
+    "config"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Phát hành thay đổi",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Phát hành thay đổi — Triển khai phiên bản mới",
+  "decision": {
+    "when": "Triển khai phiên bản mới",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Phát hành đồng loạt",
+      "Từng nhóm nhỏ"
+    ],
+    "tradeoff": "Giảm phạm vi sự cố tăng thời gian vận hành song song"
+  },
+  "practice": {
+    "inputs": [
+      "config"
+    ],
+    "steps": [
+      "Chốt bản dựng, ngưỡng dừng và cách quay lại"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Diễn tập khôi phục trên staging và lưu thời gian"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

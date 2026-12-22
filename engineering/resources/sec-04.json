@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-04",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Threat Modeling",
+  "source": "internal:security/17.1.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Vẽ luồng dữ liệu, ranh giới tin cậy, tác nhân và hậu quả nếu thành phần mất tính toàn vẹn.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-04",
+    "options": [
+      "Sơ đồ luồng",
+      "Phân tích theo tác vụ"
+    ],
+    "tradeoff": "Vẽ luồng dữ liệu, ranh giới tin cậy, tác nhân và hậu quả nếu thành phần mất tính toàn vẹn."
+  },
+  "practice": {
+    "inputs": [
+      "SC-04",
+      "risk"
+    ],
+    "steps": [
+      "Vẽ luồng dữ liệu, ranh giới tin cậy, tác nhân và hậu quả nếu thành phần mất tính toàn vẹn.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-04",
+    "checks": [
+      "Đối chiếu mọi điểm qua ranh giới với biện pháp và bằng chứng"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-04",
+      "verification.sec-04"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-04.md",
+    "engineering/security/contracts/threat-model.schema.json"
+  ]
+}

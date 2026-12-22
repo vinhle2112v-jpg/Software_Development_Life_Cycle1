@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "access": {
+      "type": "string",
+      "enum": [
+        "read",
+        "governed"
+      ]
+    }
+  },
+  "required": [
+    "version",
+    "name",
+    "description",
+    "access"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

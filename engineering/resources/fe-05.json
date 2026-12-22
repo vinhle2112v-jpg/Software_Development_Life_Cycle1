@@ -1,0 +1,70 @@
+{
+  "contract": "1.0",
+  "id": "fe-05",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "state"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "State Management",
+  "source": "internal:frontend/15.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "State Management · Ai sở hữu dữ liệu và thời điểm phải xóa?",
+  "decision": {
+    "when": "Giao diện có tín hiệu state @form @interactive",
+    "avoid": "Duy trì hai nguồn chuẩn độc lập",
+    "options": [
+      "Local cho trạng thái tạm",
+      "URL cho bộ lọc chia sẻ",
+      "Server cache cho dữ liệu từ xa"
+    ],
+    "tradeoff": "Local cho trạng thái tạm · URL cho bộ lọc chia sẻ · Server cache cho dữ liệu từ xa"
+  },
+  "practice": {
+    "inputs": [
+      "owner",
+      "lifetime",
+      "persistence",
+      "reset"
+    ],
+    "steps": [
+      "Ai sở hữu dữ liệu và thời điểm phải xóa?",
+      "Tách giá trị nhập, dữ liệu dẫn xuất và dữ liệu server. Ghi sự kiện reset khi đổi phiên và thứ tự cập nhật."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-05",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Duy trì hai nguồn chuẩn độc lập",
+    "checks": [
+      "Đổi tài khoản khi có thao tác chờ, xác minh phản hồi cũ không ghi đè"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-05",
+      "verification.fe-05"
+    ]
+  },
+  "references": [
+    "https://developer.mozilla.org/en-US/docs/Web/API/History",
+    "engineering/frontend/fe-05.md",
+    "topic-digest:aac37815f5734af97da8ab671c458e7bbbf64f7de61fc79f25feaa0c360b9746"
+  ]
+}

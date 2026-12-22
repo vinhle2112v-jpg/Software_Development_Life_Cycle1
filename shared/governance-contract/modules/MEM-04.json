@@ -1,0 +1,57 @@
+{
+  "id": "MEM-04",
+  "name": "Decision Management",
+  "version": "1.0",
+  "responsibility": "So sánh lựa chọn và lý do theo cùng tiêu chí. Tạo bản kế tiếp khi căn cứ đổi, lưu quyết định trước.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "alternatives",
+    "selected",
+    "rationale",
+    "source"
+  ],
+  "outputs": [
+    "decision_ref"
+  ],
+  "operations": {
+    "decision": [
+      "alternatives",
+      "selected",
+      "rationale",
+      "source"
+    ]
+  },
+  "dependencies": [
+    "MEM-02"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "decision.recorded"
+  ],
+  "hooks": [
+    "on_change"
+  ],
+  "validation": "So sánh lựa chọn và lý do theo cùng tiêu chí. Tạo bản kế tiếp khi căn cứ đổi, lưu quyết định trước.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

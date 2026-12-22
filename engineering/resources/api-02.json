@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "api-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "api",
+  "groups": [
+    "api"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Schema design",
+  "source": "internal:packs/25.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đối chiếu request, response, đơn vị và nullability với schema đã duyệt.",
+  "decision": {
+    "when": "api external",
+    "avoid": "Chốt khi thiếu nguồn đo schemaMismatches",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Định nghĩa consumer, operation, phiên bản, quyền, trạng thái lỗi và chiến lược tương thích."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "schemaMismatches"
+    ],
+    "steps": [
+      "Đối chiếu request, response, đơn vị và nullability với schema đã duyệt.",
+      "Định nghĩa consumer, operation, phiên bản, quyền, trạng thái lỗi và chiến lược tương thích."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai schemaMismatches",
+    "checks": [
+      "schemaMismatches bằng 0"
+    ],
+    "evidence": [
+      "Schema máy đọc được, contract test và biên bản tương thích"
+    ],
+    "outputs": [
+      "api-02",
+      "measurement.schemaMismatches"
+    ]
+  },
+  "references": [
+    "engineering/packs/api.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

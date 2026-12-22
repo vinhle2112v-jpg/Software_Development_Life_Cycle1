@@ -1,0 +1,68 @@
+{
+  "contract": "1.0",
+  "id": "fe-23",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Build & Tooling",
+  "source": "internal:frontend/15.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Build & Tooling · Bản dựng có tái lập được từ nguồn đã chốt không?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @web",
+    "avoid": "Cho cấu hình bí mật vào biến công khai hoặc xóa chunk cũ quá sớm",
+    "options": [
+      "Dùng toolchain đã có",
+      "Thêm bước build khi lợi ích đo được"
+    ],
+    "tradeoff": "Dùng toolchain đã có · Thêm bước build khi lợi ích đo được"
+  },
+  "practice": {
+    "inputs": [
+      "runtime",
+      "lockfile",
+      "checks",
+      "budget",
+      "rollback"
+    ],
+    "steps": [
+      "Bản dựng có tái lập được từ nguồn đã chốt không?",
+      "Chốt runtime, khóa phiên bản, lint, typecheck, kiểm thử, source map và asset version. Giữ đường rollback."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-23",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Cho cấu hình bí mật vào biến công khai hoặc xóa chunk cũ quá sớm",
+    "checks": [
+      "Build sạch, so ngân sách và mở tab cũ qua hai bản phát hành"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-23",
+      "verification.fe-23"
+    ]
+  },
+  "references": [
+    "https://web.dev/learn/performance/",
+    "engineering/frontend/fe-23.md",
+    "topic-digest:562f68a71a30137bd819a68b15abb1ffef3bcd1d8e7f93f21bd376191841da47"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "performance-07",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "performance",
+  "groups": [
+    "performance"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Elasticity",
+  "source": "internal:packs/28.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đo thời gian từ tín hiệu tới năng lực phục vụ thực trong lab có giới hạn.",
+  "decision": {
+    "when": "scale performance",
+    "avoid": "Chốt khi thiếu nguồn đo scaleOutSeconds",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Ghi môi trường, phân bố tải, kích thước tập mẫu và SLO trước khi đo."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "scaleOutSeconds"
+    ],
+    "steps": [
+      "Đo thời gian từ tín hiệu tới năng lực phục vụ thực trong lab có giới hạn.",
+      "Ghi môi trường, phân bố tải, kích thước tập mẫu và SLO trước khi đo."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai scaleOutSeconds",
+    "checks": [
+      "scaleOutSeconds không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Bản ghi lab theo phân vị, cấu hình, tải và kết quả đối chiếu"
+    ],
+    "outputs": [
+      "performance-07",
+      "measurement.scaleOutSeconds"
+    ]
+  },
+  "references": [
+    "engineering/packs/performance.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

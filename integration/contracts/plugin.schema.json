@@ -1,0 +1,51 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "framework": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "entry": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "skills": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "python": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "framework",
+    "entry",
+    "skills",
+    "python",
+    "agents"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

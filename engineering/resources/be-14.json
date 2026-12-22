@@ -1,0 +1,69 @@
+{
+  "contract": "1.0",
+  "id": "be-14",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Caching",
+  "source": "internal:backend/14.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Caching · Có dữ liệu đo tỷ lệ đọc lặp và độ cũ chấp nhận được không?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện @cache",
+    "avoid": "Tránh khi độ mới tức thì là bắt buộc và chưa có chiến lược nhất quán.",
+    "options": [
+      "Cache aside khi ứng dụng kiểm soát nạp",
+      "Read through qua lớp truy cập",
+      "Write through khi cần đồng bộ ghi với cache"
+    ],
+    "tradeoff": "Cache giảm đọc gốc nhưng tạo thêm trạng thái. Tránh khi độ mới tức thì là bắt buộc và chưa có chiến lược nhất quán."
+  },
+  "practice": {
+    "inputs": [
+      "key",
+      "ttl",
+      "invalidation",
+      "consistency",
+      "fallback"
+    ],
+    "steps": [
+      "Có dữ liệu đo tỷ lệ đọc lặp và độ cũ chấp nhận được không?",
+      "Định khóa gồm tenant và phiên bản, xác định nguồn chuẩn. Vô hiệu sau commit, chống stampede bằng gộp yêu cầu và lệch TTL. Dự trù tải gốc khi cache mất."
+    ],
+    "security": "Không cache thông tin xác thực và phản hồi no-store",
+    "performance": "Hit ratio, tuổi dữ liệu và tải nguồn khi miss",
+    "failure": "Điểm cần tránh — Cache phản hồi riêng tư dùng chung hoặc ghi giá trị cũ trở lại sau invalidation",
+    "checks": [
+      "Thử hết hạn đồng loạt, ghi đồng thời với đọc và ngắt cache. Kiểm tra độ cũ, số lần đọc nguồn và cách ly tenant.",
+      "Đo độ cũ sau cập nhật và tải nguồn khi nhiều khóa cùng hết hạn."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Hit ratio, tuổi dữ liệu và tải nguồn khi miss",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-14",
+      "decision.be-14",
+      "verification.be-14"
+    ]
+  },
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc9111",
+    "engineering/backend/topics.json#10"
+  ]
+}

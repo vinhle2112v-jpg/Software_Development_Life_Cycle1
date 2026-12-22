@@ -1,0 +1,69 @@
+{
+  "contract": "1.0",
+  "id": "fe-11",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "localization"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Internationalization",
+  "source": "internal:frontend/15.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Internationalization · Hỗ trợ locale nào và lấy múi giờ theo nguồn nào?",
+  "decision": {
+    "when": "Giao diện có tín hiệu localization",
+    "avoid": "Nối câu từ các đoạn dịch hoặc ngầm dùng múi giờ máy chủ",
+    "options": [
+      "Định dạng lúc build cho nội dung cố định",
+      "Intl lúc chạy cho tùy chọn cá nhân"
+    ],
+    "tradeoff": "Định dạng lúc build cho nội dung cố định · Intl lúc chạy cho tùy chọn cá nhân"
+  },
+  "practice": {
+    "inputs": [
+      "languages",
+      "formats",
+      "direction",
+      "fallback"
+    ],
+    "steps": [
+      "Hỗ trợ locale nào và lấy múi giờ theo nguồn nào?",
+      "Ngoại hóa chuỗi, dùng thông điệp theo số nhiều, chốt fallback và thuộc tính direction."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-11",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Nối câu từ các đoạn dịch hoặc ngầm dùng múi giờ máy chủ",
+    "checks": [
+      "Thử văn bản dài, RTL, thay locale và mốc đổi ngày"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-11",
+      "verification.fe-11"
+    ]
+  },
+  "references": [
+    "https://tc39.es/ecma402/",
+    "engineering/frontend/fe-11.md",
+    "topic-digest:a707bb93bfbe6e52692c63946d663fe541f34954a4c00d64070fa4e76d965e8a"
+  ]
+}

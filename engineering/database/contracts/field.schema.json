@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "requirement": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "physicalType": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "mapping": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "requirement",
+    "name",
+    "physicalType",
+    "mapping"
+  ],
+  "additionalProperties": false
+}

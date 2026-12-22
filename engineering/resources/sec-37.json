@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-37",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Infrastructure Security",
+  "source": "internal:security/17.8.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Lập sơ đồ kết nối được phép, phân vùng và danh tính dịch vụ.",
+  "decision": {
+    "when": "production public",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-37",
+    "options": [
+      "Mạng riêng",
+      "Cổng truy cập quản lý"
+    ],
+    "tradeoff": "Lập sơ đồ kết nối được phép, phân vùng và danh tính dịch vụ."
+  },
+  "practice": {
+    "inputs": [
+      "SC-01",
+      "risk"
+    ],
+    "steps": [
+      "Lập sơ đồ kết nối được phép, phân vùng và danh tính dịch vụ.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-37",
+    "checks": [
+      "So cấu hình triển khai đã xuất với danh sách kết nối cần thiết"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-37",
+      "verification.sec-37"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-37.md",
+    "engineering/security/contracts/profile.schema.json"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "metadata": {
+    "scope_id": "TRIP-01",
+    "revision": 1,
+    "version": "1.0.0",
+    "handoff_state": "HANDOFF_READY",
+    "handoff_ref": "SIM-HO-01",
+    "confirmed_revision": 1,
+    "level": "Critical",
+    "approvers": [
+      "demo-owner"
+    ]
+  },
+  "scope": "Quyền sửa khoản chi trong chuyến đi đang hoạt động.",
+  "exclusions": [
+    "Chuyển tiền thật",
+    "Thay đổi quy tắc chia tiền"
+  ],
+  "omitted": [],
+  "sources": [
+    {
+      "id": "SRC-01",
+      "text": "Phạm vi giả lập đã bàn giao",
+      "refs": [],
+      "locator": "SIM-HO-01",
+      "status": "verified"
+    }
+  ],
+  "assumptions": [],
+  "conditions": [
+    {
+      "id": "C-01",
+      "text": "Kiểm thử quyền trước phát hành",
+      "refs": [
+        "R-01"
+      ],
+      "status": "open",
+      "due_phase": 6,
+      "due": "Trước phát hành",
+      "owner": "QA",
+      "pass_if": "Mọi đường sửa đều chặn sai quyền",
+      "fallback": "Chặn phát hành"
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "text": "Người khác sửa nhầm khoản chi.",
+      "refs": [
+        "SRC-01"
+      ],
+      "level": "HIGH",
+      "blocking": false,
+      "owner": "QA",
+      "treatment": "Kiểm tra mọi đường sửa trước phát hành",
+      "disposition_ref": "SIM-HO-01/C-01"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "FR-01",
+      "text": "Cho phép người ghi sửa khoản chưa khóa khi nhóm đang hoạt động.",
+      "refs": [
+        "DEC-01"
+      ],
+      "priority": "must",
+      "status": "confirmed"
+    }
+  ],
+  "domain": [
+    {
+      "id": "DOM-01",
+      "text": "Người ghi là người tạo bản ghi, có thể khác người trả.",
+      "refs": [
+        "SRC-01"
+      ],
+      "kind": "role"
+    }
+  ],
+  "rules": [
+    {
+      "id": "BRL-01",
+      "text": "Chỉ cho phép khi cả ba điều kiện đều đúng.",
+      "refs": [
+        "FR-01",
+        "DOM-01"
+      ],
+      "status": "confirmed",
+      "table": [
+        [
+          "active",
+          "unlocked",
+          "creator",
+          "allow"
+        ],
+        [
+          "closed",
+          "*",
+          "*",
+          "deny"
+        ],
+        [
+          "active",
+          "locked",
+          "*",
+          "deny"
+        ],
+        [
+          "active",
+          "unlocked",
+          "other",
+          "deny"
+        ]
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "SCN-01",
+      "text": "Trưởng nhóm sửa khoản An tạo",
+      "refs": [
+        "BRL-01"
+      ],
+      "given": "Nhóm hoạt động",
+      "when": "Bình sửa",
+      "then": "Từ chối",
+      "state_after": "Giữ dữ liệu"
+    }
+  ],
+  "questions": [],
+  "decisions": [
+    {
+      "id": "DEC-01",
+      "text": "Chỉ người ghi có quyền sửa khi khoản chưa khóa và nhóm đang hoạt động.",
+      "refs": [
+        "SRC-01"
+      ],
+      "status": "approved",
+      "by": "demo-owner",
+      "at": "2026-01-03T09:00:00Z",
+      "confirmation_ref": "SIM-01"
+    }
+  ],
+  "nfr": [
+    {
+      "id": "SEC-01",
+      "text": "Áp dụng quyền cho mọi kênh chỉnh sửa.",
+      "refs": [
+        "R-01",
+        "DEC-01"
+      ],
+      "priority": "must",
+      "status": "confirmed",
+      "context": "UI và API",
+      "metric": "Số lần sửa sai quyền thành công",
+      "threshold": "0",
+      "method": "authorization"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "AC-01",
+      "text": "Chỉnh sửa thành công",
+      "refs": [
+        "FR-01",
+        "BRL-01"
+      ],
+      "method": "functional",
+      "given": "Nhóm hoạt động, khoản An ghi chưa khóa",
+      "when": "An lưu số tiền mới hợp lệ",
+      "then": "Số tiền mới xuất hiện khi đọc lại"
+    },
+    {
+      "id": "AC-02",
+      "text": "Từ chối sai quyền",
+      "refs": [
+        "FR-01",
+        "BRL-01",
+        "SEC-01",
+        "SCN-01"
+      ],
+      "method": "authorization",
+      "given": "Bình là trưởng nhóm, An ghi khoản",
+      "when": "Bình sửa qua từng kênh UI và API",
+      "then": "Từ chối và giữ nguyên dữ liệu"
+    },
+    {
+      "id": "AC-03",
+      "text": "Từ chối theo trạng thái",
+      "refs": [
+        "FR-01",
+        "BRL-01",
+        "SEC-01"
+      ],
+      "method": "negative",
+      "given": "Nhóm đã đóng hoặc khoản bị khóa",
+      "when": "An sửa qua UI và API",
+      "then": "Từ chối và giữ nguyên dữ liệu"
+    }
+  ],
+  "history": []
+}

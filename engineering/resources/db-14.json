@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "db-14",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "ORM & Data Access",
+  "source": "internal:database/16.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ràng buộc mapping, tải quan hệ và vòng đời context theo giao dịch.",
+  "decision": {
+    "when": "orm",
+    "avoid": "Chốt khi chưa kiểm tra mục db-14",
+    "options": [
+      "ORM có projection",
+      "SQL tham số hóa"
+    ],
+    "tradeoff": "Ràng buộc mapping, tải quan hệ và vòng đời context theo giao dịch."
+  },
+  "practice": {
+    "inputs": [
+      "mapping",
+      "fetchPolicy"
+    ],
+    "steps": [
+      "Ràng buộc mapping, tải quan hệ và vòng đời context theo giao dịch.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai access",
+    "checks": [
+      "So SQL sinh ra với quyền và số round trip dự kiến"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "access",
+      "verification.db-14"
+    ]
+  },
+  "references": [
+    "engineering/database/db-14.md",
+    "engineering/database/contracts/access.schema.json"
+  ]
+}

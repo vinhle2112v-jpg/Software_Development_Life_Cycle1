@@ -1,0 +1,10 @@
+{
+  "maintenance_schedule": {
+    "trigger": null,
+    "interval": null,
+    "next_due": null,
+    "owner": null,
+    "evidence": null,
+    "on_failure": null
+  }
+}

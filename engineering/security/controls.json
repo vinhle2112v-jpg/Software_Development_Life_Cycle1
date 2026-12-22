@@ -1,0 +1,386 @@
+{
+  "CTRL-01": {
+    "group": "sec-01",
+    "rule": "Tách quyền theo nhiệm vụ, mặc định từ chối tài nguyên riêng và ghi phạm vi công khai.",
+    "verify": "Rà quyền mặc định của vai trò mới",
+    "contract": "SC-01",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-02": {
+    "group": "sec-02",
+    "rule": "Chuyển mục tiêu bảo mật thành hành vi được phép, bị từ chối và tiêu chí đo.",
+    "verify": "Mỗi yêu cầu bắt buộc có test và chủ sở hữu",
+    "contract": "SC-01",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-03": {
+    "group": "sec-03",
+    "rule": "Đánh giá khả năng, ảnh hưởng, rủi ro còn lại và hạn xử lý bằng căn cứ dự án.",
+    "verify": "Đối chiếu mức trước và sau kiểm soát với người nhận rủi ro",
+    "contract": "SC-03",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-04": {
+    "group": "sec-04",
+    "rule": "Vẽ luồng dữ liệu, ranh giới tin cậy, tác nhân và hậu quả nếu thành phần mất tính toàn vẹn.",
+    "verify": "Đối chiếu mọi điểm qua ranh giới với biện pháp và bằng chứng",
+    "contract": "SC-04",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-05": {
+    "group": "sec-05",
+    "rule": "Chốt nguồn danh tính và quy trình tạo, khóa, rời tổ chức, xóa tài khoản.",
+    "verify": "Kiểm tra tài khoản nghỉ việc mất quyền trong hạn",
+    "contract": "SC-02",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-06": {
+    "group": "sec-06",
+    "rule": "Chọn phương thức theo mức đảm bảo và khả năng tiếp cận, quy định khi cần xác thực lại.",
+    "verify": "Đối chiếu trạng thái thành công, thất bại, hủy với đặc tả",
+    "contract": "SC-05",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-07": {
+    "group": "sec-07",
+    "rule": "Định nghĩa nhóm bắt buộc, đăng ký thiết bị, yếu tố dự phòng và điều kiện thay thế.",
+    "verify": "Xác minh tác vụ đặc quyền chờ đủ yếu tố",
+    "contract": "SC-05",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-08": {
+    "group": "sec-08",
+    "rule": "Chốt nhà cung cấp, danh tính ổn định và phạm vi claim tối thiểu bằng SDK được duyệt.",
+    "verify": "So cấu hình issuer và audience với metadata được duyệt",
+    "contract": "SC-05",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-09": {
+    "group": "sec-09",
+    "rule": "Ánh xạ tài nguyên, hành động, thuộc tính và điều kiện từ chối theo mặc định.",
+    "verify": "Đối chiếu bảng quyền với kết quả kiểm thử cho từng vai trò",
+    "contract": "SC-06",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-10": {
+    "group": "sec-10",
+    "rule": "Định nghĩa quyền theo thao tác và trường, giới hạn thời gian cấp quyền.",
+    "verify": "Xác nhận thu hồi quyền có hiệu lực cả ở API",
+    "contract": "SC-06",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-11": {
+    "group": "sec-11",
+    "rule": "Gắn chủ sở hữu và phạm vi tổ chức với truy vấn, cache và công việc nền.",
+    "verify": "Dùng hai tenant giả lập xác nhận dữ liệu được cách ly",
+    "contract": "SC-06",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-12": {
+    "group": "sec-12",
+    "rule": "Tách người yêu cầu, người duyệt và người thực thi quyền nhạy cảm.",
+    "verify": "Đối chiếu nhật ký cấp quyền với thời hạn và phê duyệt",
+    "contract": "SC-06",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-13": {
+    "group": "sec-13",
+    "rule": "Phân biệt thời hạn tuyệt đối, thời gian nghỉ và thời gian giữ bản ghi audit.",
+    "verify": "Dùng đồng hồ giả kiểm tra biên hết hạn và logout",
+    "contract": "SC-07",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-14": {
+    "group": "sec-14",
+    "rule": "Chốt phạm vi, hạn dùng, bên phát hành và nơi nhận, xử lý thu hồi theo SDK chuẩn.",
+    "verify": "Kiểm tra bằng fixture hợp lệ và đã hết hạn, không lưu token thật",
+    "contract": "SC-08",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-15": {
+    "group": "sec-15",
+    "rule": "Tách bí mật khỏi log, dùng dịch vụ danh tính hoặc thư viện lưu mật khẩu được duyệt.",
+    "verify": "Rà hồ sơ cấu hình và log với giá trị giả",
+    "contract": "SC-09",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-16": {
+    "group": "sec-16",
+    "rule": "Chốt cách xác nhận chủ tài khoản, thông báo khôi phục và phiên phải thu hồi.",
+    "verify": "Xác nhận luồng hoàn tất không giữ quyền cũ ngoài chính sách",
+    "contract": "SC-10",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-17": {
+    "group": "sec-17",
+    "rule": "Đặc tả kiểu, đơn vị, chuẩn hóa và biểu diễn an toàn theo ngữ cảnh đầu ra.",
+    "verify": "Đối chiếu ca biên, rỗng và sai kiểu với contract",
+    "contract": "SC-11",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-18": {
+    "group": "sec-18",
+    "rule": "Chốt quyền theo operation, giới hạn tài nguyên và danh sách trường công khai.",
+    "verify": "So response mẫu theo vai trò với danh sách được phép",
+    "contract": "SC-11",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-19": {
+    "group": "sec-19",
+    "rule": "Chọn khóa giới hạn, cửa sổ, ngân sách và cách phản hồi khi quá tải.",
+    "verify": "Mô phỏng bộ đếm tại ngưỡng bằng đồng hồ giả",
+    "contract": "SC-11",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-20": {
+    "group": "sec-20",
+    "rule": "Khoanh vùng lưu trữ, giới hạn dung lượng, quyền nhận tệp và trạng thái chờ kiểm duyệt.",
+    "verify": "Xác minh tệp giả chưa duyệt không được công khai",
+    "contract": "SC-11",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-21": {
+    "group": "sec-21",
+    "rule": "Chốt nguồn được phép, chính sách header, cookie và giới hạn nhúng.",
+    "verify": "So header trong môi trường thử với danh sách nguồn được duyệt",
+    "contract": "SC-12",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-22": {
+    "group": "sec-22",
+    "rule": "Chọn dữ liệu được giữ, thời hạn cache, điều kiện xóa khi đổi tài khoản.",
+    "verify": "Xác nhận phiên sau không còn dữ liệu riêng của phiên trước",
+    "contract": "SC-12",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-23": {
+    "group": "sec-23",
+    "rule": "Xác định bước xác nhận cho thao tác nhạy cảm và thông báo lỗi không lộ dữ liệu.",
+    "verify": "Kiểm tra hủy thao tác và điều hướng bằng bàn phím",
+    "contract": "SC-12",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-24": {
+    "group": "sec-24",
+    "rule": "Kiểm kê SDK, nguồn script, quyền truy cập và điều kiện ngừng thu thập.",
+    "verify": "Đối chiếu sự kiện giả trước và sau thu hồi đồng ý",
+    "contract": "SC-20",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-25": {
+    "group": "sec-25",
+    "rule": "Phân loại tài sản D0 công khai đến D4 hạn chế đặc biệt, ghi người sở hữu và nơi lưu.",
+    "verify": "Đối chiếu trường nhạy cảm với bản sao, log và export",
+    "contract": "SC-02",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-26": {
+    "group": "sec-26",
+    "rule": "Chọn cấu hình truyền và lưu đã duyệt theo nền tảng, ghi phiên bản và nơi kết thúc TLS.",
+    "verify": "Đối chiếu chứng nhận cấu hình với môi trường và hạn hiệu lực",
+    "contract": "SC-14",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-27": {
+    "group": "sec-27",
+    "rule": "Xác định dịch vụ giữ khóa, phân quyền sử dụng và trách nhiệm khi luân chuyển.",
+    "verify": "Diễn tập thay tham chiếu khóa trong lab và xác nhận đọc dữ liệu cũ theo chính sách",
+    "contract": "SC-14",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-28": {
+    "group": "sec-28",
+    "rule": "Giảm dữ liệu nhận diện trong export, telemetry và môi trường thử. Ghi ai có quyền liên kết lại.",
+    "verify": "So đầu ra với mẫu giả định danh, kiểm tra phạm vi che",
+    "contract": "SC-13",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-29": {
+    "group": "sec-29",
+    "rule": "Kiểm kê trường, nguồn, nơi nhận, bản sao và chủ thể liên quan.",
+    "verify": "Đối chiếu inventory với Data Contract, SDK, dữ liệu dẫn xuất",
+    "contract": "SC-16",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-30": {
+    "group": "sec-30",
+    "rule": "Gắn từng trường với mục đích đã duyệt và đánh giá khả năng bỏ thu thập.",
+    "verify": "Xác minh luồng chính vẫn hoạt động khi bỏ dữ liệu tùy chọn",
+    "contract": "SC-17",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-31": {
+    "group": "sec-31",
+    "rule": "Ghi phiên bản thông báo, mục đích và thời điểm lựa chọn khi căn cứ yêu cầu đồng ý.",
+    "verify": "Thử rút đồng ý và kiểm tra tác vụ phụ thuộc ngừng theo chính sách",
+    "contract": "SC-18",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-32": {
+    "group": "sec-32",
+    "rule": "Xác định cách tiếp nhận, xác minh, trả lời và ghi nhận yêu cầu theo quyền áp dụng.",
+    "verify": "Theo dõi một yêu cầu giả qua các bên nhận tới biên nhận hoàn tất",
+    "contract": "SC-16",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-33": {
+    "group": "sec-33",
+    "rule": "Chốt thời điểm bắt đầu tính hạn, xóa, legal hold và xử lý sau restore.",
+    "verify": "Đối chiếu dữ liệu hết hạn ở kho chính, cache và bản sao lab",
+    "contract": "SC-19",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-34": {
+    "group": "sec-34",
+    "rule": "Ghi khu vực xử lý, sao lưu, hỗ trợ từ xa và căn cứ chuyển dữ liệu.",
+    "verify": "Đối chiếu vị trí tài nguyên và bên nhận với phạm vi duyệt",
+    "contract": "SC-21",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-35": {
+    "group": "sec-35",
+    "rule": "Ghi nguồn chính thức, ngày hiệu lực, phạm vi và thẩm quyền kết luận nghĩa vụ.",
+    "verify": "Kiểm tra nguồn hết hạn, thiếu người xác nhận và thay đổi phạm vi",
+    "contract": "SC-21",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-36": {
+    "group": "sec-36",
+    "rule": "Giới hạn dữ liệu gửi, thời gian giữ, nhà thầu phụ và trách nhiệm kết thúc hợp đồng.",
+    "verify": "So mẫu payload đã lọc với phụ lục xử lý được duyệt",
+    "contract": "SC-20",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-37": {
+    "group": "sec-37",
+    "rule": "Lập sơ đồ kết nối được phép, phân vùng và danh tính dịch vụ.",
+    "verify": "So cấu hình triển khai đã xuất với danh sách kết nối cần thiết",
+    "contract": "SC-01",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-38": {
+    "group": "sec-38",
+    "rule": "Chỉ giữ ID tham chiếu, quy định cấp, thay và thu hồi bí mật theo môi trường.",
+    "verify": "Xác nhận artifact và báo cáo chỉ chứa tham chiếu",
+    "contract": "SC-15",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-39": {
+    "group": "sec-39",
+    "rule": "Tách tài khoản, dữ liệu, quyền ghi và cấu hình giữa các môi trường.",
+    "verify": "Đối chiếu định danh môi trường với quyền và bộ dữ liệu thử",
+    "contract": "SC-01",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-40": {
+    "group": "sec-40",
+    "rule": "Chốt baseline phiên bản, người quản lý và cách xử lý sai lệch.",
+    "verify": "So snapshot đã lọc của môi trường với baseline",
+    "contract": "SC-01",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-41": {
+    "group": "sec-41",
+    "rule": "Chọn quy chuẩn theo ngôn ngữ và framework, xác định quy tắc bắt buộc khi review.",
+    "verify": "Gắn kết quả review với commit và phiên bản quy tắc",
+    "contract": "SC-22",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-42": {
+    "group": "sec-42",
+    "rule": "Ghi nguồn, giấy phép, phiên bản ghim và thông báo bảo mật liên quan.",
+    "verify": "So lockfile và bản kê đã duyệt với thay đổi thực tế",
+    "contract": "SC-22",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-43": {
+    "group": "sec-43",
+    "rule": "Gắn nguồn, SBOM, công cụ build và danh tính bên tạo artifact.",
+    "verify": "Đối chiếu digest phát hành với bản dựng đã kiểm tra",
+    "contract": "SC-22",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-44": {
+    "group": "sec-44",
+    "rule": "Gắn kiểm soát bắt buộc với test, phạm vi, người kiểm tra và bằng chứng theo revision.",
+    "verify": "Kiểm tra ca thiếu kết quả, thất bại, sai revision và bằng chứng cũ",
+    "contract": "SC-22",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-45": {
+    "group": "sec-45",
+    "rule": "Ghi tác nhân, hành động, kết quả và trace ID. Loại bí mật và giới hạn quyền đọc.",
+    "verify": "So nhật ký thử với danh sách trường được phép và chính sách lưu",
+    "contract": "SC-23",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-46": {
+    "group": "sec-46",
+    "rule": "Xác định tín hiệu, ngưỡng, người trực và thời gian phản hồi.",
+    "verify": "Dùng sự kiện mô phỏng xác nhận cảnh báo đến đúng vai trò",
+    "contract": "SC-23",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-47": {
+    "group": "sec-47",
+    "rule": "Phân loại ảnh hưởng, giao đầu mối, cô lập, khôi phục và đánh giá nghĩa vụ thông báo.",
+    "verify": "Diễn tập trên bàn, lưu mốc thời gian và người xác nhận phục hồi",
+    "contract": "SC-24",
+    "version": "1.0",
+    "mandatory": true
+  },
+  "CTRL-48": {
+    "group": "sec-48",
+    "rule": "Đặt hạn rà soát chính sách, quyền, nhà cung cấp và điều kiện mở lại đánh giá.",
+    "verify": "Thử đánh dấu cũ khi đổi baseline hoặc hết thời hạn",
+    "contract": "SC-24",
+    "version": "1.0",
+    "mandatory": true
+  }
+}

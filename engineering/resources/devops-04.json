@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "devops-04",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "devops",
+  "groups": [
+    "config"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Configuration",
+  "source": "internal:packs/20.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "So snapshot đã lọc với baseline, kiểm tra secret chỉ xuất hiện dưới dạng tham chiếu.",
+  "decision": {
+    "when": "production config",
+    "avoid": "Chốt khi thiếu nguồn đo configurationDrift",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chốt môi trường, trách nhiệm thay đổi, điều kiện dừng và cách khôi phục trước triển khai."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "configurationDrift"
+    ],
+    "steps": [
+      "So snapshot đã lọc với baseline, kiểm tra secret chỉ xuất hiện dưới dạng tham chiếu.",
+      "Chốt môi trường, trách nhiệm thay đổi, điều kiện dừng và cách khôi phục trước triển khai."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai configurationDrift",
+    "checks": [
+      "configurationDrift bằng 0"
+    ],
+    "evidence": [
+      "Pipeline manifest, kế hoạch IaC, digest và kết quả diễn tập"
+    ],
+    "outputs": [
+      "devops-04",
+      "measurement.configurationDrift"
+    ]
+  },
+  "references": [
+    "engineering/packs/devops.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "devops-06",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "devops",
+  "groups": [
+    "config"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Deployment strategy",
+  "source": "internal:packs/20.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt nhóm canary, thời gian quan sát và ngưỡng dừng theo tỷ lệ lỗi.",
+  "decision": {
+    "when": "production config",
+    "avoid": "Chốt khi thiếu nguồn đo canaryErrorBps",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chốt môi trường, trách nhiệm thay đổi, điều kiện dừng và cách khôi phục trước triển khai."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "canaryErrorBps"
+    ],
+    "steps": [
+      "Chốt nhóm canary, thời gian quan sát và ngưỡng dừng theo tỷ lệ lỗi.",
+      "Chốt môi trường, trách nhiệm thay đổi, điều kiện dừng và cách khôi phục trước triển khai."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai canaryErrorBps",
+    "checks": [
+      "canaryErrorBps không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Pipeline manifest, kế hoạch IaC, digest và kết quả diễn tập"
+    ],
+    "outputs": [
+      "devops-06",
+      "measurement.canaryErrorBps"
+    ]
+  },
+  "references": [
+    "engineering/packs/devops.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

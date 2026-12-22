@@ -1,0 +1,71 @@
+{
+  "contract": "1.0",
+  "id": "fe-17",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "ui"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "fe-14"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Responsive Design",
+  "source": "internal:frontend/15.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Responsive Design · Nội dung vỡ ở đâu với font và bản dịch thực?",
+  "decision": {
+    "when": "Giao diện có tín hiệu ui",
+    "avoid": "Dùng chiều rộng thiết bị cố định cho mọi nội dung",
+    "options": [
+      "Media query theo viewport",
+      "Container query khi thành phần được nhúng nhiều nơi"
+    ],
+    "tradeoff": "Media query theo viewport · Container query khi thành phần được nhúng nhiều nơi"
+  },
+  "practice": {
+    "inputs": [
+      "widths",
+      "zoom",
+      "overflow",
+      "inputModes"
+    ],
+    "steps": [
+      "Nội dung vỡ ở đâu với font và bản dịch thực?",
+      "Chọn breakpoint theo nội dung, giới hạn độ rộng, giữ mục tiêu chạm và thứ tự đọc. Đánh dấu ngoại lệ cuộn hai chiều."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-17",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Dùng chiều rộng thiết bị cố định cho mọi nội dung",
+    "checks": [
+      "Kiểm độ rộng 320 CSS px, xoay màn hình, zoom và bàn phím ảo"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-17",
+      "verification.fe-17"
+    ]
+  },
+  "references": [
+    "https://web.dev/learn/design/",
+    "engineering/frontend/fe-17.md",
+    "topic-digest:6247bdc856cf6a42cb5a579dd7259c95532eee4efabcf7c1ef65eb258c1206a5"
+  ]
+}

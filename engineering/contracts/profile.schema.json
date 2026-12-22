@@ -1,0 +1,110 @@
+{
+  "type": "object",
+  "properties": {
+    "contract": {
+      "const": "1.0"
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "stack": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "packs": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "required": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "disabled": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "budget": {
+      "type": "integer",
+      "minimum": 128,
+      "maximum": 100000
+    },
+    "max_depth": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "backend_review": {
+      "type": "boolean"
+    },
+    "frontend_review": {
+      "type": "boolean"
+    },
+    "database_review": {
+      "type": "boolean"
+    },
+    "security_review": {
+      "type": "boolean"
+    },
+    "packs_review": {
+      "type": "boolean"
+    },
+    "specialties": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    }
+  },
+  "required": [
+    "contract",
+    "project",
+    "scope",
+    "environment",
+    "stack",
+    "domains",
+    "packs",
+    "required",
+    "disabled",
+    "budget",
+    "max_depth"
+  ],
+  "additionalProperties": false
+}

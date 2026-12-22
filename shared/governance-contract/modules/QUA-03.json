@@ -1,0 +1,55 @@
+{
+  "id": "QUA-03",
+  "name": "Security & Compliance",
+  "version": "1.0",
+  "responsibility": "Kiểm tra phân loại dữ liệu, căn cứ pháp lý và quyền gửi ra ngoài. Loại bí mật trước khi ghi.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "control",
+    "source",
+    "status"
+  ],
+  "outputs": [
+    "security_ref"
+  ],
+  "operations": {
+    "security": [
+      "control",
+      "source",
+      "status"
+    ]
+  },
+  "dependencies": [
+    "GOV-03"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "security.recorded"
+  ],
+  "hooks": [
+    "before_tool"
+  ],
+  "validation": "Kiểm tra phân loại dữ liệu, căn cứ pháp lý và quyền gửi ra ngoài. Loại bí mật trước khi ghi.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

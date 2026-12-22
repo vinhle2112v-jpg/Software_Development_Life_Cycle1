@@ -1,0 +1,38 @@
+{
+  "id": "SIM-11",
+  "name": "Distributed Orders",
+  "signals": [
+    "distributed",
+    "saga",
+    "outbox",
+    "replica",
+    "api",
+    "storage",
+    "cloud",
+    "production"
+  ],
+  "risk": "high",
+  "brief": "Giao dịch phân tán, trễ bản sao, tác vụ bù.",
+  "change": "Thay consumer",
+  "impact": "phát lại, thứ tự, tương thích",
+  "required": [
+    "distributed",
+    "api",
+    "cloud",
+    "sre",
+    "devops"
+  ],
+  "excluded": [
+    "ai",
+    "mobile",
+    "maintenance"
+  ],
+  "controls": [
+    "db-18",
+    "db-20",
+    "sec-37"
+  ],
+  "avoid": [
+    "sec-08"
+  ]
+}

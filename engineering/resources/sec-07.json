@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-07",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Multi-Factor Authentication",
+  "source": "internal:security/17.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Định nghĩa nhóm bắt buộc, đăng ký thiết bị, yếu tố dự phòng và điều kiện thay thế.",
+  "decision": {
+    "when": "mfa privileged",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-07",
+    "options": [
+      "Xác thực phần cứng",
+      "Ứng dụng xác thực"
+    ],
+    "tradeoff": "Định nghĩa nhóm bắt buộc, đăng ký thiết bị, yếu tố dự phòng và điều kiện thay thế."
+  },
+  "practice": {
+    "inputs": [
+      "SC-05",
+      "risk"
+    ],
+    "steps": [
+      "Định nghĩa nhóm bắt buộc, đăng ký thiết bị, yếu tố dự phòng và điều kiện thay thế.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-07",
+    "checks": [
+      "Xác minh tác vụ đặc quyền chờ đủ yếu tố"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-07",
+      "verification.sec-07"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-07.md",
+    "engineering/security/contracts/authentication.schema.json"
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "architecture-01": {
+    "title": "Architecture Fundamentals",
+    "metric": "unownedComponents",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-02": {
+    "title": "Architecture Styles",
+    "metric": "deployableUnits",
+    "mode": "max",
+    "pack": "architecture"
+  },
+  "architecture-03": {
+    "title": "Architecture Patterns",
+    "metric": "layerViolations",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-04": {
+    "title": "Domain-Driven Design",
+    "metric": "ambiguousTerms",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-05": {
+    "title": "Design Principles",
+    "metric": "unusedAbstractions",
+    "mode": "max",
+    "pack": "architecture"
+  },
+  "architecture-06": {
+    "title": "Design Patterns",
+    "metric": "unjustifiedPatterns",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-07": {
+    "title": "System Decomposition",
+    "metric": "sharedWriters",
+    "mode": "max",
+    "pack": "architecture"
+  },
+  "architecture-08": {
+    "title": "Codebase Architecture",
+    "metric": "unknownDirectories",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-09": {
+    "title": "Dependency Management",
+    "metric": "forbiddenImports",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-10": {
+    "title": "Communication Architecture",
+    "metric": "unboundedCalls",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-11": {
+    "title": "Data Architecture",
+    "metric": "ownershipConflicts",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-12": {
+    "title": "Integration Architecture",
+    "metric": "unmappedInterfaces",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-13": {
+    "title": "Event-Driven Architecture",
+    "metric": "unversionedEvents",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-14": {
+    "title": "Scalability Architecture",
+    "metric": "peakRequestsPerSecond",
+    "mode": "min",
+    "pack": "architecture"
+  },
+  "architecture-15": {
+    "title": "Reliability Architecture",
+    "metric": "recoverySeconds",
+    "mode": "max",
+    "pack": "architecture"
+  },
+  "architecture-16": {
+    "title": "Security Architecture",
+    "metric": "uncontrolledBoundaries",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-17": {
+    "title": "Deployment Architecture",
+    "metric": "unmappedNodes",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-18": {
+    "title": "Architecture Documentation",
+    "metric": "staleDiagrams",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-19": {
+    "title": "Architecture Decision",
+    "metric": "missingDecisions",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-20": {
+    "title": "Architecture Evolution",
+    "metric": "incompatibleTransitions",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-21": {
+    "title": "Architecture Validation",
+    "metric": "driftCount",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "architecture-22": {
+    "title": "Technical Debt Management",
+    "metric": "overdueDebt",
+    "mode": "max",
+    "pack": "architecture"
+  },
+  "architecture-23": {
+    "title": "Architecture Cost Analysis",
+    "metric": "monthlyCostMinor",
+    "mode": "max",
+    "pack": "architecture"
+  },
+  "architecture-24": {
+    "title": "Architecture Fitness Functions",
+    "metric": "failedFitnessChecks",
+    "mode": "zero",
+    "pack": "architecture"
+  },
+  "testing-01": {
+    "title": "Test strategy",
+    "metric": "unmappedRequirements",
+    "mode": "zero",
+    "pack": "testing"
+  },
+  "testing-02": {
+    "title": "Unit & property tests",
+    "metric": "failedUnitCases",
+    "mode": "zero",
+    "pack": "testing"
+  },
+  "testing-03": {
+    "title": "Integration fixtures",
+    "metric": "leakedFixtures",
+    "mode": "zero",
+    "pack": "testing"
+  },
+  "testing-04": {
+    "title": "Contract tests",
+    "metric": "failedContracts",
+    "mode": "zero",
+    "pack": "testing"
+  },
+  "testing-05": {
+    "title": "End-to-end",
+    "metric": "failedCriticalJourneys",
+    "mode": "zero",
+    "pack": "testing"
+  },
+  "testing-06": {
+    "title": "Regression management",
+    "metric": "escapedDefects",
+    "mode": "max",
+    "pack": "testing"
+  },
+  "testing-07": {
+    "title": "Flaky tests",
+    "metric": "flakyBps",
+    "mode": "max",
+    "pack": "testing"
+  },
+  "testing-08": {
+    "title": "Quality acceptance",
+    "metric": "verifiedCriteriaBps",
+    "mode": "min",
+    "pack": "testing"
+  },
+  "devops-01": {
+    "title": "Build reproducibility",
+    "metric": "unlockedInputs",
+    "mode": "zero",
+    "pack": "devops"
+  },
+  "devops-02": {
+    "title": "Continuous integration",
+    "metric": "failedRequiredJobs",
+    "mode": "zero",
+    "pack": "devops"
+  },
+  "devops-03": {
+    "title": "Infrastructure as code",
+    "metric": "unapprovedChanges",
+    "mode": "zero",
+    "pack": "devops"
+  },
+  "devops-04": {
+    "title": "Configuration",
+    "metric": "configurationDrift",
+    "mode": "zero",
+    "pack": "devops"
+  },
+  "devops-05": {
+    "title": "Artifact promotion",
+    "metric": "digestMismatches",
+    "mode": "zero",
+    "pack": "devops"
+  },
+  "devops-06": {
+    "title": "Deployment strategy",
+    "metric": "canaryErrorBps",
+    "mode": "max",
+    "pack": "devops"
+  },
+  "devops-07": {
+    "title": "Rollback",
+    "metric": "rollbackSeconds",
+    "mode": "max",
+    "pack": "devops"
+  },
+  "devops-08": {
+    "title": "Operational handover",
+    "metric": "missingRunbooks",
+    "mode": "zero",
+    "pack": "devops"
+  },
+  "cloud-01": {
+    "title": "Service selection",
+    "metric": "unsupportedDependencies",
+    "mode": "zero",
+    "pack": "cloud"
+  },
+  "cloud-02": {
+    "title": "Region & residency",
+    "metric": "outsideApprovedRegions",
+    "mode": "zero",
+    "pack": "cloud"
+  },
+  "cloud-03": {
+    "title": "Identity & tenancy",
+    "metric": "unownedServiceIdentities",
+    "mode": "zero",
+    "pack": "cloud"
+  },
+  "cloud-04": {
+    "title": "Network topology",
+    "metric": "unexpectedConnections",
+    "mode": "zero",
+    "pack": "cloud"
+  },
+  "cloud-05": {
+    "title": "Capacity & quotas",
+    "metric": "headroomBps",
+    "mode": "min",
+    "pack": "cloud"
+  },
+  "cloud-06": {
+    "title": "Resilience",
+    "metric": "failoverSeconds",
+    "mode": "max",
+    "pack": "cloud"
+  },
+  "cloud-07": {
+    "title": "FinOps",
+    "metric": "forecastMinor",
+    "mode": "max",
+    "pack": "cloud"
+  },
+  "cloud-08": {
+    "title": "Portability",
+    "metric": "unexportableDatasets",
+    "mode": "zero",
+    "pack": "cloud"
+  },
+  "sre-01": {
+    "title": "Service indicators",
+    "metric": "unmeasuredJourneys",
+    "mode": "zero",
+    "pack": "sre"
+  },
+  "sre-02": {
+    "title": "Objectives",
+    "metric": "availabilityBps",
+    "mode": "min",
+    "pack": "sre"
+  },
+  "sre-03": {
+    "title": "Error budgets",
+    "metric": "budgetConsumedBps",
+    "mode": "max",
+    "pack": "sre"
+  },
+  "sre-04": {
+    "title": "Structured logs",
+    "metric": "sensitiveLogEvents",
+    "mode": "zero",
+    "pack": "sre"
+  },
+  "sre-05": {
+    "title": "Distributed traces",
+    "metric": "brokenTraceLinks",
+    "mode": "max",
+    "pack": "sre"
+  },
+  "sre-06": {
+    "title": "Metrics",
+    "metric": "activeSeries",
+    "mode": "max",
+    "pack": "sre"
+  },
+  "sre-07": {
+    "title": "Alerting",
+    "metric": "unroutedAlerts",
+    "mode": "zero",
+    "pack": "sre"
+  },
+  "sre-08": {
+    "title": "Incident review",
+    "metric": "overdueActions",
+    "mode": "max",
+    "pack": "sre"
+  },
+  "design-01": {
+    "title": "Discovery",
+    "metric": "unvalidatedAssumptions",
+    "mode": "max",
+    "pack": "design"
+  },
+  "design-02": {
+    "title": "Information architecture",
+    "metric": "orphanScreens",
+    "mode": "zero",
+    "pack": "design"
+  },
+  "design-03": {
+    "title": "Task flow",
+    "metric": "taskSuccessBps",
+    "mode": "min",
+    "pack": "design"
+  },
+  "design-04": {
+    "title": "Interaction states",
+    "metric": "missingStates",
+    "mode": "zero",
+    "pack": "design"
+  },
+  "design-05": {
+    "title": "Design systems",
+    "metric": "tokenOverrides",
+    "mode": "max",
+    "pack": "design"
+  },
+  "design-06": {
+    "title": "Responsive design",
+    "metric": "overflowCases",
+    "mode": "zero",
+    "pack": "design"
+  },
+  "design-07": {
+    "title": "Inclusive design",
+    "metric": "criticalAccessibilityIssues",
+    "mode": "zero",
+    "pack": "design"
+  },
+  "design-08": {
+    "title": "Handoff",
+    "metric": "unmappedComponents",
+    "mode": "zero",
+    "pack": "design"
+  },
+  "mobile-01": {
+    "title": "Platform selection",
+    "metric": "unsupportedDevices",
+    "mode": "max",
+    "pack": "mobile"
+  },
+  "mobile-02": {
+    "title": "App lifecycle",
+    "metric": "lostDraftCases",
+    "mode": "zero",
+    "pack": "mobile"
+  },
+  "mobile-03": {
+    "title": "Permissions",
+    "metric": "unjustifiedPermissions",
+    "mode": "zero",
+    "pack": "mobile"
+  },
+  "mobile-04": {
+    "title": "Offline sync",
+    "metric": "unresolvedDuplicates",
+    "mode": "zero",
+    "pack": "mobile"
+  },
+  "mobile-05": {
+    "title": "Local storage",
+    "metric": "unprotectedRecords",
+    "mode": "zero",
+    "pack": "mobile"
+  },
+  "mobile-06": {
+    "title": "Deep links",
+    "metric": "invalidRoutes",
+    "mode": "zero",
+    "pack": "mobile"
+  },
+  "mobile-07": {
+    "title": "Device performance",
+    "metric": "coldStartMs",
+    "mode": "max",
+    "pack": "mobile"
+  },
+  "mobile-08": {
+    "title": "Store release",
+    "metric": "missingDisclosures",
+    "mode": "zero",
+    "pack": "mobile"
+  },
+  "api-01": {
+    "title": "Protocol choice",
+    "metric": "unownedOperations",
+    "mode": "zero",
+    "pack": "api"
+  },
+  "api-02": {
+    "title": "Schema design",
+    "metric": "schemaMismatches",
+    "mode": "zero",
+    "pack": "api"
+  },
+  "api-03": {
+    "title": "Error semantics",
+    "metric": "undocumentedErrors",
+    "mode": "zero",
+    "pack": "api"
+  },
+  "api-04": {
+    "title": "Pagination",
+    "metric": "missingOrDuplicateRows",
+    "mode": "zero",
+    "pack": "api"
+  },
+  "api-05": {
+    "title": "Idempotency",
+    "metric": "duplicatedEffects",
+    "mode": "zero",
+    "pack": "api"
+  },
+  "api-06": {
+    "title": "Compatibility",
+    "metric": "breakingChanges",
+    "mode": "zero",
+    "pack": "api"
+  },
+  "api-07": {
+    "title": "Provider integration",
+    "metric": "dependencyTimeoutMs",
+    "mode": "max",
+    "pack": "api"
+  },
+  "api-08": {
+    "title": "Webhooks",
+    "metric": "unreconciledEvents",
+    "mode": "zero",
+    "pack": "api"
+  },
+  "distributed-01": {
+    "title": "Consistency",
+    "metric": "stalenessMs",
+    "mode": "max",
+    "pack": "distributed"
+  },
+  "distributed-02": {
+    "title": "Partition tolerance",
+    "metric": "invariantViolations",
+    "mode": "zero",
+    "pack": "distributed"
+  },
+  "distributed-03": {
+    "title": "Messaging",
+    "metric": "lostMessages",
+    "mode": "zero",
+    "pack": "distributed"
+  },
+  "distributed-04": {
+    "title": "Ordering",
+    "metric": "outOfOrderEffects",
+    "mode": "zero",
+    "pack": "distributed"
+  },
+  "distributed-05": {
+    "title": "Outbox & deduplication",
+    "metric": "duplicateEffects",
+    "mode": "zero",
+    "pack": "distributed"
+  },
+  "distributed-06": {
+    "title": "Saga compensation",
+    "metric": "orphanOperations",
+    "mode": "zero",
+    "pack": "distributed"
+  },
+  "distributed-07": {
+    "title": "Backpressure",
+    "metric": "queueAgeMs",
+    "mode": "max",
+    "pack": "distributed"
+  },
+  "distributed-08": {
+    "title": "Reconciliation",
+    "metric": "unmatchedRecords",
+    "mode": "zero",
+    "pack": "distributed"
+  },
+  "ai-01": {
+    "title": "Use case suitability",
+    "metric": "unjustifiedModels",
+    "mode": "zero",
+    "pack": "ai"
+  },
+  "ai-02": {
+    "title": "Dataset governance",
+    "metric": "unlicensedSamples",
+    "mode": "zero",
+    "pack": "ai"
+  },
+  "ai-03": {
+    "title": "Evaluation design",
+    "metric": "overlappingSamples",
+    "mode": "zero",
+    "pack": "ai"
+  },
+  "ai-04": {
+    "title": "Model quality",
+    "metric": "taskScoreBps",
+    "mode": "min",
+    "pack": "ai"
+  },
+  "ai-05": {
+    "title": "Retrieval quality",
+    "metric": "unsupportedClaims",
+    "mode": "max",
+    "pack": "ai"
+  },
+  "ai-06": {
+    "title": "Tool safety",
+    "metric": "unapprovedActions",
+    "mode": "zero",
+    "pack": "ai"
+  },
+  "ai-07": {
+    "title": "Inference budget",
+    "metric": "costPerThousandMinor",
+    "mode": "max",
+    "pack": "ai"
+  },
+  "ai-08": {
+    "title": "Drift & fallback",
+    "metric": "fallbackFailures",
+    "mode": "zero",
+    "pack": "ai"
+  },
+  "performance-01": {
+    "title": "Workload modeling",
+    "metric": "unrepresentedFlows",
+    "mode": "max",
+    "pack": "performance"
+  },
+  "performance-02": {
+    "title": "Latency",
+    "metric": "p95Ms",
+    "mode": "max",
+    "pack": "performance"
+  },
+  "performance-03": {
+    "title": "Throughput",
+    "metric": "requestsPerSecond",
+    "mode": "min",
+    "pack": "performance"
+  },
+  "performance-04": {
+    "title": "Resource efficiency",
+    "metric": "peakMemoryMiB",
+    "mode": "max",
+    "pack": "performance"
+  },
+  "performance-05": {
+    "title": "Frontend budgets",
+    "metric": "bundleKiB",
+    "mode": "max",
+    "pack": "performance"
+  },
+  "performance-06": {
+    "title": "Database budgets",
+    "metric": "queriesPerAction",
+    "mode": "max",
+    "pack": "performance"
+  },
+  "performance-07": {
+    "title": "Elasticity",
+    "metric": "scaleOutSeconds",
+    "mode": "max",
+    "pack": "performance"
+  },
+  "performance-08": {
+    "title": "Regression",
+    "metric": "latencyIncreaseBps",
+    "mode": "max",
+    "pack": "performance"
+  },
+  "maintenance-01": {
+    "title": "Legacy inventory",
+    "metric": "unknownOwners",
+    "mode": "zero",
+    "pack": "maintenance"
+  },
+  "maintenance-02": {
+    "title": "Characterization tests",
+    "metric": "uncoveredCriticalPaths",
+    "mode": "zero",
+    "pack": "maintenance"
+  },
+  "maintenance-03": {
+    "title": "Impact analysis",
+    "metric": "unreviewedConsumers",
+    "mode": "zero",
+    "pack": "maintenance"
+  },
+  "maintenance-04": {
+    "title": "Refactoring",
+    "metric": "unexpectedBehaviorChanges",
+    "mode": "zero",
+    "pack": "maintenance"
+  },
+  "maintenance-05": {
+    "title": "Incremental migration",
+    "metric": "unmatchedRows",
+    "mode": "zero",
+    "pack": "maintenance"
+  },
+  "maintenance-06": {
+    "title": "Deprecation",
+    "metric": "remainingClients",
+    "mode": "zero",
+    "pack": "maintenance"
+  },
+  "maintenance-07": {
+    "title": "Dependency upgrades",
+    "metric": "unsupportedVersions",
+    "mode": "max",
+    "pack": "maintenance"
+  },
+  "maintenance-08": {
+    "title": "Change closure",
+    "metric": "openCriticalRegressions",
+    "mode": "zero",
+    "pack": "maintenance"
+  },
+  "orchestration-01": {
+    "title": "Routing",
+    "metric": "missingRequiredPacks",
+    "mode": "zero",
+    "pack": "orchestration"
+  },
+  "orchestration-02": {
+    "title": "Dependency closure",
+    "metric": "missingPrerequisites",
+    "mode": "zero",
+    "pack": "orchestration"
+  },
+  "orchestration-03": {
+    "title": "Context budget",
+    "metric": "estimatedTokens",
+    "mode": "max",
+    "pack": "orchestration"
+  },
+  "orchestration-04": {
+    "title": "Knowledge reuse",
+    "metric": "staleReferences",
+    "mode": "zero",
+    "pack": "orchestration"
+  },
+  "orchestration-05": {
+    "title": "Cross-pack traceability",
+    "metric": "orphanControls",
+    "mode": "zero",
+    "pack": "orchestration"
+  },
+  "orchestration-06": {
+    "title": "Scheduling",
+    "metric": "parallelTasks",
+    "mode": "max",
+    "pack": "orchestration"
+  },
+  "orchestration-07": {
+    "title": "Consolidated acceptance",
+    "metric": "missingEvidence",
+    "mode": "zero",
+    "pack": "orchestration"
+  },
+  "orchestration-08": {
+    "title": "Optimization feedback",
+    "metric": "unreviewedPolicyChanges",
+    "mode": "zero",
+    "pack": "orchestration"
+  }
+}

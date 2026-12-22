@@ -1,0 +1,55 @@
+{
+  "id": "RUN-01",
+  "name": "Workflow Orchestration",
+  "version": "1.0",
+  "responsibility": "Chọn điểm vào và giải thích lý do, dừng đúng mục tiêu. Dùng reference_modes trong contract cho bước tiếp.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "skill",
+    "goal",
+    "reason"
+  ],
+  "outputs": [
+    "workflow_ref"
+  ],
+  "operations": {
+    "workflow": [
+      "skill",
+      "goal",
+      "reason"
+    ]
+  },
+  "dependencies": [
+    "GOV-04"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "workflow.recorded"
+  ],
+  "hooks": [
+    "before_route"
+  ],
+  "validation": "Chọn điểm vào và giải thích lý do, dừng đúng mục tiêu. Dùng reference_modes trong contract cho bước tiếp.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

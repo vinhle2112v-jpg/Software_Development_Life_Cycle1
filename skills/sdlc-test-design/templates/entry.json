@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "type": "test_plan",
+  "owner_skill": "sdlc-test-design",
+  "version": "",
+  "path": "artifacts/test_plan.json",
+  "status": "draft",
+  "freshness": "CURRENT",
+  "depends_on": [],
+  "checks": [],
+  "refs": [],
+  "decision_ids": []
+}

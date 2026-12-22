@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "quality-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "quality",
+  "groups": [
+    "verification",
+    "acceptance"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "coverage-check"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Bao phủ quy tắc",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Bao phủ quy tắc — Có tiêu chí nghiệm thu",
+  "decision": {
+    "when": "Có tiêu chí nghiệm thu",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Kiểm thử ở module",
+      "Kiểm thử tích hợp"
+    ],
+    "tradeoff": "Kiểm thử tích hợp phát hiện lỗi giao tiếp với chi phí chạy lớn hơn"
+  },
+  "practice": {
+    "inputs": [
+      "verification",
+      "acceptance"
+    ],
+    "steps": [
+      "Gắn mỗi tiêu chí với ca đạt và ca không đạt"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Đối chiếu ID quy tắc, ID test và kết quả đúng revision"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

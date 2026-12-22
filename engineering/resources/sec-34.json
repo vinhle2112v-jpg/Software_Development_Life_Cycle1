@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-34",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "privacy",
+  "groups": [
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Residency & Transfer",
+  "source": "internal:security/17.7.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ghi khu vực xử lý, sao lưu, hỗ trợ từ xa và căn cứ chuyển dữ liệu.",
+  "decision": {
+    "when": "cross-border",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-34",
+    "options": [
+      "Lưu theo vùng",
+      "Chuyển theo căn cứ đã duyệt"
+    ],
+    "tradeoff": "Ghi khu vực xử lý, sao lưu, hỗ trợ từ xa và căn cứ chuyển dữ liệu."
+  },
+  "practice": {
+    "inputs": [
+      "SC-21",
+      "risk"
+    ],
+    "steps": [
+      "Ghi khu vực xử lý, sao lưu, hỗ trợ từ xa và căn cứ chuyển dữ liệu.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-34",
+    "checks": [
+      "Đối chiếu vị trí tài nguyên và bên nhận với phạm vi duyệt"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-34",
+      "verification.sec-34"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-34.md",
+    "engineering/security/contracts/compliance.schema.json"
+  ]
+}

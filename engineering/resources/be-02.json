@@ -1,0 +1,73 @@
+{
+  "contract": "1.0",
+  "id": "be-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "api"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "be-01"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "API Engineering",
+  "source": "internal:backend/14.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "API Engineering · Ai sở hữu client và chu kỳ triển khai có độc lập không?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện api",
+    "avoid": "Giữ API hiện tại khi tương thích và đủ nhanh.",
+    "options": [
+      "REST cho tài nguyên công khai có cache",
+      "gRPC cho RPC nội bộ kiểu mạnh",
+      "GraphQL cho truy vấn linh hoạt với ngân sách chi phí"
+    ],
+    "tradeoff": "GraphQL giảm lượt gọi khi client cần tập trường khác nhau nhưng khó giới hạn chi phí. Giữ API hiện tại khi tương thích và đủ nhanh."
+  },
+  "practice": {
+    "inputs": [
+      "style",
+      "contractVersion",
+      "operationId",
+      "cursor",
+      "compatibility"
+    ],
+    "steps": [
+      "Ai sở hữu client và chu kỳ triển khai có độc lập không?",
+      "Thiết kế tên tài nguyên, schema và ví dụ lỗi. Chốt lọc, sắp xếp có khóa phụ duy nhất, giới hạn trang và quy tắc tìm kiếm. Ghi OpenAPI, protobuf hoặc SDL và kế hoạch chuyển phiên bản."
+    ],
+    "security": "Giới hạn trường xuất theo quyền, kiểm tra quyền cho mỗi đối tượng",
+    "performance": "Số lần gọi và dung lượng mỗi trang",
+    "failure": "Điểm cần tránh — Đổi nghĩa trường cũ hoặc bỏ trường khi vẫn còn client phụ thuộc",
+    "checks": [
+      "Chạy contract test bằng client cũ. Duyệt nhiều trang có giá trị sắp xếp trùng, đối soát ID.",
+      "So cùng hành trình theo số lượt gọi, kích thước, chi phí truy vấn và khả năng đổi phiên bản."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Số lần gọi và dung lượng mỗi trang",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-02",
+      "decision.be-02",
+      "verification.be-02"
+    ]
+  },
+  "references": [
+    "https://spec.openapis.org/oas/latest.html",
+    "engineering/backend/topics.json#2"
+  ]
+}

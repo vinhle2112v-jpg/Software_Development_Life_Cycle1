@@ -1,0 +1,40 @@
+{
+  "contract_version": "1.0",
+  "change_id": "CR-001",
+  "project_id": "PROJECT-01",
+  "scope_id": "SCOPE-01",
+  "title": "Điều chỉnh quyền sửa bản ghi",
+  "origin_ref": "FB-002",
+  "current": "Áp dụng quy tắc cũ",
+  "desired": "Áp dụng quy tắc mới theo tiêu chí đã duyệt",
+  "reason": "Điều chỉnh theo phản hồi",
+  "owner": "product",
+  "include": [
+    "Phân quyền",
+    "Lịch sử chỉnh sửa"
+  ],
+  "exclude": [
+    "Xóa bản ghi",
+    "Thay đổi trạng thái ngoài phạm vi"
+  ],
+  "criteria": [
+    "AC-04",
+    "AC-07"
+  ],
+  "seeds": [
+    "BRL-01"
+  ],
+  "category": "BUSINESS_RULE_CHANGE",
+  "maintenance_type": "PERFECTIVE",
+  "level": "L3",
+  "baseline_before": {
+    "scope": "1",
+    "specification": "1.0.0",
+    "design": "1.0.0",
+    "plan": "1.0.0",
+    "implementation": "1.0.0",
+    "release": "1.2.1"
+  },
+  "release_required": true,
+  "additional_phases": []
+}

@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "orchestration-03",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "platform",
+  "groups": [
+    "change"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Context budget",
+  "source": "internal:packs/30.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ước tính trên JSON trả về của từng trang tài nguyên, ghi sai số với tokenizer của host.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi thiếu nguồn đo estimatedTokens",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Áp dụng giới hạn tải context sau khi xác định đủ phạm vi bắt buộc. Ghi tài nguyên bị hoãn và điều kiện đọc tiếp."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "estimatedTokens"
+    ],
+    "steps": [
+      "Ước tính trên JSON trả về của từng trang tài nguyên, ghi sai số với tokenizer của host.",
+      "Áp dụng giới hạn tải context sau khi xác định đủ phạm vi bắt buộc. Ghi tài nguyên bị hoãn và điều kiện đọc tiếp."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai estimatedTokens",
+    "checks": [
+      "estimatedTokens không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Kế hoạch đã ghim, báo cáo ngân sách, bao phủ và quyết định liên pack"
+    ],
+    "outputs": [
+      "orchestration-03",
+      "measurement.estimatedTokens"
+    ]
+  },
+  "references": [
+    "engineering/packs/orchestration.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

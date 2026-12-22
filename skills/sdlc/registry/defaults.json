@@ -1,0 +1,67 @@
+{
+  "invocation_policy": {
+    "max_depth": 5,
+    "remaining_calls": 20,
+    "cycle": "BLOCK",
+    "inherit_budget": true
+  },
+  "termination": [
+    "goal",
+    "missing_input",
+    "budget",
+    "denied",
+    "cycle",
+    "unknown_effect"
+  ],
+  "runtime_requirements": [
+    "governance-1.0",
+    "host_verified_identity"
+  ],
+  "evaluation": [
+    "domain_status",
+    "evidence_refs",
+    "budget",
+    "gate"
+  ],
+  "context_requirements": [
+    "policy",
+    "scope",
+    "revision",
+    "input_refs"
+  ],
+  "optimization_policy": "../sdlc/core/limits.json",
+  "reporting": {
+    "version": "1.0",
+    "catalog": "../../shared/reporting/catalog.json"
+  },
+  "integration": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  }
+}

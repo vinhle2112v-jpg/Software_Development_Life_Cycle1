@@ -1,0 +1,14 @@
+{
+  "AG-01": "Agent identity",
+  "AG-02": "Tool allowlist",
+  "AG-03": "Workspace scope",
+  "AG-04": "Context filtering",
+  "AG-05": "Secret redaction",
+  "AG-06": "Untrusted content isolation",
+  "AG-07": "Trusted skills",
+  "AG-08": "Plugin integrity",
+  "AG-09": "External approval",
+  "AG-10": "Audit",
+  "AG-11": "Delegation limits",
+  "AG-12": "Egress limits"
+}

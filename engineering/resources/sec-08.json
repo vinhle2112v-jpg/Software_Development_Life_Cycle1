@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-08",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Federation & SSO",
+  "source": "internal:security/17.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt nhà cung cấp, danh tính ổn định và phạm vi claim tối thiểu bằng SDK được duyệt.",
+  "decision": {
+    "when": "sso",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-08",
+    "options": [
+      "OIDC",
+      "SAML"
+    ],
+    "tradeoff": "Chốt nhà cung cấp, danh tính ổn định và phạm vi claim tối thiểu bằng SDK được duyệt."
+  },
+  "practice": {
+    "inputs": [
+      "SC-05",
+      "risk"
+    ],
+    "steps": [
+      "Chốt nhà cung cấp, danh tính ổn định và phạm vi claim tối thiểu bằng SDK được duyệt.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-08",
+    "checks": [
+      "So cấu hình issuer và audience với metadata được duyệt"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-08",
+      "verification.sec-08"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-08.md",
+    "engineering/security/contracts/authentication.schema.json"
+  ]
+}

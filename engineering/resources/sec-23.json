@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-23",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "UI & Interaction Security",
+  "source": "internal:security/17.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Xác định bước xác nhận cho thao tác nhạy cảm và thông báo lỗi không lộ dữ liệu.",
+  "decision": {
+    "when": "ui web",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-23",
+    "options": [
+      "Xác nhận lại",
+      "Xác thực bổ sung"
+    ],
+    "tradeoff": "Xác định bước xác nhận cho thao tác nhạy cảm và thông báo lỗi không lộ dữ liệu."
+  },
+  "practice": {
+    "inputs": [
+      "SC-12",
+      "risk"
+    ],
+    "steps": [
+      "Xác định bước xác nhận cho thao tác nhạy cảm và thông báo lỗi không lộ dữ liệu.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-23",
+    "checks": [
+      "Kiểm tra hủy thao tác và điều hướng bằng bàn phím"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-23",
+      "verification.sec-23"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-23.md",
+    "engineering/security/contracts/client.schema.json"
+  ]
+}

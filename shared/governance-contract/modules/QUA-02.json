@@ -1,0 +1,59 @@
+{
+  "id": "QUA-02",
+  "name": "Risk Management",
+  "version": "1.0",
+  "responsibility": "Giao người chịu trách nhiệm và biện pháp xử lý. Chặn rủi ro cao còn mở, xác minh phần còn lại.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "severity",
+    "mitigation",
+    "owner",
+    "status",
+    "risk_id"
+  ],
+  "outputs": [
+    "risk_ref"
+  ],
+  "operations": {
+    "risk": [
+      "severity",
+      "mitigation",
+      "owner",
+      "status",
+      "risk_id"
+    ]
+  },
+  "dependencies": [
+    "GOV-02"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "risk.recorded"
+  ],
+  "hooks": [
+    "before_route"
+  ],
+  "validation": "Giao người chịu trách nhiệm và biện pháp xử lý. Chặn rủi ro cao còn mở, xác minh phần còn lại.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

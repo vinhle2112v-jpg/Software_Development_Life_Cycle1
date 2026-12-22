@@ -1,0 +1,11 @@
+{
+  "mode": [
+    "brownfield giả lập"
+  ],
+  "reuse": [
+    "Form chi phí và service ghi chi phí"
+  ],
+  "constraints": [
+    "Mọi kênh phải dùng chung kiểm tra quyền"
+  ]
+}

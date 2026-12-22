@@ -1,0 +1,70 @@
+{
+  "contract": "1.0",
+  "id": "fe-03",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "fe-02"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Rendering",
+  "source": "internal:frontend/15.1.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Rendering · Tuyến có cần HTML lập chỉ mục hoặc dữ liệu riêng từng người không?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @web",
+    "avoid": "Cache chung HTML cá nhân hoặc dựa vào đồng hồ client khi hydrate",
+    "options": [
+      "SSG cho nội dung công khai ổn định",
+      "SSR cho phản hồi động được kiểm soát",
+      "CSR cho công cụ tương tác sau đăng nhập"
+    ],
+    "tradeoff": "SSG cho nội dung công khai ổn định · SSR cho phản hồi động được kiểm soát · CSR cho công cụ tương tác sau đăng nhập"
+  },
+  "practice": {
+    "inputs": [
+      "strategy",
+      "freshness",
+      "personalized",
+      "hydration"
+    ],
+    "steps": [
+      "Tuyến có cần HTML lập chỉ mục hoặc dữ liệu riêng từng người không?",
+      "Chốt nơi tải dữ liệu, biên client, trạng thái chờ và chính sách cache HTML. Giữ đầu ra đầu tiên xác định."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-03",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Cache chung HTML cá nhân hoặc dựa vào đồng hồ client khi hydrate",
+    "checks": [
+      "So phản hồi gốc và DOM sau hydrate với hai tài khoản thử nghiệm"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-03",
+      "verification.fe-03"
+    ]
+  },
+  "references": [
+    "https://web.dev/articles/rendering-on-the-web",
+    "engineering/frontend/fe-03.md",
+    "topic-digest:58a57e825aa7c1147629db7a25204d856d6347871b7149af44406fd47db665bd"
+  ]
+}

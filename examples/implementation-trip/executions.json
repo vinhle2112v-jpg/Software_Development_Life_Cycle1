@@ -1,0 +1,151 @@
+[
+  {
+    "contract_version": "1.0",
+    "execution_id": "E1",
+    "scope_id": "TRIP-01",
+    "plan_version": "1.0.0",
+    "plan_checksum": "8e1676fbafc8e7c3858c543b261a629ba24fde094f87530c911ab98493c3a16e",
+    "task_id": "T01",
+    "attempt": 1,
+    "actor": "dev",
+    "profile": "backend",
+    "workspace": "/demo/source",
+    "before": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "after": "d9125cde5734032556d31b9f69d51b2edb5483ba18e5c3d7ae81ce303b998691",
+    "changes": [
+      "E2"
+    ],
+    "evidence": [
+      "E3"
+    ],
+    "usage": [],
+    "event_refs": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E18",
+      "E19"
+    ],
+    "status": "COMPLETED"
+  },
+  {
+    "contract_version": "1.0",
+    "execution_id": "E5",
+    "scope_id": "TRIP-01",
+    "plan_version": "1.0.0",
+    "plan_checksum": "8e1676fbafc8e7c3858c543b261a629ba24fde094f87530c911ab98493c3a16e",
+    "task_id": "T02",
+    "attempt": 1,
+    "actor": "dev",
+    "profile": "frontend",
+    "workspace": "/demo/source",
+    "before": "d9125cde5734032556d31b9f69d51b2edb5483ba18e5c3d7ae81ce303b998691",
+    "after": "281b1e5f9fbab6c820176442599cc3ae3db484bc33a885549d087d11bcd5c2c8",
+    "changes": [
+      "E6"
+    ],
+    "evidence": [
+      "E7"
+    ],
+    "usage": [],
+    "event_refs": [
+      "E5",
+      "E6",
+      "E7",
+      "E8"
+    ],
+    "status": "COMPLETED"
+  },
+  {
+    "contract_version": "1.0",
+    "execution_id": "E9",
+    "scope_id": "TRIP-01",
+    "plan_version": "1.0.0",
+    "plan_checksum": "8e1676fbafc8e7c3858c543b261a629ba24fde094f87530c911ab98493c3a16e",
+    "task_id": "T03",
+    "attempt": 1,
+    "actor": "dev",
+    "profile": "qa",
+    "workspace": "/demo/source",
+    "before": "281b1e5f9fbab6c820176442599cc3ae3db484bc33a885549d087d11bcd5c2c8",
+    "after": "ef90fafc21a0c6f9c5629d53473e08714254c670a8e3885e16de3f2882422435",
+    "changes": [
+      "E10"
+    ],
+    "evidence": [
+      "E11"
+    ],
+    "usage": [],
+    "event_refs": [
+      "E9",
+      "E10",
+      "E11",
+      "E17"
+    ],
+    "status": "VERIFICATION_FAILED"
+  },
+  {
+    "contract_version": "1.0",
+    "execution_id": "E20",
+    "scope_id": "TRIP-01",
+    "plan_version": "1.0.0",
+    "plan_checksum": "8e1676fbafc8e7c3858c543b261a629ba24fde094f87530c911ab98493c3a16e",
+    "task_id": "T01",
+    "attempt": 2,
+    "actor": "dev",
+    "profile": "backend",
+    "workspace": "/demo/source",
+    "before": "ef90fafc21a0c6f9c5629d53473e08714254c670a8e3885e16de3f2882422435",
+    "after": "58be4054e4781cad735d000c11fd26b1288576fc4ba9d6b9fa64feb5530036cb",
+    "changes": [
+      "E21"
+    ],
+    "evidence": [
+      "E23"
+    ],
+    "usage": [],
+    "event_refs": [
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E29",
+      "E30"
+    ],
+    "status": "COMPLETED"
+  },
+  {
+    "contract_version": "1.0",
+    "execution_id": "E25",
+    "scope_id": "TRIP-01",
+    "plan_version": "1.0.0",
+    "plan_checksum": "8e1676fbafc8e7c3858c543b261a629ba24fde094f87530c911ab98493c3a16e",
+    "task_id": "T03",
+    "attempt": 2,
+    "actor": "dev",
+    "profile": "qa",
+    "workspace": "/demo/source",
+    "before": "58be4054e4781cad735d000c11fd26b1288576fc4ba9d6b9fa64feb5530036cb",
+    "after": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce",
+    "changes": [
+      "E26"
+    ],
+    "evidence": [
+      "E27"
+    ],
+    "usage": [],
+    "event_refs": [
+      "E25",
+      "E26",
+      "E27",
+      "E28"
+    ],
+    "status": "COMPLETED"
+  }
+]

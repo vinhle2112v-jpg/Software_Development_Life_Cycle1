@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "coverage-check",
+  "version": "1.0.0",
+  "kind": "checklist",
+  "domain": "quality",
+  "groups": [
+    "verification"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Bằng chứng nghiệm thu",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Bằng chứng nghiệm thu — Có thay đổi đặc tả",
+  "decision": {
+    "when": "Có thay đổi đặc tả",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Chạy ca liên quan",
+      "Chạy toàn bộ"
+    ],
+    "tradeoff": "Phạm vi nhỏ có thể bỏ sót hồi quy"
+  },
+  "practice": {
+    "inputs": [
+      "verification"
+    ],
+    "steps": [
+      "So ID, phiên bản, kết quả và chủ sở hữu"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Đánh dấu tiêu chí chưa có bằng chứng"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

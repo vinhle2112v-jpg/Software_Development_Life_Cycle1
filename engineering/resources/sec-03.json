@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-03",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Risk Assessment",
+  "source": "internal:security/17.1.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đánh giá khả năng, ảnh hưởng, rủi ro còn lại và hạn xử lý bằng căn cứ dự án.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-03",
+    "options": [
+      "Giảm thiểu",
+      "Loại bỏ chức năng rủi ro"
+    ],
+    "tradeoff": "Đánh giá khả năng, ảnh hưởng, rủi ro còn lại và hạn xử lý bằng căn cứ dự án."
+  },
+  "practice": {
+    "inputs": [
+      "SC-03",
+      "risk"
+    ],
+    "steps": [
+      "Đánh giá khả năng, ảnh hưởng, rủi ro còn lại và hạn xử lý bằng căn cứ dự án.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-03",
+    "checks": [
+      "Đối chiếu mức trước và sau kiểm soát với người nhận rủi ro"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-03",
+      "verification.sec-03"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-03.md",
+    "engineering/security/contracts/risk.schema.json"
+  ]
+}

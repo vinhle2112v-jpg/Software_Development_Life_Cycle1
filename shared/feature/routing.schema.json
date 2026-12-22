@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "properties": {
+    "path": true,
+    "access": true,
+    "redirect": true,
+    "aliases": true
+  },
+  "required": [
+    "path",
+    "access",
+    "redirect"
+  ],
+  "additionalProperties": false
+}

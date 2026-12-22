@@ -1,0 +1,13 @@
+{
+  "actor": "maintainer",
+  "id": "M20",
+  "op": "knowledge",
+  "record": {
+    "id": "KN-002",
+    "review_due": "2099-01-01T00:00:00Z",
+    "source_ref": "CR-001",
+    "summary": "Điều kiện của trưởng nhóm theo bản đã duyệt",
+    "topic": "Quyền sửa",
+    "version": "1.3.0"
+  }
+}

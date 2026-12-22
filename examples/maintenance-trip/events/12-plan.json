@@ -1,0 +1,34 @@
+{
+  "actor": "maintainer",
+  "contract": {
+    "budget": {
+      "effort_minutes": 120,
+      "token_limit": 20000
+    },
+    "change_refs": [
+      {
+        "change_id": "CR-001",
+        "cycle": 1
+      }
+    ],
+    "contract_version": "1.0",
+    "environments": [
+      "staging",
+      "production"
+    ],
+    "maintenance_id": "MNT-001",
+    "owner": "ops",
+    "project_id": "TRIP-APP",
+    "recovery_ref": "REC-01",
+    "strategy": "BATCH",
+    "target_version": "1.3.0",
+    "task_refs": [
+      "T04",
+      "T05"
+    ],
+    "window_end": "2026-02-28T00:00:00Z",
+    "window_start": "2026-02-01T00:00:00Z"
+  },
+  "id": "M12",
+  "op": "plan"
+}

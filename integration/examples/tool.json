@@ -1,0 +1,6 @@
+{
+  "version": "1.0",
+  "name": "sdlc_get_skill",
+  "description": "Read skill guidance",
+  "access": "read"
+}

@@ -1,0 +1,103 @@
+{
+  "contract_version": "1.0",
+  "id": "T01",
+  "title": "Kiểm tra quyền sửa tại service",
+  "objective": "Kiểm tra quyền sửa tại service",
+  "type": "implementation",
+  "priority": "P1",
+  "priority_reason": "Bảo vệ quyền sửa",
+  "story": "US-01",
+  "milestone": "M1",
+  "size": "S",
+  "risk": "high",
+  "confidence": "medium",
+  "minutes": 20,
+  "include": [
+    "Kiểm tra quyền sửa tại service"
+  ],
+  "exclude": [
+    "Đổi mô hình quyền"
+  ],
+  "outputs": [
+    "src/Component.ext",
+    "tests/Allowed.ext"
+  ],
+  "read": [
+    "src/Model.ext"
+  ],
+  "write": [
+    "src/Component.ext",
+    "tests/Allowed.ext"
+  ],
+  "constraints": [
+    "Điều kiện thao tác theo quy tắc đã duyệt"
+  ],
+  "profile": "backend",
+  "capabilities": [
+    "backend"
+  ],
+  "permissions": [
+    "edit",
+    "test"
+  ],
+  "dependencies_reason": "Theo contract đã duyệt",
+  "depends_on": [],
+  "prefers": [],
+  "resources": [],
+  "refs": [
+    "FR-01",
+    "BRL-01",
+    "SEC-01",
+    "AC-01",
+    "R-01"
+  ],
+  "artifacts": [
+    "SYS-01",
+    "SEC-D-01",
+    "API-01",
+    "ADR-D-01"
+  ],
+  "conditions": [],
+  "actions": [
+    "approved_implementation",
+    "local_test"
+  ],
+  "optional_context": [
+    "Lịch sử ADR liên quan"
+  ],
+  "estimate_tokens": [
+    4000,
+    8000,
+    11000
+  ],
+  "budget": {
+    "input": 9000,
+    "output": 1500,
+    "review": 1000,
+    "retry": 500,
+    "tool_calls": 16
+  },
+  "ready": [
+    "Đúng baseline và môi trường test"
+  ],
+  "done": [
+    "Xác minh đạt, kiểm tra diff và review độc lập"
+  ],
+  "escalate": [
+    "Thay đổi quyền hoặc giới hạn"
+  ],
+  "verification": [
+    {
+      "id": "V01",
+      "case": "TD-AC-01",
+      "method": "functional",
+      "expected": "Dữ liệu sau cập nhật khớp tiêu chí nghiệm thu",
+      "evidence": "Test report"
+    }
+  ],
+  "checkpoint": {
+    "trigger": "Trước bàn giao hoặc khi gián đoạn",
+    "rollback": "Hoàn tác riêng thay đổi của task sau khi kiểm tra diff",
+    "recovery": "Đối chiếu revision và chạy lại test liên quan"
+  }
+}

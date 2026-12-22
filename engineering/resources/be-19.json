@@ -1,0 +1,78 @@
+{
+  "contract": "1.0",
+  "id": "be-19",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "recovery",
+    "dependencies"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "bounded-retry"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Resilience",
+  "source": "internal:backend/14.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Resilience · Điều gì còn an toàn khi chưa biết phía nhận đã commit chưa?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện recovery dependencies",
+    "avoid": "Không thử lại thao tác có tác động chưa rõ kết quả nếu thiếu đối soát.",
+    "options": [
+      "Dừng sớm cho lỗi vĩnh viễn",
+      "Retry có giới hạn cho lỗi tạm thời an toàn",
+      "Circuit breaker cho lỗi phụ thuộc kéo dài"
+    ],
+    "tradeoff": "Fallback cải thiện khả dụng nhưng có thể trả dữ liệu cũ. Không thử lại thao tác có tác động chưa rõ kết quả nếu thiếu đối soát."
+  },
+  "practice": {
+    "inputs": [
+      "deadline",
+      "attempts",
+      "backoff",
+      "isolation",
+      "fallback"
+    ],
+    "steps": [
+      "Điều gì còn an toàn khi chưa biết phía nhận đã commit chưa?",
+      "Chia deadline qua chuỗi gọi, giới hạn thử lại tại một tầng, dùng exponential backoff có jitter. Tách pool theo phụ thuộc, đặt ngưỡng mở mạch, thời gian chờ và số probe half-open."
+    ],
+    "security": "Khi thiếu căn cứ cấp quyền phải từ chối an toàn",
+    "performance": "Tỷ lệ khuếch đại tải, timeout và thời gian phục hồi",
+    "failure": "Điểm cần tránh — Nhân số lần thử qua nhiều tầng hoặc dùng fallback bỏ qua kiểm tra quyền",
+    "checks": [
+      "Giả lập phụ thuộc chậm rồi phục hồi. Đo số lượt gọi, thời gian toàn yêu cầu và chuyển trạng thái mạch.",
+      "Dùng đồng hồ giả và nguồn ngẫu nhiên cố định để kiểm tra số lần, thời hạn và độ phân tán.",
+      "Mô phỏng lỗi kéo dài, sau đó phục hồi một phần và kiểm tra ngưỡng đóng lại.",
+      "Triển khai lệch phiên bản và thử mất một dịch vụ để đo ảnh hưởng lan truyền."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Tỷ lệ khuếch đại tải, timeout và thời gian phục hồi",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-19",
+      "decision.be-19",
+      "verification.be-19"
+    ]
+  },
+  "references": [
+    "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+    "engineering/backend/topics.json#21",
+    "engineering/backend/topics.json#22",
+    "engineering/backend/topics.json#26"
+  ]
+}

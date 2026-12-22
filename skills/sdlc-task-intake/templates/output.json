@@ -1,0 +1,10 @@
+{
+  "readiness": {
+    "task": null,
+    "revision": null,
+    "dependencies": null,
+    "reservation": null,
+    "budget": null,
+    "gaps": null
+  }
+}

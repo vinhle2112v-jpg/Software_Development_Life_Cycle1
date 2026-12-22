@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-19",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Replication & Partitioning",
+  "source": "internal:database/16.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đo lệch khóa, xác định chủ ghi và cách di chuyển phân vùng.",
+  "decision": {
+    "when": "replica shard scale",
+    "avoid": "Chốt khi chưa kiểm tra mục db-19",
+    "options": [
+      "Replica đọc",
+      "Phân vùng theo khóa"
+    ],
+    "tradeoff": "Đo lệch khóa, xác định chủ ghi và cách di chuyển phân vùng."
+  },
+  "practice": {
+    "inputs": [
+      "partitionKey",
+      "failover",
+      "rebalance"
+    ],
+    "steps": [
+      "Đo lệch khóa, xác định chủ ghi và cách di chuyển phân vùng.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai database",
+    "checks": [
+      "Mô phỏng đổi primary và kiểm tra bản ghi trong lúc chuyển"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "database",
+      "verification.db-19"
+    ]
+  },
+  "references": [
+    "engineering/database/db-19.md",
+    "engineering/database/contracts/database.schema.json"
+  ]
+}

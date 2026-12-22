@@ -1,0 +1,64 @@
+{
+  "contract": "1.0",
+  "id": "database-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data",
+    "transaction"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Thiết kế truy vấn",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Thiết kế truy vấn — Dữ liệu lưu bền và mẫu đọc đã rõ",
+  "decision": {
+    "when": "Dữ liệu lưu bền và mẫu đọc đã rõ",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Dùng chỉ mục hiện có",
+      "Bổ sung chỉ mục"
+    ],
+    "tradeoff": "Tăng tốc đọc có thể tăng chi phí ghi và lưu trữ"
+  },
+  "practice": {
+    "inputs": [
+      "data",
+      "transaction"
+    ],
+    "steps": [
+      "Ghi điều kiện lọc, thứ tự, phân bố và kế hoạch truy vấn"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Đo truy vấn và chi phí ghi trên tập dữ liệu đại diện"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

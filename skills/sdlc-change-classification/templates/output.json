@@ -1,0 +1,11 @@
+{
+  "routing_decision": {
+    "level": null,
+    "category": null,
+    "phases": null,
+    "reuse": null,
+    "exclusions": null,
+    "escalation": null,
+    "stop_when": null
+  }
+}

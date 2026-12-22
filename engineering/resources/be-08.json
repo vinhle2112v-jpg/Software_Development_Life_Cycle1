@@ -1,0 +1,73 @@
+{
+  "contract": "1.0",
+  "id": "be-08",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "quota"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Rate Limit & Quota",
+  "source": "internal:backend/14.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Rate Limit & Quota · Định danh nào phù hợp với người dùng chung IP và giới hạn từ nhà cung cấp?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện quota @public",
+    "avoid": "Với công việc nội bộ được kiểm soát, xem xét giới hạn concurrency trước khi thêm kho đếm.",
+    "options": [
+      "Fixed window rẻ nhưng có đỉnh sát biên",
+      "Sliding window giảm đỉnh với chi phí đếm",
+      "Token bucket cho phép burst",
+      "Leaky bucket làm đều tốc độ với hàng chờ hữu hạn"
+    ],
+    "tradeoff": "Chia sẻ đếm cải thiện tính nhất quán và tăng chi phí I/O. Với công việc nội bộ được kiểm soát, xem xét giới hạn concurrency trước khi thêm kho đếm."
+  },
+  "practice": {
+    "inputs": [
+      "key",
+      "limit",
+      "windowSeconds",
+      "burst",
+      "storage",
+      "exceeded"
+    ],
+    "steps": [
+      "Định danh nào phù hợp với người dùng chung IP và giới hạn từ nhà cung cấp?",
+      "Tách quota dài hạn khỏi throttling. Tính bộ đếm nguyên tử theo phạm vi và TTL, chốt cách chia sẻ giữa instance, hành vi khi kho lỗi và Retry-After cho 429."
+    ],
+    "security": "Tránh lộ định danh qua khóa và phản hồi hạn mức",
+    "performance": "Tỷ lệ 429 và thời gian truy cập bộ đếm",
+    "failure": "Điểm cần tránh — Giới hạn theo một IP duy nhất cho mọi khách hoặc đếm riêng từng instance khi quota là toàn cụm",
+    "checks": [
+      "Dùng đồng hồ giả kiểm tra N, N+1, qua cửa sổ, hai instance cùng lúc và phục hồi sau lỗi kho.",
+      "So hai lượt liên tiếp ở sát biên cửa sổ và hai replica chia cùng hạn mức."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Tỷ lệ 429 và thời gian truy cập bộ đếm",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-08",
+      "decision.be-08",
+      "verification.be-08"
+    ]
+  },
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc6585",
+    "engineering/backend/topics.json#4"
+  ]
+}

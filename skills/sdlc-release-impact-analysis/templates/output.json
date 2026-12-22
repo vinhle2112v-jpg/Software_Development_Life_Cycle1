@@ -1,0 +1,11 @@
+{
+  "release_impact": {
+    "affected_users": null,
+    "services": null,
+    "data": null,
+    "cost": null,
+    "risk": null,
+    "reversibility": null,
+    "unknowns": null
+  }
+}

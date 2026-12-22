@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "requirement": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "operation": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "projection": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "parameters": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "p95Ms": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000000000
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "requirement",
+    "operation",
+    "projection",
+    "parameters",
+    "p95Ms"
+  ],
+  "additionalProperties": false
+}

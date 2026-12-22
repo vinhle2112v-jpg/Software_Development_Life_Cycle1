@@ -1,0 +1,372 @@
+{
+  "version": "31.12.0",
+  "cli": "skills/sdlc-implementation/scripts/run.py",
+  "mechanisms": [
+    {
+      "id": 1,
+      "name": "Execution Contract 1.0",
+      "owner": "sdlc-implementation",
+      "commands": [
+        "executions"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Evidence Registry",
+      "owner": "sdlc-test-execution",
+      "commands": [
+        "evidence",
+        "event"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Change Ledger",
+      "owner": "sdlc-change-tracking",
+      "commands": [
+        "event",
+        "history"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Defect Registry",
+      "owner": "sdlc-defect-resolution",
+      "commands": [
+        "event",
+        "status",
+        "history"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Traceability Engine",
+      "owner": "sdlc-spec-compliance",
+      "commands": [
+        "trace"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Adaptive Verification",
+      "owner": "sdlc-verification-planning",
+      "commands": [
+        "status",
+        "event"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Workspace Isolation",
+      "owner": "sdlc-task-intake",
+      "commands": [
+        "manifest",
+        "event",
+        "status"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Recovery & Retry Policy",
+      "owner": "sdlc-debugging",
+      "commands": [
+        "event",
+        "history",
+        "status"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Quality Gate Engine",
+      "owner": "sdlc-task-completion",
+      "commands": [
+        "event",
+        "check",
+        "review"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Implementation Baseline",
+      "owner": "sdlc-implementation-approval",
+      "commands": [
+        "seal",
+        "verify"
+      ]
+    }
+  ],
+  "release_cli": "skills/sdlc-release/scripts/release.py",
+  "release_mechanisms": [
+    {
+      "id": 1,
+      "name": "Release Contract 1.0",
+      "owner": "sdlc-release-planning",
+      "commands": [
+        "check"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Deployment Contract 1.0",
+      "owner": "sdlc-deployment",
+      "commands": [
+        "event",
+        "deployments"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Environment Registry",
+      "owner": "sdlc-environment-management",
+      "commands": [
+        "runtime"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Release Artifact Registry",
+      "owner": "sdlc-release-packaging",
+      "commands": [
+        "check",
+        "artifacts"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Release Authority Matrix",
+      "owner": "sdlc-release-approval",
+      "commands": [
+        "check",
+        "event"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Release State Machine",
+      "owner": "sdlc-release",
+      "commands": [
+        "status",
+        "event"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Deployment Ledger",
+      "owner": "sdlc-deployment",
+      "commands": [
+        "history",
+        "trace"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Adaptive Release Policy",
+      "owner": "sdlc-release-impact-analysis",
+      "commands": [
+        "check"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Release Quality Gates",
+      "owner": "sdlc-release-readiness",
+      "commands": [
+        "check",
+        "status"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Rollout Policy Engine",
+      "owner": "sdlc-rollout-management",
+      "commands": [
+        "event",
+        "status"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Recovery Registry",
+      "owner": "sdlc-recovery-planning",
+      "commands": [
+        "recovery"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Incident Registry",
+      "owner": "sdlc-incident-management",
+      "commands": [
+        "incidents",
+        "event"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Operational Evidence Registry",
+      "owner": "sdlc-production-monitoring",
+      "commands": [
+        "evidence"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Release Baseline & Runtime State",
+      "owner": "sdlc-release-closure",
+      "commands": [
+        "seal",
+        "verify",
+        "runtime"
+      ]
+    }
+  ],
+  "maintenance_cli": "skills/sdlc-maintenance/scripts/maintenance.py",
+  "maintenance_mechanisms": [
+    {
+      "id": 1,
+      "name": "Change Contract 1.0",
+      "owner": "sdlc-change-request",
+      "commands": [
+        "create",
+        "changes"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Maintenance Contract 1.0",
+      "owner": "sdlc-maintenance-planning",
+      "commands": [
+        "plan"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Feedback & Issue Registry",
+      "owner": "sdlc-feedback-management",
+      "commands": [
+        "feedback",
+        "issues",
+        "triage"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Change Request Registry",
+      "owner": "sdlc-change-request",
+      "commands": [
+        "changes",
+        "history"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Change Authority Matrix",
+      "owner": "sdlc-change-approval",
+      "commands": [
+        "approve"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Adaptive Change Routing",
+      "owner": "sdlc-change-classification",
+      "commands": [
+        "route"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Cross-phase Impact Engine",
+      "owner": "sdlc-change-impact-analysis",
+      "commands": [
+        "impact",
+        "trace",
+        "invalidate"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Baseline Revision Manager",
+      "owner": "sdlc-change-orchestration",
+      "commands": [
+        "delta",
+        "reopen"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Change State Machine",
+      "owner": "sdlc-maintenance",
+      "commands": [
+        "event",
+        "status"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Unified Change History",
+      "owner": "sdlc-change-orchestration",
+      "commands": [
+        "history",
+        "trace",
+        "import-release"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Backlog & Technical Debt Registry",
+      "owner": "sdlc-backlog-management",
+      "commands": [
+        "backlog",
+        "debt"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Problem & Corrective Action Registry",
+      "owner": "sdlc-problem-management",
+      "commands": [
+        "problems",
+        "actions"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Maintenance Schedule Registry",
+      "owner": "sdlc-preventive-maintenance",
+      "commands": [
+        "schedule",
+        "due"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Version & Compatibility Registry",
+      "owner": "sdlc-version-lifecycle",
+      "commands": [
+        "versions",
+        "compatibility"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Knowledge Registry & Project Memory",
+      "owner": "sdlc-knowledge-management",
+      "commands": [
+        "knowledge",
+        "invalidate"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Change Quality Gates & Closure",
+      "owner": "sdlc-change-closure",
+      "commands": [
+        "check",
+        "close",
+        "seal",
+        "verify"
+      ]
+    }
+  ]
+}

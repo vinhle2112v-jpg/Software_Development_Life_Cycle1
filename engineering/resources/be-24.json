@@ -1,0 +1,76 @@
+{
+  "contract": "1.0",
+  "id": "be-24",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Production Readiness",
+  "source": "internal:backend/14.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Production Readiness · Cần duy trì dịch vụ nào trong khi phiên bản cũ và mới cùng chạy?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện @backend",
+    "avoid": "Khi chấp nhận gián đoạn có lịch và dữ liệu tương thích, chọn quy trình đơn giản hơn.",
+    "options": [
+      "Rolling update khi đủ dự phòng",
+      "Canary để giới hạn ảnh hưởng",
+      "Blue-green khi có môi trường song song"
+    ],
+    "tradeoff": "Blue-green đòi hỏi hai môi trường sẵn sàng. Khi chấp nhận gián đoạn có lịch và dữ liệu tương thích, chọn quy trình đơn giản hơn."
+  },
+  "practice": {
+    "inputs": [
+      "readiness",
+      "liveness",
+      "drain",
+      "rollout",
+      "stop",
+      "rollback"
+    ],
+    "steps": [
+      "Cần duy trì dịch vụ nào trong khi phiên bản cũ và mới cùng chạy?",
+      "Tách readiness khỏi liveness. Giữ schema tương thích, bỏ khỏi tuyến nhận việc trước khi drain và dừng worker an toàn. Chốt ngưỡng dừng, phiên bản phục hồi và người có quyền."
+    ],
+    "security": "Kiểm tra quyền phát hành và không để health endpoint lộ bí mật",
+    "performance": "Tỷ lệ lỗi khi rollout, thời gian drain và RTO",
+    "failure": "Điểm cần tránh — Khởi động lại toàn bộ khi DB chậm hoặc xóa schema cũ trước hết cửa sổ rollback",
+    "checks": [
+      "Diễn tập nâng cấp và quay lại khi đang có request. Đối chiếu request mất, job trùng, dữ liệu và thời gian gián đoạn thực đo.",
+      "So round robin với ít kết nối nhất khi có cả tác vụ dài và ngắn.",
+      "Dừng giữa tác vụ, kiểm tra nhận lại sau timeout và không nhân đôi hiệu ứng.",
+      "Theo dõi lưu lượng liên tục khi nâng cấp và rollback, ghi rõ số yêu cầu lỗi và điểm mù đo.",
+      "Vẽ sơ đồ một luồng thành công và một luồng lỗi, chỉ rõ nút thắt, điểm commit, phương án phục hồi và bằng chứng."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Tỷ lệ lỗi khi rollout, thời gian drain và RTO",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-24",
+      "decision.be-24",
+      "verification.be-24"
+    ]
+  },
+  "references": [
+    "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+    "engineering/backend/topics.json#11",
+    "engineering/backend/topics.json#19",
+    "engineering/backend/topics.json#27",
+    "engineering/backend/topics.json#30"
+  ]
+}

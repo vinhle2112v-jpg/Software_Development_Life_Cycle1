@@ -1,0 +1,74 @@
+{
+  "contract": "1.0",
+  "id": "be-22",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "audit",
+    "monitoring"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Observability",
+  "source": "internal:backend/14.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Observability · Tín hiệu nào dẫn đến một hành động trực vận hành cụ thể?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện audit monitoring",
+    "avoid": "Ưu tiên số liệu tổng hợp khi đã đủ để xử lý sự cố.",
+    "options": [
+      "Metric tổng hợp cho xu hướng",
+      "Log cấu trúc để giải thích sự kiện",
+      "Trace lấy mẫu cho chuỗi gọi"
+    ],
+    "tradeoff": "Trace toàn phần tăng chi phí và dữ liệu nhạy cảm. Ưu tiên số liệu tổng hợp khi đã đủ để xử lý sự cố."
+  },
+  "practice": {
+    "inputs": [
+      "sli",
+      "labels",
+      "correlation",
+      "alert",
+      "retention"
+    ],
+    "steps": [
+      "Tín hiệu nào dẫn đến một hành động trực vận hành cụ thể?",
+      "Truyền trace context có kiểm soát. Tách log kiểm toán khỏi telemetry lấy mẫu. Xác định tỷ lệ lỗi, thời gian, độ bão hòa, cửa sổ cảnh báo và người xử lý."
+    ],
+    "security": "Lọc token, dữ liệu cá nhân và khóa phiên trước xuất telemetry",
+    "performance": "Độ trễ phát hiện và số tổ hợp nhãn",
+    "failure": "Điểm cần tránh — Đưa ID người dùng vào nhãn metric hoặc sampling mất sự kiện bắt buộc",
+    "checks": [
+      "Tạo lỗi giả lập và lần từ cảnh báo về trace, log, revision. Kiểm tra thiếu exporter không làm treo ứng dụng.",
+      "Theo dấu một thao tác chậm từ chỉ số tới phiên bản gây trễ mà không lộ dữ liệu cá nhân.",
+      "Vẽ sơ đồ một luồng thành công và một luồng lỗi, chỉ rõ nút thắt, điểm commit, phương án phục hồi và bằng chứng."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Độ trễ phát hiện và số tổ hợp nhãn",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-22",
+      "decision.be-22",
+      "verification.be-22"
+    ]
+  },
+  "references": [
+    "https://opentelemetry.io/docs/concepts/",
+    "engineering/backend/topics.json#25",
+    "engineering/backend/topics.json#30"
+  ]
+}

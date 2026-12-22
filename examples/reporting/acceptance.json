@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "scope": "SAMPLE",
+  "id": "ACCEPT1",
+  "report_id": "@DEMO",
+  "revision": 4,
+  "digest": "5803adfba871ddc4e56a2504b62968bbf5ba03d1e269997878c8a517442e973a",
+  "action": "ACCEPTED",
+  "reason": "Đã đối chiếu hồ sơ",
+  "receipt": "simulated-ACCEPT1",
+  "conditions": []
+}

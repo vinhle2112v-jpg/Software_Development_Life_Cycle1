@@ -1,0 +1,11 @@
+{
+  "change_execution": {
+    "cycle": null,
+    "stages": null,
+    "artifacts": null,
+    "receipts": null,
+    "checkpoints": null,
+    "usage": null,
+    "next": null
+  }
+}

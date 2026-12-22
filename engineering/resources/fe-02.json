@@ -1,0 +1,70 @@
+{
+  "contract": "1.0",
+  "id": "fe-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "fe-01"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Modern Web Guidance",
+  "source": "internal:frontend/15.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Modern Web Guidance · Trình duyệt mục tiêu và yêu cầu tối thiểu của tác vụ là gì?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @web",
+    "avoid": "Suy ra khả năng từ tên trình duyệt",
+    "options": [
+      "Dùng API nền tảng đã được hỗ trợ",
+      "Thêm fallback hoặc polyfill có giới hạn khi thiếu"
+    ],
+    "tradeoff": "Dùng API nền tảng đã được hỗ trợ · Thêm fallback hoặc polyfill có giới hạn khi thiếu"
+  },
+  "practice": {
+    "inputs": [
+      "targets",
+      "capability",
+      "fallback"
+    ],
+    "steps": [
+      "Trình duyệt mục tiêu và yêu cầu tối thiểu của tác vụ là gì?",
+      "Đối chiếu Baseline và phiên bản thực, dùng CSS supports hoặc kiểm tra khả năng API, kiểm tra cả trường hợp bị từ chối quyền."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-02",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Suy ra khả năng từ tên trình duyệt",
+    "checks": [
+      "Chạy luồng chính với và không có khả năng được tăng cường"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-02",
+      "verification.fe-02"
+    ]
+  },
+  "references": [
+    "https://web.dev/baseline",
+    "engineering/frontend/fe-02.md",
+    "topic-digest:696291751516b47d6c773d2ce4442ed9c772e6a1158524b6a60024dd28502e2d",
+    "engineering/frontend/modern-web-guidance.md",
+    "guide-sha256:fea354524eb19a4b271dd4976174da1c9224ce959fff37ecde11189592519579"
+  ]
+}

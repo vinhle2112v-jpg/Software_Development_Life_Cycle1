@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-13",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Query Optimization",
+  "source": "internal:database/16.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đo số truy vấn mỗi tác vụ, số dòng quét và spill trước khi tối ưu.",
+  "decision": {
+    "when": "scale analytics",
+    "avoid": "Chốt khi chưa kiểm tra mục db-13",
+    "options": [
+      "Join theo tập",
+      "Batch theo khóa"
+    ],
+    "tradeoff": "Đo số truy vấn mỗi tác vụ, số dòng quét và spill trước khi tối ưu."
+  },
+  "practice": {
+    "inputs": [
+      "p95Ms",
+      "plan",
+      "queryCount"
+    ],
+    "steps": [
+      "Đo số truy vấn mỗi tác vụ, số dòng quét và spill trước khi tối ưu.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai query",
+    "checks": [
+      "Tăng kích thước trang rồi đo N+1 và p95"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "query",
+      "verification.db-13"
+    ]
+  },
+  "references": [
+    "engineering/database/db-13.md",
+    "engineering/database/contracts/query.schema.json"
+  ]
+}

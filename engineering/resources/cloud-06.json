@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "cloud-06",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "platform",
+  "groups": [
+    "config"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Resilience",
+  "source": "internal:packs/21.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Diễn tập chuyển vùng trên môi trường tách biệt và đo độ trễ khôi phục.",
+  "decision": {
+    "when": "cloud",
+    "avoid": "Chốt khi thiếu nguồn đo failoverSeconds",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chốt khu vực dữ liệu, mô hình dịch vụ và chia sẻ trách nhiệm với nhà cung cấp."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "failoverSeconds"
+    ],
+    "steps": [
+      "Diễn tập chuyển vùng trên môi trường tách biệt và đo độ trễ khôi phục.",
+      "Chốt khu vực dữ liệu, mô hình dịch vụ và chia sẻ trách nhiệm với nhà cung cấp."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai failoverSeconds",
+    "checks": [
+      "failoverSeconds không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Bản đồ vùng, quyền dịch vụ, dự toán và báo cáo phục hồi"
+    ],
+    "outputs": [
+      "cloud-06",
+      "measurement.failoverSeconds"
+    ]
+  },
+  "references": [
+    "engineering/packs/cloud.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

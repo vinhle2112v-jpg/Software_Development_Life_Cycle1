@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "scope": "SAMPLE",
+  "id": "FB1",
+  "report_id": "@DEMO",
+  "revision": 1,
+  "digest": "33880622dca24cd9565a41a32167ef2e8c9781c455f7b9e23e00d0822614223a",
+  "action": "FIX",
+  "reason": "Bổ sung nguồn và kiểm chứng lại",
+  "receipt": "simulated-FB1",
+  "rule": "BR-01",
+  "reference": "NONE"
+}

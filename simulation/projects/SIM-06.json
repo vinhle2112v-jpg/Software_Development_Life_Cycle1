@@ -1,0 +1,35 @@
+{
+  "id": "SIM-06",
+  "name": "E-commerce",
+  "signals": [
+    "web",
+    "api",
+    "storage",
+    "transaction",
+    "finance",
+    "outbox",
+    "distributed"
+  ],
+  "risk": "high",
+  "brief": "Đơn hàng, thanh toán giả và đồng bộ outbox.",
+  "change": "Thêm hoàn đơn",
+  "impact": "idempotency, bù, đối soát",
+  "required": [
+    "api",
+    "design",
+    "distributed"
+  ],
+  "excluded": [
+    "ai",
+    "mobile",
+    "maintenance"
+  ],
+  "controls": [
+    "db-16",
+    "db-20",
+    "sec-18"
+  ],
+  "avoid": [
+    "sec-08"
+  ]
+}

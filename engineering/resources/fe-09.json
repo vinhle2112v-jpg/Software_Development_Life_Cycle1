@@ -1,0 +1,70 @@
+{
+  "contract": "1.0",
+  "id": "fe-09",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "security",
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Security",
+  "source": "internal:frontend/15.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Security · Thông tin nào được phép xuất hiện ở client?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @web security privacy",
+    "avoid": "Đặt bí mật trong bundle hoặc tin quyền do client gửi",
+    "options": [
+      "Cookie phiên do server quản lý",
+      "Client liên kết dùng thư viện OIDC đã duyệt"
+    ],
+    "tradeoff": "Cookie phiên do server quản lý · Client liên kết dùng thư viện OIDC đã duyệt"
+  },
+  "practice": {
+    "inputs": [
+      "trustBoundary",
+      "session",
+      "secrets",
+      "thirdParty"
+    ],
+    "steps": [
+      "Thông tin nào được phép xuất hiện ở client?",
+      "Kiểm tra miền tin cậy, quyền tối thiểu, chính sách nội dung và lọc telemetry. Duy trì kiểm tra quyền tại server."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-09",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Đặt bí mật trong bundle hoặc tin quyền do client gửi",
+    "checks": [
+      "Rà artifact, log, storage và thông báo lỗi bằng dữ liệu giả"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-09",
+      "verification.fe-09"
+    ]
+  },
+  "references": [
+    "https://cheatsheetseries.owasp.org/",
+    "engineering/frontend/fe-09.md",
+    "topic-digest:82c44fc60e1232eb6c8853b5ba3439929abbec5796feec415a4fee664b9b5063"
+  ]
+}

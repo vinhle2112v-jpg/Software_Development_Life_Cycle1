@@ -1,0 +1,386 @@
+{
+  "AUD-01": {
+    "id": "AUD-01",
+    "area": "Cấu trúc",
+    "title": "Tệp",
+    "probe": "core.links"
+  },
+  "AUD-02": {
+    "id": "AUD-02",
+    "area": "Cấu trúc",
+    "title": "Registry",
+    "probe": "engineering.diagnostics"
+  },
+  "AUD-03": {
+    "id": "AUD-03",
+    "area": "Cấu trúc",
+    "title": "Tham chiếu",
+    "probe": "core.producer"
+  },
+  "AUD-04": {
+    "id": "AUD-04",
+    "area": "Cấu trúc",
+    "title": "Phiên bản",
+    "probe": "integration.doctor"
+  },
+  "AUD-05": {
+    "id": "AUD-05",
+    "area": "Skill",
+    "title": "Contract",
+    "probe": "governance.all_bindings"
+  },
+  "AUD-06": {
+    "id": "AUD-06",
+    "area": "Skill",
+    "title": "Trách nhiệm",
+    "probe": "core.every_skill"
+  },
+  "AUD-07": {
+    "id": "AUD-07",
+    "area": "Skill",
+    "title": "Đầu vào ra",
+    "probe": "core.gaps"
+  },
+  "AUD-08": {
+    "id": "AUD-08",
+    "area": "Skill",
+    "title": "Thực thi",
+    "probe": "core.completed"
+  },
+  "AUD-09": {
+    "id": "AUD-09",
+    "area": "Luồng",
+    "title": "Đầu phase",
+    "probe": "design.missing_spec"
+  },
+  "AUD-10": {
+    "id": "AUD-10",
+    "area": "Luồng",
+    "title": "Cuối phase",
+    "probe": "gate.uncovered"
+  },
+  "AUD-11": {
+    "id": "AUD-11",
+    "area": "Luồng",
+    "title": "Chuyển bước",
+    "probe": "release.no_skip"
+  },
+  "AUD-12": {
+    "id": "AUD-12",
+    "area": "Luồng",
+    "title": "Hoàn chỉnh",
+    "probe": "core.cases"
+  },
+  "AUD-13": {
+    "id": "AUD-13",
+    "area": "Quản trị",
+    "title": "Chính sách",
+    "probe": "integration.policy"
+  },
+  "AUD-14": {
+    "id": "AUD-14",
+    "area": "Quản trị",
+    "title": "Quyền",
+    "probe": "governance.human"
+  },
+  "AUD-15": {
+    "id": "AUD-15",
+    "area": "Quản trị",
+    "title": "Liên kết",
+    "probe": "governance.all"
+  },
+  "AUD-16": {
+    "id": "AUD-16",
+    "area": "Quản trị",
+    "title": "Lịch sử",
+    "probe": "governance.log"
+  },
+  "AUD-17": {
+    "id": "AUD-17",
+    "area": "Contract",
+    "title": "Cấu trúc",
+    "probe": "plan.task_contract"
+  },
+  "AUD-18": {
+    "id": "AUD-18",
+    "area": "Contract",
+    "title": "Ngữ nghĩa",
+    "probe": "database.contract_values"
+  },
+  "AUD-19": {
+    "id": "AUD-19",
+    "area": "Contract",
+    "title": "Tương thích",
+    "probe": "security17.four_packs"
+  },
+  "AUD-20": {
+    "id": "AUD-20",
+    "area": "Contract",
+    "title": "Tiến hóa",
+    "probe": "maintenance.revised_contract"
+  },
+  "AUD-21": {
+    "id": "AUD-21",
+    "area": "Phụ thuộc",
+    "title": "Đồ thị",
+    "probe": "plan.graph"
+  },
+  "AUD-22": {
+    "id": "AUD-22",
+    "area": "Phụ thuộc",
+    "title": "Chu trình",
+    "probe": "core.graph"
+  },
+  "AUD-23": {
+    "id": "AUD-23",
+    "area": "Phụ thuộc",
+    "title": "Thiếu",
+    "probe": "plan.hard_dependency_guard"
+  },
+  "AUD-24": {
+    "id": "AUD-24",
+    "area": "Phụ thuộc",
+    "title": "Thừa",
+    "probe": "backend.no_scaling_by_default"
+  },
+  "AUD-25": {
+    "id": "AUD-25",
+    "area": "Điều phối",
+    "title": "Ý định",
+    "probe": "core.cases"
+  },
+  "AUD-26": {
+    "id": "AUD-26",
+    "area": "Điều phối",
+    "title": "Skill",
+    "probe": "core.every_skill"
+  },
+  "AUD-27": {
+    "id": "AUD-27",
+    "area": "Điều phối",
+    "title": "Pack",
+    "probe": "packs.closure"
+  },
+  "AUD-28": {
+    "id": "AUD-28",
+    "area": "Điều phối",
+    "title": "Lập lịch",
+    "probe": "plan.conflict"
+  },
+  "AUD-29": {
+    "id": "AUD-29",
+    "area": "Kiến thức",
+    "title": "Bao phủ",
+    "probe": "backend.all_reachable"
+  },
+  "AUD-30": {
+    "id": "AUD-30",
+    "area": "Kiến thức",
+    "title": "Trùng lặp",
+    "probe": "frontend.cors"
+  },
+  "AUD-31": {
+    "id": "AUD-31",
+    "area": "Kiến thức",
+    "title": "Độ mới",
+    "probe": "engineering.expiry"
+  },
+  "AUD-32": {
+    "id": "AUD-32",
+    "area": "Kiến thức",
+    "title": "Áp dụng",
+    "probe": "frontend.no_backend"
+  },
+  "AUD-33": {
+    "id": "AUD-33",
+    "area": "Truy vết",
+    "title": "Đặc tả",
+    "probe": "feature.not_ready"
+  },
+  "AUD-34": {
+    "id": "AUD-34",
+    "area": "Truy vết",
+    "title": "Yêu cầu",
+    "probe": "feature.transitive"
+  },
+  "AUD-35": {
+    "id": "AUD-35",
+    "area": "Truy vết",
+    "title": "Tuân thủ",
+    "probe": "implementation.stale_code"
+  },
+  "AUD-36": {
+    "id": "AUD-36",
+    "area": "Truy vết",
+    "title": "Nghiệm thu",
+    "probe": "gate.uncovered"
+  },
+  "AUD-37": {
+    "id": "AUD-37",
+    "area": "Liên pack",
+    "title": "Nhất quán",
+    "probe": "database.three_reviews"
+  },
+  "AUD-38": {
+    "id": "AUD-38",
+    "area": "Liên pack",
+    "title": "Thẩm quyền",
+    "probe": "plan.authority_routing"
+  },
+  "AUD-39": {
+    "id": "AUD-39",
+    "area": "Liên pack",
+    "title": "Xung đột",
+    "probe": "frontend.conflict"
+  },
+  "AUD-40": {
+    "id": "AUD-40",
+    "area": "Liên pack",
+    "title": "Tác động",
+    "probe": "maintenance.impact"
+  },
+  "AUD-41": {
+    "id": "AUD-41",
+    "area": "Tài nguyên",
+    "title": "Token",
+    "probe": "resources.counter"
+  },
+  "AUD-42": {
+    "id": "AUD-42",
+    "area": "Tài nguyên",
+    "title": "Context",
+    "probe": "packs.pages"
+  },
+  "AUD-43": {
+    "id": "AUD-43",
+    "area": "Tài nguyên",
+    "title": "Tái dùng",
+    "probe": "resources.reuse"
+  },
+  "AUD-44": {
+    "id": "AUD-44",
+    "area": "Tài nguyên",
+    "title": "Chi phí",
+    "probe": "resources.cost"
+  },
+  "AUD-45": {
+    "id": "AUD-45",
+    "area": "Agent",
+    "title": "Chỉ dẫn",
+    "probe": "integration.instructions"
+  },
+  "AUD-46": {
+    "id": "AUD-46",
+    "area": "Agent",
+    "title": "Quyền",
+    "probe": "core.permission"
+  },
+  "AUD-47": {
+    "id": "AUD-47",
+    "area": "Agent",
+    "title": "Bàn giao",
+    "probe": "integration.handoff"
+  },
+  "AUD-48": {
+    "id": "AUD-48",
+    "area": "Agent",
+    "title": "Môi trường",
+    "probe": "integration.hosts"
+  },
+  "AUD-49": {
+    "id": "AUD-49",
+    "area": "Bảo mật",
+    "title": "Dữ liệu",
+    "probe": "security17.agent"
+  },
+  "AUD-50": {
+    "id": "AUD-50",
+    "area": "Bảo mật",
+    "title": "Quyền",
+    "probe": "integration.guarded"
+  },
+  "AUD-51": {
+    "id": "AUD-51",
+    "area": "Bảo mật",
+    "title": "Báo cáo",
+    "probe": "security17.reports"
+  },
+  "AUD-52": {
+    "id": "AUD-52",
+    "area": "Bảo mật",
+    "title": "Control",
+    "probe": "security17.contract"
+  },
+  "AUD-53": {
+    "id": "AUD-53",
+    "area": "Phục hồi",
+    "title": "Thất bại",
+    "probe": "implementation.failed_report"
+  },
+  "AUD-54": {
+    "id": "AUD-54",
+    "area": "Phục hồi",
+    "title": "Checkpoint",
+    "probe": "plan.checkpoint"
+  },
+  "AUD-55": {
+    "id": "AUD-55",
+    "area": "Phục hồi",
+    "title": "Rollback",
+    "probe": "release.rollback"
+  },
+  "AUD-56": {
+    "id": "AUD-56",
+    "area": "Phục hồi",
+    "title": "Đồng thời",
+    "probe": "plan.atomic_claim"
+  },
+  "AUD-57": {
+    "id": "AUD-57",
+    "area": "Bảo trì",
+    "title": "Phân loại",
+    "probe": "maintenance.bad_route"
+  },
+  "AUD-58": {
+    "id": "AUD-58",
+    "area": "Bảo trì",
+    "title": "Tác động",
+    "probe": "maintenance.impact"
+  },
+  "AUD-59": {
+    "id": "AUD-59",
+    "area": "Bảo trì",
+    "title": "Hồi quy",
+    "probe": "maintenance.reopen"
+  },
+  "AUD-60": {
+    "id": "AUD-60",
+    "area": "Bảo trì",
+    "title": "Lịch sử",
+    "probe": "maintenance.history_integrity"
+  },
+  "AUD-61": {
+    "id": "AUD-61",
+    "area": "Nghiệm thu",
+    "title": "Báo cáo",
+    "probe": "reporting.stale"
+  },
+  "AUD-62": {
+    "id": "AUD-62",
+    "area": "Nghiệm thu",
+    "title": "Bằng chứng",
+    "probe": "reporting.wrong_digest"
+  },
+  "AUD-63": {
+    "id": "AUD-63",
+    "area": "Nghiệm thu",
+    "title": "Hoàn tất",
+    "probe": "plan.completion"
+  },
+  "AUD-64": {
+    "id": "AUD-64",
+    "area": "Nghiệm thu",
+    "title": "Con người",
+    "probe": "reporting.approval_revocation"
+  }
+}

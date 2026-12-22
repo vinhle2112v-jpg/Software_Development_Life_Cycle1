@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "components": true,
+    "states": true,
+    "responsive": true
+  },
+  "required": [
+    "components",
+    "states"
+  ],
+  "additionalProperties": false
+}

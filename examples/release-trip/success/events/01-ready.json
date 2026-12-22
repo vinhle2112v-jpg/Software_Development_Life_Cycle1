@@ -1,0 +1,32 @@
+{
+  "actor": "qa",
+  "blockers": [],
+  "checks": {
+    "artifact": "demo-artifact",
+    "configuration": "demo-configuration",
+    "environment": "demo-environment",
+    "impact": "demo-impact",
+    "observability": "demo-observability",
+    "readiness": "demo-readiness",
+    "recovery": "demo-recovery",
+    "rehearsal": "demo-rehearsal",
+    "security": "demo-security"
+  },
+  "conditions": {
+    "C-01": "demo-V03"
+  },
+  "configuration_ref": "CFG-01",
+  "decision": "PASS",
+  "digest": "75f286d5c377ff4990ea41f04e642edd600079fd5a9204425d80d4f395986ebc",
+  "environment": "prod",
+  "evidence": {
+    "observed_at": "2026-12-20T10:35:26.039804+00:00",
+    "path": "reports/REL-001-E1.json",
+    "valid_until": "2026-12-20T11:35:26.039816+00:00"
+  },
+  "id": "REL-001-E1",
+  "identity": "demo/project/prod",
+  "op": "ready",
+  "recovery_ref": "RP-0",
+  "review_ref": "QA-review"
+}

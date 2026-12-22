@@ -1,0 +1,143 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "baseline": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "baseline_valid": {
+      "type": "boolean"
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "requirement",
+              "rule",
+              "acceptance",
+              "policy",
+              "scope",
+              "quality"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "check": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "skill": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "SATISFIED",
+              "PARTIAL",
+              "VIOLATED",
+              "MISSING",
+              "UNVERIFIED",
+              "CONFLICTING",
+              "STALE",
+              "OUT_OF_SCOPE",
+              "NOT_APPLICABLE",
+              "WAIVED",
+              "SUPERSEDED"
+            ]
+          },
+          "targets": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "observed": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "disposition": {
+            "type": "string",
+            "enum": [
+              "CONFLICTING",
+              "NOT_APPLICABLE",
+              "SUPERSEDED",
+              "OUT_OF_SCOPE"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "text",
+          "check",
+          "skill",
+          "status",
+          "targets",
+          "evidence",
+          "observed"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  },
+  "required": [
+    "version",
+    "baseline",
+    "baseline_valid",
+    "rows",
+    "blockers",
+    "coverage"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,11 @@
+{
+  "maintenance_plan": {
+    "changes": null,
+    "targets": null,
+    "window": null,
+    "strategy": null,
+    "tasks": null,
+    "recovery": null,
+    "budget": null
+  }
+}

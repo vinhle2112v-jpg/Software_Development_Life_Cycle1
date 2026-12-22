@@ -1,0 +1,19 @@
+{
+  "title": "Cause",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hypothesis": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "hypothesis"
+  ],
+  "additionalProperties": false
+}

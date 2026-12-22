@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "architecture-16",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "architecture",
+  "groups": [
+    "logic"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Security Architecture",
+  "source": "internal:packs/18.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ánh xạ mỗi ranh giới tin cậy với SEC-04 và quyền tối thiểu. Đối chiếu sơ đồ dữ liệu.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi thiếu nguồn đo uncontrolledBoundaries",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Nêu ranh giới, mức tải, đội sở hữu và chi phí thay đổi. Ưu tiên cấu trúc đơn giản đáp ứng tiêu chí."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "uncontrolledBoundaries"
+    ],
+    "steps": [
+      "Ánh xạ mỗi ranh giới tin cậy với SEC-04 và quyền tối thiểu. Đối chiếu sơ đồ dữ liệu.",
+      "Nêu ranh giới, mức tải, đội sở hữu và chi phí thay đổi. Ưu tiên cấu trúc đơn giản đáp ứng tiêu chí."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai uncontrolledBoundaries",
+    "checks": [
+      "uncontrolledBoundaries bằng 0"
+    ],
+    "evidence": [
+      "ADR đã duyệt, sơ đồ module và đồ thị import từ bản dựng"
+    ],
+    "outputs": [
+      "architecture-16",
+      "measurement.uncontrolledBoundaries"
+    ]
+  },
+  "references": [
+    "engineering/packs/architecture.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

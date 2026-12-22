@@ -1,0 +1,11 @@
+{
+  "debt_item": {
+    "category": null,
+    "reason": null,
+    "impact": null,
+    "interest": null,
+    "effort": null,
+    "owner": null,
+    "review_due": null
+  }
+}

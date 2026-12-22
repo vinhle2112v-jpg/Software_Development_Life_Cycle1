@@ -1,0 +1,172 @@
+[
+  {
+    "task": "T01",
+    "refs": [
+      "FR-01",
+      "BRL-01",
+      "SEC-01",
+      "AC-01",
+      "R-01"
+    ],
+    "artifacts": [
+      "SYS-01",
+      "SEC-D-01",
+      "API-01",
+      "ADR-D-01"
+    ],
+    "conditions": [],
+    "dependencies": [],
+    "cases": {
+      "V01": {
+        "case": "TD-AC-01",
+        "acceptance": [
+          "AC-01"
+        ]
+      }
+    },
+    "changes": {
+      "E2": [
+        "src/ExpenseService.cs",
+        "tests/Allowed.cs"
+      ],
+      "E21": [
+        "src/ExpenseService.cs",
+        "tests/Allowed.cs"
+      ]
+    },
+    "executions": [
+      "E1",
+      "E20"
+    ],
+    "evidence": {
+      "E3": {
+        "@quality": "PASSED",
+        "@regression": "PASSED",
+        "@scope": "PASSED",
+        "@security": "PASSED",
+        "V01": "PASSED"
+      },
+      "E23": {
+        "@quality": "PASSED",
+        "@regression": "PASSED",
+        "@scope": "PASSED",
+        "@security": "PASSED",
+        "V01": "PASSED"
+      }
+    },
+    "reviews": [
+      "E4",
+      "E24"
+    ],
+    "defects": [
+      "DEF-001"
+    ]
+  },
+  {
+    "task": "T02",
+    "refs": [
+      "FR-01",
+      "SCN-01",
+      "AC-02",
+      "SEC-01"
+    ],
+    "artifacts": [
+      "UX-01",
+      "API-01"
+    ],
+    "conditions": [],
+    "dependencies": [],
+    "cases": {
+      "V02": {
+        "case": "TD-AC-02",
+        "acceptance": [
+          "AC-02"
+        ]
+      }
+    },
+    "changes": {
+      "E6": [
+        "tests/Denied.ts",
+        "ui/ExpenseForm.tsx"
+      ]
+    },
+    "executions": [
+      "E5"
+    ],
+    "evidence": {
+      "E7": {
+        "@quality": "PASSED",
+        "@regression": "PASSED",
+        "@scope": "PASSED",
+        "@security": "PASSED",
+        "V02": "PASSED"
+      }
+    },
+    "reviews": [
+      "E8"
+    ],
+    "defects": []
+  },
+  {
+    "task": "T03",
+    "refs": [
+      "AC-03",
+      "SEC-01",
+      "BRL-01",
+      "R-01"
+    ],
+    "artifacts": [
+      "TD-01",
+      "SEC-D-01"
+    ],
+    "conditions": [
+      "C-01"
+    ],
+    "dependencies": [
+      "T01",
+      "T02"
+    ],
+    "cases": {
+      "V03": {
+        "case": "TD-AC-03",
+        "acceptance": [
+          "AC-03"
+        ]
+      }
+    },
+    "changes": {
+      "E10": [
+        "tests/Locked.cs"
+      ],
+      "E26": [
+        "tests/Locked.cs"
+      ]
+    },
+    "executions": [
+      "E9",
+      "E25"
+    ],
+    "evidence": {
+      "E11": {
+        "@integration": "PASSED",
+        "@quality": "PASSED",
+        "@regression": "PASSED",
+        "@scope": "PASSED",
+        "@security": "PASSED",
+        "V03": "FAILED"
+      },
+      "E27": {
+        "@integration": "PASSED",
+        "@quality": "PASSED",
+        "@regression": "PASSED",
+        "@scope": "PASSED",
+        "@security": "PASSED",
+        "V03": "PASSED"
+      }
+    },
+    "reviews": [
+      "E28"
+    ],
+    "defects": []
+  }
+]

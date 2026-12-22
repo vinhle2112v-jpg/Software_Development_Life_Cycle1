@@ -1,0 +1,24 @@
+{
+  "questions": [
+    {
+      "id": "Q-001",
+      "text": "",
+      "priority": "P1",
+      "status": "open",
+      "refs": []
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "text": "",
+      "options": [],
+      "status": "proposed",
+      "by": "",
+      "at": "",
+      "confirmation_ref": "",
+      "supersedes": null,
+      "refs": []
+    }
+  ]
+}

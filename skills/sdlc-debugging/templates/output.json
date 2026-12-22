@@ -1,0 +1,10 @@
+{
+  "diagnosis": {
+    "symptom": null,
+    "reproduction": null,
+    "hypotheses": null,
+    "experiments": null,
+    "cause": null,
+    "authority": null
+  }
+}

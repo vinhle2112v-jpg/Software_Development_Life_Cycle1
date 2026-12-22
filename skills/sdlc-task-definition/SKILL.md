@@ -1,0 +1,49 @@
+---
+name: sdlc-task-definition
+description: Viết Task Contract 1.0 cho từng đơn vị công việc trước khi giao agent.
+---
+
+# Viết Task Contract 1.0 cho từng đơn vị công việc trước khi giao agent
+
+Mỗi task có một đầu ra quan sát được. Viết objective, include, exclude, ràng buộc, nguồn, file đọc và vùng ghi tối thiểu. Dùng đường dẫn tương đối thật, không dùng ký tự glob. Tách khi nhiều mục tiêu, nhiều quyền duyệt, vượt context hoặc khó khôi phục. Gộp thay đổi phải nguyên tử. Giữ ID ổn định khi sửa.
+Dùng mẫu task.json và schema. Gắn nguồn thông qua refs, tài liệu qua artifacts, điều kiện qua conditions. Task kỹ thuật phải có căn cứ. Kiểm tra tên file, quyền và AC. Giao phần estimates, context, verification và dependencies cho các skill tương ứng, chỉ đánh dấu sẵn sàng khi đã hợp nhất đầy đủ.
+
+Đọc governance trong [contract](contract.yaml) và [quy trình chung](../../shared/governance-contract/README.md) trước khi thao tác. Dùng `describe sdlc-task-definition` để lấy binding. Kiểm tra quyền trước mỗi hành động, ghi bằng chứng và kết quả gate trước khi báo hoàn tất. Nếu thiếu dịch vụ bắt buộc, báo BLOCKED.
+
+## Bàn giao
+
+Đọc [hợp đồng](contract.yaml), [quy ước](contract.md) và [mẫu](templates/output.json). Dùng [hướng dẫn chung](workflow.md) khi cần CLI. Khi gọi độc lập có thể trả dữ liệu trong chat. Trả ID, điểm chặn và phần bị ảnh hưởng cho bên gọi. Các lệnh CLI nằm trong sdlc-planning, cần cài kèm sdlc-design khi xác minh baseline.
+
+Áp dụng [giới hạn quy trình](../../skills/sdlc/OPT.md) theo mức rủi ro và ngân sách còn lại. Không dùng dữ liệu minh họa làm yêu cầu.
+
+Khi kết thúc hoặc dừng, dùng [báo cáo 1.0](../../shared/reporting/README.md). Nêu phần đã làm, rule chưa đạt và ID bằng chứng. Nếu chạy riêng ngoài Core, trả dữ liệu cho bên gọi tổng hợp.
+
+Dùng integration trong contract.yaml. Trước thao tác có tác động kiểm tra quyền host, phạm vi và ngân sách. Đọc [cầu nối 1.8](../../integration/README.md) khi tích hợp.
+
+## Feature Contract 1.0
+
+Gắn trường đặc tả với task, test và phụ thuộc. Ưu tiên scope, verification, change trong nhóm áp dụng. Dùng `sdlc feature context ID sdlc-task-definition` lấy phần liên quan và `sdlc feature check ID` tìm điểm chặn. Giữ ID, phiên bản, đường dẫn trường và bằng chứng trong bàn giao. Không tự đổi baseline. Xem [quy trình chức năng](../../shared/feature/README.md).
+
+## Engineering Knowledge 1.0
+
+Dùng `sdlc engineering context ID sdlc-task-definition` ở mức L2 để dự trù chi phí. Đối chiếu chuẩn đã duyệt và ghi ID, phiên bản, bằng chứng. Khi có xung đột, xem [hướng dẫn kỹ thuật](../../engineering/README.md).
+
+## Backend Engineering 14.6
+
+Khi có xử lý máy chủ, tra `sdlc backend plan ID` và [Backend Pack](../../engineering/backend/README.md). Đọc `sdlc engineering context ID sdlc-task-definition`. Chỉ làm rõ nhóm có tín hiệu thực tế. Giữ ID quyết định và kết quả test theo revision. Không tự chọn dịch vụ ngoài hoặc thay đổi quyền.
+
+## Frontend Engineering 15.7
+
+Với giao diện web, tra `sdlc frontend plan ID`, nạp `sdlc engineering context ID sdlc-task-definition` và [Modern Web Guidance](../../engineering/frontend/modern-web-guidance.md). Chỉ mở topic có liên quan. Đối chiếu trạng thái, browser, viewport, quyền và bằng chứng theo bản dựng. Giữ mã topic khi bàn giao.
+
+## Database Engineering 16.8
+
+Khi có lưu trữ, dùng sdlc database plan ID và sdlc engineering context ID sdlc-task-definition. Theo [Data Contract và Cross-Pack Validation](../../engineering/database/README.md), kiểm tra trường dùng chung trước ghi, giữ test ID và bằng chứng theo revision. Chuyển sai lệch về chủ đặc tả.
+
+## Security & Privacy 17.12
+
+Đối chiếu sdlc security plan ID và sdlc engineering context ID sdlc-task-definition. Theo [Security và Privacy](../../engineering/security/README.md), ghi control, test, actor, bằng chứng đã lọc và chuyển mọi ngoại lệ sang Governance.
+
+## Bộ chuyên môn v31.12.0
+
+Xem [hướng dẫn](../../engineering/packs/README.md), dùng sdlc packs plan ID và sdlc engineering context ID sdlc-task-definition. Gắn chỉ số với requirement, task, test và bằng chứng. Khi phép đo vượt ngưỡng, chuyển chủ sở hữu xử lý trước phát hành.

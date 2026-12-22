@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "orchestration-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "platform",
+  "groups": [
+    "change"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Dependency closure",
+  "source": "internal:packs/30.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Mở rộng phụ thuộc trước khi tạo lịch và kiểm tra chu trình.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi thiếu nguồn đo missingPrerequisites",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Áp dụng giới hạn tải context sau khi xác định đủ phạm vi bắt buộc. Ghi tài nguyên bị hoãn và điều kiện đọc tiếp."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "missingPrerequisites"
+    ],
+    "steps": [
+      "Mở rộng phụ thuộc trước khi tạo lịch và kiểm tra chu trình.",
+      "Áp dụng giới hạn tải context sau khi xác định đủ phạm vi bắt buộc. Ghi tài nguyên bị hoãn và điều kiện đọc tiếp."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai missingPrerequisites",
+    "checks": [
+      "missingPrerequisites bằng 0"
+    ],
+    "evidence": [
+      "Kế hoạch đã ghim, báo cáo ngân sách, bao phủ và quyết định liên pack"
+    ],
+    "outputs": [
+      "orchestration-02",
+      "measurement.missingPrerequisites"
+    ]
+  },
+  "references": [
+    "engineering/packs/orchestration.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

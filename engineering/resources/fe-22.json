@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "fe-22",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Browser Compatibility",
+  "source": "internal:frontend/15.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Browser Compatibility · Phiên bản thực tế nào nằm trong chính sách hỗ trợ?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @web",
+    "avoid": "Suy luận hỗ trợ trên mọi nền tảng sau khi thử một browser",
+    "options": [
+      "Tăng cường theo khả năng",
+      "Polyfill có kiểm thử cho chức năng thiết yếu"
+    ],
+    "tradeoff": "Tăng cường theo khả năng · Polyfill có kiểm thử cho chức năng thiết yếu"
+  },
+  "practice": {
+    "inputs": [
+      "matrix",
+      "unsupported",
+      "fallback"
+    ],
+    "steps": [
+      "Phiên bản thực tế nào nằm trong chính sách hỗ trợ?",
+      "Gắn API với ma trận engine, WebView và quyền. Kiểm tra khả năng thay vì nhận diện tên trình duyệt."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-22",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Suy luận hỗ trợ trên mọi nền tảng sau khi thử một browser",
+    "checks": [
+      "Kiểm engine cũ nhất trong phạm vi và đường thay thế khi thiếu API"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-22",
+      "verification.fe-22"
+    ]
+  },
+  "references": [
+    "https://web.dev/baseline",
+    "engineering/frontend/fe-22.md",
+    "topic-digest:ff47bf04bc39e2c31e59e8ef19bda3db5c2332f892a830269d2c9ea229d20e92"
+  ]
+}

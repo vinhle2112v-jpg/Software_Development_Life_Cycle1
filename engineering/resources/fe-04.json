@@ -1,0 +1,70 @@
+{
+  "contract": "1.0",
+  "id": "fe-04",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "performance"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Performance",
+  "source": "internal:frontend/15.1.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Performance · Người dùng thực có thiết bị và mạng nào, dữ liệu đo đủ chưa?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @web performance",
+    "avoid": "Xem điểm Lighthouse đơn lẻ là INP thực địa",
+    "options": [
+      "Lab tái lập tốt cho hồi quy",
+      "RUM phản ánh thực tế nhưng cần đủ mẫu"
+    ],
+    "tradeoff": "Lab tái lập tốt cho hồi quy · RUM phản ánh thực tế nhưng cần đủ mẫu"
+  },
+  "practice": {
+    "inputs": [
+      "lcpMs",
+      "inpMs",
+      "cls",
+      "cohort",
+      "conditions"
+    ],
+    "steps": [
+      "Người dùng thực có thiết bị và mạng nào, dữ liệu đo đủ chưa?",
+      "Đặt ngân sách theo tuyến và cohort. Ghi phân vị, điều kiện và revision, đo lại cùng kịch bản."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-04",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Xem điểm Lighthouse đơn lẻ là INP thực địa",
+    "checks": [
+      "Đo LCP, INP, CLS riêng và đánh dấu chỉ số chưa đủ mẫu"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-04",
+      "verification.fe-04"
+    ]
+  },
+  "references": [
+    "https://web.dev/articles/vitals",
+    "engineering/frontend/fe-04.md",
+    "topic-digest:05284991b7f806424903fa195575a2cf6b030ad10e3ea096ff672b9247775eaf"
+  ]
+}

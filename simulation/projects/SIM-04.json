@@ -1,0 +1,34 @@
+{
+  "id": "SIM-04",
+  "name": "Chia tiền",
+  "signals": [
+    "web",
+    "api",
+    "storage",
+    "transaction",
+    "concurrent"
+  ],
+  "risk": "standard",
+  "brief": "Tính toán chia khoản chi, có làm tròn, không chuyển tiền thật.",
+  "change": "Đổi từ chia đều sang phần trăm",
+  "impact": "quy tắc, làm tròn, hồi quy",
+  "required": [
+    "design",
+    "api"
+  ],
+  "excluded": [
+    "ai",
+    "cloud",
+    "mobile",
+    "distributed",
+    "maintenance"
+  ],
+  "controls": [
+    "db-16",
+    "db-17",
+    "fe-06"
+  ],
+  "avoid": [
+    "sec-08"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "owner": "demo-owner",
+  "assets": [
+    "User.email",
+    "Session"
+  ],
+  "risk": 4,
+  "treatment": "Giảm thiểu và đối soát bằng chứng lab",
+  "reviewBy": "2099-01-01",
+  "sources": [
+    "SIM-P1"
+  ],
+  "unresolved": [],
+  "exceptions": [],
+  "policy": {
+    "CP-01": {
+      "target": "identity-service",
+      "layers": [
+        "backend",
+        "frontend"
+      ]
+    },
+    "CP-02": {
+      "target": [
+        "self"
+      ],
+      "layers": [
+        "backend",
+        "frontend"
+      ]
+    },
+    "CP-03": {
+      "target": 1800,
+      "layers": [
+        "backend",
+        "frontend"
+      ]
+    },
+    "CP-05": {
+      "target": false,
+      "layers": [
+        "backend",
+        "database"
+      ]
+    },
+    "CP-06": {
+      "target": "schema-01",
+      "layers": [
+        "backend",
+        "frontend"
+      ]
+    },
+    "CP-07": {
+      "target": [
+        "sessionState"
+      ],
+      "layers": [
+        "backend",
+        "frontend"
+      ]
+    },
+    "CP-08": {
+      "target": "D2",
+      "layers": [
+        "backend",
+        "database"
+      ]
+    },
+    "CP-09": {
+      "target": true,
+      "layers": [
+        "backend",
+        "database"
+      ]
+    },
+    "CP-10": {
+      "target": false,
+      "layers": [
+        "backend",
+        "database",
+        "frontend"
+      ]
+    },
+    "CP-11": {
+      "target": 28800,
+      "layers": [
+        "backend",
+        "database"
+      ]
+    },
+    "CP-12": {
+      "target": true,
+      "layers": [
+        "backend",
+        "database"
+      ]
+    },
+    "CP-15": {
+      "target": "sandbox",
+      "layers": [
+        "backend",
+        "database",
+        "frontend"
+      ]
+    },
+    "CP-16": {
+      "target": true,
+      "layers": [
+        "backend",
+        "database",
+        "frontend"
+      ]
+    }
+  }
+}

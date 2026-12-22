@@ -1,0 +1,68 @@
+{
+  "contract": "1.0",
+  "id": "fe-01",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "semantic-html"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Web Fundamentals",
+  "source": "internal:frontend/15.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Web Fundamentals · Nội dung nào phải dùng được ngay khi HTML tới trình duyệt?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @web",
+    "avoid": "Dùng div có click làm mất hành vi gốc",
+    "options": [
+      "HTML ngữ nghĩa cho tài liệu và điều khiển gốc",
+      "JS tăng cường khi cần hành vi phức tạp"
+    ],
+    "tradeoff": "HTML ngữ nghĩa cho tài liệu và điều khiển gốc · JS tăng cường khi cần hành vi phức tạp"
+  },
+  "practice": {
+    "inputs": [
+      "landmarks",
+      "documentLanguage",
+      "sourceOrder"
+    ],
+    "steps": [
+      "Nội dung nào phải dùng được ngay khi HTML tới trình duyệt?",
+      "Giữ thứ tự DOM đúng luồng đọc, khai báo lang và dùng liên kết để điều hướng, nút để thao tác."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-01",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Dùng div có click làm mất hành vi gốc",
+    "checks": [
+      "Đi qua landmark và kích hoạt điều khiển bằng bàn phím"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-01",
+      "verification.fe-01"
+    ]
+  },
+  "references": [
+    "https://html.spec.whatwg.org/",
+    "engineering/frontend/fe-01.md",
+    "topic-digest:8492bf194484ccb637c31df1e756ef39983bb799e3e660745a380d119b70e5cc"
+  ]
+}

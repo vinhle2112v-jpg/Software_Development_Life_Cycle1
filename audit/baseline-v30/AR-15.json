@@ -1,0 +1,113 @@
+{
+  "id": "AR-15",
+  "title": "Phát hiện và khắc phục",
+  "data": [
+    {
+      "id": "F01",
+      "severity": "P1",
+      "title": "Hồ sơ chấp nhận ID chưa được đối chiếu với artifact",
+      "evidence": [
+        "T1",
+        "T7"
+      ],
+      "hypothesis": "Hàm check chỉ kiểm tra hình thức hoặc giá trị tham chiếu. Probe dừng trước khi phát hành.",
+      "action": "Khi ghi quyết định, đối chiếu requirement, task và test theo project, feature, revision. Chặn nếu thiếu hoặc khác phạm vi.",
+      "owner": "Governance & Traceability",
+      "state": "OPEN"
+    },
+    {
+      "id": "F02",
+      "severity": "P2",
+      "title": "CP-16 kiểm tra chuỗi tham chiếu, chưa xác minh nguồn",
+      "evidence": [
+        "T2"
+      ],
+      "hypothesis": "Chế độ EVIDENCE_REQUIRED nhận chuỗi không rỗng. Kiểm tra tệp ở gate phát hành là lớp riêng.",
+      "action": "Phân biệt DECLARED với VERIFIED và liên kết ID tới registry của bản dựng.",
+      "owner": "Security",
+      "state": "OPEN"
+    },
+    {
+      "id": "F03",
+      "severity": "P1",
+      "title": "Mapping vật lý có thể khác bản đồ đã chốt",
+      "evidence": [
+        "T6"
+      ],
+      "hypothesis": "Mapping là văn bản tự do. Công cụ chỉ so các projection khai báo.",
+      "action": "Xuất metadata từ migration đã chạy trong lab. Đối chiếu biên 100 và 101 cùng schema mong đợi.",
+      "owner": "Database",
+      "state": "OPEN"
+    },
+    {
+      "id": "F04",
+      "severity": "P2",
+      "title": "Phạm vi Backend mở rộng với web tĩnh",
+      "evidence": [
+        "SIM-01",
+        "T8"
+      ],
+      "hypothesis": "public kích hoạt quota, các nhóm kế thừa làm phát sinh lựa chọn Backend. Đầu vào web/public chưa diễn đạt được việc không có máy chủ ứng dụng.",
+      "action": "Bổ sung tín hiệu static_only có thẩm quyền. Giữ kiểm tra trình duyệt và xác minh site động không mất kiểm soát.",
+      "owner": "Orchestrator",
+      "state": "OPEN"
+    },
+    {
+      "id": "F05",
+      "severity": "P2",
+      "title": "Chưa phân biệt đủ câu lệnh tiếng Việt",
+      "evidence": [
+        "I3",
+        "I5",
+        "I6",
+        "I8"
+      ],
+      "hypothesis": "Bảng PAT phân loại theo từ khóa. NEEDS_INPUT là dừng an toàn, không chứng minh thao tác sai đã diễn ra.",
+      "action": "Tách ý định tạm dừng, giải thích chỉ đọc và thay đổi nhỏ. Giữ hỏi lại khi còn mơ hồ.",
+      "owner": "Agent Integration",
+      "state": "OPEN"
+    },
+    {
+      "id": "F09",
+      "severity": "P2",
+      "title": "Thiếu xác nhận L4 và L5",
+      "evidence": [
+        "AR-16"
+      ],
+      "hypothesis": "Lab chạy CLI với dữ liệu mô phỏng. Chưa có biên nhận từ host và môi trường vận hành.",
+      "action": "Pilot agent thật trên repo tách biệt, thu usage, quyền và log khi có môi trường được phép.",
+      "owner": "Product Owner",
+      "state": "OPEN"
+    }
+  ],
+  "rules": {
+    "AUD-57": {
+      "id": "AUD-57",
+      "area": "Bảo trì",
+      "title": "Phân loại",
+      "probe": "maintenance.bad_route",
+      "status": "PASS"
+    },
+    "AUD-58": {
+      "id": "AUD-58",
+      "area": "Bảo trì",
+      "title": "Tác động",
+      "probe": "maintenance.impact",
+      "status": "PASS"
+    },
+    "AUD-59": {
+      "id": "AUD-59",
+      "area": "Bảo trì",
+      "title": "Hồi quy",
+      "probe": "maintenance.reopen",
+      "status": "PASS"
+    },
+    "AUD-60": {
+      "id": "AUD-60",
+      "area": "Bảo trì",
+      "title": "Lịch sử",
+      "probe": "maintenance.history_integrity",
+      "status": "PASS"
+    }
+  }
+}

@@ -1,0 +1,1622 @@
+{
+  "RND-01": {
+    "image": 1,
+    "position": 1,
+    "category": "Rendering",
+    "title": "CSR vs SSR",
+    "resource": "fe-03",
+    "concept": "Chọn nơi tạo HTML theo độ mới, khả năng lập chỉ mục và chi phí JS",
+    "verify": "So HTML ban đầu, TTFB và lúc thao tác được trên cùng mạng"
+  },
+  "RND-02": {
+    "image": 1,
+    "position": 2,
+    "category": "Rendering",
+    "title": "Static Generation (SSG)",
+    "resource": "fe-03",
+    "concept": "Dựng trước trang công khai ít đổi để giảm tải máy chủ",
+    "verify": "Thử xuất bản và kiểm tra phiên bản sau lần build kế tiếp"
+  },
+  "RND-03": {
+    "image": 1,
+    "position": 3,
+    "category": "Rendering",
+    "title": "Incremental Static Regen",
+    "resource": "fe-03",
+    "concept": "Làm mới từng trang có thời hạn chấp nhận cũ",
+    "verify": "Sửa nội dung rồi đo độ trễ làm mới và hành vi khi tạo lại thất bại"
+  },
+  "RND-04": {
+    "image": 1,
+    "position": 4,
+    "category": "Rendering",
+    "title": "Streaming SSR",
+    "resource": "fe-03",
+    "concept": "Gửi phần khung trước các vùng phụ thuộc dữ liệu chậm",
+    "verify": "Làm chậm một vùng và kiểm tra proxy có giữ toàn bộ phản hồi không"
+  },
+  "RND-05": {
+    "image": 1,
+    "position": 5,
+    "category": "Rendering",
+    "title": "Hydration",
+    "resource": "fe-03",
+    "concept": "Dùng cùng dữ liệu khởi đầu cho HTML và client",
+    "verify": "Thử khác múi giờ và kiểm tra cảnh báo lệch DOM cùng sự kiện đầu tiên"
+  },
+  "RND-06": {
+    "image": 1,
+    "position": 6,
+    "category": "Rendering",
+    "title": "Partial Hydration",
+    "resource": "fe-03",
+    "concept": "Chỉ kích hoạt vùng tương tác khi framework hỗ trợ",
+    "verify": "Đo JS đã chạy trước và sau khi vào vùng tương tác"
+  },
+  "RND-07": {
+    "image": 1,
+    "position": 7,
+    "category": "Rendering",
+    "title": "Islands Architecture",
+    "resource": "fe-03",
+    "concept": "Tách widget động khỏi nội dung tĩnh độc lập",
+    "verify": "Thử tương tác giữa hai widget và đếm runtime tải lặp"
+  },
+  "RND-08": {
+    "image": 1,
+    "position": 8,
+    "category": "Rendering",
+    "title": "React Server Components",
+    "resource": "fe-03",
+    "concept": "Giữ truy cập dữ liệu ở server khi dự án React hỗ trợ RSC",
+    "verify": "Kiểm tra dữ liệu tuần tự hóa qua biên client và kích thước bundle"
+  },
+  "RND-09": {
+    "image": 1,
+    "position": 9,
+    "category": "Rendering",
+    "title": "Edge Rendering",
+    "resource": "fe-03",
+    "concept": "Đặt render gần người dùng khi dữ liệu và runtime phù hợp",
+    "verify": "Đo cả chặng edge tới nguồn dữ liệu và kiểm tra cách ly cache"
+  },
+  "RND-10": {
+    "image": 1,
+    "position": 10,
+    "category": "Rendering",
+    "title": "Critical Rendering Path",
+    "resource": "fe-04",
+    "concept": "Giảm tài nguyên chặn dựng vùng nhìn đầu",
+    "verify": "Đọc waterfall và xác định CSS hoặc script trì hoãn nội dung chính"
+  },
+  "RND-11": {
+    "image": 1,
+    "position": 11,
+    "category": "Rendering",
+    "title": "Reflow and Repaint",
+    "resource": "fe-04",
+    "concept": "Thay kích thước có thể gây tính lại layout trước khi vẽ",
+    "verify": "Ghi trace khi mở bảng và so thời gian Layout, Paint"
+  },
+  "RND-12": {
+    "image": 1,
+    "position": 12,
+    "category": "Rendering",
+    "title": "Virtual DOM",
+    "resource": "fe-08",
+    "concept": "Biểu diễn cây UI trung gian để cập nhật DOM có chọn lọc",
+    "verify": "Đo số node và commit thay đổi sau một thao tác"
+  },
+  "RND-13": {
+    "image": 1,
+    "position": 13,
+    "category": "Rendering",
+    "title": "Reconciliation",
+    "resource": "fe-08",
+    "concept": "Dùng khóa ổn định để giữ danh tính phần tử",
+    "verify": "Đảo danh sách và kiểm tra focus, dữ liệu nhập vẫn đúng bản ghi"
+  },
+  "RND-14": {
+    "image": 1,
+    "position": 14,
+    "category": "Rendering",
+    "title": "Layout Thrashing",
+    "resource": "fe-04",
+    "concept": "Gom lượt đọc kích thước trước lượt ghi DOM",
+    "verify": "Tìm forced layout lặp lại trong trace cuộn"
+  },
+  "RND-15": {
+    "image": 1,
+    "position": 15,
+    "category": "Rendering",
+    "title": "Paint and Composite",
+    "resource": "fe-21",
+    "concept": "Tách chi phí vẽ khỏi ghép lớp trong chuyển động",
+    "verify": "Đo khung rơi và bộ nhớ lớp với công cụ trình duyệt"
+  },
+  "RND-16": {
+    "image": 1,
+    "position": 16,
+    "category": "Rendering",
+    "title": "Lazy Rendering",
+    "resource": "fe-03",
+    "concept": "Hoãn dựng vùng ngoài màn hình nhưng giữ kích thước dự kiến",
+    "verify": "Kiểm tra tìm kiếm trong trang, cuộn tới đích và dịch layout"
+  },
+  "RND-17": {
+    "image": 1,
+    "position": 17,
+    "category": "Rendering",
+    "title": "Pre-rendering",
+    "resource": "fe-03",
+    "concept": "Chuẩn bị trước điều hướng có xác suất cao và không gây tác động ghi",
+    "verify": "Đo tỷ lệ sử dụng và byte tải lãng phí"
+  },
+  "RND-18": {
+    "image": 1,
+    "position": 18,
+    "category": "Rendering",
+    "title": "SEO and Rendering",
+    "resource": "fe-20",
+    "concept": "Đưa nội dung và metadata công khai vào đầu ra có thể đọc",
+    "verify": "So HTML phản hồi với DOM hoàn chỉnh và mã HTTP"
+  },
+  "RND-19": {
+    "image": 1,
+    "position": 19,
+    "category": "Rendering",
+    "title": "Suspense Boundaries",
+    "resource": "fe-03",
+    "concept": "Khoanh vùng chờ theo đơn vị nội dung có ích",
+    "verify": "Làm chậm nhánh con và xác nhận phần đã sẵn sàng vẫn thao tác được"
+  },
+  "RND-20": {
+    "image": 1,
+    "position": 20,
+    "category": "Rendering",
+    "title": "Choosing a Strategy",
+    "resource": "fe-03",
+    "concept": "Chọn theo từng route và mức cá nhân hóa",
+    "verify": "So hai phương án bằng tải lạnh, tải ấm, chi phí vận hành và độ mới"
+  },
+  "PRF-01": {
+    "image": 2,
+    "position": 1,
+    "category": "Performance",
+    "title": "Core Web Vitals",
+    "resource": "fe-04",
+    "concept": "Theo dõi LCP, INP, CLS theo phân vị 75 của lượt truy cập thực",
+    "verify": "Tách thiết bị, route và khoảng đo, đánh dấu thiếu mẫu"
+  },
+  "PRF-02": {
+    "image": 2,
+    "position": 2,
+    "category": "Performance",
+    "title": "LCP",
+    "resource": "fe-04",
+    "concept": "Ưu tiên tài nguyên tạo phần tử nội dung lớn nhất ban đầu",
+    "verify": "Xác định phần tử LCP và chậm ở tải hay dựng"
+  },
+  "PRF-03": {
+    "image": 2,
+    "position": 3,
+    "category": "Performance",
+    "title": "INP",
+    "resource": "fe-04",
+    "concept": "Giảm trễ từ thao tác tới khung hiển thị kế tiếp",
+    "verify": "Đo input delay, xử lý và chờ vẽ của tương tác chậm"
+  },
+  "PRF-04": {
+    "image": 2,
+    "position": 4,
+    "category": "Performance",
+    "title": "CLS",
+    "resource": "fe-04",
+    "concept": "Giữ chỗ cho ảnh, quảng cáo và font",
+    "verify": "Xem cụm layout shift ngoài dự kiến khi tải chậm"
+  },
+  "PRF-05": {
+    "image": 2,
+    "position": 5,
+    "category": "Performance",
+    "title": "TTFB",
+    "resource": "fe-04",
+    "concept": "Đo thời gian tới byte phản hồi đầu tiên",
+    "verify": "Tách chi phí redirect, kết nối, cache và xử lý server"
+  },
+  "PRF-06": {
+    "image": 2,
+    "position": 6,
+    "category": "Performance",
+    "title": "Code Splitting",
+    "resource": "fe-23",
+    "concept": "Tách mã theo route hoặc tương tác ít dùng",
+    "verify": "So byte tải đầu và waterfall khi mở chức năng"
+  },
+  "PRF-07": {
+    "image": 2,
+    "position": 7,
+    "category": "Performance",
+    "title": "Tree Shaking",
+    "resource": "fe-23",
+    "concept": "Loại export không dùng khi module và side effect cho phép",
+    "verify": "Kiểm bundle production và xác nhận khởi tạo cần thiết vẫn chạy"
+  },
+  "PRF-08": {
+    "image": 2,
+    "position": 8,
+    "category": "Performance",
+    "title": "Lazy Loading",
+    "resource": "fe-04",
+    "concept": "Trì hoãn tài nguyên ngoài vùng nhìn, giữ ưu tiên ảnh chính",
+    "verify": "Đo lúc ảnh xuất hiện khi cuộn nhanh trên mạng chậm"
+  },
+  "PRF-09": {
+    "image": 2,
+    "position": 9,
+    "category": "Performance",
+    "title": "Image Optimization",
+    "resource": "fe-04",
+    "concept": "Chọn kích thước ảnh theo khung, DPR và định dạng hỗ trợ",
+    "verify": "So kích thước tải thực với kích thước hiển thị ở hai DPR"
+  },
+  "PRF-10": {
+    "image": 2,
+    "position": 10,
+    "category": "Performance",
+    "title": "Font Loading",
+    "resource": "fe-04",
+    "concept": "Chọn font dự phòng gần kích thước và chiến lược font-display",
+    "verify": "Chặn webfont và xác minh chữ vẫn đọc được, layout ổn định"
+  },
+  "PRF-11": {
+    "image": 2,
+    "position": 11,
+    "category": "Performance",
+    "title": "Bundle Analysis",
+    "resource": "fe-23",
+    "concept": "Phân tích phần đóng góp của module và thư viện trùng",
+    "verify": "So báo cáo bundle trước sau theo route"
+  },
+  "PRF-12": {
+    "image": 2,
+    "position": 12,
+    "category": "Performance",
+    "title": "Prefetch and Preload",
+    "resource": "fe-04",
+    "concept": "Preload tài nguyên cần sớm, prefetch cho lần dùng sau",
+    "verify": "Kiểm tra tải trùng do sai as hoặc chế độ credentials"
+  },
+  "PRF-13": {
+    "image": 2,
+    "position": 13,
+    "category": "Performance",
+    "title": "Compression",
+    "resource": "fe-04",
+    "concept": "Nén tài nguyên văn bản theo khả năng client",
+    "verify": "So Content-Encoding, Vary và byte truyền thực"
+  },
+  "PRF-14": {
+    "image": 2,
+    "position": 14,
+    "category": "Performance",
+    "title": "Debounce and Throttle",
+    "resource": "fe-05",
+    "concept": "Debounce chờ ngừng nhập, throttle giới hạn nhịp liên tục",
+    "verify": "Dùng đồng hồ giả kiểm tra giá trị cuối và hủy khi rời trang"
+  },
+  "PRF-15": {
+    "image": 2,
+    "position": 15,
+    "category": "Performance",
+    "title": "Memoization",
+    "resource": "fe-05",
+    "concept": "Ghi nhớ phép tính đắt khi đầu vào ổn định",
+    "verify": "Đo render trước sau và thay từng phụ thuộc để phát hiện kết quả cũ"
+  },
+  "PRF-16": {
+    "image": 2,
+    "position": 16,
+    "category": "Performance",
+    "title": "Virtualized Lists",
+    "resource": "fe-04",
+    "concept": "Dựng vùng nhìn cộng khoảng đệm cho danh sách dài",
+    "verify": "Kiểm tra vị trí cuộn, focus và số node khi đổi kích thước hàng"
+  },
+  "PRF-17": {
+    "image": 2,
+    "position": 17,
+    "category": "Performance",
+    "title": "Web Workers",
+    "resource": "fe-04",
+    "concept": "Đưa xử lý CPU độc lập DOM sang worker",
+    "verify": "So thời gian truyền dữ liệu với thời gian giải phóng luồng chính"
+  },
+  "PRF-18": {
+    "image": 2,
+    "position": 18,
+    "category": "Performance",
+    "title": "Performance Budgets",
+    "resource": "fe-04",
+    "concept": "Đặt giới hạn theo thiết bị, tuyến và loại tải",
+    "verify": "Chạy CI với mẫu vượt ngưỡng để xác nhận chặn đúng"
+  },
+  "PRF-19": {
+    "image": 2,
+    "position": 19,
+    "category": "Performance",
+    "title": "Lighthouse",
+    "resource": "fe-13",
+    "concept": "Dùng kiểm tra lab lặp được để tìm hồi quy",
+    "verify": "Lưu phiên bản, cấu hình và trung vị nhiều lượt"
+  },
+  "PRF-20": {
+    "image": 2,
+    "position": 20,
+    "category": "Performance",
+    "title": "Real User Monitoring",
+    "resource": "fe-12",
+    "concept": "Đo trải nghiệm thực có lấy mẫu và bảo vệ riêng tư",
+    "verify": "Kiểm tra tỷ lệ mẫu, nhóm thiết bị và sai lệch dữ liệu"
+  },
+  "STA-01": {
+    "image": 3,
+    "position": 1,
+    "category": "State Management",
+    "title": "Local vs Global State",
+    "resource": "fe-05",
+    "concept": "Đặt trạng thái ở chủ sở hữu gần nhất đủ cho nơi dùng",
+    "verify": "Rời màn hình và kiểm tra dữ liệu nào phải còn"
+  },
+  "STA-02": {
+    "image": 3,
+    "position": 2,
+    "category": "State Management",
+    "title": "Context API",
+    "resource": "fe-05",
+    "concept": "Chia sẻ giá trị ổn định trong cây React khi phù hợp",
+    "verify": "Đo số consumer render khi đổi một giá trị provider"
+  },
+  "STA-03": {
+    "image": 3,
+    "position": 3,
+    "category": "State Management",
+    "title": "Redux Toolkit",
+    "resource": "fe-05",
+    "concept": "Dùng slice và action rõ ràng khi luồng cập nhật phức tạp",
+    "verify": "Chạy chuỗi action và so trạng thái sau từng bước"
+  },
+  "STA-04": {
+    "image": 3,
+    "position": 4,
+    "category": "State Management",
+    "title": "Zustand",
+    "resource": "fe-05",
+    "concept": "Chọn store ngoài component khi cần đăng ký chọn lọc",
+    "verify": "Thử hai vùng đăng ký khác nhau và cách ly phiên SSR"
+  },
+  "STA-05": {
+    "image": 3,
+    "position": 5,
+    "category": "State Management",
+    "title": "Server State",
+    "resource": "fe-05",
+    "concept": "Xác định máy chủ là nguồn chuẩn của dữ liệu từ xa",
+    "verify": "Thay dữ liệu ở máy khác và quan sát lần đồng bộ"
+  },
+  "STA-06": {
+    "image": 3,
+    "position": 6,
+    "category": "State Management",
+    "title": "TanStack Query",
+    "resource": "fe-05",
+    "concept": "Gắn query key với mọi biến xác định kết quả",
+    "verify": "Đổi tài khoản và lọc, kiểm tra staleTime và refetch"
+  },
+  "STA-07": {
+    "image": 3,
+    "position": 7,
+    "category": "State Management",
+    "title": "Normalized State",
+    "resource": "fe-05",
+    "concept": "Lưu thực thể theo ID để tránh bản sao lệch",
+    "verify": "Cập nhật một thực thể và kiểm tra mọi danh sách tham chiếu"
+  },
+  "STA-08": {
+    "image": 3,
+    "position": 8,
+    "category": "State Management",
+    "title": "Derived State",
+    "resource": "fe-05",
+    "concept": "Tính dữ liệu dẫn xuất từ nguồn thay vì ghi thêm bản sao",
+    "verify": "Thay đầu vào và so tổng hiển thị sau mỗi thay đổi"
+  },
+  "STA-09": {
+    "image": 3,
+    "position": 9,
+    "category": "State Management",
+    "title": "Immutability",
+    "resource": "fe-05",
+    "concept": "Giữ tham chiếu nhánh không đổi khi cơ chế so sánh cần",
+    "verify": "Đóng băng dữ liệu cũ trong test và thử cập nhật lồng nhau"
+  },
+  "STA-10": {
+    "image": 3,
+    "position": 10,
+    "category": "State Management",
+    "title": "Optimistic Updates",
+    "resource": "fe-05",
+    "concept": "Chỉ hiển thị trước khi có đường hoàn tác rõ",
+    "verify": "Tạo hai thay đổi chồng nhau rồi cho lần đầu thất bại"
+  },
+  "STA-11": {
+    "image": 3,
+    "position": 11,
+    "category": "State Management",
+    "title": "Cache Invalidation",
+    "resource": "fe-07",
+    "concept": "Làm mất hiệu lực các khóa liên quan sau ghi",
+    "verify": "So chi tiết, danh sách và tổng sau cập nhật"
+  },
+  "STA-12": {
+    "image": 3,
+    "position": 12,
+    "category": "State Management",
+    "title": "Form State",
+    "resource": "fe-18",
+    "concept": "Tách giá trị nhập, dirty, touched, lỗi và trạng thái gửi",
+    "verify": "Thử đặt lại form và xử lý lỗi trả về sau chỉnh sửa"
+  },
+  "STA-13": {
+    "image": 3,
+    "position": 13,
+    "category": "State Management",
+    "title": "URL as State",
+    "resource": "fe-19",
+    "concept": "Đặt bộ lọc chia sẻ được trong query, loại dữ liệu bí mật",
+    "verify": "Kiểm tra tải lại, sao chép liên kết và Back"
+  },
+  "STA-14": {
+    "image": 3,
+    "position": 14,
+    "category": "State Management",
+    "title": "State Machines",
+    "resource": "fe-05",
+    "concept": "Liệt kê trạng thái và điều kiện chuyển hợp lệ",
+    "verify": "Thử sự kiện bị cấm và nhánh hủy khi đang chờ"
+  },
+  "STA-15": {
+    "image": 3,
+    "position": 15,
+    "category": "State Management",
+    "title": "Signals",
+    "resource": "fe-05",
+    "concept": "Dùng phụ thuộc phản ứng chi tiết khi nền tảng hỗ trợ",
+    "verify": "Đếm cập nhật khi chỉ một nguồn thay đổi"
+  },
+  "STA-16": {
+    "image": 3,
+    "position": 16,
+    "category": "State Management",
+    "title": "Avoiding Prop Drilling",
+    "resource": "fe-08",
+    "concept": "Ưu tiên composition trước khi mở rộng phạm vi store",
+    "verify": "Đổi cấu trúc cây và kiểm tra component trung gian"
+  },
+  "STA-17": {
+    "image": 3,
+    "position": 17,
+    "category": "State Management",
+    "title": "Selectors",
+    "resource": "fe-05",
+    "concept": "Giới hạn dữ liệu đọc từ store theo nhu cầu",
+    "verify": "Đổi nhánh không liên quan và kiểm số lần cập nhật"
+  },
+  "STA-18": {
+    "image": 3,
+    "position": 18,
+    "category": "State Management",
+    "title": "Persisting State",
+    "resource": "fe-07",
+    "concept": "Lưu dữ liệu được phép kèm phiên bản và hạn",
+    "verify": "Đọc dữ liệu cũ hoặc hỏng và kiểm tra phục hồi an toàn"
+  },
+  "STA-19": {
+    "image": 3,
+    "position": 19,
+    "category": "State Management",
+    "title": "Sync Across Tabs",
+    "resource": "fe-05",
+    "concept": "Chọn kênh thông báo và thứ tự cập nhật giữa tab",
+    "verify": "Đăng xuất ở tab thứ hai và kiểm tab ngủ khi quay lại"
+  },
+  "STA-20": {
+    "image": 3,
+    "position": 20,
+    "category": "State Management",
+    "title": "Choosing a Store",
+    "resource": "fe-05",
+    "concept": "So phạm vi, tần suất và nhu cầu truy vết trước khi thêm thư viện",
+    "verify": "Dựng một luồng điển hình và so độ phức tạp với state cục bộ"
+  },
+  "NET-01": {
+    "image": 4,
+    "position": 1,
+    "category": "Networking",
+    "title": "REST vs GraphQL",
+    "resource": "fe-06",
+    "concept": "Chọn cách truy vấn theo hợp đồng và mức linh hoạt cần ở client",
+    "verify": "So số lượt gọi, dung lượng và cách biểu diễn lỗi từng phần"
+  },
+  "NET-02": {
+    "image": 4,
+    "position": 2,
+    "category": "Networking",
+    "title": "HTTP Caching",
+    "resource": "fe-07",
+    "concept": "Phân biệt thời hạn dùng lại với điều kiện xác minh lại",
+    "verify": "So lượt tải đầu, reload và khi hết max-age"
+  },
+  "NET-03": {
+    "image": 4,
+    "position": 3,
+    "category": "Networking",
+    "title": "ETags",
+    "resource": "fe-06",
+    "concept": "Dùng validator cho đọc có điều kiện hoặc ghi có kiểm soát phiên bản",
+    "verify": "Kiểm tra 304 khi giữ nguyên và 412 khi điều kiện ghi sai"
+  },
+  "NET-04": {
+    "image": 4,
+    "position": 4,
+    "category": "Networking",
+    "title": "Pagination",
+    "resource": "fe-06",
+    "concept": "Giữ cursor gắn với bộ lọc và thứ tự ổn định",
+    "verify": "Đổi bộ lọc giữa hai trang và xác nhận reset cursor"
+  },
+  "NET-05": {
+    "image": 4,
+    "position": 5,
+    "category": "Networking",
+    "title": "Infinite Scroll",
+    "resource": "fe-15",
+    "concept": "Cung cấp cách tải thêm rõ ràng và giữ vị trí khi quay lại",
+    "verify": "Thử bàn phím tới cuối danh sách, lỗi trang tiếp và Back"
+  },
+  "NET-06": {
+    "image": 4,
+    "position": 6,
+    "category": "Networking",
+    "title": "Polling",
+    "resource": "fe-06",
+    "concept": "Chọn chu kỳ theo độ mới, tạm dừng khi bị ẩn nếu phù hợp",
+    "verify": "Đo số request khi chuyển tab và khi request trước chưa xong"
+  },
+  "NET-07": {
+    "image": 4,
+    "position": 7,
+    "category": "Networking",
+    "title": "WebSockets",
+    "resource": "fe-06",
+    "concept": "Dùng kênh hai chiều khi cần cập nhật liên tục",
+    "verify": "Ngắt mạng và kiểm tra không tạo nhiều đăng ký sau kết nối lại"
+  },
+  "NET-08": {
+    "image": 4,
+    "position": 8,
+    "category": "Networking",
+    "title": "Server-Sent Events",
+    "resource": "fe-06",
+    "concept": "Nhận sự kiện một chiều có định danh nối lại",
+    "verify": "Mô phỏng đứt luồng và kiểm sự kiện mất hoặc lặp"
+  },
+  "NET-09": {
+    "image": 4,
+    "position": 9,
+    "category": "Networking",
+    "title": "Retries and Backoff",
+    "resource": "fe-06",
+    "concept": "Chỉ lặp thao tác an toàn trong deadline, có jitter",
+    "verify": "Giả lập lỗi tạm thời rồi đếm lần gọi và thời gian chờ"
+  },
+  "NET-10": {
+    "image": 4,
+    "position": 10,
+    "category": "Networking",
+    "title": "Request Deduping",
+    "resource": "fe-06",
+    "concept": "Chia sẻ lượt đọc đang chạy cho cùng khóa và cùng quyền",
+    "verify": "Gắn hai component rồi tháo một, xác minh bên còn lại nhận kết quả"
+  },
+  "NET-11": {
+    "image": 4,
+    "position": 11,
+    "category": "Networking",
+    "title": "Request Cancellation",
+    "resource": "fe-06",
+    "concept": "Hủy hoặc bỏ qua phản hồi cũ khi đổi ngữ cảnh",
+    "verify": "Đảo thứ tự trả kết quả tìm kiếm và kiểm giá trị mới nhất"
+  },
+  "NET-12": {
+    "image": 4,
+    "position": 12,
+    "category": "Networking",
+    "title": "Batching Requests",
+    "resource": "fe-06",
+    "concept": "Gom yêu cầu tương thích khi độ trễ chờ gom chấp nhận được",
+    "verify": "Thử lỗi một phần và so thứ tự ánh xạ kết quả"
+  },
+  "NET-13": {
+    "image": 4,
+    "position": 13,
+    "category": "Networking",
+    "title": "BFF Pattern",
+    "resource": "fe-08",
+    "concept": "Thêm backend cho từng trải nghiệm khi nhu cầu tổng hợp khác biệt",
+    "verify": "So độ trễ và chi phí vận hành trước khi tách dịch vụ"
+  },
+  "NET-14": {
+    "image": 4,
+    "position": 14,
+    "category": "Networking",
+    "title": "CORS",
+    "resource": "fe-09",
+    "concept": "Phối hợp origin, method và credentials với cấu hình server",
+    "verify": "Kiểm tra preflight trong trình duyệt của môi trường thử"
+  },
+  "NET-15": {
+    "image": 4,
+    "position": 15,
+    "category": "Networking",
+    "title": "Handling Rate Limits",
+    "resource": "fe-06",
+    "concept": "Tôn trọng 429 và Retry-After, hiển thị thời điểm thử lại",
+    "verify": "Mô phỏng cả dạng giây và ngày HTTP, thử khi thiếu header"
+  },
+  "NET-16": {
+    "image": 4,
+    "position": 16,
+    "category": "Networking",
+    "title": "Offline Queue",
+    "resource": "fe-24",
+    "concept": "Chỉ lưu ý định ghi được phép và đối soát được",
+    "verify": "Khởi động lại app, đổi tài khoản và kiểm tra không phát lại sai người"
+  },
+  "NET-17": {
+    "image": 4,
+    "position": 17,
+    "category": "Networking",
+    "title": "Error Handling",
+    "resource": "fe-06",
+    "concept": "Tách lỗi mạng, lỗi giao thức và lỗi nghiệp vụ",
+    "verify": "Thử offline, 422, 503 và phản hồi không đúng schema"
+  },
+  "NET-18": {
+    "image": 4,
+    "position": 18,
+    "category": "Networking",
+    "title": "Timeouts",
+    "resource": "fe-06",
+    "concept": "Chốt thời hạn và cách đối soát kết quả chưa rõ",
+    "verify": "Giả lập timeout sau commit, kiểm tra không tạo tác động lặp"
+  },
+  "NET-19": {
+    "image": 4,
+    "position": 19,
+    "category": "Networking",
+    "title": "API Contracts",
+    "resource": "fe-06",
+    "concept": "Đồng bộ version, method, schema và mã lỗi với server",
+    "verify": "Đối chiếu fixture và phản hồi thực tế ở biên client"
+  },
+  "NET-20": {
+    "image": 4,
+    "position": 20,
+    "category": "Networking",
+    "title": "HTTP/2 and HTTP/3",
+    "resource": "fe-06",
+    "concept": "Đánh giá ghép luồng và đường truyền thay vì phụ thuộc một giao thức",
+    "verify": "Kiểm protocol đã thương lượng và fallback khi môi trường đổi"
+  },
+  "CHE-01": {
+    "image": 5,
+    "position": 1,
+    "category": "Caching",
+    "title": "Browser Cache",
+    "resource": "fe-07",
+    "concept": "Để trình duyệt quản lý tài nguyên theo chính sách HTTP",
+    "verify": "So nguồn memory, disk và network qua lần mở lại"
+  },
+  "CHE-02": {
+    "image": 5,
+    "position": 2,
+    "category": "Caching",
+    "title": "Service Workers",
+    "resource": "fe-24",
+    "concept": "Quản lý phạm vi và vòng đời install, activate, fetch",
+    "verify": "Mở hai tab qua lần cập nhật và kiểm tài nguyên cùng phiên bản"
+  },
+  "CHE-03": {
+    "image": 5,
+    "position": 3,
+    "category": "Caching",
+    "title": "Cache API",
+    "resource": "fe-07",
+    "concept": "Lưu cặp request và response với quy tắc dọn rõ",
+    "verify": "Đổi URL, query và Vary rồi xác minh khóa khớp"
+  },
+  "CHE-04": {
+    "image": 5,
+    "position": 4,
+    "category": "Caching",
+    "title": "IndexedDB",
+    "resource": "fe-07",
+    "concept": "Dùng giao dịch bất đồng bộ cho dữ liệu có cấu trúc",
+    "verify": "Thử nâng schema khi tab khác giữ kết nối cũ"
+  },
+  "CHE-05": {
+    "image": 5,
+    "position": 5,
+    "category": "Caching",
+    "title": "LocalStorage",
+    "resource": "fe-07",
+    "concept": "Dùng cho tùy chọn nhỏ được phép tồn tại lâu",
+    "verify": "Chặn lưu trữ, ghi vượt hạn mức và kiểm fallback"
+  },
+  "CHE-06": {
+    "image": 5,
+    "position": 6,
+    "category": "Caching",
+    "title": "SessionStorage",
+    "resource": "fe-07",
+    "concept": "Giữ dữ liệu không nhạy cảm theo phiên tab",
+    "verify": "So reload, mở tab mới và đóng tab"
+  },
+  "CHE-07": {
+    "image": 5,
+    "position": 7,
+    "category": "Caching",
+    "title": "Stale While Revalidate",
+    "resource": "fe-07",
+    "concept": "Cho phép hiển thị bản cũ trong lúc cập nhật có giới hạn",
+    "verify": "Đo tuổi nội dung khi mạng lỗi và khi xác minh lại thành công"
+  },
+  "CHE-08": {
+    "image": 5,
+    "position": 8,
+    "category": "Caching",
+    "title": "CDN Caching",
+    "resource": "fe-07",
+    "concept": "Chỉ chia sẻ phản hồi theo khóa và quyền phù hợp",
+    "verify": "So hai người dùng và hai locale để phát hiện lẫn nội dung"
+  },
+  "CHE-09": {
+    "image": 5,
+    "position": 9,
+    "category": "Caching",
+    "title": "Cache Busting",
+    "resource": "fe-23",
+    "concept": "Thay định danh tài nguyên khi nội dung đổi",
+    "verify": "Đảm bảo tệp không đổi giữ cache và HTML mới trỏ bản mới"
+  },
+  "CHE-10": {
+    "image": 5,
+    "position": 10,
+    "category": "Caching",
+    "title": "PWA Basics",
+    "resource": "fe-24",
+    "concept": "Xác định mục tiêu cài đặt, manifest và khả năng offline riêng",
+    "verify": "Thử mở từ biểu tượng khi trực tuyến và mất mạng"
+  },
+  "CHE-11": {
+    "image": 5,
+    "position": 11,
+    "category": "Caching",
+    "title": "Offline First",
+    "resource": "fe-24",
+    "concept": "Thiết kế đường đọc cục bộ với trạng thái độ mới",
+    "verify": "Mở khi offline và phân biệt chưa có dữ liệu với dữ liệu cũ"
+  },
+  "CHE-12": {
+    "image": 5,
+    "position": 12,
+    "category": "Caching",
+    "title": "Background Sync",
+    "resource": "fe-24",
+    "concept": "Dùng đồng bộ nền khi được hỗ trợ và có cách đồng bộ thủ công",
+    "verify": "Tắt hỗ trợ API và thử lại khi ứng dụng mở"
+  },
+  "CHE-13": {
+    "image": 5,
+    "position": 13,
+    "category": "Caching",
+    "title": "Precaching",
+    "resource": "fe-24",
+    "concept": "Chọn bộ tài nguyên cốt lõi có giới hạn dung lượng",
+    "verify": "Kiểm tra cài lần đầu khi một tài nguyên tùy chọn lỗi"
+  },
+  "CHE-14": {
+    "image": 5,
+    "position": 14,
+    "category": "Caching",
+    "title": "App Shell",
+    "resource": "fe-24",
+    "concept": "Tách khung ứng dụng khỏi dữ liệu riêng của người dùng",
+    "verify": "Kiểm khung hiện nhanh mà không lộ nội dung phiên trước"
+  },
+  "CHE-15": {
+    "image": 5,
+    "position": 15,
+    "category": "Caching",
+    "title": "Cache Keys",
+    "resource": "fe-07",
+    "concept": "Đưa tenant, locale, phiên bản và tham số liên quan vào khóa",
+    "verify": "Thay từng biến và xác minh dữ liệu cách ly"
+  },
+  "CHE-16": {
+    "image": 5,
+    "position": 16,
+    "category": "Caching",
+    "title": "Versioned Assets",
+    "resource": "fe-23",
+    "concept": "Giữ tệp cũ cho client đang mở trong cửa sổ triển khai",
+    "verify": "Tải chunk cũ sau deploy rồi thử rollback"
+  },
+  "CHE-17": {
+    "image": 5,
+    "position": 17,
+    "category": "Caching",
+    "title": "Storage Quotas",
+    "resource": "fe-07",
+    "concept": "Coi dung lượng và khả năng duy trì dữ liệu là hữu hạn",
+    "verify": "Giả lập hết chỗ và dọn trước dữ liệu có thể tải lại"
+  },
+  "CHE-18": {
+    "image": 5,
+    "position": 18,
+    "category": "Caching",
+    "title": "Data Sync",
+    "resource": "fe-24",
+    "concept": "Đồng bộ theo phiên bản và điểm tiếp tục bền vững",
+    "verify": "Dừng giữa đợt rồi nối lại, đối soát không mất thay đổi"
+  },
+  "CHE-19": {
+    "image": 5,
+    "position": 19,
+    "category": "Caching",
+    "title": "Conflict Resolution",
+    "resource": "fe-24",
+    "concept": "Chọn hợp nhất hoặc xin quyết định khi hai client cùng sửa",
+    "verify": "Thử hai cập nhật offline đối nghịch và kiểm lịch sử"
+  },
+  "CHE-20": {
+    "image": 5,
+    "position": 20,
+    "category": "Caching",
+    "title": "Push Notifications",
+    "resource": "fe-24",
+    "concept": "Xin quyền đúng ngữ cảnh và cho phép hủy đăng ký",
+    "verify": "Thử từ chối, thu hồi và mở thông báo khi phiên hết hạn"
+  },
+  "ARC-01": {
+    "image": 6,
+    "position": 1,
+    "category": "Architecture",
+    "title": "Component Design",
+    "resource": "fe-08",
+    "concept": "Chốt props, sự kiện và trách nhiệm của từng component",
+    "verify": "Render riêng với các biến thể và dữ liệu thiếu"
+  },
+  "ARC-02": {
+    "image": 6,
+    "position": 2,
+    "category": "Architecture",
+    "title": "Design Systems",
+    "resource": "fe-16",
+    "concept": "Ánh xạ mẫu thiết kế sang component và token đã duyệt",
+    "verify": "So giao diện các trạng thái với thư viện chuẩn"
+  },
+  "ARC-03": {
+    "image": 6,
+    "position": 3,
+    "category": "Architecture",
+    "title": "Atomic Design",
+    "resource": "fe-16",
+    "concept": "Phân tầng khi giúp tái sử dụng và mô tả trách nhiệm",
+    "verify": "Thử ghép màn hình và tìm lớp trung gian thừa"
+  },
+  "ARC-04": {
+    "image": 6,
+    "position": 4,
+    "category": "Architecture",
+    "title": "Monorepos",
+    "resource": "fe-08",
+    "concept": "Chia package khi cần quản lý phụ thuộc và phát hành chung",
+    "verify": "Đổi gói dùng chung rồi kiểm danh sách ứng dụng phải build"
+  },
+  "ARC-05": {
+    "image": 6,
+    "position": 5,
+    "category": "Architecture",
+    "title": "Micro Frontends",
+    "resource": "fe-08",
+    "concept": "Cân nhắc khi nhóm cần triển khai độc lập thực sự",
+    "verify": "Thử một phần ngừng hoạt động và đo chi phí runtime lặp"
+  },
+  "ARC-06": {
+    "image": 6,
+    "position": 6,
+    "category": "Architecture",
+    "title": "Module Federation",
+    "resource": "fe-08",
+    "concept": "Nạp module từ xa theo hợp đồng và phiên bản tương thích",
+    "verify": "Mô phỏng remote mất kết nối và thư viện dùng chung lệch bản"
+  },
+  "ARC-07": {
+    "image": 6,
+    "position": 7,
+    "category": "Architecture",
+    "title": "Folder Structure",
+    "resource": "fe-08",
+    "concept": "Đặt tệp gần nơi sở hữu theo quy chuẩn repo",
+    "verify": "Xác định số thư mục phải sửa cho một thay đổi nhỏ"
+  },
+  "ARC-08": {
+    "image": 6,
+    "position": 8,
+    "category": "Architecture",
+    "title": "Feature Modules",
+    "resource": "fe-08",
+    "concept": "Tách mô-đun theo năng lực nghiệp vụ và API công khai",
+    "verify": "Kiểm tra import xuyên vào nội bộ tính năng khác"
+  },
+  "ARC-09": {
+    "image": 6,
+    "position": 9,
+    "category": "Architecture",
+    "title": "Routing",
+    "resource": "fe-19",
+    "concept": "Chốt đường dẫn, layout lồng nhau và quyền điều hướng",
+    "verify": "Mở URL sâu trực tiếp và thử trang không tồn tại"
+  },
+  "ARC-10": {
+    "image": 6,
+    "position": 10,
+    "category": "Architecture",
+    "title": "Plugin Architecture",
+    "resource": "fe-08",
+    "concept": "Định nghĩa giao diện đăng ký, tài nguyên và quyền plugin",
+    "verify": "Tắt plugin và xác nhận listener, route được dọn"
+  },
+  "ARC-11": {
+    "image": 6,
+    "position": 11,
+    "category": "Architecture",
+    "title": "Shared Libraries",
+    "resource": "fe-16",
+    "concept": "Chia sẻ thành phần có nhiều nơi dùng và API ổn định",
+    "verify": "Chạy kiểm tra tương thích với consumer cũ khi đổi phiên bản"
+  },
+  "ARC-12": {
+    "image": 6,
+    "position": 12,
+    "category": "Architecture",
+    "title": "Theming",
+    "resource": "fe-16",
+    "concept": "Phân biệt token ngữ nghĩa với màu cụ thể từng theme",
+    "verify": "Đổi theme trước và sau hydration, so tương phản"
+  },
+  "ARC-13": {
+    "image": 6,
+    "position": 13,
+    "category": "Architecture",
+    "title": "Feature Flags",
+    "resource": "fe-08",
+    "concept": "Gắn chủ sở hữu, mặc định an toàn và ngày dọn cờ",
+    "verify": "Thử cả hai nhánh và khi dịch vụ cờ không phản hồi"
+  },
+  "ARC-14": {
+    "image": 6,
+    "position": 14,
+    "category": "Architecture",
+    "title": "Config Driven UI",
+    "resource": "fe-14",
+    "concept": "Giới hạn cấu hình theo schema và danh mục component",
+    "verify": "Gửi cấu hình thiếu hoặc sai kiểu và kiểm tra fallback"
+  },
+  "ARC-15": {
+    "image": 6,
+    "position": 15,
+    "category": "Architecture",
+    "title": "Separation of Concerns",
+    "resource": "fe-08",
+    "concept": "Tách xử lý dữ liệu, nghiệp vụ khỏi phần trình bày khi cần",
+    "verify": "Đổi nguồn dữ liệu và chạy lại test component cô lập"
+  },
+  "ARC-16": {
+    "image": 6,
+    "position": 16,
+    "category": "Architecture",
+    "title": "Clean Architecture",
+    "resource": "fe-08",
+    "concept": "Đặt phụ thuộc hướng vào logic cần bảo vệ",
+    "verify": "Thử thay adapter HTTP mà vẫn chạy logic miền"
+  },
+  "ARC-17": {
+    "image": 6,
+    "position": 17,
+    "category": "Architecture",
+    "title": "Code Ownership",
+    "resource": "fe-08",
+    "concept": "Gắn khu vực mã với nhóm chịu trách nhiệm",
+    "verify": "Kiểm tra tuyến review khi sửa component dùng chung"
+  },
+  "ARC-18": {
+    "image": 6,
+    "position": 18,
+    "category": "Architecture",
+    "title": "Dependency Boundaries",
+    "resource": "fe-08",
+    "concept": "Quy định chiều import qua giao diện đã công bố",
+    "verify": "Chạy kiểm tra chu trình và import cấm trong CI"
+  },
+  "ARC-19": {
+    "image": 6,
+    "position": 19,
+    "category": "Architecture",
+    "title": "Scalability",
+    "resource": "fe-08",
+    "concept": "Đánh giá cả chi phí tải ứng dụng và chi phí thay đổi mã",
+    "verify": "So thời gian build, số phụ thuộc và bundle theo số module"
+  },
+  "ARC-20": {
+    "image": 6,
+    "position": 20,
+    "category": "Architecture",
+    "title": "Documentation",
+    "resource": "fe-08",
+    "concept": "Ghi cách dùng, giới hạn, ví dụ và quyết định có phiên bản",
+    "verify": "Build ví dụ và đối chiếu props với tài liệu sau thay đổi"
+  },
+  "SEC-01": {
+    "image": 7,
+    "position": 1,
+    "category": "Security",
+    "title": "XSS",
+    "resource": "fe-09",
+    "concept": "Hiển thị dữ liệu không tin cậy bằng API text và mã hóa theo ngữ cảnh",
+    "verify": "Đưa chuỗi chứa ký tự đánh dấu vào fixture và kiểm tra hiển thị nguyên văn"
+  },
+  "SEC-02": {
+    "image": 7,
+    "position": 2,
+    "category": "Security",
+    "title": "CSRF",
+    "resource": "fe-09",
+    "concept": "Phối hợp bảo vệ thao tác ghi dùng cookie với kiểm tra phía máy chủ",
+    "verify": "Kiểm hợp đồng token và trường hợp bị từ chối nếu thiếu xác nhận"
+  },
+  "SEC-03": {
+    "image": 7,
+    "position": 3,
+    "category": "Security",
+    "title": "Content Security Policy",
+    "resource": "fe-09",
+    "concept": "Lập danh sách nguồn tối thiểu và thử chế độ báo cáo trước cưỡng chế",
+    "verify": "Theo dõi vi phạm hợp lệ trên các luồng chính ở staging"
+  },
+  "SEC-04": {
+    "image": 7,
+    "position": 4,
+    "category": "Security",
+    "title": "CORS",
+    "resource": "fe-09",
+    "concept": "Tách quyền trình duyệt đọc phản hồi khỏi quyền truy cập tài nguyên",
+    "verify": "Đối chiếu allowlist cụ thể và quyết định cấp quyền ở server"
+  },
+  "SEC-05": {
+    "image": 7,
+    "position": 5,
+    "category": "Security",
+    "title": "Clickjacking",
+    "resource": "fe-09",
+    "concept": "Xác định trang nào được phép nhúng qua frame-ancestors",
+    "verify": "Kiểm header thực tế và luồng nhúng được ủy quyền"
+  },
+  "SEC-06": {
+    "image": 7,
+    "position": 6,
+    "category": "Security",
+    "title": "Secure Cookies",
+    "resource": "fe-09",
+    "concept": "Dùng Secure, HttpOnly và SameSite thích hợp cho cookie phiên",
+    "verify": "Kiểm thuộc tính và vòng đời cookie sau login, logout"
+  },
+  "SEC-07": {
+    "image": 7,
+    "position": 7,
+    "category": "Security",
+    "title": "Token Storage",
+    "resource": "fe-09",
+    "concept": "Giảm thời gian tồn tại và khả năng script đọc bí mật",
+    "verify": "So chính sách với storage, cache và log sau khi thoát"
+  },
+  "SEC-08": {
+    "image": 7,
+    "position": 8,
+    "category": "Security",
+    "title": "OAuth with PKCE",
+    "resource": "fe-09",
+    "concept": "Dùng thư viện chuẩn cho Authorization Code với PKCE ở public client",
+    "verify": "Kiểm redirect đã đăng ký, hủy ủy quyền và xử lý hết phiên"
+  },
+  "SEC-09": {
+    "image": 7,
+    "position": 9,
+    "category": "Security",
+    "title": "JWT Handling",
+    "resource": "fe-09",
+    "concept": "Chỉ dùng claims đã giải mã để gợi ý UI, xác minh quyền ở server",
+    "verify": "Thử phiên hết hạn và thu hồi bằng bộ dữ liệu kiểm thử"
+  },
+  "SEC-10": {
+    "image": 7,
+    "position": 10,
+    "category": "Security",
+    "title": "Input Sanitization",
+    "resource": "fe-09",
+    "concept": "Dùng thư viện làm sạch đã duyệt khi buộc hỗ trợ rich text",
+    "verify": "So thẻ được phép và nội dung bị loại với chính sách"
+  },
+  "SEC-11": {
+    "image": 7,
+    "position": 11,
+    "category": "Security",
+    "title": "Dependency Audits",
+    "resource": "fe-23",
+    "concept": "Dùng lockfile và kiểm tra cảnh báo theo phạm vi ảnh hưởng",
+    "verify": "Lưu phiên bản, đánh giá khả năng tiếp cận và kết quả sau cập nhật"
+  },
+  "SEC-12": {
+    "image": 7,
+    "position": 12,
+    "category": "Security",
+    "title": "Subresource Integrity",
+    "resource": "fe-09",
+    "concept": "Ghim tài nguyên tĩnh bên ngoài bằng digest phù hợp khi khả dụng",
+    "verify": "Kiểm cấu hình crossorigin và hành vi thiếu tài nguyên"
+  },
+  "SEC-13": {
+    "image": 7,
+    "position": 13,
+    "category": "Security",
+    "title": "HTTPS Everywhere",
+    "resource": "fe-09",
+    "concept": "Phân phối trang và tài nguyên qua kết nối được bảo vệ",
+    "verify": "Rà cảnh báo mixed content ở từng môi trường triển khai"
+  },
+  "SEC-14": {
+    "image": 7,
+    "position": 14,
+    "category": "Security",
+    "title": "Iframe Sandboxing",
+    "resource": "fe-09",
+    "concept": "Chỉ mở khả năng nhúng cần thiết cho nội dung bên ngoài",
+    "verify": "Thử luồng hiển thị với tập quyền tối thiểu"
+  },
+  "SEC-15": {
+    "image": 7,
+    "position": 15,
+    "category": "Security",
+    "title": "Permissions Policy",
+    "resource": "fe-09",
+    "concept": "Giới hạn quyền thiết bị theo origin và nhu cầu sản phẩm",
+    "verify": "Kiểm trải nghiệm khi người dùng từ chối quyền"
+  },
+  "SEC-16": {
+    "image": 7,
+    "position": 16,
+    "category": "Security",
+    "title": "No Secrets in Frontend",
+    "resource": "fe-09",
+    "concept": "Giữ khóa bí mật và thông tin đặc quyền ngoài artifact công khai",
+    "verify": "Dùng dấu thử vô hại để kiểm bundle, source map và cấu hình"
+  },
+  "SEC-17": {
+    "image": 7,
+    "position": 17,
+    "category": "Security",
+    "title": "Auth Flows",
+    "resource": "fe-09",
+    "concept": "Mô tả đường về sau đăng nhập và kết thúc phiên",
+    "verify": "Kiểm chuyển hướng nội bộ, hủy đăng nhập và quay lại"
+  },
+  "SEC-18": {
+    "image": 7,
+    "position": 18,
+    "category": "Security",
+    "title": "Session Timeout",
+    "resource": "fe-09",
+    "concept": "Coi server là nguồn chuẩn của thời hạn phiên",
+    "verify": "Để tab ngủ qua hạn rồi xác nhận yêu cầu xác thực lại"
+  },
+  "SEC-19": {
+    "image": 7,
+    "position": 19,
+    "category": "Security",
+    "title": "Security Headers",
+    "resource": "fe-09",
+    "concept": "Quản lý header ở lớp thực sự phục vụ HTML và tài nguyên",
+    "verify": "So response cuối sau CDN với chính sách đã chốt"
+  },
+  "SEC-20": {
+    "image": 7,
+    "position": 20,
+    "category": "Security",
+    "title": "Third Party Scripts",
+    "resource": "fe-09",
+    "concept": "Ghi mục đích, quyền, chủ sở hữu và điều kiện tải từng script",
+    "verify": "Chặn nhà cung cấp và kiểm luồng chính cùng yêu cầu đồng ý"
+  },
+  "A11Y-01": {
+    "image": 8,
+    "position": 1,
+    "category": "Accessibility",
+    "title": "Semantic HTML",
+    "resource": "fe-01",
+    "concept": "Dùng phần tử đúng chức năng để có ngữ nghĩa và hành vi gốc",
+    "verify": "Đọc cây accessibility và điều hướng theo landmark"
+  },
+  "A11Y-02": {
+    "image": 8,
+    "position": 2,
+    "category": "Accessibility",
+    "title": "ARIA Roles",
+    "resource": "fe-10",
+    "concept": "Chỉ thêm vai trò và trạng thái phù hợp với hành vi thực",
+    "verify": "So role, name và state trước sau thao tác"
+  },
+  "A11Y-03": {
+    "image": 8,
+    "position": 3,
+    "category": "Accessibility",
+    "title": "Keyboard Navigation",
+    "resource": "fe-10",
+    "concept": "Mọi thao tác chính phải dùng được không cần chuột",
+    "verify": "Duyệt Tab, Shift+Tab, phím kích hoạt và Escape theo mẫu"
+  },
+  "A11Y-04": {
+    "image": 8,
+    "position": 4,
+    "category": "Accessibility",
+    "title": "Focus Management",
+    "resource": "fe-10",
+    "concept": "Đặt và trả focus phù hợp sau chuyển ngữ cảnh",
+    "verify": "Mở hộp thoại rồi đóng và kiểm focus quay về phần tử gọi"
+  },
+  "A11Y-05": {
+    "image": 8,
+    "position": 5,
+    "category": "Accessibility",
+    "title": "Screen Readers",
+    "resource": "fe-10",
+    "concept": "Cung cấp tên, vai trò và thông báo có thứ tự dễ hiểu",
+    "verify": "Chạy tác vụ với tổ hợp trình duyệt và trình đọc mục tiêu"
+  },
+  "A11Y-06": {
+    "image": 8,
+    "position": 6,
+    "category": "Accessibility",
+    "title": "Color Contrast",
+    "resource": "fe-14",
+    "concept": "Chọn tỷ lệ theo loại nội dung và mức WCAG áp dụng",
+    "verify": "Đo màu hiển thị thực của chữ, viền, focus ở các theme"
+  },
+  "A11Y-07": {
+    "image": 8,
+    "position": 7,
+    "category": "Accessibility",
+    "title": "Alt Text",
+    "resource": "fe-10",
+    "concept": "Mô tả mục đích ảnh cung cấp thông tin và bỏ qua ảnh trang trí",
+    "verify": "Nghe nội dung khi ẩn ảnh và kiểm trùng lời mô tả"
+  },
+  "A11Y-08": {
+    "image": 8,
+    "position": 8,
+    "category": "Accessibility",
+    "title": "Forms and Labels",
+    "resource": "fe-18",
+    "concept": "Liên kết nhãn, hướng dẫn và lỗi với đúng trường",
+    "verify": "Bấm nhãn và xác nhận tên truy cập cùng phần mô tả lỗi"
+  },
+  "A11Y-09": {
+    "image": 8,
+    "position": 9,
+    "category": "Accessibility",
+    "title": "Skip Links",
+    "resource": "fe-10",
+    "concept": "Cho phép bỏ qua khối điều hướng lặp",
+    "verify": "Dùng Tab đầu tiên và xác nhận đích đến nội dung chính"
+  },
+  "A11Y-10": {
+    "image": 8,
+    "position": 10,
+    "category": "Accessibility",
+    "title": "Reduced Motion",
+    "resource": "fe-21",
+    "concept": "Tôn trọng lựa chọn giảm chuyển động ở hiệu ứng không thiết yếu",
+    "verify": "Bật reduced motion và kiểm thông tin vẫn đầy đủ"
+  },
+  "A11Y-11": {
+    "image": 8,
+    "position": 11,
+    "category": "Accessibility",
+    "title": "Live Regions",
+    "resource": "fe-10",
+    "concept": "Thông báo cập nhật quan trọng với mức ưu tiên phù hợp",
+    "verify": "Kiểm thông báo đúng một lần, không chiếm focus bất ngờ"
+  },
+  "A11Y-12": {
+    "image": 8,
+    "position": 12,
+    "category": "Accessibility",
+    "title": "Accessible Modals",
+    "resource": "fe-10",
+    "concept": "Dùng dialog có tên, kiểm soát focus và đường đóng rõ",
+    "verify": "Kiểm bàn phím không đi vào nền trong khi mở"
+  },
+  "A11Y-13": {
+    "image": 8,
+    "position": 13,
+    "category": "Accessibility",
+    "title": "Testing with axe",
+    "resource": "fe-13",
+    "concept": "Quét nhiều trạng thái bằng axe kết hợp đánh giá thủ công",
+    "verify": "Lưu lỗi theo selector, quy tắc và trạng thái giao diện"
+  },
+  "A11Y-14": {
+    "image": 8,
+    "position": 14,
+    "category": "Accessibility",
+    "title": "WCAG Levels",
+    "resource": "fe-10",
+    "concept": "Chốt phiên bản và mức A, AA hoặc AAA trong phạm vi đánh giá",
+    "verify": "Gắn từng tiêu chí áp dụng với bằng chứng và ngoại lệ"
+  },
+  "A11Y-15": {
+    "image": 8,
+    "position": 15,
+    "category": "Accessibility",
+    "title": "Internationalization",
+    "resource": "fe-11",
+    "concept": "Tách chuỗi có thể dịch khỏi logic trình bày",
+    "verify": "Chạy pseudo-locale để tìm chuỗi cố định và nội dung bị cắt"
+  },
+  "A11Y-16": {
+    "image": 8,
+    "position": 16,
+    "category": "Accessibility",
+    "title": "RTL Support",
+    "resource": "fe-11",
+    "concept": "Dùng hướng văn bản và thuộc tính CSS logic",
+    "verify": "Thử nội dung hai chiều với số, email và biểu tượng chỉ hướng"
+  },
+  "A11Y-17": {
+    "image": 8,
+    "position": 17,
+    "category": "Accessibility",
+    "title": "Date and Number Formats",
+    "resource": "fe-11",
+    "concept": "Định dạng theo locale, múi giờ và đơn vị đã chọn",
+    "verify": "Thử mốc đổi ngày và số thập phân ở hai locale"
+  },
+  "A11Y-18": {
+    "image": 8,
+    "position": 18,
+    "category": "Accessibility",
+    "title": "Pluralization",
+    "resource": "fe-11",
+    "concept": "Áp dụng quy tắc số nhiều theo locale cho cả câu",
+    "verify": "Kiểm các dạng 0, 1, nhiều và số thập phân phù hợp"
+  },
+  "A11Y-19": {
+    "image": 8,
+    "position": 19,
+    "category": "Accessibility",
+    "title": "Locale Routing",
+    "resource": "fe-19",
+    "concept": "Giữ trang tương ứng và lựa chọn ngôn ngữ khi đổi locale",
+    "verify": "Thử liên kết sâu, tải lại và ngôn ngữ chưa hỗ trợ"
+  },
+  "A11Y-20": {
+    "image": 8,
+    "position": 20,
+    "category": "Accessibility",
+    "title": "Translation Workflow",
+    "resource": "fe-11",
+    "concept": "Quản lý khóa dịch, ngữ cảnh và bản dự phòng theo phiên bản",
+    "verify": "Chạy kiểm tra thiếu khóa và biến nội suy không khớp"
+  },
+  "OBS-01": {
+    "image": 9,
+    "position": 1,
+    "category": "Observability",
+    "title": "Error Tracking",
+    "resource": "fe-12",
+    "concept": "Gắn nhóm lỗi với phiên bản, route và mã tương quan",
+    "verify": "Tạo lỗi mô phỏng trong bản thử và đối chiếu số lần ghi"
+  },
+  "OBS-02": {
+    "image": 9,
+    "position": 2,
+    "category": "Observability",
+    "title": "Sentry",
+    "resource": "fe-12",
+    "concept": "Cấu hình SDK khi dự án cho phép, lọc dữ liệu trước gửi",
+    "verify": "Xác nhận release, tỷ lệ lấy mẫu và che dữ liệu trong sự kiện thử"
+  },
+  "OBS-03": {
+    "image": 9,
+    "position": 3,
+    "category": "Observability",
+    "title": "Frontend Logging",
+    "resource": "fe-12",
+    "concept": "Định nghĩa cấp log, cấu trúc và giới hạn lưu",
+    "verify": "Kiểm log khi mất mạng và loại bỏ dữ liệu nhập nhạy cảm"
+  },
+  "OBS-04": {
+    "image": 9,
+    "position": 4,
+    "category": "Observability",
+    "title": "RUM Analytics",
+    "resource": "fe-12",
+    "concept": "Thu thập mẫu trải nghiệm theo chính sách đồng ý",
+    "verify": "So số lượt đủ điều kiện và số lượt có dữ liệu"
+  },
+  "OBS-05": {
+    "image": 9,
+    "position": 5,
+    "category": "Observability",
+    "title": "Session Replay",
+    "resource": "fe-12",
+    "concept": "Chỉ bật khi có căn cứ, giới hạn màn hình và che trường riêng tư",
+    "verify": "Dùng dữ liệu giả để xác nhận không ghi trường bị cấm"
+  },
+  "OBS-06": {
+    "image": 9,
+    "position": 6,
+    "category": "Observability",
+    "title": "Performance Monitoring",
+    "resource": "fe-12",
+    "concept": "Đối chiếu hiệu năng theo phiên bản và nhóm thiết bị",
+    "verify": "So p75 trước và sau khi phát hành với đủ mẫu"
+  },
+  "OBS-07": {
+    "image": 9,
+    "position": 7,
+    "category": "Observability",
+    "title": "Product Analytics",
+    "resource": "fe-12",
+    "concept": "Xác định sự kiện nghiệp vụ và điều kiện đếm trước khi gắn SDK",
+    "verify": "Đối soát thao tác thật với sự kiện, kiểm nhấp lặp"
+  },
+  "OBS-08": {
+    "image": 9,
+    "position": 8,
+    "category": "Observability",
+    "title": "A/B Testing",
+    "resource": "fe-12",
+    "concept": "Xác định đơn vị phân nhóm, chỉ số chính và điều kiện dừng",
+    "verify": "Kiểm ổn định phân nhóm và tỷ lệ phân bổ trước kết luận"
+  },
+  "OBS-09": {
+    "image": 9,
+    "position": 9,
+    "category": "Observability",
+    "title": "Unit Tests",
+    "resource": "fe-13",
+    "concept": "Cô lập phép tính và chuyển trạng thái xác định",
+    "verify": "Chạy bảng dữ liệu biên, rỗng và không hợp lệ"
+  },
+  "OBS-10": {
+    "image": 9,
+    "position": 10,
+    "category": "Observability",
+    "title": "Component Tests",
+    "resource": "fe-13",
+    "concept": "Kiểm hành vi quan sát được qua vai trò và nhãn",
+    "verify": "Tương tác bằng người dùng mô phỏng và kiểm phản hồi"
+  },
+  "OBS-11": {
+    "image": 9,
+    "position": 11,
+    "category": "Observability",
+    "title": "E2E Tests",
+    "resource": "fe-13",
+    "concept": "Chọn luồng cốt lõi xuyên qua nhiều thành phần",
+    "verify": "Chạy cả thành công, từ chối và phục hồi trên môi trường thử"
+  },
+  "OBS-12": {
+    "image": 9,
+    "position": 12,
+    "category": "Observability",
+    "title": "Playwright",
+    "resource": "fe-13",
+    "concept": "Dùng locator theo vai trò và chờ điều kiện hiển thị",
+    "verify": "Chạy trên engine mục tiêu và lưu trace có lọc khi lỗi"
+  },
+  "OBS-13": {
+    "image": 9,
+    "position": 13,
+    "category": "Observability",
+    "title": "Visual Regression",
+    "resource": "fe-13",
+    "concept": "So ảnh cùng viewport, font và dữ liệu cố định",
+    "verify": "Review vùng khác biệt trước khi cập nhật baseline"
+  },
+  "OBS-14": {
+    "image": 9,
+    "position": 14,
+    "category": "Observability",
+    "title": "Contract Tests",
+    "resource": "fe-13",
+    "concept": "Kiểm giả định client với schema hoặc provider đã chốt",
+    "verify": "Thử trường tùy chọn, mã lỗi và version cũ"
+  },
+  "OBS-15": {
+    "image": 9,
+    "position": 15,
+    "category": "Observability",
+    "title": "CI Checks",
+    "resource": "fe-23",
+    "concept": "Đặt gate cho build, type, test và ngân sách hiệu năng",
+    "verify": "Xác nhận pipeline chặn bản mẫu vi phạm kiểm tra bắt buộc"
+  },
+  "OBS-16": {
+    "image": 9,
+    "position": 16,
+    "category": "Observability",
+    "title": "Canary Releases",
+    "resource": "fe-12",
+    "concept": "Phân phối bản mới theo nhóm nhỏ với điều kiện dừng",
+    "verify": "So tỷ lệ lỗi và độ trễ với nhóm đối chứng"
+  },
+  "OBS-17": {
+    "image": 9,
+    "position": 17,
+    "category": "Observability",
+    "title": "Rollbacks",
+    "resource": "fe-23",
+    "concept": "Giữ artifact và dữ liệu tương thích cửa sổ quay lui",
+    "verify": "Diễn tập mở tab cũ khi phục hồi bản trước"
+  },
+  "OBS-18": {
+    "image": 9,
+    "position": 18,
+    "category": "Observability",
+    "title": "Source Maps",
+    "resource": "fe-12",
+    "concept": "Liên kết chính xác bản đồ mã với build, kiểm soát quyền đọc",
+    "verify": "Ánh xạ lỗi thử về đúng dòng nguồn và kiểm phạm vi công khai"
+  },
+  "OBS-19": {
+    "image": 9,
+    "position": 19,
+    "category": "Observability",
+    "title": "Alerting",
+    "resource": "fe-12",
+    "concept": "Mỗi cảnh báo có ngưỡng, cửa sổ, người xử lý và cách tắt",
+    "verify": "Diễn tập vượt ngưỡng rồi khôi phục và kiểm thông báo đóng"
+  },
+  "OBS-20": {
+    "image": 9,
+    "position": 20,
+    "category": "Observability",
+    "title": "Dashboards",
+    "resource": "fe-12",
+    "concept": "Đặt lưu lượng, lỗi, hiệu năng và phiên bản trên cùng trục thời gian",
+    "verify": "Đối chiếu tổng số với nguồn và phân biệt không có mẫu với số không"
+  }
+}

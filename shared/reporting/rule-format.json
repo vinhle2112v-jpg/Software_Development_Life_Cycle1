@@ -1,0 +1,58 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "requirement",
+        "rule",
+        "acceptance",
+        "policy",
+        "scope",
+        "quality"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "check": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "skill": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "disposition": {
+      "type": "string",
+      "enum": [
+        "CONFLICTING",
+        "NOT_APPLICABLE",
+        "SUPERSEDED",
+        "OUT_OF_SCOPE"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "id",
+    "kind",
+    "text",
+    "check",
+    "skill"
+  ],
+  "additionalProperties": false
+}

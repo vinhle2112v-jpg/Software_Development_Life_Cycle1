@@ -1,0 +1,134 @@
+{
+  "get_skill": {
+    "version": "1.0",
+    "name": "sdlc_get_skill",
+    "description": "Read skill guidance",
+    "access": "read"
+  },
+  "get_rules": {
+    "version": "1.0",
+    "name": "sdlc_get_rules",
+    "description": "Read authorized rule matrix",
+    "access": "read"
+  },
+  "get_status": {
+    "version": "1.0",
+    "name": "sdlc_get_status",
+    "description": "Read run status",
+    "access": "read"
+  },
+  "get_history": {
+    "version": "1.0",
+    "name": "sdlc_get_history",
+    "description": "Read report history",
+    "access": "read"
+  },
+  "get_baseline": {
+    "version": "1.0",
+    "name": "sdlc_get_baseline",
+    "description": "Read project baseline IDs",
+    "access": "read"
+  },
+  "get_budget": {
+    "version": "1.0",
+    "name": "sdlc_get_budget",
+    "description": "Read remaining resources",
+    "access": "read"
+  },
+  "get_context": {
+    "version": "1.0",
+    "name": "sdlc_get_context",
+    "description": "Read minimal project context",
+    "access": "read"
+  },
+  "get_workflow": {
+    "version": "1.0",
+    "name": "sdlc_get_workflow",
+    "description": "Preview a bounded workflow",
+    "access": "read"
+  },
+  "get_report": {
+    "version": "1.0",
+    "name": "sdlc_get_report",
+    "description": "Read a stored report revision",
+    "access": "read"
+  },
+  "get_decisions": {
+    "version": "1.0",
+    "name": "sdlc_get_decisions",
+    "description": "Read scoped decisions",
+    "access": "read"
+  },
+  "get_knowledge": {
+    "version": "1.0",
+    "name": "sdlc_get_knowledge",
+    "description": "Read scoped live knowledge",
+    "access": "read"
+  },
+  "get_compliance": {
+    "version": "1.0",
+    "name": "sdlc_get_compliance",
+    "description": "Read compliance snapshot",
+    "access": "read"
+  },
+  "get_project": {
+    "version": "1.0",
+    "name": "sdlc_get_project",
+    "description": "Read project profile",
+    "access": "read"
+  },
+  "get_commands": {
+    "version": "1.0",
+    "name": "sdlc_get_commands",
+    "description": "Read command registry",
+    "access": "read"
+  },
+  "get_trace": {
+    "version": "1.0",
+    "name": "sdlc_get_trace",
+    "description": "Trace ledger references",
+    "access": "read"
+  },
+  "check_permission": {
+    "version": "1.0",
+    "name": "sdlc_check_permission",
+    "description": "Validate a local action against the bound actor and host. No grant issued.",
+    "access": "governed"
+  },
+  "register_artifact": {
+    "version": "1.0",
+    "name": "sdlc_register_artifact",
+    "description": "Record authorized artifact metadata only",
+    "access": "governed"
+  },
+  "record_evidence": {
+    "version": "1.0",
+    "name": "sdlc_record_evidence",
+    "description": "Record a scoped verification reference",
+    "access": "governed"
+  },
+  "record_change": {
+    "version": "1.0",
+    "name": "sdlc_record_change",
+    "description": "Record a proposed change, without approval",
+    "access": "governed"
+  },
+  "create_checkpoint": {
+    "version": "1.0",
+    "name": "sdlc_create_checkpoint",
+    "description": "Pause the bound run via an authorized checkpoint",
+    "access": "governed"
+  },
+  "submit_feedback": {
+    "version": "1.0",
+    "name": "sdlc_submit_feedback",
+    "description": "Queue a proposed feedback message for review, without human disposition",
+    "access": "governed"
+  },
+  "request_approval": {
+    "version": "1.0",
+    "name": "sdlc_request_approval",
+    "description": "Queue an approval request, never approve it",
+    "access": "governed"
+  }
+}

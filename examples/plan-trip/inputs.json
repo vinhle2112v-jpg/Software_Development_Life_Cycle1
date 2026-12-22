@@ -1,0 +1,5 @@
+{
+  "scope": "scope.json",
+  "spec": "../trip",
+  "design": "../design-trip"
+}

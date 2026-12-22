@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-27",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Backup & Disaster Recovery",
+  "source": "internal:database/16.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chọn điểm phục hồi, bản sao cách ly và người có quyền khôi phục.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-27",
+    "options": [
+      "Snapshot",
+      "PITR có nhật ký"
+    ],
+    "tradeoff": "Chọn điểm phục hồi, bản sao cách ly và người có quyền khôi phục."
+  },
+  "practice": {
+    "inputs": [
+      "rpoSeconds",
+      "rtoSeconds",
+      "restorePlan"
+    ],
+    "steps": [
+      "Chọn điểm phục hồi, bản sao cách ly và người có quyền khôi phục.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai recovery",
+    "checks": [
+      "Phục hồi vào môi trường tách biệt, đo thời gian và mất dữ liệu"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "recovery",
+      "verification.db-27"
+    ]
+  },
+  "references": [
+    "engineering/database/db-27.md",
+    "engineering/database/contracts/recovery.schema.json"
+  ]
+}

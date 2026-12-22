@@ -1,0 +1,31 @@
+{
+  "id": "SIM-10",
+  "name": "AI Assistant",
+  "signals": [
+    "ai-processing",
+    "external",
+    "api",
+    "personal",
+    "third-party"
+  ],
+  "risk": "high",
+  "brief": "Tra cứu dữ liệu giả có phân quyền, đầu ra cần nguồn.",
+  "change": "Thay nhà cung cấp",
+  "impact": "mục đích, dữ liệu, đánh giá lại",
+  "required": [
+    "ai",
+    "api"
+  ],
+  "excluded": [
+    "mobile",
+    "distributed",
+    "maintenance"
+  ],
+  "controls": [
+    "sec-36",
+    "sec-29"
+  ],
+  "avoid": [
+    "sec-08"
+  ]
+}

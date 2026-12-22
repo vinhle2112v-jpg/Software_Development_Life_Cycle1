@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-35",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "privacy",
+  "groups": [
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Regulatory Compliance",
+  "source": "internal:security/17.7.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ghi nguồn chính thức, ngày hiệu lực, phạm vi và thẩm quyền kết luận nghĩa vụ.",
+  "decision": {
+    "when": "personal regulated finance health minor",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-35",
+    "options": [
+      "Đánh giá nội bộ",
+      "Thẩm định chuyên ngành"
+    ],
+    "tradeoff": "Ghi nguồn chính thức, ngày hiệu lực, phạm vi và thẩm quyền kết luận nghĩa vụ."
+  },
+  "practice": {
+    "inputs": [
+      "SC-21",
+      "risk"
+    ],
+    "steps": [
+      "Ghi nguồn chính thức, ngày hiệu lực, phạm vi và thẩm quyền kết luận nghĩa vụ.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-35",
+    "checks": [
+      "Kiểm tra nguồn hết hạn, thiếu người xác nhận và thay đổi phạm vi"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-35",
+      "verification.sec-35"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-35.md",
+    "engineering/security/contracts/compliance.schema.json"
+  ]
+}

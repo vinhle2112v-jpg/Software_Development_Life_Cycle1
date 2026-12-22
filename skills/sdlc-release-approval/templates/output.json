@@ -1,0 +1,11 @@
+{
+  "release_authorization": {
+    "actor": null,
+    "environment": null,
+    "digest": null,
+    "actions": null,
+    "cap": null,
+    "expiry": null,
+    "receipt": null
+  }
+}

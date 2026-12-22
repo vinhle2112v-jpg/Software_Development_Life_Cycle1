@@ -1,0 +1,1 @@
+{"source":"lab","cohort":"SIMULATION mobile","minimum":4,"budgets":{"lcpMs":2500,"inpMs":200,"cls":0.1},"samples":{"lcpMs":[1400,2000,2500,2600],"inpMs":[115,160,180,260],"cls":[0.01,0.06,0.09,0.14]}}

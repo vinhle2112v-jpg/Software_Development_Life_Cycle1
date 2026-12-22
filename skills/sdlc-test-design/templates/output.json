@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "id": "",
+      "acceptance_ids": [],
+      "method": "",
+      "given": "",
+      "when": "",
+      "expected": ""
+    }
+  ],
+  "environment": [],
+  "fixtures": [],
+  "isolation": [],
+  "priority": [],
+  "exit_criteria": []
+}

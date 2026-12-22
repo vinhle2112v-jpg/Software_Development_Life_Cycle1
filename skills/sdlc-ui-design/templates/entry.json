@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "type": "ui_system",
+  "owner_skill": "sdlc-ui-design",
+  "version": "",
+  "path": "artifacts/ui_system.json",
+  "status": "draft",
+  "freshness": "CURRENT",
+  "depends_on": [],
+  "checks": [],
+  "refs": [],
+  "decision_ids": []
+}

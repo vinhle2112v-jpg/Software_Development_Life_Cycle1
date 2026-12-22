@@ -1,0 +1,29 @@
+{
+  "frontend": {
+    "User.email": {
+      "type": "string",
+      "maxLength": 100,
+      "unit": "unicode-codepoints",
+      "nullable": false,
+      "normalization": "trim"
+    }
+  },
+  "backend": {
+    "User.email": {
+      "type": "string",
+      "maxLength": 100,
+      "unit": "unicode-codepoints",
+      "nullable": false,
+      "normalization": "trim"
+    }
+  },
+  "database": {
+    "User.email": {
+      "type": "string",
+      "maxLength": 100,
+      "unit": "unicode-codepoints",
+      "nullable": false,
+      "normalization": "trim"
+    }
+  }
+}

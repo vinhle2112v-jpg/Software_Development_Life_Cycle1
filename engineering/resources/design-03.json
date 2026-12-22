@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "design-03",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "ux",
+  "groups": [
+    "ux"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Task flow",
+  "source": "internal:packs/23.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt nhóm người thử, tiêu chí thành công và đo tác vụ hoàn tất không trợ giúp.",
+  "decision": {
+    "when": "ui web mobile",
+    "avoid": "Chốt khi thiếu nguồn đo taskSuccessBps",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Nối nghiên cứu người dùng với hành trình, trạng thái và tiêu chí nghiệm thu quan sát được."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "taskSuccessBps"
+    ],
+    "steps": [
+      "Chốt nhóm người thử, tiêu chí thành công và đo tác vụ hoàn tất không trợ giúp.",
+      "Nối nghiên cứu người dùng với hành trình, trạng thái và tiêu chí nghiệm thu quan sát được."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai taskSuccessBps",
+    "checks": [
+      "taskSuccessBps đạt tối thiểu ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Bản thiết kế theo phiên bản, biên bản thử tác vụ và ảnh đã lọc"
+    ],
+    "outputs": [
+      "design-03",
+      "measurement.taskSuccessBps"
+    ]
+  },
+  "references": [
+    "engineering/packs/design.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "scope_id": "",
+    "revision": null,
+    "version": "",
+    "handoff_state": "",
+    "handoff_ref": "",
+    "confirmed_revision": null,
+    "level": "",
+    "approvers": []
+  },
+  "scope": "",
+  "exclusions": [],
+  "omitted": [],
+  "sources": [],
+  "assumptions": [],
+  "conditions": [],
+  "risks": [],
+  "requirements": [],
+  "domain": [],
+  "rules": [],
+  "scenarios": [],
+  "questions": [],
+  "decisions": [],
+  "nfr": [],
+  "acceptance": [],
+  "history": []
+}

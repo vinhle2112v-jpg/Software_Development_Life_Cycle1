@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sdlc": {
+      "command": "sdlc",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

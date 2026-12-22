@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "type": "architecture_decisions",
+  "owner_skill": "sdlc-architecture-decision",
+  "version": "",
+  "path": "artifacts/architecture_decisions.json",
+  "status": "draft",
+  "freshness": "CURRENT",
+  "depends_on": [],
+  "checks": [],
+  "refs": [],
+  "decision_ids": []
+}

@@ -1,0 +1,17 @@
+{
+  "size": "S",
+  "confidence": "medium",
+  "minutes": 20,
+  "budget": {
+    "input": 9000,
+    "output": 1500,
+    "review": 1000,
+    "retry": 500,
+    "tool_calls": 16
+  },
+  "estimate_tokens": [
+    4000,
+    8000,
+    11000
+  ]
+}

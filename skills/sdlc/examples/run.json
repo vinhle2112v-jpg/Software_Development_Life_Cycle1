@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "R1",
+  "scope": "TRIP-01",
+  "actor": "agent",
+  "stamp": "simulation",
+  "status": "PLANNED",
+  "cursor": 0,
+  "calls": 20,
+  "tokens": 1500,
+  "cost": 200,
+  "dispatch": "none",
+  "history": [],
+  "refs": {},
+  "lock": "none"
+}

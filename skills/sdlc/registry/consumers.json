@@ -1,0 +1,479 @@
+{
+  "requirements": [
+    "sdlc-acceptance",
+    "sdlc-api-design",
+    "sdlc-business-rules",
+    "sdlc-component-design",
+    "sdlc-domain-modeling",
+    "sdlc-integration-design",
+    "sdlc-scenarios",
+    "sdlc-security-design",
+    "sdlc-technology-selection",
+    "sdlc-test-design",
+    "sdlc-ux-design",
+    "sdlc-work-breakdown"
+  ],
+  "external_source": [
+    "sdlc-adaptive-maintenance"
+  ],
+  "research_refs": [
+    "sdlc-adaptive-maintenance"
+  ],
+  "task_contracts": [
+    "sdlc-agent-assignment",
+    "sdlc-checkpoint-planning",
+    "sdlc-context-planning",
+    "sdlc-dependency-planning",
+    "sdlc-estimation",
+    "sdlc-execution-planning",
+    "sdlc-prioritization",
+    "sdlc-verification-planning"
+  ],
+  "schedule": [
+    "sdlc-agent-assignment",
+    "sdlc-checkpoint-planning"
+  ],
+  "rules": [
+    "sdlc-api-design",
+    "sdlc-data-design",
+    "sdlc-logic-design"
+  ],
+  "baseline_spec": [
+    "sdlc-architecture",
+    "sdlc-design",
+    "sdlc-design-approval",
+    "sdlc-design-review",
+    "sdlc-planning",
+    "sdlc-planning-analysis",
+    "sdlc-system-analysis"
+  ],
+  "system_profile": [
+    "sdlc-architecture",
+    "sdlc-technology-selection"
+  ],
+  "decision_context": [
+    "sdlc-architecture-decision"
+  ],
+  "origin_ref": [
+    "sdlc-backlog-management",
+    "sdlc-change-request",
+    "sdlc-technical-debt"
+  ],
+  "project_state": [
+    "sdlc-backlog-management",
+    "sdlc-dependency-lifecycle",
+    "sdlc-feedback-management",
+    "sdlc-knowledge-management",
+    "sdlc-maintenance",
+    "sdlc-maintenance-analysis",
+    "sdlc-preventive-maintenance",
+    "sdlc-system-retirement"
+  ],
+  "change_request": [
+    "sdlc-change-approval",
+    "sdlc-change-classification",
+    "sdlc-change-closure",
+    "sdlc-change-impact-analysis",
+    "sdlc-change-verification",
+    "sdlc-hotfix-management",
+    "sdlc-maintenance-analysis"
+  ],
+  "change_impact": [
+    "sdlc-change-approval",
+    "sdlc-change-classification"
+  ],
+  "routing_decision": [
+    "sdlc-change-approval",
+    "sdlc-change-orchestration",
+    "sdlc-maintenance-planning"
+  ],
+  "outcome_assessment": [
+    "sdlc-change-closure"
+  ],
+  "knowledge_record": [
+    "sdlc-change-closure"
+  ],
+  "maintenance_assessment": [
+    "sdlc-change-impact-analysis"
+  ],
+  "maintenance_plan": [
+    "sdlc-change-orchestration"
+  ],
+  "baseline_refs": [
+    "sdlc-change-request",
+    "sdlc-issue-triage"
+  ],
+  "execution_ref": [
+    "sdlc-change-tracking"
+  ],
+  "diff_ref": [
+    "sdlc-change-tracking",
+    "sdlc-code-review",
+    "sdlc-implementation-documentation",
+    "sdlc-regression-testing",
+    "sdlc-spec-compliance"
+  ],
+  "change_execution": [
+    "sdlc-change-verification"
+  ],
+  "evidence_refs": [
+    "sdlc-change-verification",
+    "sdlc-postmortem",
+    "sdlc-problem-management",
+    "sdlc-technical-debt"
+  ],
+  "question": [
+    "sdlc-clarification"
+  ],
+  "context": [
+    "sdlc-clarification"
+  ],
+  "task_contract": [
+    "sdlc-code-review",
+    "sdlc-codebase-analysis",
+    "sdlc-coding",
+    "sdlc-defect-resolution",
+    "sdlc-environment-readiness",
+    "sdlc-implementation-documentation",
+    "sdlc-integration",
+    "sdlc-quality-verification",
+    "sdlc-refactoring",
+    "sdlc-regression-testing",
+    "sdlc-security-verification",
+    "sdlc-spec-compliance",
+    "sdlc-task-completion",
+    "sdlc-task-intake",
+    "sdlc-test-execution",
+    "sdlc-test-implementation"
+  ],
+  "test_results": [
+    "sdlc-code-review",
+    "sdlc-spec-compliance",
+    "sdlc-task-completion"
+  ],
+  "workspace_ref": [
+    "sdlc-codebase-analysis",
+    "sdlc-environment-readiness"
+  ],
+  "codebase_map": [
+    "sdlc-coding",
+    "sdlc-refactoring"
+  ],
+  "environment_report": [
+    "sdlc-coding",
+    "sdlc-quality-verification",
+    "sdlc-test-execution"
+  ],
+  "architecture": [
+    "sdlc-component-design",
+    "sdlc-infrastructure-design"
+  ],
+  "environment_snapshot": [
+    "sdlc-configuration-management",
+    "sdlc-incident-management",
+    "sdlc-recovery-planning",
+    "sdlc-release-readiness"
+  ],
+  "configuration_ref": [
+    "sdlc-configuration-management"
+  ],
+  "artifact_refs": [
+    "sdlc-context-planning"
+  ],
+  "domain": [
+    "sdlc-data-design"
+  ],
+  "failure_ref": [
+    "sdlc-debugging"
+  ],
+  "expected": [
+    "sdlc-debugging"
+  ],
+  "diagnosis": [
+    "sdlc-defect-resolution"
+  ],
+  "defect_id": [
+    "sdlc-defect-resolution"
+  ],
+  "handoff": [
+    "sdlc-definition"
+  ],
+  "scope": [
+    "sdlc-definition",
+    "sdlc-feasibility",
+    "sdlc-nfr",
+    "sdlc-requirements",
+    "sdlc-risk"
+  ],
+  "inventory": [
+    "sdlc-dependency-lifecycle",
+    "sdlc-system-retirement",
+    "sdlc-version-lifecycle"
+  ],
+  "deployment_contract": [
+    "sdlc-deployment"
+  ],
+  "release_authorization": [
+    "sdlc-deployment"
+  ],
+  "release_plan": [
+    "sdlc-deployment-rehearsal",
+    "sdlc-migration-management",
+    "sdlc-observability",
+    "sdlc-pipeline-management",
+    "sdlc-release-approval",
+    "sdlc-release-packaging",
+    "sdlc-release-readiness"
+  ],
+  "recovery_plan": [
+    "sdlc-deployment-rehearsal",
+    "sdlc-release-readiness",
+    "sdlc-rollback",
+    "sdlc-service-recovery"
+  ],
+  "deployment_record": [
+    "sdlc-deployment-verification",
+    "sdlc-production-monitoring",
+    "sdlc-release-documentation",
+    "sdlc-rollback"
+  ],
+  "acceptance": [
+    "sdlc-deployment-verification",
+    "sdlc-test-design",
+    "sdlc-test-implementation",
+    "sdlc-verification-planning"
+  ],
+  "version_matrix": [
+    "sdlc-deprecation"
+  ],
+  "usage_refs": [
+    "sdlc-deprecation"
+  ],
+  "design": [
+    "sdlc-design-approval",
+    "sdlc-design-review"
+  ],
+  "design_review": [
+    "sdlc-design-approval"
+  ],
+  "request": [
+    "sdlc-discovery",
+    "sdlc-inception",
+    "sdlc-maintenance",
+    "sdlc"
+  ],
+  "target": [
+    "sdlc-environment-management",
+    "sdlc-release",
+    "sdlc-release-intake"
+  ],
+  "design_baseline": [
+    "sdlc-environment-management",
+    "sdlc-planning",
+    "sdlc-planning-analysis",
+    "sdlc-task-definition"
+  ],
+  "dependency_graph": [
+    "sdlc-execution-planning",
+    "sdlc-prioritization"
+  ],
+  "estimates": [
+    "sdlc-execution-planning"
+  ],
+  "constraints": [
+    "sdlc-feasibility"
+  ],
+  "feedback_source": [
+    "sdlc-feedback-management"
+  ],
+  "discovery": [
+    "sdlc-handoff"
+  ],
+  "feasibility": [
+    "sdlc-handoff"
+  ],
+  "risks": [
+    "sdlc-handoff",
+    "sdlc-security-design"
+  ],
+  "evidence": [
+    "sdlc-handoff"
+  ],
+  "incident_ref": [
+    "sdlc-hotfix-management",
+    "sdlc-postmortem"
+  ],
+  "plan_baseline": [
+    "sdlc-implementation",
+    "sdlc-implementation-approval"
+  ],
+  "history": [
+    "sdlc-implementation"
+  ],
+  "completions": [
+    "sdlc-implementation-approval"
+  ],
+  "integrated_evidence": [
+    "sdlc-implementation-approval"
+  ],
+  "symptom": [
+    "sdlc-incident-management"
+  ],
+  "nfr": [
+    "sdlc-infrastructure-design",
+    "sdlc-observability",
+    "sdlc-performance-optimization",
+    "sdlc-quality-verification",
+    "sdlc-reliability-design"
+  ],
+  "interface_refs": [
+    "sdlc-integration"
+  ],
+  "feedback_record": [
+    "sdlc-issue-triage",
+    "sdlc-product-improvement"
+  ],
+  "source_refs": [
+    "sdlc-knowledge-management"
+  ],
+  "scenarios": [
+    "sdlc-logic-design",
+    "sdlc-reliability-design",
+    "sdlc-ux-design"
+  ],
+  "change_decision": [
+    "sdlc-maintenance-planning"
+  ],
+  "data_model": [
+    "sdlc-migration-management"
+  ],
+  "monitoring_summary": [
+    "sdlc-operational-handoff"
+  ],
+  "release_docs": [
+    "sdlc-operational-handoff"
+  ],
+  "indicators": [
+    "sdlc-performance-optimization",
+    "sdlc-product-improvement"
+  ],
+  "pipeline_ref": [
+    "sdlc-pipeline-management"
+  ],
+  "plan": [
+    "sdlc-plan-approval",
+    "sdlc-plan-review",
+    "sdlc-replanning"
+  ],
+  "plan_review": [
+    "sdlc-plan-approval"
+  ],
+  "baselines": [
+    "sdlc-plan-approval",
+    "sdlc-plan-review"
+  ],
+  "phase_one": [
+    "sdlc-planning",
+    "sdlc-planning-analysis"
+  ],
+  "policy_ref": [
+    "sdlc-preventive-maintenance",
+    "sdlc-system-retirement"
+  ],
+  "incident_refs": [
+    "sdlc-problem-management"
+  ],
+  "observability_plan": [
+    "sdlc-production-monitoring"
+  ],
+  "release_impact": [
+    "sdlc-recovery-planning",
+    "sdlc-release-planning"
+  ],
+  "test_plan": [
+    "sdlc-regression-testing",
+    "sdlc-test-execution",
+    "sdlc-test-implementation",
+    "sdlc-verification-planning"
+  ],
+  "implementation_baseline": [
+    "sdlc-release",
+    "sdlc-release-intake",
+    "sdlc-release-packaging"
+  ],
+  "readiness_report": [
+    "sdlc-release-approval"
+  ],
+  "release_run": [
+    "sdlc-release-closure"
+  ],
+  "operational_handoff": [
+    "sdlc-release-closure"
+  ],
+  "release_manifest": [
+    "sdlc-release-documentation"
+  ],
+  "release_intake": [
+    "sdlc-release-impact-analysis",
+    "sdlc-release-planning"
+  ],
+  "previous_release": [
+    "sdlc-release-impact-analysis"
+  ],
+  "change": [
+    "sdlc-replanning"
+  ],
+  "question_or_idea": [
+    "sdlc-research"
+  ],
+  "option": [
+    "sdlc-risk"
+  ],
+  "authorization_ref": [
+    "sdlc-rollback",
+    "sdlc-service-recovery"
+  ],
+  "deployment_verification": [
+    "sdlc-rollout-management"
+  ],
+  "rollout_policy": [
+    "sdlc-rollout-management"
+  ],
+  "security_controls": [
+    "sdlc-security-verification"
+  ],
+  "incident_record": [
+    "sdlc-service-recovery"
+  ],
+  "dossier": [
+    "sdlc-spec-approval",
+    "sdlc-spec-review",
+    "sdlc-specification"
+  ],
+  "spec": [
+    "sdlc-spec-approval",
+    "sdlc-spec-review"
+  ],
+  "review": [
+    "sdlc-spec-approval",
+    "sdlc-task-completion"
+  ],
+  "work_breakdown": [
+    "sdlc-task-definition"
+  ],
+  "plan_status": [
+    "sdlc-task-intake"
+  ],
+  "ux_flows": [
+    "sdlc-ui-design"
+  ],
+  "release_refs": [
+    "sdlc-version-lifecycle"
+  ],
+  "planning_context": [
+    "sdlc-work-breakdown"
+  ],
+  "project": [
+    "sdlc"
+  ]
+}

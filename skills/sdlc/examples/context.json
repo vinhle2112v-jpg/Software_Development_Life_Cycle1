@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "skill": "sdlc-research",
+  "scope": "TRIP-01",
+  "revision": "r1",
+  "level": 5,
+  "refs": {
+    "question_or_idea": "K"
+  },
+  "memory": [],
+  "key": "83b338b9ee4a10e4b4ea5d3396f974665f73edd21e6b48954e3c684642964474",
+  "estimated_tokens": 250
+}

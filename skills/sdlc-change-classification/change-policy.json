@@ -1,0 +1,117 @@
+{
+  "version": "1.0",
+  "unknown": "BLOCK",
+  "routes": {
+    "DOCUMENTATION": [
+      4,
+      5
+    ],
+    "LOCAL_FIX": [
+      4,
+      5
+    ],
+    "BUG": [
+      4,
+      5
+    ],
+    "BUSINESS_RULE_CHANGE": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "FEATURE": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "DESIGN": [
+      3,
+      4,
+      5
+    ],
+    "DEPENDENCY": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "POLICY": [
+      1,
+      2
+    ],
+    "SCOPE": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "OPERATIONS": [
+      6
+    ],
+    "HOTFIX": [
+      4,
+      5,
+      6
+    ],
+    "DEPRECATION": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "RETIREMENT": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "roles": {
+    "create": "operators",
+    "triage": "operators",
+    "approve": "approvers",
+    "plan": "operators",
+    "phase": "operators",
+    "evaluate": "reviewers",
+    "close": "approvers",
+    "reopen": "approvers",
+    "records": "operators"
+  },
+  "separate": [
+    "specification",
+    "design",
+    "plan",
+    "implementation",
+    "release",
+    "data_deletion",
+    "retirement",
+    "external_communication"
+  ],
+  "statuses": [
+    "PROPOSED",
+    "TRIAGED",
+    "ANALYZING",
+    "AWAITING_APPROVAL",
+    "DEFERRED",
+    "APPROVED",
+    "PLANNED",
+    "IN_PROGRESS",
+    "IMPLEMENTED",
+    "RELEASED",
+    "OBSERVING",
+    "VERIFIED",
+    "CHANGES_REQUESTED",
+    "REJECTED",
+    "CANCELLED",
+    "DUPLICATE",
+    "SUPERSEDED",
+    "CLOSED",
+    "REOPENED"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "actor": "maintainer",
+  "id": "M2",
+  "op": "issues",
+  "record": {
+    "classification": "FEATURE_REQUEST",
+    "confidence": "high",
+    "destination": "CR-001",
+    "id": "ISSUE-01",
+    "priority": "P1",
+    "severity": "LOW",
+    "source_ref": "FB-002"
+  }
+}

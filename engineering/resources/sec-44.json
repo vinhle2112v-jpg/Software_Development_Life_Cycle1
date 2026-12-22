@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-44",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Security Testing & Verification",
+  "source": "internal:security/17.9.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Gắn kiểm soát bắt buộc với test, phạm vi, người kiểm tra và bằng chứng theo revision.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-44",
+    "options": [
+      "Kiểm thử tự động",
+      "Xem xét có biên nhận"
+    ],
+    "tradeoff": "Gắn kiểm soát bắt buộc với test, phạm vi, người kiểm tra và bằng chứng theo revision."
+  },
+  "practice": {
+    "inputs": [
+      "SC-22",
+      "risk"
+    ],
+    "steps": [
+      "Gắn kiểm soát bắt buộc với test, phạm vi, người kiểm tra và bằng chứng theo revision.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-44",
+    "checks": [
+      "Kiểm tra ca thiếu kết quả, thất bại, sai revision và bằng chứng cũ"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-44",
+      "verification.sec-44"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-44.md",
+    "engineering/security/contracts/verification.schema.json"
+  ]
+}

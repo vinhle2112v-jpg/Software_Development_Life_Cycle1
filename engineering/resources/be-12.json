@@ -1,0 +1,78 @@
+{
+  "contract": "1.0",
+  "id": "be-12",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "transaction",
+    "concurrency"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Transactions",
+  "source": "internal:backend/14.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Transactions · Bất biến ACID nào cần bảo vệ và engine thực thi mức cô lập ra sao?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện transaction concurrency @mutation",
+    "avoid": "Một lệnh nguyên tử có điều kiện thường đủ cho một bất biến đơn giản.",
+    "options": [
+      "Cập nhật có điều kiện và version khi ít tranh chấp",
+      "Khóa bi quan khi xung đột cao",
+      "Serializable khi cần ngăn bất thường liên bản ghi"
+    ],
+    "tradeoff": "Mức cô lập cao giảm bất thường nhưng có thể phải thử lại. Một lệnh nguyên tử có điều kiện thường đủ cho một bất biến đơn giản."
+  },
+  "practice": {
+    "inputs": [
+      "boundary",
+      "isolation",
+      "lockOrder",
+      "retry",
+      "rollback"
+    ],
+    "steps": [
+      "Bất biến ACID nào cần bảo vệ và engine thực thi mức cô lập ra sao?",
+      "Chốt biên commit, thứ tự khóa thống nhất và giới hạn chờ. Tránh gọi mạng khi giữ khóa. Sau deadlock hoặc serialization failure chỉ chạy lại toàn giao dịch nếu an toàn."
+    ],
+    "security": "Giới hạn truy cập theo tenant trong cùng giao dịch",
+    "performance": "Thời gian giữ khóa và tỷ lệ xung đột",
+    "failure": "Điểm cần tránh — Đọc rồi ghi không điều kiện làm mất cập nhật hoặc thử lại một phần giao dịch",
+    "checks": [
+      "Đan xen hai giao dịch cùng sửa bản ghi cuối, làm lỗi giữa chừng và đối soát bất biến sau rollback.",
+      "Đối soát số bản ghi sau khi gửi lại yêu cầu đã commit nhưng mất phản hồi.",
+      "Dựng lịch đọc ghi xen kẽ để kiểm chứng mức cô lập thật trên DB mục tiêu.",
+      "Dừng relay sau publish trước đánh dấu hoàn tất, kiểm tra consumer khử trùng bằng ID.",
+      "Xác minh tài nguyên từ chối thứ tự ghi cũ ngay cả khi tiến trình cũ chạy lại."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Thời gian giữ khóa và tỷ lệ xung đột",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-12",
+      "decision.be-12",
+      "verification.be-12"
+    ]
+  },
+  "references": [
+    "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "engineering/backend/topics.json#5",
+    "engineering/backend/topics.json#8",
+    "engineering/backend/topics.json#20",
+    "engineering/backend/topics.json#23"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "deployment_verification": {
+    "version": null,
+    "health": null,
+    "dependencies": null,
+    "smoke": null,
+    "data": null,
+    "observability": null,
+    "evidence": null
+  }
+}

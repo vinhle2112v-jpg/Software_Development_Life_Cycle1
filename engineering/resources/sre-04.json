@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "sre-04",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "observability",
+  "groups": [
+    "monitoring"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Structured logs",
+  "source": "internal:packs/22.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Dùng sự kiện giả kiểm tra che dữ liệu, thời gian giữ và giới hạn truy cập.",
+  "decision": {
+    "when": "production monitoring",
+    "avoid": "Chốt khi thiếu nguồn đo sensitiveLogEvents",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chọn chỉ số gắn trải nghiệm thực, phạm vi đo, cửa sổ và người trực."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "sensitiveLogEvents"
+    ],
+    "steps": [
+      "Dùng sự kiện giả kiểm tra che dữ liệu, thời gian giữ và giới hạn truy cập.",
+      "Chọn chỉ số gắn trải nghiệm thực, phạm vi đo, cửa sổ và người trực."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai sensitiveLogEvents",
+    "checks": [
+      "sensitiveLogEvents bằng 0"
+    ],
+    "evidence": [
+      "SLI đã lọc, dashboard, runbook và timeline sự cố"
+    ],
+    "outputs": [
+      "sre-04",
+      "measurement.sensitiveLogEvents"
+    ]
+  },
+  "references": [
+    "engineering/packs/sre.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ART-04",
+  "name": "Change Management",
+  "version": "1.0",
+  "responsibility": "Mở yêu cầu dựa trên bản đang áp dụng. Giao Phase 7 phân loại và đóng sau xác minh.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "reason",
+    "owner"
+  ],
+  "outputs": [
+    "change_ref"
+  ],
+  "operations": {
+    "change": [
+      "target",
+      "reason",
+      "owner"
+    ]
+  },
+  "dependencies": [
+    "ART-03"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "change.recorded"
+  ],
+  "hooks": [
+    "on_change"
+  ],
+  "validation": "Mở yêu cầu dựa trên bản đang áp dụng. Giao Phase 7 phân loại và đóng sau xác minh.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

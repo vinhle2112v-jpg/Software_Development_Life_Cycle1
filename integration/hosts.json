@@ -1,0 +1,37 @@
+{
+  "codex": [
+    ".agents/skills",
+    "AGENTS.md",
+    "codex"
+  ],
+  "claude-code": [
+    ".claude/skills",
+    "CLAUDE.md",
+    "claude"
+  ],
+  "generic": [
+    ".sdlc/entries",
+    null,
+    null
+  ],
+  "copilot": [
+    ".github/skills",
+    ".github/copilot-instructions.md",
+    "copilot"
+  ],
+  "cursor": [
+    ".cursor/skills",
+    null,
+    "cursor"
+  ],
+  "gemini": [
+    ".gemini/skills",
+    "GEMINI.md",
+    "gemini"
+  ],
+  "opencode": [
+    ".opencode/skills",
+    null,
+    "opencode"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "profile": {
+      "type": "string",
+      "enum": [
+        "EXPLORATORY",
+        "LIGHTWEIGHT",
+        "STANDARD",
+        "HIGH_ASSURANCE",
+        "REGULATED"
+      ]
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "minimal",
+        "standard",
+        "full"
+      ]
+    },
+    "notifications": {
+      "type": "string",
+      "enum": [
+        "silent",
+        "minimal",
+        "standard",
+        "detailed",
+        "debug"
+      ]
+    },
+    "denied": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  },
+  "required": [
+    "version",
+    "language",
+    "profile",
+    "mode",
+    "notifications",
+    "denied",
+    "limits"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

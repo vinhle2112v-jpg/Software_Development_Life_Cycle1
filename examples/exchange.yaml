@@ -1,0 +1,35 @@
+request:
+  scope_id: TRIP-01
+  revision: 1
+  caller: sdlc-business-rules
+  task: Xác minh quyền sửa của trưởng nhóm
+  inputs:
+    question_or_idea: Ai được sửa?
+    baseline_spec: TRIP-01/1.0.0
+  stack:
+  - sdlc-definition
+  - sdlc-business-rules
+  remaining_calls: 16
+  artifact_refs:
+  - DEC-01
+  changed_ids: []
+  policy_ref: shared/authority.json
+response:
+  scope_id: TRIP-01
+  revision: 1
+  status: COMPLETED
+  domain_status: READY
+  outputs:
+    research: DEC-01
+    findings:
+    - Chỉ người tạo khi nhóm hoạt động và khoản chưa khóa
+    blockers: []
+  evidence_refs:
+  - SIM-01
+  blockers: []
+  questions: []
+  next: sdlc-business-rules
+  remaining_calls: 16
+  updated_artifacts: []
+  impact: []
+  authority: agent

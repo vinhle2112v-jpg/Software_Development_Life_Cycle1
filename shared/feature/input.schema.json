@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "schema": true,
+    "required": true,
+    "unknownFields": true
+  },
+  "required": [
+    "schema",
+    "required"
+  ],
+  "additionalProperties": false
+}

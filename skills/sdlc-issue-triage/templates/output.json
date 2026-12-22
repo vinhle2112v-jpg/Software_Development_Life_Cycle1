@@ -1,0 +1,11 @@
+{
+  "triage_result": {
+    "classification": null,
+    "severity": null,
+    "priority": null,
+    "urgency": null,
+    "reach": null,
+    "confidence": null,
+    "destination": null
+  }
+}

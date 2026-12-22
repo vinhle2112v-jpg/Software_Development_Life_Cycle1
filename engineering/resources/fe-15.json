@@ -1,0 +1,69 @@
+{
+  "contract": "1.0",
+  "id": "fe-15",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "ux"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "UX Engineering",
+  "source": "internal:frontend/15.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "UX Engineering · Khi bị gián đoạn, người dùng cần tiếp tục từ đâu?",
+  "decision": {
+    "when": "Giao diện có tín hiệu ux",
+    "avoid": "Chỉ hiển thị spinner vô thời hạn",
+    "options": [
+      "Gửi rõ ràng khi có tác động lớn",
+      "Tự lưu khi có phục hồi đáng tin"
+    ],
+    "tradeoff": "Gửi rõ ràng khi có tác động lớn · Tự lưu khi có phục hồi đáng tin"
+  },
+  "practice": {
+    "inputs": [
+      "actions",
+      "feedback",
+      "focus",
+      "recovery"
+    ],
+    "steps": [
+      "Khi bị gián đoạn, người dùng cần tiếp tục từ đâu?",
+      "Mô tả từng chuyển trạng thái, chống thao tác trùng, thông báo kết quả và khôi phục input hợp lệ."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-15",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Chỉ hiển thị spinner vô thời hạn",
+    "checks": [
+      "Thử nhấp lặp, hủy, quay lại và sửa lỗi bằng bàn phím"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-15",
+      "verification.fe-15"
+    ]
+  },
+  "references": [
+    "https://www.w3.org/WAI/ARIA/apg/",
+    "engineering/frontend/fe-15.md",
+    "topic-digest:0d3213542c54e00f7c353dd71cab82de6fb3f4115bc030b867df6cf0d72e1ee0"
+  ]
+}

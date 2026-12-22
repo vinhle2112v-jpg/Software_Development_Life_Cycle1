@@ -1,0 +1,34 @@
+{
+  "contract_version": "1.0",
+  "execution_id": "E1",
+  "scope_id": "SCOPE-01",
+  "plan_version": "1.0.0",
+  "plan_checksum": "8e1676fbafc8e7c3858c543b261a629ba24fde094f87530c911ab98493c3a16e",
+  "task_id": "T01",
+  "attempt": 1,
+  "actor": "dev",
+  "profile": "backend",
+  "workspace": "/demo/source",
+  "before": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "after": "d9125cde5734032556d31b9f69d51b2edb5483ba18e5c3d7ae81ce303b998691",
+  "changes": [
+    "E2"
+  ],
+  "evidence": [
+    "E3"
+  ],
+  "usage": [],
+  "event_refs": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E18",
+    "E19"
+  ],
+  "status": "COMPLETED"
+}

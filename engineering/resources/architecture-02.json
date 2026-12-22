@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "architecture-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "architecture",
+  "groups": [
+    "logic"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Architecture Styles",
+  "source": "internal:packs/18.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "So modular monolith với các dịch vụ độc lập theo nhu cầu triển khai, khả năng cô lập lỗi và nhân lực trực.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi thiếu nguồn đo deployableUnits",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Nêu ranh giới, mức tải, đội sở hữu và chi phí thay đổi. Ưu tiên cấu trúc đơn giản đáp ứng tiêu chí."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "deployableUnits"
+    ],
+    "steps": [
+      "So modular monolith với các dịch vụ độc lập theo nhu cầu triển khai, khả năng cô lập lỗi và nhân lực trực.",
+      "Nêu ranh giới, mức tải, đội sở hữu và chi phí thay đổi. Ưu tiên cấu trúc đơn giản đáp ứng tiêu chí."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai deployableUnits",
+    "checks": [
+      "deployableUnits không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "ADR đã duyệt, sơ đồ module và đồ thị import từ bản dựng"
+    ],
+    "outputs": [
+      "architecture-02",
+      "measurement.deployableUnits"
+    ]
+  },
+  "references": [
+    "engineering/packs/architecture.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

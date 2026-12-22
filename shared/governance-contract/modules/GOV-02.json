@@ -1,0 +1,55 @@
+{
+  "id": "GOV-02",
+  "name": "Project Profile",
+  "version": "1.0",
+  "responsibility": "Phân loại lĩnh vực và dữ liệu. Tăng mức kiểm soát cho tính năng rủi ro cao, ghi nhận khi phạm vi thị trường đổi.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "tier",
+    "domain",
+    "data_class"
+  ],
+  "outputs": [
+    "profile_ref"
+  ],
+  "operations": {
+    "profile": [
+      "tier",
+      "domain",
+      "data_class"
+    ]
+  },
+  "dependencies": [
+    "GOV-01"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "human",
+  "events": [
+    "profile.recorded"
+  ],
+  "hooks": [
+    "before_route"
+  ],
+  "validation": "Phân loại lĩnh vực và dữ liệu. Tăng mức kiểm soát cho tính năng rủi ro cao, ghi nhận khi phạm vi thị trường đổi.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

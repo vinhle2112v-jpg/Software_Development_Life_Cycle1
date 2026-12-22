@@ -1,0 +1,8 @@
+{
+  "actor": "dev",
+  "id": "E18",
+  "impact_ref": "T03",
+  "op": "reopen",
+  "reason": "bug",
+  "task": "T01"
+}

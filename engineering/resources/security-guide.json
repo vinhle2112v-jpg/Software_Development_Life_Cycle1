@@ -1,0 +1,64 @@
+{
+  "contract": "1.0",
+  "id": "security-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security",
+    "actors"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Quyền truy cập",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Quyền truy cập — Có ranh giới tin cậy",
+  "decision": {
+    "when": "Có ranh giới tin cậy",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Quyền theo vai trò",
+      "Quyền theo tài nguyên"
+    ],
+    "tradeoff": "Quyền chi tiết cần dữ liệu sở hữu chính xác"
+  },
+  "practice": {
+    "inputs": [
+      "security",
+      "actors"
+    ],
+    "steps": [
+      "Lập ma trận chủ thể, hành động, tài nguyên. Kiểm tra tại server"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Kiểm tra ca được phép và bị từ chối với dữ liệu thử"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "scope_id": "TRIP-01",
+  "version": "1.0.0",
+  "spec_digest": "INSERT_VERIFIED_SPEC_CHECKSUM",
+  "approvers": [
+    "demo-owner"
+  ],
+  "summary": "Giả lập kiểm soát sửa chi phí đa kênh",
+  "decisions": [
+    {
+      "id": "ADR-01",
+      "tags": [
+        "security_boundary"
+      ],
+      "choice": "Kiểm tra ở service",
+      "rationale": "Nhất quán giữa UI và API",
+      "status": "accepted",
+      "by": "demo-owner",
+      "at": "2026-01-06T09:00:00Z",
+      "confirmation_ref": "SIMULATION-ONLY"
+    }
+  ],
+  "conditions": [
+    {
+      "id": "C-01",
+      "text": "Kiểm thử quyền trước phát hành",
+      "refs": [
+        "R-01"
+      ],
+      "status": "open",
+      "due_phase": 6,
+      "due": "Trước phát hành",
+      "owner": "QA",
+      "pass_if": "Mọi đường sửa đều chặn sai quyền",
+      "fallback": "Chặn phát hành"
+    }
+  ],
+  "omitted": {
+    "sdlc-technology-selection": "Dùng stack hiện tại",
+    "sdlc-architecture": "Không thay biên hệ thống",
+    "sdlc-ui-design": "Dùng form và mẫu thông báo hiện có",
+    "sdlc-data-design": "Không đổi schema",
+    "sdlc-component-design": "Đã có service và form",
+    "sdlc-logic-design": "Điều kiện đơn giản đã có trong ma trận quyền",
+    "sdlc-integration-design": "Không gọi bên thứ ba",
+    "sdlc-infrastructure-design": "Không đổi môi trường",
+    "sdlc-reliability-design": "Dùng transaction hiện tại, xung đột đã có mã lỗi"
+  }
+}

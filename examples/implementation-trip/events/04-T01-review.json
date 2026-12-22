@@ -1,0 +1,10 @@
+{
+  "actor": "reviewer",
+  "decision": "APPROVED",
+  "done": true,
+  "id": "E4",
+  "op": "review",
+  "review_ref": "demo",
+  "revision": "d9125cde5734032556d31b9f69d51b2edb5483ba18e5c3d7ae81ce303b998691",
+  "task": "T01"
+}

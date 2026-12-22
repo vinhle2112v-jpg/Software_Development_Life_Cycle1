@@ -1,0 +1,35 @@
+{
+  "profiles": [
+    {
+      "id": "backend",
+      "capabilities": [
+        "backend"
+      ],
+      "permissions": [
+        "edit",
+        "test"
+      ]
+    },
+    {
+      "id": "frontend",
+      "capabilities": [
+        "frontend"
+      ],
+      "permissions": [
+        "edit",
+        "test"
+      ]
+    },
+    {
+      "id": "qa",
+      "capabilities": [
+        "qa"
+      ],
+      "permissions": [
+        "edit",
+        "test"
+      ]
+    }
+  ],
+  "resources": []
+}

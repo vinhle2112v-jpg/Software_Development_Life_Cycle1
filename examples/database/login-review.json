@@ -1,0 +1,396 @@
+{
+  "groups": {
+    "db-01": {
+      "action": "APPLY",
+      "reason": "Database Selection cho User và Session trong lab",
+      "parameters": {
+        "engine": "SQLite",
+        "version": "3.x lab",
+        "workload": "Đọc User, ghi Session"
+      },
+      "test": "TEST-db-01"
+    },
+    "db-02": {
+      "action": "APPLY",
+      "reason": "Data Modeling cho User và Session trong lab",
+      "parameters": {
+        "identity": "User",
+        "invariant": "Email chuẩn hóa duy nhất",
+        "boundary": "User"
+      },
+      "test": "TEST-db-02"
+    },
+    "db-03": {
+      "action": "APPLY",
+      "reason": "Entity & Relationship cho User và Session trong lab",
+      "parameters": {
+        "cardinality": "N:1",
+        "deleteRule": "Cascade phiên"
+      },
+      "test": "TEST-db-03"
+    },
+    "db-04": {
+      "action": "APPLY",
+      "reason": "Schema Design cho User và Session trong lab",
+      "parameters": {
+        "namespace": "main",
+        "naming": "snake_case",
+        "compatibility": "Client cũ đọc được"
+      },
+      "test": "TEST-db-04"
+    },
+    "db-06": {
+      "action": "APPLY",
+      "reason": "Data Types cho User và Session trong lab",
+      "parameters": {
+        "precision": "Không làm tròn",
+        "timezone": "UTC",
+        "encoding": "UTF-8"
+      },
+      "test": "TEST-db-06"
+    },
+    "db-07": {
+      "action": "APPLY",
+      "reason": "Keys & Identifiers cho User và Session trong lab",
+      "parameters": {
+        "key": "user_id",
+        "generation": "DB cấp",
+        "scope": "Toàn bảng"
+      },
+      "test": "TEST-db-07"
+    },
+    "db-08": {
+      "action": "APPLY",
+      "reason": "Constraints & Validation cho User và Session trong lab",
+      "parameters": {
+        "nullPolicy": "NOT NULL",
+        "uniqueness": "Email duy nhất",
+        "checkRule": "1 đến 100 ký tự"
+      },
+      "test": "TEST-db-08"
+    },
+    "db-09": {
+      "action": "APPLY",
+      "reason": "Data Integrity cho User và Session trong lab",
+      "parameters": {
+        "invariant": "Email chuẩn hóa duy nhất",
+        "reconciliation": "So trùng hàng ngày"
+      },
+      "test": "TEST-db-09"
+    },
+    "db-10": {
+      "action": "APPLY",
+      "reason": "Data Lifecycle cho User và Session trong lab",
+      "parameters": {
+        "states": "Active, Expired",
+        "retention": "Phiên tối đa 8 giờ",
+        "archive": "Xóa khi hết hạn"
+      },
+      "test": "TEST-db-10"
+    },
+    "db-11": {
+      "action": "APPLY",
+      "reason": "Query Engineering cho User và Session trong lab",
+      "parameters": {
+        "projection": "user_id",
+        "predicates": "email = ?",
+        "ordering": "Một hàng"
+      },
+      "test": "TEST-db-11"
+    },
+    "db-12": {
+      "action": "APPLY",
+      "reason": "Indexing cho User và Session trong lab",
+      "parameters": {
+        "keys": "email",
+        "predicate": "Mọi User",
+        "writeCost": "Thêm một index"
+      },
+      "test": "TEST-db-12"
+    },
+    "db-15": {
+      "action": "APPLY",
+      "reason": "Connection Management cho User và Session trong lab",
+      "parameters": {
+        "poolMax": "1",
+        "acquireMs": "500"
+      },
+      "test": "TEST-db-15"
+    },
+    "db-16": {
+      "action": "APPLY",
+      "reason": "Transaction Management cho User và Session trong lab",
+      "parameters": {
+        "boundary": "Tạo phiên",
+        "isolation": "serializable",
+        "rollback": "rollback"
+      },
+      "test": "TEST-db-16"
+    },
+    "db-17": {
+      "action": "APPLY",
+      "reason": "Concurrency Control cho User và Session trong lab",
+      "parameters": {
+        "lockOrder": "User trước Session",
+        "conflict": "Hủy và thử lại lỗi tạm",
+        "retryLimit": "2"
+      },
+      "test": "TEST-db-17"
+    },
+    "db-21": {
+      "action": "APPLY",
+      "reason": "Data Classification cho User và Session trong lab",
+      "parameters": {
+        "classification": "personal",
+        "purpose": "Xác thực",
+        "owner": "demo-owner"
+      },
+      "test": "TEST-db-21"
+    },
+    "db-22": {
+      "action": "APPLY",
+      "reason": "Database Security cho User và Session trong lab",
+      "parameters": {
+        "roles": "auth-service",
+        "transport": "Cục bộ",
+        "encryption": "Mã hóa ổ đĩa theo chính sách lab"
+      },
+      "test": "TEST-db-22"
+    },
+    "db-23": {
+      "action": "APPLY",
+      "reason": "Data Privacy cho User và Session trong lab",
+      "parameters": {
+        "minimization": "Chỉ đọc user_id",
+        "masking": "Ẩn toàn bộ",
+        "legalBasis": "Mô phỏng có dữ liệu giả"
+      },
+      "test": "TEST-db-23"
+    },
+    "db-24": {
+      "action": "APPLY",
+      "reason": "Data Retention & Deletion cho User và Session trong lab",
+      "parameters": {
+        "expiry": "8 giờ",
+        "deletion": "Xóa theo hạn",
+        "holds": "Chỉ theo yêu cầu đã duyệt"
+      },
+      "test": "TEST-db-24"
+    },
+    "db-25": {
+      "action": "APPLY",
+      "reason": "Data Audit & Lineage cho User và Session trong lab",
+      "parameters": {
+        "actor": "auth-service",
+        "lineage": "REQ-LOGIN",
+        "redaction": "Ẩn email"
+      },
+      "test": "TEST-db-25"
+    },
+    "db-26": {
+      "action": "APPLY",
+      "reason": "Migration & Schema Evolution cho User và Session trong lab",
+      "parameters": {
+        "compatibility": "Client cũ đọc được",
+        "backfill": "Không cần đổi schema",
+        "recovery": "Phục hồi snapshot"
+      },
+      "test": "TEST-db-26"
+    },
+    "db-27": {
+      "action": "APPLY",
+      "reason": "Backup & Disaster Recovery cho User và Session trong lab",
+      "parameters": {
+        "rpoSeconds": "60",
+        "rtoSeconds": "600",
+        "restorePlan": "Khôi phục môi trường tách biệt"
+      },
+      "test": "TEST-db-27"
+    },
+    "db-28": {
+      "action": "APPLY",
+      "reason": "Database Observability cho User và Session trong lab",
+      "parameters": {
+        "metrics": "Tỷ lệ lỗi ghi phiên",
+        "alert": "Trên 1% trong 5 phút",
+        "runbook": "RUN-SESSION"
+      },
+      "test": "TEST-db-28"
+    }
+  },
+  "contracts": {
+    "access": [
+      {
+        "version": "1.0",
+        "id": "DC-access",
+        "requirement": "REQ-LOGIN",
+        "principal": "auth-service",
+        "operation": "Đọc User và ghi Session",
+        "scope": "Tài khoản đang xác thực",
+        "denyTest": "Cấm sửa User"
+      }
+    ],
+    "constraint": [
+      {
+        "version": "1.0",
+        "id": "DC-constraint",
+        "requirement": "REQ-LOGIN",
+        "target": "User.email",
+        "rule": "NOT NULL và UNIQUE",
+        "enforcement": "SQLite constraint"
+      }
+    ],
+    "database": [
+      {
+        "version": "1.0",
+        "id": "DC-database",
+        "requirement": "REQ-LOGIN",
+        "engine": "SQLite",
+        "engineVersion": "3.x lab",
+        "topology": "single node",
+        "owner": "demo-owner"
+      }
+    ],
+    "entity": [
+      {
+        "version": "1.0",
+        "id": "DC-entity",
+        "requirement": "REQ-LOGIN",
+        "identity": "User",
+        "key": "user_id",
+        "invariant": "Email chuẩn hóa duy nhất"
+      }
+    ],
+    "field": [
+      {
+        "version": "1.0",
+        "id": "DC-field",
+        "requirement": "REQ-LOGIN",
+        "name": "User.email",
+        "physicalType": "TEXT",
+        "mapping": "CHECK length(email) <= 100, NOT NULL"
+      }
+    ],
+    "index": [
+      {
+        "version": "1.0",
+        "id": "DC-index",
+        "requirement": "REQ-LOGIN",
+        "target": "User.email",
+        "columns": "email",
+        "purpose": "Tìm tài khoản",
+        "cost": "Một lần cập nhật index mỗi ghi"
+      }
+    ],
+    "lifecycle": [
+      {
+        "version": "1.0",
+        "id": "DC-lifecycle",
+        "requirement": "REQ-LOGIN",
+        "retention": "Phiên tối đa 8 giờ",
+        "trigger": "Tạo Session",
+        "expiry": "8 giờ",
+        "holds": "Chỉ theo yêu cầu đã duyệt"
+      }
+    ],
+    "migration": [
+      {
+        "version": "1.0",
+        "id": "DC-migration",
+        "requirement": "REQ-LOGIN",
+        "fromVersion": "v0",
+        "toVersion": "v1",
+        "rollout": "Khởi tạo lab riêng",
+        "rollback": "Phục hồi snapshot",
+        "verification": "Đối chiếu số dòng"
+      }
+    ],
+    "observability": [
+      {
+        "version": "1.0",
+        "id": "DC-observability",
+        "requirement": "REQ-LOGIN",
+        "metric": "Tỷ lệ lỗi ghi phiên",
+        "alert": "Trên 1% trong 5 phút",
+        "owner": "demo-owner",
+        "runbook": "RUN-SESSION"
+      }
+    ],
+    "privacy": [
+      {
+        "version": "1.0",
+        "id": "DC-privacy",
+        "requirement": "REQ-LOGIN",
+        "classification": "personal",
+        "purpose": "Xác thực",
+        "basis": "Mô phỏng có dữ liệu giả",
+        "masking": "Ẩn toàn bộ"
+      }
+    ],
+    "quality": [
+      {
+        "version": "1.0",
+        "id": "DC-quality",
+        "requirement": "REQ-LOGIN",
+        "metric": "Số email trùng",
+        "threshold": "0",
+        "remediation": "Cô lập và đối soát"
+      }
+    ],
+    "query": [
+      {
+        "version": "1.0",
+        "id": "DC-query",
+        "requirement": "REQ-LOGIN",
+        "operation": "Tìm User",
+        "projection": "user_id",
+        "parameters": "email bind",
+        "p95Ms": 50
+      }
+    ],
+    "recovery": [
+      {
+        "version": "1.0",
+        "id": "DC-recovery",
+        "requirement": "REQ-LOGIN",
+        "rpoSeconds": 60,
+        "rtoSeconds": 600,
+        "backup": "Snapshot lab",
+        "restoreTest": "Phục hồi DB tạm và so bản ghi"
+      }
+    ],
+    "relationship": [
+      {
+        "version": "1.0",
+        "id": "DC-relationship",
+        "requirement": "REQ-LOGIN",
+        "source": "Session",
+        "target": "User",
+        "cardinality": "N:1",
+        "onDelete": "Cascade phiên"
+      }
+    ],
+    "schema": [
+      {
+        "version": "1.0",
+        "id": "DC-schema",
+        "requirement": "REQ-LOGIN",
+        "namespace": "main",
+        "revision": "v1",
+        "compatibility": "Client cũ đọc được"
+      }
+    ],
+    "transaction": [
+      {
+        "version": "1.0",
+        "id": "DC-transaction",
+        "requirement": "REQ-LOGIN",
+        "boundary": "Tạo phiên",
+        "isolation": "serializable",
+        "failure": "rollback",
+        "retryLimit": 2
+      }
+    ]
+  },
+  "crossDigest": "1e62e179d104e4cde71a06a0de7b4066e4c90b1d0f8ad29f52bfe1f256c57004"
+}

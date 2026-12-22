@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "ai-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "ai",
+  "groups": [
+    "dependencies"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Dataset governance",
+  "source": "internal:packs/27.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ghi nguồn, quyền sử dụng, phạm vi xử lý và bằng chứng loại dữ liệu bị rút.",
+  "decision": {
+    "when": "ai-processing",
+    "avoid": "Chốt khi thiếu nguồn đo unlicensedSamples",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chốt mục tiêu đo, nguồn dữ liệu hợp lệ, giới hạn quyền và phương án chuyển người xử lý."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "unlicensedSamples"
+    ],
+    "steps": [
+      "Ghi nguồn, quyền sử dụng, phạm vi xử lý và bằng chứng loại dữ liệu bị rút.",
+      "Chốt mục tiêu đo, nguồn dữ liệu hợp lệ, giới hạn quyền và phương án chuyển người xử lý."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai unlicensedSamples",
+    "checks": [
+      "unlicensedSamples bằng 0"
+    ],
+    "evidence": [
+      "Model card, phiên bản prompt, tập đánh giá có quyền sử dụng và báo cáo sai số"
+    ],
+    "outputs": [
+      "ai-02",
+      "measurement.unlicensedSamples"
+    ]
+  },
+  "references": [
+    "engineering/packs/ai.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

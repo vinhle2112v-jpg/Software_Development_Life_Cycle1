@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-12",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Indexing",
+  "source": "internal:database/16.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Xếp khóa theo mẫu lọc và sắp xếp. Ước lượng chi phí ghi và dung lượng.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-12",
+    "options": [
+      "Chỉ mục ghép",
+      "Chỉ mục có điều kiện"
+    ],
+    "tradeoff": "Xếp khóa theo mẫu lọc và sắp xếp. Ước lượng chi phí ghi và dung lượng."
+  },
+  "practice": {
+    "inputs": [
+      "keys",
+      "predicate",
+      "writeCost"
+    ],
+    "steps": [
+      "Xếp khóa theo mẫu lọc và sắp xếp. Ước lượng chi phí ghi và dung lượng.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai index",
+    "checks": [
+      "So kế hoạch và chi phí ghi trước sau với phân bố thật đã ẩn danh"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "index",
+      "verification.db-12"
+    ]
+  },
+  "references": [
+    "engineering/database/db-12.md",
+    "engineering/database/contracts/index.schema.json"
+  ]
+}

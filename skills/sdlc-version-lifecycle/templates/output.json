@@ -1,0 +1,11 @@
+{
+  "version_matrix": {
+    "product": null,
+    "clients": null,
+    "api": null,
+    "schema": null,
+    "support_end": null,
+    "compatibility": null,
+    "backports": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Regression",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected": {
+      "type": [
+        "string",
+        "integer",
+        "boolean",
+        "object",
+        "array",
+        "number",
+        "null"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "expected",
+    "status"
+  ],
+  "additionalProperties": false
+}

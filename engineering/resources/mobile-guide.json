@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "mobile-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "mobile",
+  "groups": [
+    "ui"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Vòng đời ứng dụng",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Vòng đời ứng dụng — Ứng dụng di động",
+  "decision": {
+    "when": "Ứng dụng di động",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Tái nạp khi mở lại",
+      "Lưu bản nháp cục bộ"
+    ],
+    "tradeoff": "Lưu cục bộ cần bảo vệ và dọn dữ liệu"
+  },
+  "practice": {
+    "inputs": [
+      "ui"
+    ],
+    "steps": [
+      "Mô tả nền, khôi phục, gián đoạn và đổi mạng"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Thử tắt tiến trình giữa thao tác trên thiết bị mục tiêu"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

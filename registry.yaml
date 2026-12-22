@@ -1,0 +1,869 @@
+sdlc-acceptance:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - acceptance
+  path: skills/sdlc-acceptance/SKILL.md
+  phase: 2
+sdlc-adaptive-maintenance:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - adaptation_report
+  path: skills/sdlc-adaptive-maintenance/SKILL.md
+  phase: 7
+sdlc-agent-assignment:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - assignments
+  - reservations
+  path: skills/sdlc-agent-assignment/SKILL.md
+  phase: 4
+sdlc-api-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - api_contracts
+  path: skills/sdlc-api-design/SKILL.md
+  phase: 3
+sdlc-architecture:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - architecture
+  path: skills/sdlc-architecture/SKILL.md
+  phase: 3
+sdlc-architecture-decision:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - architecture_decisions
+  path: skills/sdlc-architecture-decision/SKILL.md
+  phase: 3
+sdlc-backlog-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - backlog_item
+  path: skills/sdlc-backlog-management/SKILL.md
+  phase: 7
+sdlc-business-rules:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - rules
+  path: skills/sdlc-business-rules/SKILL.md
+  phase: 2
+sdlc-change-approval:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - change_decision
+  path: skills/sdlc-change-approval/SKILL.md
+  phase: 7
+sdlc-change-classification:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - routing_decision
+  path: skills/sdlc-change-classification/SKILL.md
+  phase: 7
+sdlc-change-closure:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - change_baseline
+  path: skills/sdlc-change-closure/SKILL.md
+  phase: 7
+sdlc-change-impact-analysis:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - change_impact
+  path: skills/sdlc-change-impact-analysis/SKILL.md
+  phase: 7
+sdlc-change-orchestration:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - change_execution
+  path: skills/sdlc-change-orchestration/SKILL.md
+  phase: 7
+sdlc-change-request:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - change_request
+  path: skills/sdlc-change-request/SKILL.md
+  phase: 7
+sdlc-change-tracking:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - change_set
+  path: skills/sdlc-change-tracking/SKILL.md
+  phase: 5
+sdlc-change-verification:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - outcome_assessment
+  path: skills/sdlc-change-verification/SKILL.md
+  phase: 7
+sdlc-checkpoint-planning:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - checkpoints
+  path: skills/sdlc-checkpoint-planning/SKILL.md
+  phase: 4
+sdlc-clarification:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - decisions
+  - questions
+  path: skills/sdlc-clarification/SKILL.md
+  phase: 2
+sdlc-code-review:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - review
+  path: skills/sdlc-code-review/SKILL.md
+  phase: 5
+sdlc-codebase-analysis:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - codebase_map
+  path: skills/sdlc-codebase-analysis/SKILL.md
+  phase: 5
+sdlc-coding:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - implementation_record
+  path: skills/sdlc-coding/SKILL.md
+  phase: 5
+sdlc-component-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - components
+  path: skills/sdlc-component-design/SKILL.md
+  phase: 3
+sdlc-configuration-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - configuration_manifest
+  path: skills/sdlc-configuration-management/SKILL.md
+  phase: 6
+sdlc-context-planning:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - context_packages
+  path: skills/sdlc-context-planning/SKILL.md
+  phase: 4
+sdlc-data-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - data_model
+  path: skills/sdlc-data-design/SKILL.md
+  phase: 3
+sdlc-debugging:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - diagnosis
+  path: skills/sdlc-debugging/SKILL.md
+  phase: 5
+sdlc-defect-resolution:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - resolution
+  path: skills/sdlc-defect-resolution/SKILL.md
+  phase: 5
+sdlc-definition:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - dossier
+  - spec
+  - review
+  - approval
+  path: skills/sdlc-definition/SKILL.md
+  phase: 2
+sdlc-dependency-lifecycle:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - dependency_assessment
+  path: skills/sdlc-dependency-lifecycle/SKILL.md
+  phase: 7
+sdlc-dependency-planning:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - dependency_graph
+  path: skills/sdlc-dependency-planning/SKILL.md
+  phase: 4
+sdlc-deployment:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - deployment_record
+  path: skills/sdlc-deployment/SKILL.md
+  phase: 6
+sdlc-deployment-rehearsal:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - rehearsal_report
+  path: skills/sdlc-deployment-rehearsal/SKILL.md
+  phase: 6
+sdlc-deployment-verification:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - deployment_verification
+  path: skills/sdlc-deployment-verification/SKILL.md
+  phase: 6
+sdlc-deprecation:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - deprecation_plan
+  path: skills/sdlc-deprecation/SKILL.md
+  phase: 7
+sdlc-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - design
+  - design_baseline
+  path: skills/sdlc-design/SKILL.md
+  phase: 3
+sdlc-design-approval:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - design_baseline
+  path: skills/sdlc-design-approval/SKILL.md
+  phase: 3
+sdlc-design-review:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - design_review
+  path: skills/sdlc-design-review/SKILL.md
+  phase: 3
+sdlc-discovery:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - discovery
+  - open_questions
+  path: skills/sdlc-discovery/SKILL.md
+  phase: 1
+sdlc-domain-modeling:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - domain
+  path: skills/sdlc-domain-modeling/SKILL.md
+  phase: 2
+sdlc-environment-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - environment_snapshot
+  path: skills/sdlc-environment-management/SKILL.md
+  phase: 6
+sdlc-environment-readiness:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - environment_report
+  path: skills/sdlc-environment-readiness/SKILL.md
+  phase: 5
+sdlc-estimation:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - estimates
+  - budgets
+  path: skills/sdlc-estimation/SKILL.md
+  phase: 4
+sdlc-execution-planning:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - schedule
+  path: skills/sdlc-execution-planning/SKILL.md
+  phase: 4
+sdlc-feasibility:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - options
+  - feasibility
+  - blockers
+  path: skills/sdlc-feasibility/SKILL.md
+  phase: 1
+sdlc-feedback-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - feedback_record
+  path: skills/sdlc-feedback-management/SKILL.md
+  phase: 7
+sdlc-handoff:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - handoff
+  - assessment
+  path: skills/sdlc-handoff/SKILL.md
+  phase: 1
+sdlc-hotfix-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - hotfix_plan
+  path: skills/sdlc-hotfix-management/SKILL.md
+  phase: 7
+sdlc-implementation:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - implementation_run
+  path: skills/sdlc-implementation/SKILL.md
+  phase: 5
+sdlc-implementation-approval:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - implementation_baseline
+  path: skills/sdlc-implementation-approval/SKILL.md
+  phase: 5
+sdlc-implementation-documentation:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - documentation
+  path: skills/sdlc-implementation-documentation/SKILL.md
+  phase: 5
+sdlc-inception:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - phase_one
+  - handoff
+  path: skills/sdlc-inception/SKILL.md
+  phase: 1
+sdlc-incident-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - incident_record
+  path: skills/sdlc-incident-management/SKILL.md
+  phase: 6
+sdlc-infrastructure-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - infrastructure
+  path: skills/sdlc-infrastructure-design/SKILL.md
+  phase: 3
+sdlc-integration:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - integration_report
+  path: skills/sdlc-integration/SKILL.md
+  phase: 5
+sdlc-integration-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - integrations
+  path: skills/sdlc-integration-design/SKILL.md
+  phase: 3
+sdlc-issue-triage:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - triage_result
+  path: skills/sdlc-issue-triage/SKILL.md
+  phase: 7
+sdlc-knowledge-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - knowledge_record
+  path: skills/sdlc-knowledge-management/SKILL.md
+  phase: 7
+sdlc-logic-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - algorithms
+  path: skills/sdlc-logic-design/SKILL.md
+  phase: 3
+sdlc-maintenance:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - maintenance_run
+  path: skills/sdlc-maintenance/SKILL.md
+  phase: 7
+sdlc-maintenance-analysis:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - maintenance_assessment
+  path: skills/sdlc-maintenance-analysis/SKILL.md
+  phase: 7
+sdlc-maintenance-planning:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - maintenance_plan
+  path: skills/sdlc-maintenance-planning/SKILL.md
+  phase: 7
+sdlc-migration-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - migration_report
+  path: skills/sdlc-migration-management/SKILL.md
+  phase: 6
+sdlc-nfr:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - nfr
+  path: skills/sdlc-nfr/SKILL.md
+  phase: 2
+sdlc-observability:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - observability_plan
+  path: skills/sdlc-observability/SKILL.md
+  phase: 6
+sdlc-operational-handoff:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - operational_handoff
+  path: skills/sdlc-operational-handoff/SKILL.md
+  phase: 6
+sdlc-performance-optimization:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - optimization_report
+  path: skills/sdlc-performance-optimization/SKILL.md
+  phase: 7
+sdlc-pipeline-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - pipeline_report
+  path: skills/sdlc-pipeline-management/SKILL.md
+  phase: 6
+sdlc-plan-approval:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - plan_baseline
+  path: skills/sdlc-plan-approval/SKILL.md
+  phase: 4
+sdlc-plan-review:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - plan_review
+  path: skills/sdlc-plan-review/SKILL.md
+  phase: 4
+sdlc-planning:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - plan
+  - task_registry
+  - plan_baseline
+  path: skills/sdlc-planning/SKILL.md
+  phase: 4
+sdlc-planning-analysis:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - planning_context
+  path: skills/sdlc-planning-analysis/SKILL.md
+  phase: 4
+sdlc-postmortem:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - postmortem
+  path: skills/sdlc-postmortem/SKILL.md
+  phase: 7
+sdlc-preventive-maintenance:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - maintenance_schedule
+  path: skills/sdlc-preventive-maintenance/SKILL.md
+  phase: 7
+sdlc-prioritization:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - priorities
+  path: skills/sdlc-prioritization/SKILL.md
+  phase: 4
+sdlc-problem-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - problem_record
+  path: skills/sdlc-problem-management/SKILL.md
+  phase: 7
+sdlc-product-improvement:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - improvement_proposal
+  path: skills/sdlc-product-improvement/SKILL.md
+  phase: 7
+sdlc-production-monitoring:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - monitoring_summary
+  path: skills/sdlc-production-monitoring/SKILL.md
+  phase: 6
+sdlc-quality-verification:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - quality_report
+  path: skills/sdlc-quality-verification/SKILL.md
+  phase: 5
+sdlc-recovery-planning:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - recovery_plan
+  path: skills/sdlc-recovery-planning/SKILL.md
+  phase: 6
+sdlc-refactoring:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - refactor_record
+  path: skills/sdlc-refactoring/SKILL.md
+  phase: 5
+sdlc-regression-testing:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - regression_report
+  path: skills/sdlc-regression-testing/SKILL.md
+  phase: 5
+sdlc-release:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - release_run
+  path: skills/sdlc-release/SKILL.md
+  phase: 6
+sdlc-release-approval:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - release_authorization
+  path: skills/sdlc-release-approval/SKILL.md
+  phase: 6
+sdlc-release-closure:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - release_baseline
+  path: skills/sdlc-release-closure/SKILL.md
+  phase: 6
+sdlc-release-documentation:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - release_docs
+  path: skills/sdlc-release-documentation/SKILL.md
+  phase: 6
+sdlc-release-impact-analysis:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - release_impact
+  path: skills/sdlc-release-impact-analysis/SKILL.md
+  phase: 6
+sdlc-release-intake:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - release_intake
+  path: skills/sdlc-release-intake/SKILL.md
+  phase: 6
+sdlc-release-packaging:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - release_manifest
+  path: skills/sdlc-release-packaging/SKILL.md
+  phase: 6
+sdlc-release-planning:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - release_plan
+  path: skills/sdlc-release-planning/SKILL.md
+  phase: 6
+sdlc-release-readiness:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - readiness_report
+  path: skills/sdlc-release-readiness/SKILL.md
+  phase: 6
+sdlc-reliability-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - reliability
+  path: skills/sdlc-reliability-design/SKILL.md
+  phase: 3
+sdlc-replanning:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - plan_delta
+  path: skills/sdlc-replanning/SKILL.md
+  phase: 4
+sdlc-requirements:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - requirements
+  path: skills/sdlc-requirements/SKILL.md
+  phase: 2
+sdlc-research:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - research
+  - findings
+  - blockers
+  path: skills/sdlc-research/SKILL.md
+  phase: 1
+sdlc-risk:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - risks
+  - conditions
+  path: skills/sdlc-risk/SKILL.md
+  phase: 1
+sdlc-rollback:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - rollback_record
+  path: skills/sdlc-rollback/SKILL.md
+  phase: 6
+sdlc-rollout-management:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - rollout_record
+  path: skills/sdlc-rollout-management/SKILL.md
+  phase: 6
+sdlc-scenarios:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - scenarios
+  path: skills/sdlc-scenarios/SKILL.md
+  phase: 2
+sdlc-security-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - security_controls
+  path: skills/sdlc-security-design/SKILL.md
+  phase: 3
+sdlc-security-verification:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - security_report
+  path: skills/sdlc-security-verification/SKILL.md
+  phase: 5
+sdlc-service-recovery:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - recovery_record
+  path: skills/sdlc-service-recovery/SKILL.md
+  phase: 6
+sdlc-spec-approval:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - approval
+  - baseline
+  path: skills/sdlc-spec-approval/SKILL.md
+  phase: 2
+sdlc-spec-compliance:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - compliance_report
+  path: skills/sdlc-spec-compliance/SKILL.md
+  phase: 5
+sdlc-spec-review:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - review
+  - findings
+  path: skills/sdlc-spec-review/SKILL.md
+  phase: 2
+sdlc-specification:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - spec
+  - trace
+  path: skills/sdlc-specification/SKILL.md
+  phase: 2
+sdlc-system-analysis:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - system_profile
+  path: skills/sdlc-system-analysis/SKILL.md
+  phase: 3
+sdlc-system-retirement:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - retirement_plan
+  path: skills/sdlc-system-retirement/SKILL.md
+  phase: 7
+sdlc-task-completion:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - completion
+  path: skills/sdlc-task-completion/SKILL.md
+  phase: 5
+sdlc-task-definition:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - task_contracts
+  path: skills/sdlc-task-definition/SKILL.md
+  phase: 4
+sdlc-task-intake:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - readiness
+  path: skills/sdlc-task-intake/SKILL.md
+  phase: 5
+sdlc-technical-debt:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - debt_item
+  path: skills/sdlc-technical-debt/SKILL.md
+  phase: 7
+sdlc-technology-selection:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - technology_stack
+  path: skills/sdlc-technology-selection/SKILL.md
+  phase: 3
+sdlc-test-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - test_plan
+  path: skills/sdlc-test-design/SKILL.md
+  phase: 3
+sdlc-test-execution:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - test_results
+  path: skills/sdlc-test-execution/SKILL.md
+  phase: 5
+sdlc-test-implementation:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - test_changes
+  path: skills/sdlc-test-implementation/SKILL.md
+  phase: 5
+sdlc-ui-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - ui_system
+  path: skills/sdlc-ui-design/SKILL.md
+  phase: 3
+sdlc-ux-design:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - ux_flows
+  path: skills/sdlc-ux-design/SKILL.md
+  phase: 3
+sdlc-verification-planning:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - verification_contracts
+  path: skills/sdlc-verification-planning/SKILL.md
+  phase: 4
+sdlc-version-lifecycle:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - version_matrix
+  path: skills/sdlc-version-lifecycle/SKILL.md
+  phase: 7
+sdlc-work-breakdown:
+  contract_version: '1.8'
+  governance_version: '1.0'
+  outputs:
+  - work_breakdown
+  path: skills/sdlc-work-breakdown/SKILL.md
+  phase: 4
+sdlc:
+  phase: 0
+  path: skills/sdlc/SKILL.md
+  outputs:
+  - workflow
+  - run
+  - context
+  contract_version: '1.8'
+  governance_version: '1.0'

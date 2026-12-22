@@ -1,0 +1,247 @@
+[
+  {
+    "id": "C",
+    "op": "constitution",
+    "rule": "Giữ lịch sử sửa tiền",
+    "rationale": "Đối soát"
+  },
+  {
+    "id": "P",
+    "op": "profile",
+    "tier": "STANDARD",
+    "domain": "Du lịch",
+    "data_class": "internal"
+  },
+  {
+    "id": "POL",
+    "op": "policy",
+    "rule": "Chỉ soạn đặc tả",
+    "owner": "owner"
+  },
+  {
+    "id": "W",
+    "op": "workflow",
+    "skill": "sdlc-definition",
+    "goal": "Chốt FR-01",
+    "reason": "Thay đổi quyền trưởng nhóm"
+  },
+  {
+    "id": "S",
+    "op": "state",
+    "target": "W",
+    "status": "RUNNING"
+  },
+  {
+    "id": "AUTH",
+    "op": "authorize",
+    "skill": "sdlc-definition",
+    "action": "draft"
+  },
+  {
+    "id": "L",
+    "op": "lock",
+    "resource": "TRIP-01/spec"
+  },
+  {
+    "id": "K",
+    "op": "knowledge",
+    "source": "RES-01",
+    "finding": "Khoản đã khóa phải giữ nguyên",
+    "expires": 4102444800
+  },
+  {
+    "id": "CTX",
+    "op": "context",
+    "target": "K",
+    "level": 4,
+    "summary": "Quyền sửa FR-01"
+  },
+  {
+    "id": "D",
+    "op": "decision",
+    "alternatives": "deny|reason",
+    "selected": "reason",
+    "rationale": "Giữ lý do sửa",
+    "source": "K"
+  },
+  {
+    "id": "A",
+    "op": "assumption",
+    "statement": "Có thể sửa khoản đã khóa",
+    "status": "RESOLVED",
+    "resolution": "Deny theo K"
+  },
+  {
+    "id": "R",
+    "op": "risk",
+    "severity": "HIGH",
+    "mitigation": "Kiểm tra vai trò",
+    "owner": "QA",
+    "status": "MITIGATED",
+    "risk_id": "RISK-1"
+  },
+  {
+    "id": "SEC",
+    "op": "security",
+    "control": "filtered",
+    "source": "QA-1",
+    "status": "PASS"
+  },
+  {
+    "id": "FR",
+    "op": "artifact",
+    "skill": "sdlc-definition",
+    "output": "spec",
+    "revision": "1",
+    "digest": "5a6a873e8bda725bc06acc7585405b43ef88e71b03da739caba5dfb1b0ed2c79",
+    "source": "FR-01"
+  },
+  {
+    "id": "CR",
+    "op": "change",
+    "target": "FR",
+    "reason": "Cho phép trưởng nhóm sửa kèm lý do",
+    "owner": "owner"
+  },
+  {
+    "id": "I",
+    "op": "impact",
+    "target": "CR",
+    "dimension": "authorization",
+    "verdict": "AFFECTED",
+    "source": "K"
+  },
+  {
+    "id": "V",
+    "op": "revision",
+    "target": "FR",
+    "revision": "2",
+    "digest": "59bf29d7ac6ed4aede763d8cdee343415b5f0854d4661f5a35222c6c10b7db50",
+    "source": "FR-01-v2",
+    "reason": "CR"
+  },
+  {
+    "id": "DEP",
+    "op": "depends",
+    "target": "V",
+    "other": "D"
+  },
+  {
+    "id": "LK",
+    "op": "link",
+    "target": "W",
+    "other": "V",
+    "relation": "result"
+  },
+  {
+    "id": "CP",
+    "op": "checkpoint",
+    "target": "W",
+    "digest": "59bf29d7ac6ed4aede763d8cdee343415b5f0854d4661f5a35222c6c10b7db50",
+    "next_step": "review",
+    "external": "UNKNOWN"
+  },
+  {
+    "id": "REC",
+    "op": "audit",
+    "action": "CP",
+    "outcome": "RECONCILED",
+    "source": "receipt-1"
+  },
+  {
+    "id": "NEXT",
+    "op": "resume",
+    "target": "CP",
+    "digest": "59bf29d7ac6ed4aede763d8cdee343415b5f0854d4661f5a35222c6c10b7db50",
+    "receipt": "REC"
+  },
+  {
+    "id": "EV",
+    "op": "evidence",
+    "target": "V",
+    "check": "spec",
+    "result": "PASS",
+    "source": "report-1",
+    "digest": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1"
+  },
+  {
+    "id": "WA",
+    "op": "waiver",
+    "target": "V",
+    "check": "docs",
+    "reason": "Cập nhật hướng dẫn sau",
+    "receipt": "receipt-2",
+    "expires": 4102444800,
+    "follow_up": "DOC-1"
+  },
+  {
+    "id": "G",
+    "op": "gate",
+    "target": "V",
+    "evidence": [
+      "EV",
+      "WA"
+    ]
+  },
+  {
+    "id": "AP",
+    "op": "approve",
+    "target": "V",
+    "receipt": "receipt-3",
+    "expires": 4102444800
+  },
+  {
+    "id": "BL",
+    "op": "baseline",
+    "target": "V",
+    "approval": "AP",
+    "seal": "phase2-seal"
+  },
+  {
+    "id": "U",
+    "op": "usage",
+    "tokens": 1100,
+    "cost": 80,
+    "calls": 3,
+    "basis": "estimated"
+  },
+  {
+    "id": "UL",
+    "op": "unlock",
+    "target": "L"
+  },
+  {
+    "id": "M",
+    "op": "memory",
+    "target": "BL",
+    "summary": "FR-01 đã chốt",
+    "next_step": "Thiết kế"
+  },
+  {
+    "id": "MET",
+    "op": "metric",
+    "measure": "review_rounds",
+    "value": 2,
+    "unit": "round"
+  },
+  {
+    "id": "IM",
+    "op": "improvement",
+    "target": "MET",
+    "cause": "Thiếu ma trận quyền",
+    "proposal": "Thêm checklist",
+    "owner": "QA"
+  },
+  {
+    "id": "SV",
+    "op": "state",
+    "target": "W",
+    "status": "VERIFYING"
+  },
+  {
+    "id": "END",
+    "op": "state",
+    "target": "W",
+    "status": "COMPLETED"
+  }
+]

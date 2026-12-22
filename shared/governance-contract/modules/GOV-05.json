@@ -1,0 +1,60 @@
+{
+  "id": "GOV-05",
+  "name": "Approval Management",
+  "version": "1.0",
+  "responsibility": "Kiểm tra biên nhận người duyệt trên đúng bản. Thu hồi khi nội dung hoặc điều kiện duyệt thay đổi.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "receipt",
+    "expires"
+  ],
+  "outputs": [
+    "approve_ref"
+  ],
+  "operations": {
+    "approve": [
+      "target",
+      "receipt",
+      "expires"
+    ],
+    "revoke": [
+      "target",
+      "reason"
+    ]
+  },
+  "dependencies": [
+    "GOV-04"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "human",
+  "events": [
+    "approve.recorded",
+    "revoke.recorded"
+  ],
+  "hooks": [
+    "on_approval"
+  ],
+  "validation": "Kiểm tra biên nhận người duyệt trên đúng bản. Thu hồi khi nội dung hoặc điều kiện duyệt thay đổi.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "language": "vi",
+  "profile": "STANDARD",
+  "mode": "minimal",
+  "notifications": "standard",
+  "denied": [],
+  "limits": {}
+}

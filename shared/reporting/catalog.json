@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "types": {
+    "RPT-01": "Hoàn thành",
+    "RPT-02": "Yêu cầu chức năng và phi chức năng",
+    "RPT-03": "Quy tắc nghiệp vụ",
+    "RPT-04": "Tiêu chí nghiệm thu",
+    "RPT-05": "Nguyên tắc và chính sách",
+    "RPT-06": "Phạm vi",
+    "RPT-07": "Thay đổi và phiên bản",
+    "RPT-08": "Quyết định",
+    "RPT-09": "Giả định",
+    "RPT-10": "Kiểm chứng và bằng chứng",
+    "RPT-11": "Chất lượng và bảo mật",
+    "RPT-12": "Rủi ro và giới hạn",
+    "RPT-13": "Truy vết",
+    "RPT-14": "Tài nguyên",
+    "RPT-15": "Sai lệch và thiếu sót",
+    "RPT-16": "Nghiệm thu"
+  },
+  "mechanisms": {
+    "REP-01": "Generation",
+    "REP-02": "Aggregation",
+    "REP-03": "Rule matrix",
+    "REP-04": "Coverage",
+    "REP-05": "Deviations",
+    "REP-06": "Evidence",
+    "REP-07": "Versioning",
+    "REP-08": "Delta",
+    "REP-09": "Feedback",
+    "REP-10": "Acceptance",
+    "REP-11": "Rework and reverification",
+    "REP-12": "Adaptive depth"
+  },
+  "levels": [
+    "skill",
+    "task",
+    "execution",
+    "feature",
+    "phase",
+    "change",
+    "release",
+    "project"
+  ],
+  "depths": [
+    "REP-0",
+    "REP-1",
+    "REP-2",
+    "REP-3"
+  ],
+  "routes": {
+    "FIX": "sdlc-defect-resolution",
+    "CHANGE": "sdlc-change-request",
+    "VERIFY": "sdlc-spec-compliance",
+    "EXPLAIN": "sdlc-knowledge-management"
+  }
+}

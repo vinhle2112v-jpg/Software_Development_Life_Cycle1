@@ -1,0 +1,10 @@
+{
+  "readiness_report": {
+    "gates": null,
+    "conditions": null,
+    "blockers": null,
+    "accepted_risks": null,
+    "evidence": null,
+    "decision": null
+  }
+}

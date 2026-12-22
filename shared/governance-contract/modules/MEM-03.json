@@ -1,0 +1,55 @@
+{
+  "id": "MEM-03",
+  "name": "Project Memory",
+  "version": "1.0",
+  "responsibility": "Tóm tắt công việc còn lại theo scope. Nếu mâu thuẫn hãy đối chiếu sổ phase và bỏ bản nhớ cũ.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "summary",
+    "next_step"
+  ],
+  "outputs": [
+    "memory_ref"
+  ],
+  "operations": {
+    "memory": [
+      "target",
+      "summary",
+      "next_step"
+    ]
+  },
+  "dependencies": [
+    "MEM-02"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "memory.recorded"
+  ],
+  "hooks": [
+    "on_complete"
+  ],
+  "validation": "Tóm tắt công việc còn lại theo scope. Nếu mâu thuẫn hãy đối chiếu sổ phase và bỏ bản nhớ cũ.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

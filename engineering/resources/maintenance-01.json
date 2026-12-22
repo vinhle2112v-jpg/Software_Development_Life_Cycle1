@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "maintenance-01",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "quality",
+  "groups": [
+    "change"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Legacy inventory",
+  "source": "internal:packs/29.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đối chiếu module đang chạy, nguồn build, người phụ trách và vòng đời hỗ trợ.",
+  "decision": {
+    "when": "legacy migration",
+    "avoid": "Chốt khi thiếu nguồn đo unknownOwners",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Lập bản đồ hành vi hiện có, điểm phụ thuộc và phạm vi thay đổi nhỏ nhất có thể đảo ngược."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "unknownOwners"
+    ],
+    "steps": [
+      "Đối chiếu module đang chạy, nguồn build, người phụ trách và vòng đời hỗ trợ.",
+      "Lập bản đồ hành vi hiện có, điểm phụ thuộc và phạm vi thay đổi nhỏ nhất có thể đảo ngược."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai unknownOwners",
+    "checks": [
+      "unknownOwners bằng 0"
+    ],
+    "evidence": [
+      "Baseline cũ, diff hành vi, biên bản di chuyển và kiểm thử hồi quy"
+    ],
+    "outputs": [
+      "maintenance-01",
+      "measurement.unknownOwners"
+    ]
+  },
+  "references": [
+    "engineering/packs/maintenance.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

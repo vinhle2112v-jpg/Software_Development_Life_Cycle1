@@ -1,0 +1,214 @@
+{
+  "be-01": {
+    "action": "APPLY",
+    "reason": "HTTP & Protocols áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "headers": "application/json, no-store",
+      "bodyLimit": "8192 bytes",
+      "timeoutMs": "5000"
+    },
+    "test": "TEST-01"
+  },
+  "be-02": {
+    "action": "APPLY",
+    "reason": "API Engineering áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "style": "REST",
+      "contractVersion": "v1",
+      "operationId": "login",
+      "cursor": "Không phân trang",
+      "compatibility": "Giữ mã lỗi cũ"
+    },
+    "test": "TEST-02"
+  },
+  "be-21": {
+    "action": "APPLY",
+    "reason": "Application Security áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "trustBoundary": "Web đến dịch vụ",
+      "controls": "TLS và CSRF",
+      "secrets": "Kho bí mật",
+      "redaction": "Ẩn cookie và mật khẩu",
+      "incident": "Thu hồi phiên"
+    },
+    "test": "TEST-21"
+  },
+  "be-03": {
+    "action": "APPLY",
+    "reason": "Authentication áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "scheme": "Phiên server",
+      "issuer": "Auth",
+      "audience": "Web",
+      "idleExpiry": "30 phút",
+      "revocation": "Đăng xuất hoặc hết hạn"
+    },
+    "test": "TEST-03"
+  },
+  "be-04": {
+    "action": "APPLY",
+    "reason": "Authorization áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "principal": "Khách",
+      "actions": "Đăng nhập",
+      "resources": "Tài khoản hoạt động",
+      "tenant": "Đơn vị duy nhất",
+      "denyPolicy": "Từ chối mặc định"
+    },
+    "test": "TEST-04"
+  },
+  "be-05": {
+    "action": "APPLY",
+    "reason": "Input & Validation áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "schema": "email, password",
+      "limits": "254 và 256 ký tự",
+      "normalization": "Trim email",
+      "unknownFields": "Từ chối",
+      "errors": "422"
+    },
+    "test": "TEST-05"
+  },
+  "be-06": {
+    "action": "APPLY",
+    "reason": "Business Logic áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "invariant": "Chỉ cấp phiên khi hợp lệ",
+      "owner": "Auth",
+      "transitions": "Guest sang Authenticated",
+      "rejection": "401"
+    },
+    "test": "TEST-06"
+  },
+  "be-07": {
+    "action": "APPLY",
+    "reason": "Error Handling áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "taxonomy": "Đầu vào, từ chối, phụ thuộc",
+      "mapping": "422,401,503",
+      "retryable": "Không tự động",
+      "correlationId": "request ID"
+    },
+    "test": "TEST-07"
+  },
+  "be-08": {
+    "action": "APPLY",
+    "reason": "Rate Limit & Quota áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "key": "account",
+      "limit": "5",
+      "windowSeconds": "900",
+      "burst": "Không thêm",
+      "storage": "DB giao dịch",
+      "exceeded": "429"
+    },
+    "test": "TEST-08"
+  },
+  "be-09": {
+    "action": "EXCLUDE",
+    "reason": "Không tự động gửi lại thông tin đăng nhập. Form chặn submit trùng và không lưu yêu cầu để phát lại.",
+    "parameters": {
+      "exception": "Không tự động gửi lại thông tin đăng nhập. Form chặn submit trùng và không lưu yêu cầu để phát lại."
+    },
+    "test": "EXCLUDED"
+  },
+  "be-10": {
+    "action": "APPLY",
+    "reason": "Database Engineering áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "entities": "User,Session",
+      "accessPatterns": "Đọc bằng email, ghi phiên",
+      "constraints": "Email duy nhất",
+      "migration": "Không đổi schema",
+      "retention": "8 giờ"
+    },
+    "test": "TEST-10"
+  },
+  "be-11": {
+    "action": "APPLY",
+    "reason": "Query Optimization áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "queryShape": "Email chuẩn hóa",
+      "cardinality": "Một kết quả",
+      "index": "Unique email",
+      "pagination": "Không phân trang",
+      "batchSize": "1"
+    },
+    "test": "TEST-11"
+  },
+  "be-12": {
+    "action": "APPLY",
+    "reason": "Transactions áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "boundary": "Tạo phiên và cập nhật trạng thái",
+      "isolation": "Read committed và khóa dòng",
+      "lockOrder": "User rồi Session",
+      "retry": "Đối soát trước",
+      "rollback": "Hủy cả hai thay đổi"
+    },
+    "test": "TEST-12"
+  },
+  "be-13": {
+    "action": "APPLY",
+    "reason": "Connection Management áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "poolMax": "8",
+      "replicas": "1",
+      "acquireTimeout": "200 ms",
+      "idleTimeout": "30 s",
+      "reserve": "2 kết nối"
+    },
+    "test": "TEST-13"
+  },
+  "be-19": {
+    "action": "APPLY",
+    "reason": "Resilience áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "deadline": "5 s",
+      "attempts": "1",
+      "backoff": "Không lặp",
+      "isolation": "Pool riêng",
+      "fallback": "503"
+    },
+    "test": "TEST-19"
+  },
+  "be-22": {
+    "action": "APPLY",
+    "reason": "Observability áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "sli": "p95",
+      "labels": "Mã kết quả",
+      "correlation": "Request ID",
+      "alert": "5xx trên 1% trong 5 phút",
+      "retention": "30 ngày"
+    },
+    "test": "TEST-22"
+  },
+  "be-23": {
+    "action": "APPLY",
+    "reason": "Application Architecture áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "boundary": "Module Auth",
+      "dependencies": "Kho phiên",
+      "ownership": "Auth",
+      "deployment": "Cùng ứng dụng",
+      "migration": "Cùng schema"
+    },
+    "test": "TEST-23"
+  },
+  "be-24": {
+    "action": "APPLY",
+    "reason": "Production Readiness áp dụng cho API đăng nhập mẫu",
+    "parameters": {
+      "readiness": "Kết nối DB",
+      "liveness": "Tiến trình hoạt động",
+      "drain": "30 s",
+      "rollout": "Staging",
+      "stop": "Lỗi trên 1%",
+      "rollback": "Khôi phục bản dựng qua CI"
+    },
+    "test": "TEST-24"
+  }
+}

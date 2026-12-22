@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "testing-07",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "quality",
+  "groups": [
+    "verification"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Flaky tests",
+  "source": "internal:packs/19.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Giữ kết quả lần chạy đầu, đo tỷ lệ không ổn định theo 10.000 lượt và giao chủ xử lý.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi thiếu nguồn đo flakyBps",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Phân tầng theo rủi ro và mức cô lập, chốt điều kiện đạt trước khi viết test."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "flakyBps"
+    ],
+    "steps": [
+      "Giữ kết quả lần chạy đầu, đo tỷ lệ không ổn định theo 10.000 lượt và giao chủ xử lý.",
+      "Phân tầng theo rủi ro và mức cô lập, chốt điều kiện đạt trước khi viết test."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai flakyBps",
+    "checks": [
+      "flakyBps không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Ma trận requirement–test, kết quả CI và bộ dữ liệu giả"
+    ],
+    "outputs": [
+      "testing-07",
+      "measurement.flakyBps"
+    ]
+  },
+  "references": [
+    "engineering/packs/testing.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

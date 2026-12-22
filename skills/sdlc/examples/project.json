@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "id": "TRIP",
+  "scope": "TRIP-01",
+  "environment": "sandbox",
+  "revision": "r1",
+  "kind": "new",
+  "profile": "STANDARD",
+  "risk": "LIGHTWEIGHT",
+  "baselines": {},
+  "observations": []
+}

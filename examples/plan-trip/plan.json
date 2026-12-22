@@ -1,0 +1,377 @@
+{
+  "contract_version": "1.0",
+  "version": "1.0.0",
+  "workspace_revision": "demo-commit",
+  "binding": {},
+  "approvers": [
+    "demo-owner"
+  ],
+  "slots": 2,
+  "token_limit": 40000,
+  "profiles": [
+    {
+      "id": "backend",
+      "capabilities": [
+        "backend"
+      ],
+      "permissions": [
+        "edit",
+        "test"
+      ]
+    },
+    {
+      "id": "frontend",
+      "capabilities": [
+        "frontend"
+      ],
+      "permissions": [
+        "edit",
+        "test"
+      ]
+    },
+    {
+      "id": "qa",
+      "capabilities": [
+        "qa"
+      ],
+      "permissions": [
+        "edit",
+        "test"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "US-01",
+      "epic": "Chi phí",
+      "feature": "Sửa chi phí",
+      "outcome": "Sửa đúng quyền",
+      "token_limit": 38000
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M1",
+      "exit": "API và UI đáp ứng contract",
+      "token_limit": 25000
+    },
+    {
+      "id": "M2",
+      "exit": "Kiểm tra tích hợp đạt",
+      "token_limit": 13000
+    }
+  ],
+  "tasks": [
+    {
+      "contract_version": "1.0",
+      "id": "T01",
+      "title": "Kiểm tra quyền sửa tại service",
+      "objective": "Kiểm tra quyền sửa tại service",
+      "type": "implementation",
+      "priority": "P1",
+      "priority_reason": "Bảo vệ quyền sửa",
+      "story": "US-01",
+      "milestone": "M1",
+      "size": "S",
+      "risk": "high",
+      "confidence": "medium",
+      "minutes": 20,
+      "include": [
+        "Kiểm tra quyền sửa tại service"
+      ],
+      "exclude": [
+        "Đổi mô hình quyền"
+      ],
+      "outputs": [
+        "src/ExpenseService.cs",
+        "tests/Allowed.cs"
+      ],
+      "read": [
+        "src/Expense.cs"
+      ],
+      "write": [
+        "src/ExpenseService.cs",
+        "tests/Allowed.cs"
+      ],
+      "constraints": [
+        "Chỉ người tạo khi nhóm mở và khoản chưa khóa"
+      ],
+      "profile": "backend",
+      "capabilities": [
+        "backend"
+      ],
+      "permissions": [
+        "edit",
+        "test"
+      ],
+      "dependencies_reason": "Theo contract đã duyệt",
+      "depends_on": [],
+      "prefers": [],
+      "resources": [],
+      "refs": [
+        "FR-01",
+        "BRL-01",
+        "SEC-01",
+        "AC-01",
+        "R-01"
+      ],
+      "artifacts": [
+        "SYS-01",
+        "SEC-D-01",
+        "API-01",
+        "ADR-D-01"
+      ],
+      "conditions": [],
+      "actions": [
+        "approved_implementation",
+        "local_test"
+      ],
+      "optional_context": [
+        "Lịch sử ADR liên quan"
+      ],
+      "estimate_tokens": [
+        4000,
+        8000,
+        11000
+      ],
+      "budget": {
+        "input": 9000,
+        "output": 1500,
+        "review": 1000,
+        "retry": 500,
+        "tool_calls": 16
+      },
+      "ready": [
+        "Đúng baseline và môi trường test"
+      ],
+      "done": [
+        "Xác minh đạt, kiểm tra diff và review độc lập"
+      ],
+      "escalate": [
+        "Thay đổi quyền hoặc giới hạn"
+      ],
+      "verification": [
+        {
+          "id": "V01",
+          "case": "TD-AC-01",
+          "method": "functional",
+          "expected": "Số tiền mới xuất hiện khi đọc lại",
+          "evidence": "Test report"
+        }
+      ],
+      "checkpoint": {
+        "trigger": "Trước bàn giao hoặc khi gián đoạn",
+        "rollback": "Hoàn tác riêng thay đổi của task sau khi kiểm tra diff",
+        "recovery": "Đối chiếu revision và chạy lại test liên quan"
+      }
+    },
+    {
+      "contract_version": "1.0",
+      "id": "T02",
+      "title": "Chặn thao tác sai quyền trên form và xử lý phản hồi từ chối",
+      "objective": "Chặn thao tác sai quyền trên form và xử lý phản hồi từ chối",
+      "type": "implementation",
+      "priority": "P1",
+      "priority_reason": "Bảo vệ quyền sửa",
+      "story": "US-01",
+      "milestone": "M1",
+      "size": "S",
+      "risk": "high",
+      "confidence": "medium",
+      "minutes": 40,
+      "include": [
+        "Chặn thao tác sai quyền trên form và xử lý phản hồi từ chối"
+      ],
+      "exclude": [
+        "Đổi mô hình quyền"
+      ],
+      "outputs": [
+        "ui/ExpenseForm.tsx",
+        "tests/Denied.ts"
+      ],
+      "read": [
+        "src/Expense.cs"
+      ],
+      "write": [
+        "ui/ExpenseForm.tsx",
+        "tests/Denied.ts"
+      ],
+      "constraints": [
+        "Chỉ người tạo khi nhóm mở và khoản chưa khóa"
+      ],
+      "profile": "frontend",
+      "capabilities": [
+        "frontend"
+      ],
+      "permissions": [
+        "edit",
+        "test"
+      ],
+      "dependencies_reason": "Theo contract đã duyệt",
+      "depends_on": [],
+      "prefers": [],
+      "resources": [],
+      "refs": [
+        "FR-01",
+        "SCN-01",
+        "AC-02",
+        "SEC-01"
+      ],
+      "artifacts": [
+        "UX-01",
+        "API-01"
+      ],
+      "conditions": [],
+      "actions": [
+        "approved_implementation",
+        "local_test"
+      ],
+      "optional_context": [
+        "Lịch sử ADR liên quan"
+      ],
+      "estimate_tokens": [
+        4000,
+        8000,
+        11000
+      ],
+      "budget": {
+        "input": 9000,
+        "output": 1500,
+        "review": 1000,
+        "retry": 500,
+        "tool_calls": 16
+      },
+      "ready": [
+        "Đúng baseline và môi trường test"
+      ],
+      "done": [
+        "Xác minh đạt, kiểm tra diff và review độc lập"
+      ],
+      "escalate": [
+        "Thay đổi quyền hoặc giới hạn"
+      ],
+      "verification": [
+        {
+          "id": "V02",
+          "case": "TD-AC-02",
+          "method": "authorization",
+          "expected": "Từ chối và giữ nguyên dữ liệu",
+          "evidence": "Test report"
+        }
+      ],
+      "checkpoint": {
+        "trigger": "Trước bàn giao hoặc khi gián đoạn",
+        "rollback": "Hoàn tác riêng thay đổi của task sau khi kiểm tra diff",
+        "recovery": "Đối chiếu revision và chạy lại test liên quan"
+      }
+    },
+    {
+      "contract_version": "1.0",
+      "id": "T03",
+      "title": "Kiểm thử liên thông nhóm đã đóng hoặc khoản đã khóa",
+      "objective": "Kiểm thử liên thông nhóm đã đóng hoặc khoản đã khóa",
+      "type": "implementation",
+      "priority": "P1",
+      "priority_reason": "Bảo vệ quyền sửa",
+      "story": "US-01",
+      "milestone": "M2",
+      "size": "S",
+      "risk": "high",
+      "confidence": "medium",
+      "minutes": 60,
+      "include": [
+        "Kiểm thử liên thông nhóm đã đóng hoặc khoản đã khóa"
+      ],
+      "exclude": [
+        "Đổi mô hình quyền"
+      ],
+      "outputs": [
+        "tests/Locked.cs"
+      ],
+      "read": [
+        "src/Expense.cs"
+      ],
+      "write": [
+        "tests/Locked.cs"
+      ],
+      "constraints": [
+        "Chỉ người tạo khi nhóm mở và khoản chưa khóa"
+      ],
+      "profile": "qa",
+      "capabilities": [
+        "qa"
+      ],
+      "permissions": [
+        "edit",
+        "test"
+      ],
+      "dependencies_reason": "Kiểm tra sau khi cả API và UI sẵn sàng",
+      "depends_on": [
+        "T01",
+        "T02"
+      ],
+      "prefers": [],
+      "resources": [
+        "fixture:trip"
+      ],
+      "refs": [
+        "AC-03",
+        "SEC-01",
+        "BRL-01",
+        "R-01"
+      ],
+      "artifacts": [
+        "TD-01",
+        "SEC-D-01"
+      ],
+      "conditions": [
+        "C-01"
+      ],
+      "actions": [
+        "approved_implementation",
+        "local_test"
+      ],
+      "optional_context": [
+        "Lịch sử ADR liên quan"
+      ],
+      "estimate_tokens": [
+        4000,
+        8000,
+        11000
+      ],
+      "budget": {
+        "input": 9000,
+        "output": 1500,
+        "review": 1000,
+        "retry": 500,
+        "tool_calls": 16
+      },
+      "ready": [
+        "Đúng baseline và môi trường test"
+      ],
+      "done": [
+        "Xác minh đạt, kiểm tra diff và review độc lập"
+      ],
+      "escalate": [
+        "Thay đổi quyền hoặc giới hạn"
+      ],
+      "verification": [
+        {
+          "id": "V03",
+          "case": "TD-AC-03",
+          "method": "negative",
+          "expected": "Từ chối và giữ nguyên dữ liệu",
+          "evidence": "Test report"
+        }
+      ],
+      "checkpoint": {
+        "trigger": "Trước bàn giao hoặc khi gián đoạn",
+        "rollback": "Hoàn tác riêng thay đổi của task sau khi kiểm tra diff",
+        "recovery": "Đối chiếu revision và chạy lại test liên quan"
+      }
+    }
+  ],
+  "closed_conditions": {},
+  "blockers": [],
+  "history": []
+}

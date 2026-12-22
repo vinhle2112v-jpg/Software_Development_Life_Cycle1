@@ -1,0 +1,61 @@
+{
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "action": {
+        "type": "string",
+        "enum": [
+          "APPLY",
+          "EXCLUDE"
+        ]
+      },
+      "owner": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      },
+      "reason": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      },
+      "metric": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      },
+      "test": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      },
+      "task": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      },
+      "requirement": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 1000000000000
+      }
+    },
+    "required": [
+      "action",
+      "owner",
+      "reason",
+      "metric",
+      "test",
+      "task",
+      "requirement",
+      "limit"
+    ],
+    "additionalProperties": false
+  }
+}

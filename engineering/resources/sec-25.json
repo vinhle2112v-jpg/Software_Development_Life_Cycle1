@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-25",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Classification & Handling",
+  "source": "internal:security/17.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Phân loại tài sản D0 công khai đến D4 hạn chế đặc biệt, ghi người sở hữu và nơi lưu.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-25",
+    "options": [
+      "Nhãn từng trường",
+      "Nhãn cao nhất của tập"
+    ],
+    "tradeoff": "Phân loại tài sản D0 công khai đến D4 hạn chế đặc biệt, ghi người sở hữu và nơi lưu."
+  },
+  "practice": {
+    "inputs": [
+      "SC-02",
+      "risk"
+    ],
+    "steps": [
+      "Phân loại tài sản D0 công khai đến D4 hạn chế đặc biệt, ghi người sở hữu và nơi lưu.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-25",
+    "checks": [
+      "Đối chiếu trường nhạy cảm với bản sao, log và export"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-25",
+      "verification.sec-25"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-25.md",
+    "engineering/security/contracts/asset.schema.json"
+  ]
+}

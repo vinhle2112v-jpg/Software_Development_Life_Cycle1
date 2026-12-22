@@ -1,0 +1,11 @@
+{
+  "version": "1.1",
+  "name": "claude-code",
+  "identity": "UNVERIFIED",
+  "verified": false,
+  "actions": [],
+  "tools": [],
+  "capabilities": [],
+  "external": false,
+  "session": "UNVERIFIED"
+}

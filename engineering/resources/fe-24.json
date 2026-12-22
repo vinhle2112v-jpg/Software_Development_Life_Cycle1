@@ -1,0 +1,70 @@
+{
+  "contract": "1.0",
+  "id": "fe-24",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "fe-07"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Progressive Web Apps",
+  "source": "internal:frontend/15.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Progressive Web Apps · Tác vụ nào vẫn phải hoạt động khi không kết nối?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @pwa @offline",
+    "avoid": "Lưu request xác thực để gửi lại tự động",
+    "options": [
+      "Trang dự phòng chỉ đọc",
+      "Ghi offline khi có chính sách đồng bộ và xung đột"
+    ],
+    "tradeoff": "Trang dự phòng chỉ đọc · Ghi offline khi có chính sách đồng bộ và xung đột"
+  },
+  "practice": {
+    "inputs": [
+      "manifest",
+      "scope",
+      "offline",
+      "update",
+      "sync"
+    ],
+    "steps": [
+      "Tác vụ nào vẫn phải hoạt động khi không kết nối?",
+      "Giới hạn scope service worker, version cache, kiểm tra cập nhật và quy tắc phát lại. Có lối dùng khi không hỗ trợ cài đặt."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-24",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Lưu request xác thực để gửi lại tự động",
+    "checks": [
+      "Thử mất mạng từ lần tải thứ hai, thay tài khoản và nâng phiên bản khi có hai tab"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-24",
+      "verification.fe-24"
+    ]
+  },
+  "references": [
+    "https://web.dev/learn/pwa/",
+    "engineering/frontend/fe-24.md",
+    "topic-digest:5b230a31935102ffd887496432408fbfbcc424b696022d5962f449a3aab1ee27"
+  ]
+}

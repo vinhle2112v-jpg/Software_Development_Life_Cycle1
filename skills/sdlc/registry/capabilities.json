@@ -1,0 +1,794 @@
+{
+  "acceptance": [
+    "sdlc-acceptance"
+  ],
+  "sdlc-acceptance.acceptance": [
+    "sdlc-acceptance"
+  ],
+  "adaptive-maintenance": [
+    "sdlc-adaptive-maintenance"
+  ],
+  "sdlc-adaptive-maintenance.adaptation_report": [
+    "sdlc-adaptive-maintenance"
+  ],
+  "agent-assignment": [
+    "sdlc-agent-assignment"
+  ],
+  "sdlc-agent-assignment.assignments": [
+    "sdlc-agent-assignment"
+  ],
+  "sdlc-agent-assignment.reservations": [
+    "sdlc-agent-assignment"
+  ],
+  "api-design": [
+    "sdlc-api-design"
+  ],
+  "sdlc-api-design.api_contracts": [
+    "sdlc-api-design"
+  ],
+  "architecture": [
+    "sdlc-architecture"
+  ],
+  "sdlc-architecture.architecture": [
+    "sdlc-architecture"
+  ],
+  "architecture-decision": [
+    "sdlc-architecture-decision"
+  ],
+  "sdlc-architecture-decision.architecture_decisions": [
+    "sdlc-architecture-decision"
+  ],
+  "backlog-management": [
+    "sdlc-backlog-management"
+  ],
+  "sdlc-backlog-management.backlog_item": [
+    "sdlc-backlog-management"
+  ],
+  "business-rules": [
+    "sdlc-business-rules"
+  ],
+  "sdlc-business-rules.rules": [
+    "sdlc-business-rules"
+  ],
+  "change-approval": [
+    "sdlc-change-approval"
+  ],
+  "sdlc-change-approval.change_decision": [
+    "sdlc-change-approval"
+  ],
+  "change-classification": [
+    "sdlc-change-classification"
+  ],
+  "sdlc-change-classification.routing_decision": [
+    "sdlc-change-classification"
+  ],
+  "change-closure": [
+    "sdlc-change-closure"
+  ],
+  "sdlc-change-closure.change_baseline": [
+    "sdlc-change-closure"
+  ],
+  "change-impact-analysis": [
+    "sdlc-change-impact-analysis"
+  ],
+  "sdlc-change-impact-analysis.change_impact": [
+    "sdlc-change-impact-analysis"
+  ],
+  "change-orchestration": [
+    "sdlc-change-orchestration"
+  ],
+  "sdlc-change-orchestration.change_execution": [
+    "sdlc-change-orchestration"
+  ],
+  "change-request": [
+    "sdlc-change-request"
+  ],
+  "sdlc-change-request.change_request": [
+    "sdlc-change-request"
+  ],
+  "change-tracking": [
+    "sdlc-change-tracking"
+  ],
+  "sdlc-change-tracking.change_set": [
+    "sdlc-change-tracking"
+  ],
+  "change-verification": [
+    "sdlc-change-verification"
+  ],
+  "sdlc-change-verification.outcome_assessment": [
+    "sdlc-change-verification"
+  ],
+  "checkpoint-planning": [
+    "sdlc-checkpoint-planning"
+  ],
+  "sdlc-checkpoint-planning.checkpoints": [
+    "sdlc-checkpoint-planning"
+  ],
+  "clarification": [
+    "sdlc-clarification"
+  ],
+  "sdlc-clarification.decisions": [
+    "sdlc-clarification"
+  ],
+  "sdlc-clarification.questions": [
+    "sdlc-clarification"
+  ],
+  "code-review": [
+    "sdlc-code-review"
+  ],
+  "sdlc-code-review.review": [
+    "sdlc-code-review"
+  ],
+  "codebase-analysis": [
+    "sdlc-codebase-analysis"
+  ],
+  "sdlc-codebase-analysis.codebase_map": [
+    "sdlc-codebase-analysis"
+  ],
+  "coding": [
+    "sdlc-coding"
+  ],
+  "sdlc-coding.implementation_record": [
+    "sdlc-coding"
+  ],
+  "component-design": [
+    "sdlc-component-design"
+  ],
+  "sdlc-component-design.components": [
+    "sdlc-component-design"
+  ],
+  "configuration-management": [
+    "sdlc-configuration-management"
+  ],
+  "sdlc-configuration-management.configuration_manifest": [
+    "sdlc-configuration-management"
+  ],
+  "context-planning": [
+    "sdlc-context-planning"
+  ],
+  "sdlc-context-planning.context_packages": [
+    "sdlc-context-planning"
+  ],
+  "data-design": [
+    "sdlc-data-design"
+  ],
+  "sdlc-data-design.data_model": [
+    "sdlc-data-design"
+  ],
+  "debugging": [
+    "sdlc-debugging"
+  ],
+  "sdlc-debugging.diagnosis": [
+    "sdlc-debugging"
+  ],
+  "defect-resolution": [
+    "sdlc-defect-resolution"
+  ],
+  "sdlc-defect-resolution.resolution": [
+    "sdlc-defect-resolution"
+  ],
+  "definition": [
+    "sdlc-definition"
+  ],
+  "sdlc-definition.dossier": [
+    "sdlc-definition"
+  ],
+  "sdlc-definition.spec": [
+    "sdlc-definition"
+  ],
+  "sdlc-definition.review": [
+    "sdlc-definition"
+  ],
+  "sdlc-definition.approval": [
+    "sdlc-definition"
+  ],
+  "dependency-lifecycle": [
+    "sdlc-dependency-lifecycle"
+  ],
+  "sdlc-dependency-lifecycle.dependency_assessment": [
+    "sdlc-dependency-lifecycle"
+  ],
+  "dependency-planning": [
+    "sdlc-dependency-planning"
+  ],
+  "sdlc-dependency-planning.dependency_graph": [
+    "sdlc-dependency-planning"
+  ],
+  "deployment": [
+    "sdlc-deployment"
+  ],
+  "sdlc-deployment.deployment_record": [
+    "sdlc-deployment"
+  ],
+  "deployment-rehearsal": [
+    "sdlc-deployment-rehearsal"
+  ],
+  "sdlc-deployment-rehearsal.rehearsal_report": [
+    "sdlc-deployment-rehearsal"
+  ],
+  "deployment-verification": [
+    "sdlc-deployment-verification"
+  ],
+  "sdlc-deployment-verification.deployment_verification": [
+    "sdlc-deployment-verification"
+  ],
+  "deprecation": [
+    "sdlc-deprecation"
+  ],
+  "sdlc-deprecation.deprecation_plan": [
+    "sdlc-deprecation"
+  ],
+  "design": [
+    "sdlc-design"
+  ],
+  "sdlc-design.design": [
+    "sdlc-design"
+  ],
+  "sdlc-design.design_baseline": [
+    "sdlc-design"
+  ],
+  "design-approval": [
+    "sdlc-design-approval"
+  ],
+  "sdlc-design-approval.design_baseline": [
+    "sdlc-design-approval"
+  ],
+  "design-review": [
+    "sdlc-design-review"
+  ],
+  "sdlc-design-review.design_review": [
+    "sdlc-design-review"
+  ],
+  "discovery": [
+    "sdlc-discovery"
+  ],
+  "sdlc-discovery.discovery": [
+    "sdlc-discovery"
+  ],
+  "sdlc-discovery.open_questions": [
+    "sdlc-discovery"
+  ],
+  "domain-modeling": [
+    "sdlc-domain-modeling"
+  ],
+  "sdlc-domain-modeling.domain": [
+    "sdlc-domain-modeling"
+  ],
+  "environment-management": [
+    "sdlc-environment-management"
+  ],
+  "sdlc-environment-management.environment_snapshot": [
+    "sdlc-environment-management"
+  ],
+  "environment-readiness": [
+    "sdlc-environment-readiness"
+  ],
+  "sdlc-environment-readiness.environment_report": [
+    "sdlc-environment-readiness"
+  ],
+  "estimation": [
+    "sdlc-estimation"
+  ],
+  "sdlc-estimation.estimates": [
+    "sdlc-estimation"
+  ],
+  "sdlc-estimation.budgets": [
+    "sdlc-estimation"
+  ],
+  "execution-planning": [
+    "sdlc-execution-planning"
+  ],
+  "sdlc-execution-planning.schedule": [
+    "sdlc-execution-planning"
+  ],
+  "feasibility": [
+    "sdlc-feasibility"
+  ],
+  "sdlc-feasibility.options": [
+    "sdlc-feasibility"
+  ],
+  "sdlc-feasibility.feasibility": [
+    "sdlc-feasibility"
+  ],
+  "sdlc-feasibility.blockers": [
+    "sdlc-feasibility"
+  ],
+  "feedback-management": [
+    "sdlc-feedback-management"
+  ],
+  "sdlc-feedback-management.feedback_record": [
+    "sdlc-feedback-management"
+  ],
+  "handoff": [
+    "sdlc-handoff"
+  ],
+  "sdlc-handoff.handoff": [
+    "sdlc-handoff"
+  ],
+  "sdlc-handoff.assessment": [
+    "sdlc-handoff"
+  ],
+  "hotfix-management": [
+    "sdlc-hotfix-management"
+  ],
+  "sdlc-hotfix-management.hotfix_plan": [
+    "sdlc-hotfix-management"
+  ],
+  "implementation": [
+    "sdlc-implementation"
+  ],
+  "sdlc-implementation.implementation_run": [
+    "sdlc-implementation"
+  ],
+  "implementation-approval": [
+    "sdlc-implementation-approval"
+  ],
+  "sdlc-implementation-approval.implementation_baseline": [
+    "sdlc-implementation-approval"
+  ],
+  "implementation-documentation": [
+    "sdlc-implementation-documentation"
+  ],
+  "sdlc-implementation-documentation.documentation": [
+    "sdlc-implementation-documentation"
+  ],
+  "inception": [
+    "sdlc-inception"
+  ],
+  "sdlc-inception.phase_one": [
+    "sdlc-inception"
+  ],
+  "sdlc-inception.handoff": [
+    "sdlc-inception"
+  ],
+  "incident-management": [
+    "sdlc-incident-management"
+  ],
+  "sdlc-incident-management.incident_record": [
+    "sdlc-incident-management"
+  ],
+  "infrastructure-design": [
+    "sdlc-infrastructure-design"
+  ],
+  "sdlc-infrastructure-design.infrastructure": [
+    "sdlc-infrastructure-design"
+  ],
+  "integration": [
+    "sdlc-integration"
+  ],
+  "sdlc-integration.integration_report": [
+    "sdlc-integration"
+  ],
+  "integration-design": [
+    "sdlc-integration-design"
+  ],
+  "sdlc-integration-design.integrations": [
+    "sdlc-integration-design"
+  ],
+  "issue-triage": [
+    "sdlc-issue-triage"
+  ],
+  "sdlc-issue-triage.triage_result": [
+    "sdlc-issue-triage"
+  ],
+  "knowledge-management": [
+    "sdlc-knowledge-management"
+  ],
+  "sdlc-knowledge-management.knowledge_record": [
+    "sdlc-knowledge-management"
+  ],
+  "logic-design": [
+    "sdlc-logic-design"
+  ],
+  "sdlc-logic-design.algorithms": [
+    "sdlc-logic-design"
+  ],
+  "maintenance": [
+    "sdlc-maintenance"
+  ],
+  "sdlc-maintenance.maintenance_run": [
+    "sdlc-maintenance"
+  ],
+  "maintenance-analysis": [
+    "sdlc-maintenance-analysis"
+  ],
+  "sdlc-maintenance-analysis.maintenance_assessment": [
+    "sdlc-maintenance-analysis"
+  ],
+  "maintenance-planning": [
+    "sdlc-maintenance-planning"
+  ],
+  "sdlc-maintenance-planning.maintenance_plan": [
+    "sdlc-maintenance-planning"
+  ],
+  "migration-management": [
+    "sdlc-migration-management"
+  ],
+  "sdlc-migration-management.migration_report": [
+    "sdlc-migration-management"
+  ],
+  "nfr": [
+    "sdlc-nfr"
+  ],
+  "sdlc-nfr.nfr": [
+    "sdlc-nfr"
+  ],
+  "observability": [
+    "sdlc-observability"
+  ],
+  "sdlc-observability.observability_plan": [
+    "sdlc-observability"
+  ],
+  "operational-handoff": [
+    "sdlc-operational-handoff"
+  ],
+  "sdlc-operational-handoff.operational_handoff": [
+    "sdlc-operational-handoff"
+  ],
+  "performance-optimization": [
+    "sdlc-performance-optimization"
+  ],
+  "sdlc-performance-optimization.optimization_report": [
+    "sdlc-performance-optimization"
+  ],
+  "pipeline-management": [
+    "sdlc-pipeline-management"
+  ],
+  "sdlc-pipeline-management.pipeline_report": [
+    "sdlc-pipeline-management"
+  ],
+  "plan-approval": [
+    "sdlc-plan-approval"
+  ],
+  "sdlc-plan-approval.plan_baseline": [
+    "sdlc-plan-approval"
+  ],
+  "plan-review": [
+    "sdlc-plan-review"
+  ],
+  "sdlc-plan-review.plan_review": [
+    "sdlc-plan-review"
+  ],
+  "planning": [
+    "sdlc-planning"
+  ],
+  "sdlc-planning.plan": [
+    "sdlc-planning"
+  ],
+  "sdlc-planning.task_registry": [
+    "sdlc-planning"
+  ],
+  "sdlc-planning.plan_baseline": [
+    "sdlc-planning"
+  ],
+  "planning-analysis": [
+    "sdlc-planning-analysis"
+  ],
+  "sdlc-planning-analysis.planning_context": [
+    "sdlc-planning-analysis"
+  ],
+  "postmortem": [
+    "sdlc-postmortem"
+  ],
+  "sdlc-postmortem.postmortem": [
+    "sdlc-postmortem"
+  ],
+  "preventive-maintenance": [
+    "sdlc-preventive-maintenance"
+  ],
+  "sdlc-preventive-maintenance.maintenance_schedule": [
+    "sdlc-preventive-maintenance"
+  ],
+  "prioritization": [
+    "sdlc-prioritization"
+  ],
+  "sdlc-prioritization.priorities": [
+    "sdlc-prioritization"
+  ],
+  "problem-management": [
+    "sdlc-problem-management"
+  ],
+  "sdlc-problem-management.problem_record": [
+    "sdlc-problem-management"
+  ],
+  "product-improvement": [
+    "sdlc-product-improvement"
+  ],
+  "sdlc-product-improvement.improvement_proposal": [
+    "sdlc-product-improvement"
+  ],
+  "production-monitoring": [
+    "sdlc-production-monitoring"
+  ],
+  "sdlc-production-monitoring.monitoring_summary": [
+    "sdlc-production-monitoring"
+  ],
+  "quality-verification": [
+    "sdlc-quality-verification"
+  ],
+  "sdlc-quality-verification.quality_report": [
+    "sdlc-quality-verification"
+  ],
+  "recovery-planning": [
+    "sdlc-recovery-planning"
+  ],
+  "sdlc-recovery-planning.recovery_plan": [
+    "sdlc-recovery-planning"
+  ],
+  "refactoring": [
+    "sdlc-refactoring"
+  ],
+  "sdlc-refactoring.refactor_record": [
+    "sdlc-refactoring"
+  ],
+  "regression-testing": [
+    "sdlc-regression-testing"
+  ],
+  "sdlc-regression-testing.regression_report": [
+    "sdlc-regression-testing"
+  ],
+  "release": [
+    "sdlc-release"
+  ],
+  "sdlc-release.release_run": [
+    "sdlc-release"
+  ],
+  "release-approval": [
+    "sdlc-release-approval"
+  ],
+  "sdlc-release-approval.release_authorization": [
+    "sdlc-release-approval"
+  ],
+  "release-closure": [
+    "sdlc-release-closure"
+  ],
+  "sdlc-release-closure.release_baseline": [
+    "sdlc-release-closure"
+  ],
+  "release-documentation": [
+    "sdlc-release-documentation"
+  ],
+  "sdlc-release-documentation.release_docs": [
+    "sdlc-release-documentation"
+  ],
+  "release-impact-analysis": [
+    "sdlc-release-impact-analysis"
+  ],
+  "sdlc-release-impact-analysis.release_impact": [
+    "sdlc-release-impact-analysis"
+  ],
+  "release-intake": [
+    "sdlc-release-intake"
+  ],
+  "sdlc-release-intake.release_intake": [
+    "sdlc-release-intake"
+  ],
+  "release-packaging": [
+    "sdlc-release-packaging"
+  ],
+  "sdlc-release-packaging.release_manifest": [
+    "sdlc-release-packaging"
+  ],
+  "release-planning": [
+    "sdlc-release-planning"
+  ],
+  "sdlc-release-planning.release_plan": [
+    "sdlc-release-planning"
+  ],
+  "release-readiness": [
+    "sdlc-release-readiness"
+  ],
+  "sdlc-release-readiness.readiness_report": [
+    "sdlc-release-readiness"
+  ],
+  "reliability-design": [
+    "sdlc-reliability-design"
+  ],
+  "sdlc-reliability-design.reliability": [
+    "sdlc-reliability-design"
+  ],
+  "replanning": [
+    "sdlc-replanning"
+  ],
+  "sdlc-replanning.plan_delta": [
+    "sdlc-replanning"
+  ],
+  "requirements": [
+    "sdlc-requirements"
+  ],
+  "sdlc-requirements.requirements": [
+    "sdlc-requirements"
+  ],
+  "research": [
+    "sdlc-research"
+  ],
+  "sdlc-research.research": [
+    "sdlc-research"
+  ],
+  "sdlc-research.findings": [
+    "sdlc-research"
+  ],
+  "sdlc-research.blockers": [
+    "sdlc-research"
+  ],
+  "risk": [
+    "sdlc-risk"
+  ],
+  "sdlc-risk.risks": [
+    "sdlc-risk"
+  ],
+  "sdlc-risk.conditions": [
+    "sdlc-risk"
+  ],
+  "rollback": [
+    "sdlc-rollback"
+  ],
+  "sdlc-rollback.rollback_record": [
+    "sdlc-rollback"
+  ],
+  "rollout-management": [
+    "sdlc-rollout-management"
+  ],
+  "sdlc-rollout-management.rollout_record": [
+    "sdlc-rollout-management"
+  ],
+  "scenarios": [
+    "sdlc-scenarios"
+  ],
+  "sdlc-scenarios.scenarios": [
+    "sdlc-scenarios"
+  ],
+  "security-design": [
+    "sdlc-security-design"
+  ],
+  "sdlc-security-design.security_controls": [
+    "sdlc-security-design"
+  ],
+  "security-verification": [
+    "sdlc-security-verification"
+  ],
+  "sdlc-security-verification.security_report": [
+    "sdlc-security-verification"
+  ],
+  "service-recovery": [
+    "sdlc-service-recovery"
+  ],
+  "sdlc-service-recovery.recovery_record": [
+    "sdlc-service-recovery"
+  ],
+  "spec-approval": [
+    "sdlc-spec-approval"
+  ],
+  "sdlc-spec-approval.approval": [
+    "sdlc-spec-approval"
+  ],
+  "sdlc-spec-approval.baseline": [
+    "sdlc-spec-approval"
+  ],
+  "spec-compliance": [
+    "sdlc-spec-compliance"
+  ],
+  "sdlc-spec-compliance.compliance_report": [
+    "sdlc-spec-compliance"
+  ],
+  "spec-review": [
+    "sdlc-spec-review"
+  ],
+  "sdlc-spec-review.review": [
+    "sdlc-spec-review"
+  ],
+  "sdlc-spec-review.findings": [
+    "sdlc-spec-review"
+  ],
+  "specification": [
+    "sdlc-specification"
+  ],
+  "sdlc-specification.spec": [
+    "sdlc-specification"
+  ],
+  "sdlc-specification.trace": [
+    "sdlc-specification"
+  ],
+  "system-analysis": [
+    "sdlc-system-analysis"
+  ],
+  "sdlc-system-analysis.system_profile": [
+    "sdlc-system-analysis"
+  ],
+  "system-retirement": [
+    "sdlc-system-retirement"
+  ],
+  "sdlc-system-retirement.retirement_plan": [
+    "sdlc-system-retirement"
+  ],
+  "task-completion": [
+    "sdlc-task-completion"
+  ],
+  "sdlc-task-completion.completion": [
+    "sdlc-task-completion"
+  ],
+  "task-definition": [
+    "sdlc-task-definition"
+  ],
+  "sdlc-task-definition.task_contracts": [
+    "sdlc-task-definition"
+  ],
+  "task-intake": [
+    "sdlc-task-intake"
+  ],
+  "sdlc-task-intake.readiness": [
+    "sdlc-task-intake"
+  ],
+  "technical-debt": [
+    "sdlc-technical-debt"
+  ],
+  "sdlc-technical-debt.debt_item": [
+    "sdlc-technical-debt"
+  ],
+  "technology-selection": [
+    "sdlc-technology-selection"
+  ],
+  "sdlc-technology-selection.technology_stack": [
+    "sdlc-technology-selection"
+  ],
+  "test-design": [
+    "sdlc-test-design"
+  ],
+  "sdlc-test-design.test_plan": [
+    "sdlc-test-design"
+  ],
+  "test-execution": [
+    "sdlc-test-execution"
+  ],
+  "sdlc-test-execution.test_results": [
+    "sdlc-test-execution"
+  ],
+  "test-implementation": [
+    "sdlc-test-implementation"
+  ],
+  "sdlc-test-implementation.test_changes": [
+    "sdlc-test-implementation"
+  ],
+  "ui-design": [
+    "sdlc-ui-design"
+  ],
+  "sdlc-ui-design.ui_system": [
+    "sdlc-ui-design"
+  ],
+  "ux-design": [
+    "sdlc-ux-design"
+  ],
+  "sdlc-ux-design.ux_flows": [
+    "sdlc-ux-design"
+  ],
+  "verification-planning": [
+    "sdlc-verification-planning"
+  ],
+  "sdlc-verification-planning.verification_contracts": [
+    "sdlc-verification-planning"
+  ],
+  "version-lifecycle": [
+    "sdlc-version-lifecycle"
+  ],
+  "sdlc-version-lifecycle.version_matrix": [
+    "sdlc-version-lifecycle"
+  ],
+  "work-breakdown": [
+    "sdlc-work-breakdown"
+  ],
+  "sdlc-work-breakdown.work_breakdown": [
+    "sdlc-work-breakdown"
+  ],
+  "sdlc": [
+    "sdlc"
+  ],
+  "sdlc.workflow": [
+    "sdlc"
+  ],
+  "sdlc.run": [
+    "sdlc"
+  ],
+  "sdlc.context": [
+    "sdlc"
+  ]
+}

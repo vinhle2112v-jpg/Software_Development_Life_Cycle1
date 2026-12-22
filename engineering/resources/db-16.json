@@ -1,0 +1,67 @@
+{
+  "contract": "1.0",
+  "id": "db-16",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data",
+    "transaction"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Transaction Management",
+  "source": "internal:database/16.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt thay đổi nguyên tử và xử lý lỗi từng bước. Tách tác dụng ngoài DB.",
+  "decision": {
+    "when": "transaction mutation concurrent finance outbox saga",
+    "avoid": "Chốt khi chưa kiểm tra mục db-16",
+    "options": [
+      "Giao dịch cục bộ",
+      "Outbox nguyên tử"
+    ],
+    "tradeoff": "Chốt thay đổi nguyên tử và xử lý lỗi từng bước. Tách tác dụng ngoài DB."
+  },
+  "practice": {
+    "inputs": [
+      "boundary",
+      "isolation",
+      "rollback"
+    ],
+    "steps": [
+      "Chốt thay đổi nguyên tử và xử lý lỗi từng bước. Tách tác dụng ngoài DB.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai transaction",
+    "checks": [
+      "Chèn lỗi giữa hai ghi, xác minh không có trạng thái dở dang"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "transaction",
+      "verification.db-16"
+    ]
+  },
+  "references": [
+    "engineering/database/db-16.md",
+    "engineering/database/contracts/transaction.schema.json"
+  ]
+}

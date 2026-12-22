@@ -1,0 +1,13 @@
+{
+  "demo": true,
+  "step": "phase",
+  "details": {
+    "phase": 3,
+    "receipt": "DEMO-3",
+    "revision": "1.1.0",
+    "usage": {
+      "tokens": 100,
+      "minutes": 10
+    }
+  }
+}

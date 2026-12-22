@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "maintenance-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "quality",
+  "groups": [
+    "change"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Characterization tests",
+  "source": "internal:packs/29.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ghi lại hành vi quan trọng trước khi sửa, phân biệt lỗi đã biết với hành vi phải giữ.",
+  "decision": {
+    "when": "legacy migration",
+    "avoid": "Chốt khi thiếu nguồn đo uncoveredCriticalPaths",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Lập bản đồ hành vi hiện có, điểm phụ thuộc và phạm vi thay đổi nhỏ nhất có thể đảo ngược."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "uncoveredCriticalPaths"
+    ],
+    "steps": [
+      "Ghi lại hành vi quan trọng trước khi sửa, phân biệt lỗi đã biết với hành vi phải giữ.",
+      "Lập bản đồ hành vi hiện có, điểm phụ thuộc và phạm vi thay đổi nhỏ nhất có thể đảo ngược."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai uncoveredCriticalPaths",
+    "checks": [
+      "uncoveredCriticalPaths bằng 0"
+    ],
+    "evidence": [
+      "Baseline cũ, diff hành vi, biên bản di chuyển và kiểm thử hồi quy"
+    ],
+    "outputs": [
+      "maintenance-02",
+      "measurement.uncoveredCriticalPaths"
+    ]
+  },
+  "references": [
+    "engineering/packs/maintenance.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

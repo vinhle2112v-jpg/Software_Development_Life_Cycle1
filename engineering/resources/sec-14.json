@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-14",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Token Management",
+  "source": "internal:security/17.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt phạm vi, hạn dùng, bên phát hành và nơi nhận, xử lý thu hồi theo SDK chuẩn.",
+  "decision": {
+    "when": "token sso",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-14",
+    "options": [
+      "Token tham chiếu",
+      "Token được xác minh bởi thư viện"
+    ],
+    "tradeoff": "Chốt phạm vi, hạn dùng, bên phát hành và nơi nhận, xử lý thu hồi theo SDK chuẩn."
+  },
+  "practice": {
+    "inputs": [
+      "SC-08",
+      "risk"
+    ],
+    "steps": [
+      "Chốt phạm vi, hạn dùng, bên phát hành và nơi nhận, xử lý thu hồi theo SDK chuẩn.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-14",
+    "checks": [
+      "Kiểm tra bằng fixture hợp lệ và đã hết hạn, không lưu token thật"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-14",
+      "verification.sec-14"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-14.md",
+    "engineering/security/contracts/token.schema.json"
+  ]
+}

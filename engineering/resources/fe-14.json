@@ -1,0 +1,69 @@
+{
+  "contract": "1.0",
+  "id": "fe-14",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "ui"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "UI Engineering",
+  "source": "internal:frontend/15.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "UI Engineering · Đâu là tác vụ chính ở từng kích thước hiển thị?",
+  "decision": {
+    "when": "Giao diện có tín hiệu ui",
+    "avoid": "Dùng riêng màu để truyền đạt lỗi",
+    "options": [
+      "Component có sẵn giữ nhất quán",
+      "Biến thể mới khi có yêu cầu rõ"
+    ],
+    "tradeoff": "Component có sẵn giữ nhất quán · Biến thể mới khi có yêu cầu rõ"
+  },
+  "practice": {
+    "inputs": [
+      "components",
+      "states",
+      "hierarchy",
+      "contrast"
+    ],
+    "steps": [
+      "Đâu là tác vụ chính ở từng kích thước hiển thị?",
+      "Chốt lưới, typography, độ tương phản, button và trạng thái rỗng, chờ, lỗi, thành công."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-14",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Dùng riêng màu để truyền đạt lỗi",
+    "checks": [
+      "Đối chiếu ảnh từng trạng thái, độ tương phản và nội dung dài"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-14",
+      "verification.fe-14"
+    ]
+  },
+  "references": [
+    "https://www.w3.org/TR/WCAG22/",
+    "engineering/frontend/fe-14.md",
+    "topic-digest:7f92ea736ea834383834761a6ab0382587609a1ae1666afc406a8903624d2f47"
+  ]
+}

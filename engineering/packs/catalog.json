@@ -1,0 +1,353 @@
+{
+  "architecture": {
+    "title": "Software Architecture & System Design",
+    "major": 18,
+    "domain": "architecture",
+    "owner": "sdlc-architecture",
+    "group": "logic",
+    "signals": [
+      "all"
+    ],
+    "summary": "Nêu ranh giới, mức tải, đội sở hữu và chi phí thay đổi. Ưu tiên cấu trúc đơn giản đáp ứng tiêu chí.",
+    "evidence": "ADR đã duyệt, sơ đồ module và đồ thị import từ bản dựng",
+    "depends": [],
+    "topics": [
+      "architecture-01",
+      "architecture-02",
+      "architecture-03",
+      "architecture-04",
+      "architecture-05",
+      "architecture-06",
+      "architecture-07",
+      "architecture-08",
+      "architecture-09",
+      "architecture-10",
+      "architecture-11",
+      "architecture-12",
+      "architecture-13",
+      "architecture-14",
+      "architecture-15",
+      "architecture-16",
+      "architecture-17",
+      "architecture-18",
+      "architecture-19",
+      "architecture-20",
+      "architecture-21",
+      "architecture-22",
+      "architecture-23",
+      "architecture-24"
+    ]
+  },
+  "testing": {
+    "title": "Testing & Quality Engineering",
+    "major": 19,
+    "domain": "quality",
+    "owner": "sdlc-test-design",
+    "group": "verification",
+    "signals": [
+      "all"
+    ],
+    "summary": "Phân tầng theo rủi ro và mức cô lập, chốt điều kiện đạt trước khi viết test.",
+    "evidence": "Ma trận requirement–test, kết quả CI và bộ dữ liệu giả",
+    "depends": [
+      "architecture"
+    ],
+    "topics": [
+      "testing-01",
+      "testing-02",
+      "testing-03",
+      "testing-04",
+      "testing-05",
+      "testing-06",
+      "testing-07",
+      "testing-08"
+    ]
+  },
+  "devops": {
+    "title": "DevOps & Infrastructure Engineering",
+    "major": 20,
+    "domain": "devops",
+    "owner": "sdlc-pipeline-management",
+    "group": "config",
+    "signals": [
+      "production",
+      "config"
+    ],
+    "summary": "Chốt môi trường, trách nhiệm thay đổi, điều kiện dừng và cách khôi phục trước triển khai.",
+    "evidence": "Pipeline manifest, kế hoạch IaC, digest và kết quả diễn tập",
+    "depends": [
+      "testing"
+    ],
+    "topics": [
+      "devops-01",
+      "devops-02",
+      "devops-03",
+      "devops-04",
+      "devops-05",
+      "devops-06",
+      "devops-07",
+      "devops-08"
+    ]
+  },
+  "cloud": {
+    "title": "Cloud & Platform Engineering",
+    "major": 21,
+    "domain": "platform",
+    "owner": "sdlc-infrastructure-design",
+    "group": "config",
+    "signals": [
+      "cloud"
+    ],
+    "summary": "Chốt khu vực dữ liệu, mô hình dịch vụ và chia sẻ trách nhiệm với nhà cung cấp.",
+    "evidence": "Bản đồ vùng, quyền dịch vụ, dự toán và báo cáo phục hồi",
+    "depends": [
+      "devops"
+    ],
+    "topics": [
+      "cloud-01",
+      "cloud-02",
+      "cloud-03",
+      "cloud-04",
+      "cloud-05",
+      "cloud-06",
+      "cloud-07",
+      "cloud-08"
+    ]
+  },
+  "sre": {
+    "title": "Observability & SRE Engineering",
+    "major": 22,
+    "domain": "observability",
+    "owner": "sdlc-observability",
+    "group": "monitoring",
+    "signals": [
+      "production",
+      "monitoring"
+    ],
+    "summary": "Chọn chỉ số gắn trải nghiệm thực, phạm vi đo, cửa sổ và người trực.",
+    "evidence": "SLI đã lọc, dashboard, runbook và timeline sự cố",
+    "depends": [
+      "testing"
+    ],
+    "topics": [
+      "sre-01",
+      "sre-02",
+      "sre-03",
+      "sre-04",
+      "sre-05",
+      "sre-06",
+      "sre-07",
+      "sre-08"
+    ]
+  },
+  "design": {
+    "title": "UI/UX & Product Design Engineering",
+    "major": 23,
+    "domain": "ux",
+    "owner": "sdlc-ux-design",
+    "group": "ux",
+    "signals": [
+      "ui",
+      "web",
+      "mobile"
+    ],
+    "summary": "Nối nghiên cứu người dùng với hành trình, trạng thái và tiêu chí nghiệm thu quan sát được.",
+    "evidence": "Bản thiết kế theo phiên bản, biên bản thử tác vụ và ảnh đã lọc",
+    "depends": [
+      "testing"
+    ],
+    "topics": [
+      "design-01",
+      "design-02",
+      "design-03",
+      "design-04",
+      "design-05",
+      "design-06",
+      "design-07",
+      "design-08"
+    ]
+  },
+  "mobile": {
+    "title": "Mobile Engineering",
+    "major": 24,
+    "domain": "mobile",
+    "owner": "sdlc-component-design",
+    "group": "ui",
+    "signals": [
+      "mobile"
+    ],
+    "summary": "Chốt nền tảng, phiên bản hệ điều hành, thiết bị yếu nhất và quyền tối thiểu.",
+    "evidence": "Ma trận thiết bị, bản dựng thử, hành trình và kết quả kiểm tra quyền",
+    "depends": [
+      "design"
+    ],
+    "topics": [
+      "mobile-01",
+      "mobile-02",
+      "mobile-03",
+      "mobile-04",
+      "mobile-05",
+      "mobile-06",
+      "mobile-07",
+      "mobile-08"
+    ]
+  },
+  "api": {
+    "title": "API & Integration Engineering",
+    "major": 25,
+    "domain": "api",
+    "owner": "sdlc-api-design",
+    "group": "api",
+    "signals": [
+      "api",
+      "external"
+    ],
+    "summary": "Định nghĩa consumer, operation, phiên bản, quyền, trạng thái lỗi và chiến lược tương thích.",
+    "evidence": "Schema máy đọc được, contract test và biên bản tương thích",
+    "depends": [
+      "testing"
+    ],
+    "topics": [
+      "api-01",
+      "api-02",
+      "api-03",
+      "api-04",
+      "api-05",
+      "api-06",
+      "api-07",
+      "api-08"
+    ]
+  },
+  "distributed": {
+    "title": "Distributed Systems Engineering",
+    "major": 26,
+    "domain": "reliability",
+    "owner": "sdlc-reliability-design",
+    "group": "transaction",
+    "signals": [
+      "distributed",
+      "saga",
+      "outbox",
+      "shard",
+      "replica"
+    ],
+    "summary": "Xác định bất biến, quyền ghi, thứ tự và mô hình lỗi trước khi tách dịch vụ.",
+    "evidence": "Sơ đồ message, timeline lab, kết quả đối soát và khôi phục",
+    "depends": [
+      "api",
+      "sre"
+    ],
+    "topics": [
+      "distributed-01",
+      "distributed-02",
+      "distributed-03",
+      "distributed-04",
+      "distributed-05",
+      "distributed-06",
+      "distributed-07",
+      "distributed-08"
+    ]
+  },
+  "ai": {
+    "title": "AI, ML & LLM Engineering",
+    "major": 27,
+    "domain": "ai",
+    "owner": "sdlc-architecture",
+    "group": "dependencies",
+    "signals": [
+      "ai-processing"
+    ],
+    "summary": "Chốt mục tiêu đo, nguồn dữ liệu hợp lệ, giới hạn quyền và phương án chuyển người xử lý.",
+    "evidence": "Model card, phiên bản prompt, tập đánh giá có quyền sử dụng và báo cáo sai số",
+    "depends": [
+      "testing"
+    ],
+    "topics": [
+      "ai-01",
+      "ai-02",
+      "ai-03",
+      "ai-04",
+      "ai-05",
+      "ai-06",
+      "ai-07",
+      "ai-08"
+    ]
+  },
+  "performance": {
+    "title": "Performance & Scalability Engineering",
+    "major": 28,
+    "domain": "performance",
+    "owner": "sdlc-performance-optimization",
+    "group": "performance",
+    "signals": [
+      "scale",
+      "performance"
+    ],
+    "summary": "Ghi môi trường, phân bố tải, kích thước tập mẫu và SLO trước khi đo.",
+    "evidence": "Bản ghi lab theo phân vị, cấu hình, tải và kết quả đối chiếu",
+    "depends": [
+      "sre"
+    ],
+    "topics": [
+      "performance-01",
+      "performance-02",
+      "performance-03",
+      "performance-04",
+      "performance-05",
+      "performance-06",
+      "performance-07",
+      "performance-08"
+    ]
+  },
+  "maintenance": {
+    "title": "Maintenance & Legacy Engineering",
+    "major": 29,
+    "domain": "quality",
+    "owner": "sdlc-maintenance-analysis",
+    "group": "change",
+    "signals": [
+      "legacy",
+      "migration"
+    ],
+    "summary": "Lập bản đồ hành vi hiện có, điểm phụ thuộc và phạm vi thay đổi nhỏ nhất có thể đảo ngược.",
+    "evidence": "Baseline cũ, diff hành vi, biên bản di chuyển và kiểm thử hồi quy",
+    "depends": [
+      "testing"
+    ],
+    "topics": [
+      "maintenance-01",
+      "maintenance-02",
+      "maintenance-03",
+      "maintenance-04",
+      "maintenance-05",
+      "maintenance-06",
+      "maintenance-07",
+      "maintenance-08"
+    ]
+  },
+  "orchestration": {
+    "title": "Engineering Pack Orchestration & Optimization",
+    "major": 30,
+    "domain": "platform",
+    "owner": "sdlc-architecture",
+    "group": "change",
+    "signals": [
+      "all"
+    ],
+    "summary": "Áp dụng giới hạn tải context sau khi xác định đủ phạm vi bắt buộc. Ghi tài nguyên bị hoãn và điều kiện đọc tiếp.",
+    "evidence": "Kế hoạch đã ghim, báo cáo ngân sách, bao phủ và quyết định liên pack",
+    "depends": [
+      "testing"
+    ],
+    "topics": [
+      "orchestration-01",
+      "orchestration-02",
+      "orchestration-03",
+      "orchestration-04",
+      "orchestration-05",
+      "orchestration-06",
+      "orchestration-07",
+      "orchestration-08"
+    ]
+  }
+}

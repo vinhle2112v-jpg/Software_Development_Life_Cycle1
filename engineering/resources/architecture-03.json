@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "architecture-03",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "architecture",
+  "groups": [
+    "logic"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Architecture Patterns",
+  "source": "internal:packs/18.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt hướng phụ thuộc giữa lõi, cổng và adapter. Kiểm tra import khớp hướng đã duyệt.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi thiếu nguồn đo layerViolations",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Nêu ranh giới, mức tải, đội sở hữu và chi phí thay đổi. Ưu tiên cấu trúc đơn giản đáp ứng tiêu chí."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "layerViolations"
+    ],
+    "steps": [
+      "Chốt hướng phụ thuộc giữa lõi, cổng và adapter. Kiểm tra import khớp hướng đã duyệt.",
+      "Nêu ranh giới, mức tải, đội sở hữu và chi phí thay đổi. Ưu tiên cấu trúc đơn giản đáp ứng tiêu chí."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai layerViolations",
+    "checks": [
+      "layerViolations bằng 0"
+    ],
+    "evidence": [
+      "ADR đã duyệt, sơ đồ module và đồ thị import từ bản dựng"
+    ],
+    "outputs": [
+      "architecture-03",
+      "measurement.layerViolations"
+    ]
+  },
+  "references": [
+    "engineering/packs/architecture.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

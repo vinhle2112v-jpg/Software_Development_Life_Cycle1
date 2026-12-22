@@ -1,0 +1,67 @@
+{
+  "contract": "1.0",
+  "id": "db-17",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data",
+    "transaction"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Concurrency Control",
+  "source": "internal:database/16.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Định nghĩa thứ tự khóa và điều kiện thử lại an toàn cho cả giao dịch.",
+  "decision": {
+    "when": "transaction concurrent mutation finance",
+    "avoid": "Chốt khi chưa kiểm tra mục db-17",
+    "options": [
+      "Khóa lạc quan",
+      "Khóa hàng"
+    ],
+    "tradeoff": "Định nghĩa thứ tự khóa và điều kiện thử lại an toàn cho cả giao dịch."
+  },
+  "practice": {
+    "inputs": [
+      "lockOrder",
+      "conflict",
+      "retryLimit"
+    ],
+    "steps": [
+      "Định nghĩa thứ tự khóa và điều kiện thử lại an toàn cho cả giao dịch.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai transaction",
+    "checks": [
+      "Dùng hai phiên tranh chấp, kiểm tra lost update và giới hạn thử lại"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "transaction",
+      "verification.db-17"
+    ]
+  },
+  "references": [
+    "engineering/database/db-17.md",
+    "engineering/database/contracts/transaction.schema.json"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "key": true,
+    "limit": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "windowSeconds": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "exceeded": true,
+    "algorithm": true,
+    "recovery": true
+  },
+  "required": [
+    "key",
+    "limit",
+    "windowSeconds",
+    "exceeded"
+  ],
+  "additionalProperties": false
+}

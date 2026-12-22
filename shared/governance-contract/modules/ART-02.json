@@ -1,0 +1,59 @@
+{
+  "id": "ART-02",
+  "name": "Version Management",
+  "version": "1.0",
+  "responsibility": "Chỉ thêm bản kế tiếp. Đối chiếu nội dung và lý do, giữ nguyên liên kết tới bản trước.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "revision",
+    "digest",
+    "source",
+    "reason"
+  ],
+  "outputs": [
+    "revision_ref"
+  ],
+  "operations": {
+    "revision": [
+      "target",
+      "revision",
+      "digest",
+      "source",
+      "reason"
+    ]
+  },
+  "dependencies": [
+    "ART-01"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "revision.recorded"
+  ],
+  "hooks": [
+    "before_write"
+  ],
+  "validation": "Chỉ thêm bản kế tiếp. Đối chiếu nội dung và lý do, giữ nguyên liên kết tới bản trước.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

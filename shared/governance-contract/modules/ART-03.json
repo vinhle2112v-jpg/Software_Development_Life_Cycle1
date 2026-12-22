@@ -1,0 +1,56 @@
+{
+  "id": "ART-03",
+  "name": "Baseline Management",
+  "version": "1.0",
+  "responsibility": "Đối chiếu seal từ phase và phê duyệt đúng bản. Dùng con trỏ tới snapshot bất biến, giữ bản cũ để truy vết.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "approval",
+    "seal"
+  ],
+  "outputs": [
+    "baseline_ref"
+  ],
+  "operations": {
+    "baseline": [
+      "target",
+      "approval",
+      "seal"
+    ]
+  },
+  "dependencies": [
+    "ART-02",
+    "GOV-05"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "baseline.recorded"
+  ],
+  "hooks": [
+    "on_gate"
+  ],
+  "validation": "Đối chiếu seal từ phase và phê duyệt đúng bản. Dùng con trỏ tới snapshot bất biến, giữ bản cũ để truy vết.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

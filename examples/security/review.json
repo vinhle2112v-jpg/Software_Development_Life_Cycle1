@@ -1,0 +1,445 @@
+{
+  "groups": {
+    "sec-01": {
+      "action": "APPLY",
+      "control": "CTRL-01",
+      "test": "TEST-sec-01",
+      "reason": "Tách quyền theo nhiệm vụ, mặc định từ chối tài nguyên riêng và ghi phạm vi công khai.",
+      "task": "TASK-sec-01"
+    },
+    "sec-02": {
+      "action": "APPLY",
+      "control": "CTRL-02",
+      "test": "TEST-sec-02",
+      "reason": "Chuyển mục tiêu bảo mật thành hành vi được phép, bị từ chối và tiêu chí đo.",
+      "task": "TASK-sec-02"
+    },
+    "sec-03": {
+      "action": "APPLY",
+      "control": "CTRL-03",
+      "test": "TEST-sec-03",
+      "reason": "Đánh giá khả năng, ảnh hưởng, rủi ro còn lại và hạn xử lý bằng căn cứ dự án.",
+      "task": "TASK-sec-03"
+    },
+    "sec-04": {
+      "action": "APPLY",
+      "control": "CTRL-04",
+      "test": "TEST-sec-04",
+      "reason": "Vẽ luồng dữ liệu, ranh giới tin cậy, tác nhân và hậu quả nếu thành phần mất tính toàn vẹn.",
+      "task": "TASK-sec-04"
+    },
+    "sec-05": {
+      "action": "APPLY",
+      "control": "CTRL-05",
+      "test": "TEST-sec-05",
+      "reason": "Chốt nguồn danh tính và quy trình tạo, khóa, rời tổ chức, xóa tài khoản.",
+      "task": "TASK-sec-05"
+    },
+    "sec-06": {
+      "action": "APPLY",
+      "control": "CTRL-06",
+      "test": "TEST-sec-06",
+      "reason": "Chọn phương thức theo mức đảm bảo và khả năng tiếp cận, quy định khi cần xác thực lại.",
+      "task": "TASK-sec-06"
+    },
+    "sec-09": {
+      "action": "APPLY",
+      "control": "CTRL-09",
+      "test": "TEST-sec-09",
+      "reason": "Ánh xạ tài nguyên, hành động, thuộc tính và điều kiện từ chối theo mặc định.",
+      "task": "TASK-sec-09"
+    },
+    "sec-10": {
+      "action": "APPLY",
+      "control": "CTRL-10",
+      "test": "TEST-sec-10",
+      "reason": "Định nghĩa quyền theo thao tác và trường, giới hạn thời gian cấp quyền.",
+      "task": "TASK-sec-10"
+    },
+    "sec-11": {
+      "action": "APPLY",
+      "control": "CTRL-11",
+      "test": "TEST-sec-11",
+      "reason": "Gắn chủ sở hữu và phạm vi tổ chức với truy vấn, cache và công việc nền.",
+      "task": "TASK-sec-11"
+    },
+    "sec-13": {
+      "action": "APPLY",
+      "control": "CTRL-13",
+      "test": "TEST-sec-13",
+      "reason": "Phân biệt thời hạn tuyệt đối, thời gian nghỉ và thời gian giữ bản ghi audit.",
+      "task": "TASK-sec-13"
+    },
+    "sec-15": {
+      "action": "APPLY",
+      "control": "CTRL-15",
+      "test": "TEST-sec-15",
+      "reason": "Tách bí mật khỏi log, dùng dịch vụ danh tính hoặc thư viện lưu mật khẩu được duyệt.",
+      "task": "TASK-sec-15"
+    },
+    "sec-16": {
+      "action": "APPLY",
+      "control": "CTRL-16",
+      "test": "TEST-sec-16",
+      "reason": "Chốt cách xác nhận chủ tài khoản, thông báo khôi phục và phiên phải thu hồi.",
+      "task": "TASK-sec-16"
+    },
+    "sec-17": {
+      "action": "APPLY",
+      "control": "CTRL-17",
+      "test": "TEST-sec-17",
+      "reason": "Đặc tả kiểu, đơn vị, chuẩn hóa và biểu diễn an toàn theo ngữ cảnh đầu ra.",
+      "task": "TASK-sec-17"
+    },
+    "sec-18": {
+      "action": "APPLY",
+      "control": "CTRL-18",
+      "test": "TEST-sec-18",
+      "reason": "Chốt quyền theo operation, giới hạn tài nguyên và danh sách trường công khai.",
+      "task": "TASK-sec-18"
+    },
+    "sec-19": {
+      "action": "APPLY",
+      "control": "CTRL-19",
+      "test": "TEST-sec-19",
+      "reason": "Chọn khóa giới hạn, cửa sổ, ngân sách và cách phản hồi khi quá tải.",
+      "task": "TASK-sec-19"
+    },
+    "sec-21": {
+      "action": "APPLY",
+      "control": "CTRL-21",
+      "test": "TEST-sec-21",
+      "reason": "Chốt nguồn được phép, chính sách header, cookie và giới hạn nhúng.",
+      "task": "TASK-sec-21"
+    },
+    "sec-22": {
+      "action": "APPLY",
+      "control": "CTRL-22",
+      "test": "TEST-sec-22",
+      "reason": "Chọn dữ liệu được giữ, thời hạn cache, điều kiện xóa khi đổi tài khoản.",
+      "task": "TASK-sec-22"
+    },
+    "sec-23": {
+      "action": "APPLY",
+      "control": "CTRL-23",
+      "test": "TEST-sec-23",
+      "reason": "Xác định bước xác nhận cho thao tác nhạy cảm và thông báo lỗi không lộ dữ liệu.",
+      "task": "TASK-sec-23"
+    },
+    "sec-25": {
+      "action": "APPLY",
+      "control": "CTRL-25",
+      "test": "TEST-sec-25",
+      "reason": "Phân loại tài sản D0 công khai đến D4 hạn chế đặc biệt, ghi người sở hữu và nơi lưu.",
+      "task": "TASK-sec-25"
+    },
+    "sec-26": {
+      "action": "APPLY",
+      "control": "CTRL-26",
+      "test": "TEST-sec-26",
+      "reason": "Chọn cấu hình truyền và lưu đã duyệt theo nền tảng, ghi phiên bản và nơi kết thúc TLS.",
+      "task": "TASK-sec-26"
+    },
+    "sec-28": {
+      "action": "APPLY",
+      "control": "CTRL-28",
+      "test": "TEST-sec-28",
+      "reason": "Giảm dữ liệu nhận diện trong export, telemetry và môi trường thử. Ghi ai có quyền liên kết lại.",
+      "task": "TASK-sec-28"
+    },
+    "sec-29": {
+      "action": "APPLY",
+      "control": "CTRL-29",
+      "test": "TEST-sec-29",
+      "reason": "Kiểm kê trường, nguồn, nơi nhận, bản sao và chủ thể liên quan.",
+      "task": "TASK-sec-29"
+    },
+    "sec-30": {
+      "action": "APPLY",
+      "control": "CTRL-30",
+      "test": "TEST-sec-30",
+      "reason": "Gắn từng trường với mục đích đã duyệt và đánh giá khả năng bỏ thu thập.",
+      "task": "TASK-sec-30"
+    },
+    "sec-32": {
+      "action": "APPLY",
+      "control": "CTRL-32",
+      "test": "TEST-sec-32",
+      "reason": "Xác định cách tiếp nhận, xác minh, trả lời và ghi nhận yêu cầu theo quyền áp dụng.",
+      "task": "TASK-sec-32"
+    },
+    "sec-33": {
+      "action": "APPLY",
+      "control": "CTRL-33",
+      "test": "TEST-sec-33",
+      "reason": "Chốt thời điểm bắt đầu tính hạn, xóa, legal hold và xử lý sau restore.",
+      "task": "TASK-sec-33"
+    },
+    "sec-35": {
+      "action": "APPLY",
+      "control": "CTRL-35",
+      "test": "TEST-sec-35",
+      "reason": "Ghi nguồn chính thức, ngày hiệu lực, phạm vi và thẩm quyền kết luận nghĩa vụ.",
+      "task": "TASK-sec-35"
+    },
+    "sec-37": {
+      "action": "APPLY",
+      "control": "CTRL-37",
+      "test": "TEST-sec-37",
+      "reason": "Lập sơ đồ kết nối được phép, phân vùng và danh tính dịch vụ.",
+      "task": "TASK-sec-37"
+    },
+    "sec-38": {
+      "action": "APPLY",
+      "control": "CTRL-38",
+      "test": "TEST-sec-38",
+      "reason": "Chỉ giữ ID tham chiếu, quy định cấp, thay và thu hồi bí mật theo môi trường.",
+      "task": "TASK-sec-38"
+    },
+    "sec-39": {
+      "action": "APPLY",
+      "control": "CTRL-39",
+      "test": "TEST-sec-39",
+      "reason": "Tách tài khoản, dữ liệu, quyền ghi và cấu hình giữa các môi trường.",
+      "task": "TASK-sec-39"
+    },
+    "sec-40": {
+      "action": "APPLY",
+      "control": "CTRL-40",
+      "test": "TEST-sec-40",
+      "reason": "Chốt baseline phiên bản, người quản lý và cách xử lý sai lệch.",
+      "task": "TASK-sec-40"
+    },
+    "sec-41": {
+      "action": "APPLY",
+      "control": "CTRL-41",
+      "test": "TEST-sec-41",
+      "reason": "Chọn quy chuẩn theo ngôn ngữ và framework, xác định quy tắc bắt buộc khi review.",
+      "task": "TASK-sec-41"
+    },
+    "sec-42": {
+      "action": "APPLY",
+      "control": "CTRL-42",
+      "test": "TEST-sec-42",
+      "reason": "Ghi nguồn, giấy phép, phiên bản ghim và thông báo bảo mật liên quan.",
+      "task": "TASK-sec-42"
+    },
+    "sec-43": {
+      "action": "APPLY",
+      "control": "CTRL-43",
+      "test": "TEST-sec-43",
+      "reason": "Gắn nguồn, SBOM, công cụ build và danh tính bên tạo artifact.",
+      "task": "TASK-sec-43"
+    },
+    "sec-44": {
+      "action": "APPLY",
+      "control": "CTRL-44",
+      "test": "TEST-sec-44",
+      "reason": "Gắn kiểm soát bắt buộc với test, phạm vi, người kiểm tra và bằng chứng theo revision.",
+      "task": "TASK-sec-44"
+    },
+    "sec-45": {
+      "action": "APPLY",
+      "control": "CTRL-45",
+      "test": "TEST-sec-45",
+      "reason": "Ghi tác nhân, hành động, kết quả và trace ID. Loại bí mật và giới hạn quyền đọc.",
+      "task": "TASK-sec-45"
+    },
+    "sec-46": {
+      "action": "APPLY",
+      "control": "CTRL-46",
+      "test": "TEST-sec-46",
+      "reason": "Xác định tín hiệu, ngưỡng, người trực và thời gian phản hồi.",
+      "task": "TASK-sec-46"
+    },
+    "sec-47": {
+      "action": "APPLY",
+      "control": "CTRL-47",
+      "test": "TEST-sec-47",
+      "reason": "Phân loại ảnh hưởng, giao đầu mối, cô lập, khôi phục và đánh giá nghĩa vụ thông báo.",
+      "task": "TASK-sec-47"
+    },
+    "sec-48": {
+      "action": "APPLY",
+      "control": "CTRL-48",
+      "test": "TEST-sec-48",
+      "reason": "Đặt hạn rà soát chính sách, quyền, nhà cung cấp và điều kiện mở lại đánh giá.",
+      "task": "TASK-sec-48"
+    }
+  },
+  "contracts": {
+    "SC-01": {
+      "version": "1.0",
+      "id": "SC-01-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "scope": "SIM-scope",
+      "baseline": "SIM-baseline"
+    },
+    "SC-02": {
+      "version": "1.0",
+      "id": "SC-02-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "inventory": "SIM-inventory",
+      "classification": "SIM-classification"
+    },
+    "SC-03": {
+      "version": "1.0",
+      "id": "SC-03-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "impact": "SIM-impact",
+      "treatment": "SIM-treatment",
+      "residual": "SIM-residual"
+    },
+    "SC-04": {
+      "version": "1.0",
+      "id": "SC-04-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "boundary": "SIM-boundary",
+      "flow": "SIM-flow",
+      "mitigation": "SIM-mitigation"
+    },
+    "SC-05": {
+      "version": "1.0",
+      "id": "SC-05-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "method": "SIM-method",
+      "reauthentication": "SIM-reauthentication"
+    },
+    "SC-06": {
+      "version": "1.0",
+      "id": "SC-06-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "model": "SIM-model",
+      "denyDefault": "SIM-denyDefault"
+    },
+    "SC-07": {
+      "version": "1.0",
+      "id": "SC-07-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "idleTimeout": "1800",
+      "absoluteTimeout": "SIM-absoluteTimeout",
+      "revocation": "SIM-revocation"
+    },
+    "SC-09": {
+      "version": "1.0",
+      "id": "SC-09-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "provider": "SIM-provider",
+      "storage": "SIM-storage"
+    },
+    "SC-10": {
+      "version": "1.0",
+      "id": "SC-10-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "identityCheck": "SIM-identityCheck",
+      "revoke": "SIM-revoke"
+    },
+    "SC-11": {
+      "version": "1.0",
+      "id": "SC-11-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "requestPolicy": "SIM-requestPolicy",
+      "outputPolicy": "SIM-outputPolicy"
+    },
+    "SC-12": {
+      "version": "1.0",
+      "id": "SC-12-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "allowedOrigins": "SIM-allowedOrigins",
+      "cleanup": "SIM-cleanup"
+    },
+    "SC-13": {
+      "version": "1.0",
+      "id": "SC-13-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "access": "SIM-access",
+      "masking": "SIM-masking"
+    },
+    "SC-14": {
+      "version": "1.0",
+      "id": "SC-14-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "standard": "SIM-standard",
+      "keyOwner": "SIM-keyOwner"
+    },
+    "SC-15": {
+      "version": "1.0",
+      "id": "SC-15-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "reference": "SIM-reference",
+      "rotation": "SIM-rotation"
+    },
+    "SC-16": {
+      "version": "1.0",
+      "id": "SC-16-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "fields": "SIM-fields",
+      "rights": "SIM-rights"
+    },
+    "SC-17": {
+      "version": "1.0",
+      "id": "SC-17-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "purpose": "Tạo phiên",
+      "basis": "Chính sách giả lập P1"
+    },
+    "SC-19": {
+      "version": "1.0",
+      "id": "SC-19-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "retention": "8 giờ",
+      "deletion": "Xóa phiên khi hết hạn"
+    },
+    "SC-21": {
+      "version": "1.0",
+      "id": "SC-21-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "source": "SIM-source",
+      "jurisdiction": "SIM-jurisdiction",
+      "authority": "SIM-authority"
+    },
+    "SC-22": {
+      "version": "1.0",
+      "id": "SC-22-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "scope": "SIM-scope",
+      "criteria": "SIM-criteria"
+    },
+    "SC-23": {
+      "version": "1.0",
+      "id": "SC-23-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "events": "SIM-events",
+      "redaction": "SIM-redaction"
+    },
+    "SC-24": {
+      "version": "1.0",
+      "id": "SC-24-DEMO",
+      "owner": "demo-owner",
+      "requirement": "REQ-LOGIN",
+      "escalation": "SIM-escalation",
+      "recovery": "SIM-recovery"
+    }
+  },
+  "securityDigest": "88a7fb963932d60c27c878392a86b28b73e6944f8cd47b62f9c5dcd392779b4c"
+}

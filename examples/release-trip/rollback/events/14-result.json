@@ -1,0 +1,18 @@
+{
+  "actor": "ops",
+  "compatibility_ref": "ok",
+  "deployment_id": "prod-D1",
+  "digest": "75f286d5c377ff4990ea41f04e642edd600079fd5a9204425d80d4f395986ebc",
+  "environment": "prod",
+  "evidence": {
+    "observed_at": "2026-12-20T10:35:28.260413+00:00",
+    "path": "reports/REL-001-E14.json",
+    "valid_until": "2026-12-20T11:35:28.260420+00:00"
+  },
+  "id": "REL-001-E14",
+  "integrity_ref": "ok",
+  "op": "result",
+  "provider_ref": "demo",
+  "result": "APPLIED",
+  "version": "1.1.0"
+}

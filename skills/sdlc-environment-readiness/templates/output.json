@@ -1,0 +1,11 @@
+{
+  "environment_report": {
+    "runtime": null,
+    "versions": null,
+    "services": null,
+    "revision": null,
+    "commands": null,
+    "failures": null,
+    "blockers": null
+  }
+}

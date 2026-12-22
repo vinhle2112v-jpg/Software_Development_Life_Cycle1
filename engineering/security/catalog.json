@@ -1,0 +1,708 @@
+{
+  "sec-01": {
+    "title": "Security Fundamentals",
+    "owner": "sdlc-risk",
+    "release": "17.0.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-01",
+    "control": "CTRL-01",
+    "area": 1
+  },
+  "sec-02": {
+    "title": "Security Requirements",
+    "owner": "sdlc-risk",
+    "release": "17.0.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-01",
+    "control": "CTRL-02",
+    "area": 1
+  },
+  "sec-03": {
+    "title": "Risk Assessment",
+    "owner": "sdlc-risk",
+    "release": "17.1.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-03",
+    "control": "CTRL-03",
+    "area": 1
+  },
+  "sec-04": {
+    "title": "Threat Modeling",
+    "owner": "sdlc-risk",
+    "release": "17.1.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-04",
+    "control": "CTRL-04",
+    "area": 1
+  },
+  "sec-05": {
+    "title": "Identity Management",
+    "owner": "sdlc-security-design",
+    "release": "17.2.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "auth"
+    ],
+    "contract": "SC-02",
+    "control": "CTRL-05",
+    "area": 2
+  },
+  "sec-06": {
+    "title": "Authentication",
+    "owner": "sdlc-security-design",
+    "release": "17.2.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "auth"
+    ],
+    "contract": "SC-05",
+    "control": "CTRL-06",
+    "area": 2
+  },
+  "sec-07": {
+    "title": "Multi-Factor Authentication",
+    "owner": "sdlc-security-design",
+    "release": "17.2.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "mfa",
+      "privileged"
+    ],
+    "contract": "SC-05",
+    "control": "CTRL-07",
+    "area": 2
+  },
+  "sec-08": {
+    "title": "Federation & SSO",
+    "owner": "sdlc-security-design",
+    "release": "17.2.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "sso"
+    ],
+    "contract": "SC-05",
+    "control": "CTRL-08",
+    "area": 2
+  },
+  "sec-09": {
+    "title": "Authorization Models",
+    "owner": "sdlc-security-design",
+    "release": "17.2.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "auth",
+      "actors",
+      "privileged"
+    ],
+    "contract": "SC-06",
+    "control": "CTRL-09",
+    "area": 3
+  },
+  "sec-10": {
+    "title": "Permission Management",
+    "owner": "sdlc-security-design",
+    "release": "17.2.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "auth",
+      "privileged"
+    ],
+    "contract": "SC-06",
+    "control": "CTRL-10",
+    "area": 3
+  },
+  "sec-11": {
+    "title": "Resource Ownership",
+    "owner": "sdlc-security-design",
+    "release": "17.2.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "multi-tenant",
+      "auth"
+    ],
+    "contract": "SC-06",
+    "control": "CTRL-11",
+    "area": 3
+  },
+  "sec-12": {
+    "title": "Privileged Access Management",
+    "owner": "sdlc-security-design",
+    "release": "17.2.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "privileged"
+    ],
+    "contract": "SC-06",
+    "control": "CTRL-12",
+    "area": 3
+  },
+  "sec-13": {
+    "title": "Session Management",
+    "owner": "sdlc-security-design",
+    "release": "17.3.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "auth",
+      "session"
+    ],
+    "contract": "SC-07",
+    "control": "CTRL-13",
+    "area": 4
+  },
+  "sec-14": {
+    "title": "Token Management",
+    "owner": "sdlc-security-design",
+    "release": "17.3.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "token",
+      "sso"
+    ],
+    "contract": "SC-08",
+    "control": "CTRL-14",
+    "area": 4
+  },
+  "sec-15": {
+    "title": "Credential Protection",
+    "owner": "sdlc-security-design",
+    "release": "17.3.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "credentials"
+    ],
+    "contract": "SC-09",
+    "control": "CTRL-15",
+    "area": 4
+  },
+  "sec-16": {
+    "title": "Account Recovery & Revocation",
+    "owner": "sdlc-security-design",
+    "release": "17.3.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "auth",
+      "recovery"
+    ],
+    "contract": "SC-10",
+    "control": "CTRL-16",
+    "area": 4
+  },
+  "sec-17": {
+    "title": "Input Validation & Output Encoding",
+    "owner": "sdlc-api-design",
+    "release": "17.4.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "input",
+      "api",
+      "web"
+    ],
+    "contract": "SC-11",
+    "control": "CTRL-17",
+    "area": 5
+  },
+  "sec-18": {
+    "title": "API Security",
+    "owner": "sdlc-api-design",
+    "release": "17.4.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "api",
+      "external"
+    ],
+    "contract": "SC-11",
+    "control": "CTRL-18",
+    "area": 5
+  },
+  "sec-19": {
+    "title": "Abuse Prevention",
+    "owner": "sdlc-api-design",
+    "release": "17.4.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "public",
+      "quota",
+      "api"
+    ],
+    "contract": "SC-11",
+    "control": "CTRL-19",
+    "area": 5
+  },
+  "sec-20": {
+    "title": "File & Content Security",
+    "owner": "sdlc-api-design",
+    "release": "17.4.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "file-upload"
+    ],
+    "contract": "SC-11",
+    "control": "CTRL-20",
+    "area": 5
+  },
+  "sec-21": {
+    "title": "Browser Security",
+    "owner": "sdlc-ui-design",
+    "release": "17.4.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "web"
+    ],
+    "contract": "SC-12",
+    "control": "CTRL-21",
+    "area": 6
+  },
+  "sec-22": {
+    "title": "Client-Side Data Protection",
+    "owner": "sdlc-ui-design",
+    "release": "17.4.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "web",
+      "mobile"
+    ],
+    "contract": "SC-12",
+    "control": "CTRL-22",
+    "area": 6
+  },
+  "sec-23": {
+    "title": "UI & Interaction Security",
+    "owner": "sdlc-ui-design",
+    "release": "17.4.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "ui",
+      "web"
+    ],
+    "contract": "SC-12",
+    "control": "CTRL-23",
+    "area": 6
+  },
+  "sec-24": {
+    "title": "Third-Party Client Security",
+    "owner": "sdlc-ui-design",
+    "release": "17.4.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "analytics",
+      "third-party"
+    ],
+    "contract": "SC-20",
+    "control": "CTRL-24",
+    "area": 6
+  },
+  "sec-25": {
+    "title": "Data Classification & Handling",
+    "owner": "sdlc-data-design",
+    "release": "17.5.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-02",
+    "control": "CTRL-25",
+    "area": 7
+  },
+  "sec-26": {
+    "title": "Encryption & Transport Security",
+    "owner": "sdlc-data-design",
+    "release": "17.5.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "storage",
+      "public",
+      "api",
+      "personal"
+    ],
+    "contract": "SC-14",
+    "control": "CTRL-26",
+    "area": 7
+  },
+  "sec-27": {
+    "title": "Key Management",
+    "owner": "sdlc-data-design",
+    "release": "17.5.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "keys",
+      "sensitive-data"
+    ],
+    "contract": "SC-14",
+    "control": "CTRL-27",
+    "area": 7
+  },
+  "sec-28": {
+    "title": "Data Masking & Pseudonymization",
+    "owner": "sdlc-data-design",
+    "release": "17.5.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "personal"
+    ],
+    "contract": "SC-13",
+    "control": "CTRL-28",
+    "area": 7
+  },
+  "sec-29": {
+    "title": "Personal Data Inventory",
+    "owner": "sdlc-data-design",
+    "release": "17.6.0",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [
+      "personal"
+    ],
+    "contract": "SC-16",
+    "control": "CTRL-29",
+    "area": 8
+  },
+  "sec-30": {
+    "title": "Purpose & Data Minimization",
+    "owner": "sdlc-data-design",
+    "release": "17.6.0",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [
+      "personal"
+    ],
+    "contract": "SC-17",
+    "control": "CTRL-30",
+    "area": 8
+  },
+  "sec-31": {
+    "title": "Consent & Preference Management",
+    "owner": "sdlc-data-design",
+    "release": "17.6.0",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [
+      "consent",
+      "analytics"
+    ],
+    "contract": "SC-18",
+    "control": "CTRL-31",
+    "area": 8
+  },
+  "sec-32": {
+    "title": "Data Subject Rights",
+    "owner": "sdlc-data-design",
+    "release": "17.6.0",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [
+      "personal"
+    ],
+    "contract": "SC-16",
+    "control": "CTRL-32",
+    "area": 8
+  },
+  "sec-33": {
+    "title": "Data Retention & Deletion",
+    "owner": "sdlc-data-design",
+    "release": "17.7.0",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [
+      "personal",
+      "storage"
+    ],
+    "contract": "SC-19",
+    "control": "CTRL-33",
+    "area": 9
+  },
+  "sec-34": {
+    "title": "Data Residency & Transfer",
+    "owner": "sdlc-data-design",
+    "release": "17.7.0",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [
+      "cross-border"
+    ],
+    "contract": "SC-21",
+    "control": "CTRL-34",
+    "area": 9
+  },
+  "sec-35": {
+    "title": "Regulatory Compliance",
+    "owner": "sdlc-research",
+    "release": "17.7.0",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [
+      "personal",
+      "regulated",
+      "finance",
+      "health",
+      "minor"
+    ],
+    "contract": "SC-21",
+    "control": "CTRL-35",
+    "area": 9
+  },
+  "sec-36": {
+    "title": "Third-Party Data Processing",
+    "owner": "sdlc-data-design",
+    "release": "17.7.0",
+    "groups": [
+      "privacy"
+    ],
+    "signals": [
+      "external",
+      "third-party",
+      "analytics",
+      "ai-processing"
+    ],
+    "contract": "SC-20",
+    "control": "CTRL-36",
+    "area": 9
+  },
+  "sec-37": {
+    "title": "Infrastructure Security",
+    "owner": "sdlc-infrastructure-design",
+    "release": "17.8.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "production",
+      "public"
+    ],
+    "contract": "SC-01",
+    "control": "CTRL-37",
+    "area": 10
+  },
+  "sec-38": {
+    "title": "Secrets Management",
+    "owner": "sdlc-infrastructure-design",
+    "release": "17.8.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "credentials",
+      "keys",
+      "production",
+      "external"
+    ],
+    "contract": "SC-15",
+    "control": "CTRL-38",
+    "area": 10
+  },
+  "sec-39": {
+    "title": "Environment Isolation",
+    "owner": "sdlc-infrastructure-design",
+    "release": "17.8.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-01",
+    "control": "CTRL-39",
+    "area": 10
+  },
+  "sec-40": {
+    "title": "Secure Configuration",
+    "owner": "sdlc-infrastructure-design",
+    "release": "17.8.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-01",
+    "control": "CTRL-40",
+    "area": 10
+  },
+  "sec-41": {
+    "title": "Secure Coding Standards",
+    "owner": "sdlc-security-verification",
+    "release": "17.9.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-22",
+    "control": "CTRL-41",
+    "area": 11
+  },
+  "sec-42": {
+    "title": "Dependency Security",
+    "owner": "sdlc-security-verification",
+    "release": "17.9.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-22",
+    "control": "CTRL-42",
+    "area": 11
+  },
+  "sec-43": {
+    "title": "Build & Supply Chain Security",
+    "owner": "sdlc-security-verification",
+    "release": "17.9.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-22",
+    "control": "CTRL-43",
+    "area": 11
+  },
+  "sec-44": {
+    "title": "Security Testing & Verification",
+    "owner": "sdlc-security-verification",
+    "release": "17.9.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-22",
+    "control": "CTRL-44",
+    "area": 11
+  },
+  "sec-45": {
+    "title": "Security Logging & Audit",
+    "owner": "sdlc-observability",
+    "release": "17.10.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-23",
+    "control": "CTRL-45",
+    "area": 12
+  },
+  "sec-46": {
+    "title": "Security Monitoring & Detection",
+    "owner": "sdlc-observability",
+    "release": "17.10.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "production",
+      "monitoring"
+    ],
+    "contract": "SC-23",
+    "control": "CTRL-46",
+    "area": 12
+  },
+  "sec-47": {
+    "title": "Incident Response",
+    "owner": "sdlc-incident-management",
+    "release": "17.10.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-24",
+    "control": "CTRL-47",
+    "area": 12
+  },
+  "sec-48": {
+    "title": "Security Maintenance & Continuous Review",
+    "owner": "sdlc-incident-management",
+    "release": "17.10.0",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "all"
+    ],
+    "contract": "SC-24",
+    "control": "CTRL-48",
+    "area": 12
+  }
+}

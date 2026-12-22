@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-28",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Masking & Pseudonymization",
+  "source": "internal:security/17.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Giảm dữ liệu nhận diện trong export, telemetry và môi trường thử. Ghi ai có quyền liên kết lại.",
+  "decision": {
+    "when": "personal",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-28",
+    "options": [
+      "Loại bỏ trường",
+      "Mã tham chiếu"
+    ],
+    "tradeoff": "Giảm dữ liệu nhận diện trong export, telemetry và môi trường thử. Ghi ai có quyền liên kết lại."
+  },
+  "practice": {
+    "inputs": [
+      "SC-13",
+      "risk"
+    ],
+    "steps": [
+      "Giảm dữ liệu nhận diện trong export, telemetry và môi trường thử. Ghi ai có quyền liên kết lại.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-28",
+    "checks": [
+      "So đầu ra với mẫu giả định danh, kiểm tra phạm vi che"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-28",
+      "verification.sec-28"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-28.md",
+    "engineering/security/contracts/data-protection.schema.json"
+  ]
+}

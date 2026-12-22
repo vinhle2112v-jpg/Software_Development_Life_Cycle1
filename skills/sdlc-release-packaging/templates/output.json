@@ -1,0 +1,11 @@
+{
+  "release_manifest": {
+    "version": null,
+    "source": null,
+    "artifacts": null,
+    "provenance": null,
+    "licenses": null,
+    "sbom": null,
+    "checksums": null
+  }
+}

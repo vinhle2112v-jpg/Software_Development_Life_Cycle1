@@ -1,0 +1,35 @@
+{
+  "id": "SIM-07",
+  "name": "SaaS",
+  "signals": [
+    "web",
+    "api",
+    "credentials",
+    "storage",
+    "multi-tenant",
+    "privileged",
+    "personal"
+  ],
+  "risk": "high",
+  "brief": "Cách ly tenant, quyền quản trị và thu hồi truy cập.",
+  "change": "Chuyển tổ chức",
+  "impact": "quyền, cache, log",
+  "required": [
+    "api",
+    "design"
+  ],
+  "excluded": [
+    "ai",
+    "mobile",
+    "maintenance",
+    "distributed"
+  ],
+  "controls": [
+    "sec-11",
+    "sec-12",
+    "sec-07"
+  ],
+  "avoid": [
+    "sec-08"
+  ]
+}

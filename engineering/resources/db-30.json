@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-30",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Capacity & Cost Planning",
+  "source": "internal:database/16.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Dự báo dữ liệu, chỉ mục, replica và backup theo nhiều mức tăng trưởng.",
+  "decision": {
+    "when": "scale analytics",
+    "avoid": "Chốt khi chưa kiểm tra mục db-30",
+    "options": [
+      "Mở rộng dọc",
+      "Tách tải đọc"
+    ],
+    "tradeoff": "Dự báo dữ liệu, chỉ mục, replica và backup theo nhiều mức tăng trưởng."
+  },
+  "practice": {
+    "inputs": [
+      "growth",
+      "horizon",
+      "costLimit"
+    ],
+    "steps": [
+      "Dự báo dữ liệu, chỉ mục, replica và backup theo nhiều mức tăng trưởng.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai database",
+    "checks": [
+      "So dự báo với tải đỉnh và chi phí khi phục hồi"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "database",
+      "verification.db-30"
+    ]
+  },
+  "references": [
+    "engineering/database/db-30.md",
+    "engineering/database/contracts/database.schema.json"
+  ]
+}

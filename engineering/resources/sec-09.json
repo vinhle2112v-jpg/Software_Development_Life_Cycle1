@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-09",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Authorization Models",
+  "source": "internal:security/17.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ánh xạ tài nguyên, hành động, thuộc tính và điều kiện từ chối theo mặc định.",
+  "decision": {
+    "when": "auth actors privileged",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-09",
+    "options": [
+      "RBAC",
+      "ABAC"
+    ],
+    "tradeoff": "Ánh xạ tài nguyên, hành động, thuộc tính và điều kiện từ chối theo mặc định."
+  },
+  "practice": {
+    "inputs": [
+      "SC-06",
+      "risk"
+    ],
+    "steps": [
+      "Ánh xạ tài nguyên, hành động, thuộc tính và điều kiện từ chối theo mặc định.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-09",
+    "checks": [
+      "Đối chiếu bảng quyền với kết quả kiểm thử cho từng vai trò"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-09",
+      "verification.sec-09"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-09.md",
+    "engineering/security/contracts/authorization.schema.json"
+  ]
+}

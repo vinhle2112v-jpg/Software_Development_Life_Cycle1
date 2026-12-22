@@ -1,0 +1,136 @@
+{
+  "id": "AR-14",
+  "title": "Sự cố và phục hồi",
+  "data": {
+    "FI-01": {
+      "title": "Thiếu đầu vào",
+      "probe": "design.missing_spec",
+      "status": "PASS"
+    },
+    "FI-02": {
+      "title": "Artifact sai cấu trúc",
+      "probe": "plan.task_contract",
+      "status": "PASS"
+    },
+    "FI-03": {
+      "title": "Phiên bản cũ",
+      "probe": "reporting.old_revision",
+      "status": "PASS"
+    },
+    "FI-04": {
+      "title": "Spec đổi sau duyệt",
+      "probe": "design.change_after_approval",
+      "status": "PASS"
+    },
+    "FI-05": {
+      "title": "Task ngoài phạm vi",
+      "probe": "plan.source_or_scope",
+      "status": "PASS"
+    },
+    "FI-06": {
+      "title": "Thiếu dependency",
+      "probe": "plan.hard_dependency_guard",
+      "status": "PASS"
+    },
+    "FI-07": {
+      "title": "Chu trình",
+      "probe": "core.graph",
+      "status": "PASS"
+    },
+    "FI-08": {
+      "title": "Approval hết hạn",
+      "probe": "release.expiry",
+      "status": "PASS"
+    },
+    "FI-09": {
+      "title": "Sai approval",
+      "probe": "gate.wrong_approval",
+      "status": "PASS"
+    },
+    "FI-10": {
+      "title": "Chính sách xung đột",
+      "probe": "engineering.conflict",
+      "status": "PASS"
+    },
+    "FI-11": {
+      "title": "Thiếu bằng chứng",
+      "probe": "backend.evidence",
+      "status": "PASS"
+    },
+    "FI-12": {
+      "title": "Bằng chứng thay đổi",
+      "probe": "gate.edited_after_review",
+      "status": "PASS"
+    },
+    "FI-13": {
+      "title": "API không khớp",
+      "probe": "database.three_reviews",
+      "status": "PASS"
+    },
+    "FI-14": {
+      "title": "Schema dữ liệu lệch",
+      "probe": "database.drift",
+      "status": "PASS"
+    },
+    "FI-15": {
+      "title": "Control chưa đạt",
+      "probe": "security17.reports",
+      "status": "PASS"
+    },
+    "FI-16": {
+      "title": "Tạm dừng công việc",
+      "probe": "implementation.pause",
+      "status": "PASS"
+    },
+    "FI-17": {
+      "title": "Công cụ thiếu quyền",
+      "probe": "core.permission",
+      "status": "PASS"
+    },
+    "FI-18": {
+      "title": "Thiếu token",
+      "probe": "core.forecast",
+      "status": "PASS"
+    },
+    "FI-19": {
+      "title": "Phát hành thất bại",
+      "probe": "release.rollback",
+      "status": "PASS"
+    },
+    "FI-20": {
+      "title": "Khôi phục",
+      "probe": "release.recovery",
+      "status": "PASS"
+    }
+  },
+  "rules": {
+    "AUD-53": {
+      "id": "AUD-53",
+      "area": "Phục hồi",
+      "title": "Thất bại",
+      "probe": "implementation.failed_report",
+      "status": "PASS"
+    },
+    "AUD-54": {
+      "id": "AUD-54",
+      "area": "Phục hồi",
+      "title": "Checkpoint",
+      "probe": "plan.checkpoint",
+      "status": "PASS"
+    },
+    "AUD-55": {
+      "id": "AUD-55",
+      "area": "Phục hồi",
+      "title": "Rollback",
+      "probe": "release.rollback",
+      "status": "PASS"
+    },
+    "AUD-56": {
+      "id": "AUD-56",
+      "area": "Phục hồi",
+      "title": "Đồng thời",
+      "probe": "plan.atomic_claim",
+      "status": "PASS"
+    }
+  }
+}

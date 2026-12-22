@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "id": "sample-domain",
+  "kind": "domain",
+  "framework_major": 11,
+  "hints": [
+    "Xác minh thị trường và nguồn luật áp dụng"
+  ],
+  "denied": [],
+  "requires": []
+}

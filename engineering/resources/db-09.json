@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "db-09",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Integrity",
+  "source": "internal:database/16.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Định nghĩa bất biến liên bảng, chu kỳ đối soát và người xử lý lệch.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-09",
+    "options": [
+      "Kiểm tra khi ghi",
+      "Đối soát định kỳ"
+    ],
+    "tradeoff": "Định nghĩa bất biến liên bảng, chu kỳ đối soát và người xử lý lệch."
+  },
+  "practice": {
+    "inputs": [
+      "invariant",
+      "reconciliation"
+    ],
+    "steps": [
+      "Định nghĩa bất biến liên bảng, chu kỳ đối soát và người xử lý lệch.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai quality",
+    "checks": [
+      "Gieo dữ liệu lệch trong sandbox rồi xác minh cảnh báo"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "quality",
+      "verification.db-09"
+    ]
+  },
+  "references": [
+    "engineering/database/db-09.md",
+    "engineering/database/contracts/quality.schema.json"
+  ]
+}

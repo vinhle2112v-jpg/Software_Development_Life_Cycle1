@@ -1,0 +1,12 @@
+{
+  "refs": [],
+  "artifacts": [],
+  "optional_context": [],
+  "budget": {
+    "input": 9000,
+    "output": 1500,
+    "review": 1000,
+    "retry": 500,
+    "tool_calls": 16
+  }
+}

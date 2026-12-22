@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-22",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Client-Side Data Protection",
+  "source": "internal:security/17.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chọn dữ liệu được giữ, thời hạn cache, điều kiện xóa khi đổi tài khoản.",
+  "decision": {
+    "when": "web mobile",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-22",
+    "options": [
+      "Bộ nhớ tạm",
+      "Kho nền tảng được bảo vệ"
+    ],
+    "tradeoff": "Chọn dữ liệu được giữ, thời hạn cache, điều kiện xóa khi đổi tài khoản."
+  },
+  "practice": {
+    "inputs": [
+      "SC-12",
+      "risk"
+    ],
+    "steps": [
+      "Chọn dữ liệu được giữ, thời hạn cache, điều kiện xóa khi đổi tài khoản.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-22",
+    "checks": [
+      "Xác nhận phiên sau không còn dữ liệu riêng của phiên trước"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-22",
+      "verification.sec-22"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-22.md",
+    "engineering/security/contracts/client.schema.json"
+  ]
+}

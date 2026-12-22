@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-20",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "File & Content Security",
+  "source": "internal:security/17.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Khoanh vùng lưu trữ, giới hạn dung lượng, quyền nhận tệp và trạng thái chờ kiểm duyệt.",
+  "decision": {
+    "when": "file-upload",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-20",
+    "options": [
+      "Kho cách ly",
+      "Dịch vụ xử lý riêng"
+    ],
+    "tradeoff": "Khoanh vùng lưu trữ, giới hạn dung lượng, quyền nhận tệp và trạng thái chờ kiểm duyệt."
+  },
+  "practice": {
+    "inputs": [
+      "SC-11",
+      "risk"
+    ],
+    "steps": [
+      "Khoanh vùng lưu trữ, giới hạn dung lượng, quyền nhận tệp và trạng thái chờ kiểm duyệt.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-20",
+    "checks": [
+      "Xác minh tệp giả chưa duyệt không được công khai"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-20",
+      "verification.sec-20"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-20.md",
+    "engineering/security/contracts/api.schema.json"
+  ]
+}

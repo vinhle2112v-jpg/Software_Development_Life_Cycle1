@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "requirement": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "retention": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "trigger": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "expiry": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "holds": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "requirement",
+    "retention",
+    "trigger",
+    "expiry",
+    "holds"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,12 @@
+{
+  "actor": "maintainer",
+  "id": "M7",
+  "op": "links",
+  "record": {
+    "id": "LINK-4",
+    "reason": "Demo trace",
+    "relation": "HARD",
+    "source": "EV-01",
+    "target": "REL-OLD"
+  }
+}

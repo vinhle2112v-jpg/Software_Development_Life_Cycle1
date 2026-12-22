@@ -1,0 +1,3742 @@
+{
+  "sdlc-acceptance": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-adaptive-maintenance": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-agent-assignment": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-api-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-architecture": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-architecture-decision": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-backlog-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-business-rules": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-change-approval": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-change-classification": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-change-closure": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-change-impact-analysis": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-change-orchestration": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-change-request": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-change-tracking": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-change-verification": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-checkpoint-planning": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-clarification": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-code-review": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-codebase-analysis": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-coding": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-component-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-configuration-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-context-planning": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-data-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-debugging": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-defect-resolution": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-definition": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-dependency-lifecycle": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-dependency-planning": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-deployment": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-deployment-rehearsal": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-deployment-verification": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-deprecation": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-design-approval": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-design-review": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-discovery": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-domain-modeling": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-environment-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-environment-readiness": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-estimation": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-execution-planning": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-feasibility": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-feedback-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-handoff": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-hotfix-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-implementation": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-implementation-approval": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-implementation-documentation": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-inception": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-incident-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-infrastructure-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-integration": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-integration-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-issue-triage": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-knowledge-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-logic-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-maintenance": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-maintenance-analysis": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-maintenance-planning": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-migration-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-nfr": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-observability": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-operational-handoff": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-performance-optimization": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-pipeline-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-plan-approval": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-plan-review": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-planning": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-planning-analysis": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-postmortem": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-preventive-maintenance": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-prioritization": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-problem-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-product-improvement": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-production-monitoring": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-quality-verification": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-recovery-planning": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-refactoring": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-regression-testing": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-release": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-release-approval": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-release-closure": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-release-documentation": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-release-impact-analysis": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-release-intake": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-release-packaging": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-release-planning": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-release-readiness": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-reliability-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-replanning": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-requirements": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-research": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research",
+      "web_search"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-risk": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-rollback": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-rollout-management": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-scenarios": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-security-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-security-verification": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-service-recovery": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git",
+      "deployment"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-spec-approval": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-spec-compliance": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-spec-review": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-specification": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-system-analysis": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-system-retirement": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-task-completion": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-task-definition": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-task-intake": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-technical-debt": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-technology-selection": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-test-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-test-execution": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-test-implementation": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-ui-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-ux-design": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-verification-planning": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-version-lifecycle": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc-work-breakdown": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "shell",
+      "git"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  },
+  "sdlc": {
+    "version": "1.0",
+    "host_contract": "1.1",
+    "required": [
+      "file_read"
+    ],
+    "conditional": [
+      "file_write",
+      "research"
+    ],
+    "modes": [
+      "standalone",
+      "orchestrated",
+      "interactive"
+    ],
+    "scope": "verified workspace",
+    "write": "grant and policy",
+    "external": "explicit grant",
+    "hooks": [
+      "before_skill",
+      "before_tool",
+      "after_execution",
+      "on_workflow_complete"
+    ],
+    "missing": "BLOCKED or explicitly limited draft",
+    "handoff": true,
+    "preflight": true,
+    "evidence": true,
+    "reporting": true
+  }
+}

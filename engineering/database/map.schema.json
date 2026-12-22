@@ -1,0 +1,80 @@
+{
+  "type": "object",
+  "minProperties": 1,
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "type": {
+        "type": "string",
+        "enum": [
+          "string",
+          "integer",
+          "decimal",
+          "boolean",
+          "date",
+          "datetime",
+          "uuid",
+          "json",
+          "binary",
+          "array"
+        ]
+      },
+      "nullable": {
+        "type": "boolean"
+      },
+      "maxLength": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "unit": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      },
+      "normalization": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      },
+      "format": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      },
+      "precision": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "scale": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minimum": {
+        "type": "integer",
+        "minimum": -1000000000000
+      },
+      "maximum": {
+        "type": "integer",
+        "minimum": -1000000000000
+      },
+      "enum": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        }
+      },
+      "uniqueScope": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "required": [
+      "type",
+      "nullable"
+    ],
+    "additionalProperties": false
+  }
+}

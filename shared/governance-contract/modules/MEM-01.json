@@ -1,0 +1,55 @@
+{
+  "id": "MEM-01",
+  "name": "Context Management",
+  "version": "1.0",
+  "responsibility": "Lấy tóm tắt từ L0 đến L7 theo nhu cầu và ngân sách. Mở nguồn nếu tóm tắt thiếu căn cứ.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "level",
+    "summary"
+  ],
+  "outputs": [
+    "context_ref"
+  ],
+  "operations": {
+    "context": [
+      "target",
+      "level",
+      "summary"
+    ]
+  },
+  "dependencies": [
+    "GOV-04"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "context.recorded"
+  ],
+  "hooks": [
+    "before_skill"
+  ],
+  "validation": "Lấy tóm tắt từ L0 đến L7 theo nhu cầu và ngân sách. Mở nguồn nếu tóm tắt thiếu căn cứ.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

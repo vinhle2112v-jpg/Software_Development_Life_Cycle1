@@ -1,0 +1,138 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "skill",
+    "phase",
+    "required",
+    "conditional",
+    "reads",
+    "writes",
+    "human",
+    "contract",
+    "runtime"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "skill": {
+      "type": "string",
+      "minLength": 1
+    },
+    "phase": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 7
+    },
+    "required": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "GOV-01",
+          "GOV-02",
+          "GOV-03",
+          "GOV-04",
+          "GOV-05",
+          "MEM-01",
+          "MEM-02",
+          "MEM-03",
+          "MEM-04",
+          "MEM-05",
+          "ART-01",
+          "ART-02",
+          "ART-03",
+          "ART-04",
+          "ART-05",
+          "ART-06",
+          "ART-07",
+          "QUA-01",
+          "QUA-02",
+          "QUA-03",
+          "QUA-04",
+          "QUA-05",
+          "RUN-01",
+          "RUN-02",
+          "RUN-03",
+          "RUN-04",
+          "RUN-05",
+          "OBS-01",
+          "OBS-02",
+          "OBS-03"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "conditional": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "GOV-01",
+          "GOV-02",
+          "GOV-03",
+          "GOV-04",
+          "GOV-05",
+          "MEM-01",
+          "MEM-02",
+          "MEM-03",
+          "MEM-04",
+          "MEM-05",
+          "ART-01",
+          "ART-02",
+          "ART-03",
+          "ART-04",
+          "ART-05",
+          "ART-06",
+          "ART-07",
+          "QUA-01",
+          "QUA-02",
+          "QUA-03",
+          "QUA-04",
+          "QUA-05",
+          "RUN-01",
+          "RUN-02",
+          "RUN-03",
+          "RUN-04",
+          "RUN-05",
+          "OBS-01",
+          "OBS-02",
+          "OBS-03"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "reads": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "writes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "human": {
+      "type": "boolean"
+    },
+    "contract": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

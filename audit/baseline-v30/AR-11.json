@@ -1,0 +1,183 @@
+{
+  "id": "AR-11",
+  "title": "Token và chi phí",
+  "data": {
+    "status": "COUNTED_OFFLINE",
+    "encoding": "o200k_base",
+    "pages": [
+      {
+        "project": "SIM-01",
+        "page": 1,
+        "estimated": 3958,
+        "tokens": 2965,
+        "bytes": 11872
+      },
+      {
+        "project": "SIM-02",
+        "page": 1,
+        "estimated": 3958,
+        "tokens": 2965,
+        "bytes": 11872
+      },
+      {
+        "project": "SIM-03",
+        "page": 1,
+        "estimated": 3451,
+        "tokens": 2557,
+        "bytes": 10352
+      },
+      {
+        "project": "SIM-04",
+        "page": 1,
+        "estimated": 3950,
+        "tokens": 2948,
+        "bytes": 11848
+      },
+      {
+        "project": "SIM-04",
+        "page": 2,
+        "estimated": 1037,
+        "tokens": 812,
+        "bytes": 3109
+      },
+      {
+        "project": "SIM-05",
+        "page": 1,
+        "estimated": 3995,
+        "tokens": 2994,
+        "bytes": 11983
+      },
+      {
+        "project": "SIM-05",
+        "page": 2,
+        "estimated": 1519,
+        "tokens": 1174,
+        "bytes": 4557
+      },
+      {
+        "project": "SIM-06",
+        "page": 1,
+        "estimated": 3950,
+        "tokens": 2948,
+        "bytes": 11848
+      },
+      {
+        "project": "SIM-06",
+        "page": 2,
+        "estimated": 1551,
+        "tokens": 1201,
+        "bytes": 4653
+      },
+      {
+        "project": "SIM-07",
+        "page": 1,
+        "estimated": 3995,
+        "tokens": 2994,
+        "bytes": 11983
+      },
+      {
+        "project": "SIM-07",
+        "page": 2,
+        "estimated": 1519,
+        "tokens": 1174,
+        "bytes": 4557
+      },
+      {
+        "project": "SIM-08",
+        "page": 1,
+        "estimated": 3995,
+        "tokens": 2994,
+        "bytes": 11983
+      },
+      {
+        "project": "SIM-08",
+        "page": 2,
+        "estimated": 1519,
+        "tokens": 1174,
+        "bytes": 4557
+      },
+      {
+        "project": "SIM-09",
+        "page": 1,
+        "estimated": 3976,
+        "tokens": 2955,
+        "bytes": 11928
+      },
+      {
+        "project": "SIM-10",
+        "page": 1,
+        "estimated": 3958,
+        "tokens": 2964,
+        "bytes": 11873
+      },
+      {
+        "project": "SIM-10",
+        "page": 2,
+        "estimated": 1037,
+        "tokens": 812,
+        "bytes": 3109
+      },
+      {
+        "project": "SIM-11",
+        "page": 1,
+        "estimated": 3954,
+        "tokens": 2959,
+        "bytes": 11862
+      },
+      {
+        "project": "SIM-11",
+        "page": 2,
+        "estimated": 2063,
+        "tokens": 1597,
+        "bytes": 6189
+      },
+      {
+        "project": "SIM-12",
+        "page": 1,
+        "estimated": 3983,
+        "tokens": 2953,
+        "bytes": 11949
+      },
+      {
+        "project": "SIM-12",
+        "page": 2,
+        "estimated": 1037,
+        "tokens": 812,
+        "bytes": 3109
+      }
+    ],
+    "estimated": 58405,
+    "tokens": 43952,
+    "providerUsage": "NOT_VERIFIED"
+  },
+  "rules": {
+    "AUD-41": {
+      "id": "AUD-41",
+      "area": "Tài nguyên",
+      "title": "Token",
+      "probe": "resources.counter",
+      "status": "PASS"
+    },
+    "AUD-42": {
+      "id": "AUD-42",
+      "area": "Tài nguyên",
+      "title": "Context",
+      "probe": "packs.pages",
+      "status": "PASS"
+    },
+    "AUD-43": {
+      "id": "AUD-43",
+      "area": "Tài nguyên",
+      "title": "Tái dùng",
+      "probe": "resources.reuse",
+      "status": "PASS"
+    },
+    "AUD-44": {
+      "id": "AUD-44",
+      "area": "Tài nguyên",
+      "title": "Chi phí",
+      "probe": "resources.cost",
+      "status": "PASS"
+    }
+  }
+}

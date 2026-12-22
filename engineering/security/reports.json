@@ -1,0 +1,14 @@
+{
+  "SR-01": "Assessment",
+  "SR-02": "Risk",
+  "SR-03": "Threat model",
+  "SR-04": "Requirements",
+  "SR-05": "Access",
+  "SR-06": "Protection",
+  "SR-07": "Privacy",
+  "SR-08": "Compliance",
+  "SR-09": "Verification",
+  "SR-10": "Cross-pack",
+  "SR-11": "Release readiness",
+  "SR-12": "Incident and remediation"
+}

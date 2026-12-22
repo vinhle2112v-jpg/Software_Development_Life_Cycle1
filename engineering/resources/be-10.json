@@ -1,0 +1,74 @@
+{
+  "contract": "1.0",
+  "id": "be-10",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Database Engineering",
+  "source": "internal:backend/14.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Database Engineering · Dữ liệu liên hệ ra sao và cần nhất quán ở cấp nào?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện data @storage",
+    "avoid": "Không đổi công nghệ lưu trữ khi vấn đề nằm ở một truy vấn.",
+    "options": [
+      "SQL khi cần ràng buộc và join",
+      "Tài liệu NoSQL khi dữ liệu thường đọc ghi theo cụm"
+    ],
+    "tradeoff": "Phi chuẩn hóa giảm join nhưng tăng việc đồng bộ. Không đổi công nghệ lưu trữ khi vấn đề nằm ở một truy vấn."
+  },
+  "practice": {
+    "inputs": [
+      "entities",
+      "accessPatterns",
+      "constraints",
+      "migration",
+      "retention"
+    ],
+    "steps": [
+      "Dữ liệu liên hệ ra sao và cần nhất quán ở cấp nào?",
+      "Mô hình khóa, quan hệ, kiểu, null và ràng buộc duy nhất. So SQL do ORM sinh với mẫu đọc. Migration theo bước mở rộng, chuyển dữ liệu, xác minh rồi mới thu hẹp."
+    ],
+    "security": "Tối thiểu hóa quyền tài khoản ứng dụng, bảo vệ bản sao",
+    "performance": "Thời gian khóa khi thay schema và chi phí ghi",
+    "failure": "Điểm cần tránh — Chọn DB chỉ theo xu hướng hoặc xóa cột trước khi phiên bản cũ ngừng đọc",
+    "checks": [
+      "Thử migration trên bản sao, so số bản ghi, ràng buộc và tính tương thích hai phiên bản.",
+      "So hai mô hình với cùng trường hợp đọc theo khóa và cập nhật liên thực thể.",
+      "Đo lag và thử chuyển lần đọc cần thấy dữ liệu mới về nguồn có cam kết phù hợp.",
+      "Theo dõi lưu lượng liên tục khi nâng cấp và rollback, ghi rõ số yêu cầu lỗi và điểm mù đo."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Thời gian khóa khi thay schema và chi phí ghi",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-10",
+      "decision.be-10",
+      "verification.be-10"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "engineering/backend/topics.json#6",
+    "engineering/backend/topics.json#13",
+    "engineering/backend/topics.json#27"
+  ]
+}

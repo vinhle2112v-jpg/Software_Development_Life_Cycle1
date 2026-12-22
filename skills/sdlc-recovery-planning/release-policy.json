@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "default": "BLOCK",
+  "actions": [
+    "deploy",
+    "rollout",
+    "rollback",
+    "recover",
+    "migration"
+  ],
+  "separate_authorization": [
+    "delete_data",
+    "restore_data",
+    "irreversible_migration",
+    "external_communication",
+    "change_dns",
+    "change_configuration",
+    "increase_cost"
+  ],
+  "base_checks": [
+    "impact",
+    "artifact",
+    "environment",
+    "configuration",
+    "recovery",
+    "readiness",
+    "observability"
+  ],
+  "elevated_checks": [
+    "rehearsal",
+    "security"
+  ],
+  "levels": [
+    "L0",
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "unknown_result": "RECONCILE",
+  "insufficient_sample": "HOLD",
+  "violation": "PAUSE"
+}

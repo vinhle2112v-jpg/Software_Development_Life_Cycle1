@@ -1,0 +1,35 @@
+[
+  {
+    "id": "C",
+    "op": "constitution",
+    "rule": "Giữ lịch sử sửa tiền",
+    "rationale": "Đối soát"
+  },
+  {
+    "id": "P",
+    "op": "profile",
+    "tier": "STANDARD",
+    "domain": "Du lịch",
+    "data_class": "internal"
+  },
+  {
+    "id": "POL",
+    "op": "policy",
+    "rule": "Chỉ soạn đặc tả",
+    "owner": "owner"
+  },
+  {
+    "id": "K",
+    "op": "knowledge",
+    "source": "RES-01",
+    "finding": "Khoản đã khóa phải giữ nguyên",
+    "expires": 4102444800
+  },
+  {
+    "id": "SEC",
+    "op": "security",
+    "control": "filtered",
+    "source": "QA-1",
+    "status": "PASS"
+  }
+]

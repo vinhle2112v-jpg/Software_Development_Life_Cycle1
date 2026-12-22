@@ -1,0 +1,68 @@
+{
+  "contract": "1.0",
+  "id": "fe-08",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "ui"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Architecture",
+  "source": "internal:frontend/15.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Architecture · Nhóm nào sở hữu interface và nhịp phát hành nào cần độc lập?",
+  "decision": {
+    "when": "Giao diện có tín hiệu ui",
+    "avoid": "Tách runtime vì số lượng component tăng",
+    "options": [
+      "Module cùng ứng dụng để chia sẻ runtime",
+      "Micro frontend khi lợi ích vận hành vượt chi phí tích hợp"
+    ],
+    "tradeoff": "Module cùng ứng dụng để chia sẻ runtime · Micro frontend khi lợi ích vận hành vượt chi phí tích hợp"
+  },
+  "practice": {
+    "inputs": [
+      "module",
+      "boundary",
+      "dependencies"
+    ],
+    "steps": [
+      "Nhóm nào sở hữu interface và nhịp phát hành nào cần độc lập?",
+      "Vẽ chiều phụ thuộc, công bố API qua entry point, đặt quy tắc import và chủ sở hữu."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-08",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Tách runtime vì số lượng component tăng",
+    "checks": [
+      "Kiểm module bị lỗi có thể cô lập và không có phụ thuộc vòng"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-08",
+      "verification.fe-08"
+    ]
+  },
+  "references": [
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules",
+    "engineering/frontend/fe-08.md",
+    "topic-digest:39e6e14991cb9337d31e3033850478f7c4895ffbb827d2bec710d574e9006d95"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "contract": "1.0",
+  "id": "fe-16",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "ui"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Design Systems",
+  "source": "internal:frontend/15.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Design Systems · Hệ thống thiết kế nào có thẩm quyền và đang ở phiên bản nào?",
+  "decision": {
+    "when": "Giao diện có tín hiệu ui",
+    "avoid": "Sao chép component để sửa một thuộc tính",
+    "options": [
+      "Kế thừa mẫu hiện có",
+      "Bổ sung biến thể có chủ sở hữu"
+    ],
+    "tradeoff": "Kế thừa mẫu hiện có · Bổ sung biến thể có chủ sở hữu"
+  },
+  "practice": {
+    "inputs": [
+      "library",
+      "tokens",
+      "variants",
+      "theme"
+    ],
+    "steps": [
+      "Hệ thống thiết kế nào có thẩm quyền và đang ở phiên bản nào?",
+      "Ánh xạ màu, khoảng cách, kiểu chữ sang token ngữ nghĩa. Xác định API và hợp đồng tương tác của component."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-16",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Sao chép component để sửa một thuộc tính",
+    "checks": [
+      "So biến thể qua các theme và kiểm tương thích nơi sử dụng cũ"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-16",
+      "verification.fe-16"
+    ]
+  },
+  "references": [
+    "https://www.designtokens.org/",
+    "engineering/frontend/fe-16.md",
+    "topic-digest:bc4323408ce532369db81fca6a32723dd2610564f606f166036195f9f14999ec"
+  ]
+}

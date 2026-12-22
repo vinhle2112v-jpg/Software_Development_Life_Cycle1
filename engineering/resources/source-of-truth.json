@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "source-of-truth",
+  "version": "1.0.0",
+  "kind": "concept",
+  "domain": "fundamentals",
+  "groups": [
+    "state"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Nguồn trạng thái",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Nguồn trạng thái — Cùng dữ liệu ở nhiều nơi",
+  "decision": {
+    "when": "Cùng dữ liệu ở nhiều nơi",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Nguồn duy nhất",
+      "Bản sao theo phiên bản"
+    ],
+    "tradeoff": "Bản sao đòi hỏi quy tắc đồng bộ"
+  },
+  "practice": {
+    "inputs": [
+      "state"
+    ],
+    "steps": [
+      "Chỉ rõ ai được ghi và thời điểm làm mới"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Thử cập nhật trái thứ tự"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

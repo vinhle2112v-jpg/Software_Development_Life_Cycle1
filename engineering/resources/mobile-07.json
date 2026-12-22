@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "mobile-07",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "mobile",
+  "groups": [
+    "ui"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Device performance",
+  "source": "internal:packs/24.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đo khởi động lạnh trên nhóm thiết bị mục tiêu với cùng bản dựng.",
+  "decision": {
+    "when": "mobile",
+    "avoid": "Chốt khi thiếu nguồn đo coldStartMs",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Chốt nền tảng, phiên bản hệ điều hành, thiết bị yếu nhất và quyền tối thiểu."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "coldStartMs"
+    ],
+    "steps": [
+      "Đo khởi động lạnh trên nhóm thiết bị mục tiêu với cùng bản dựng.",
+      "Chốt nền tảng, phiên bản hệ điều hành, thiết bị yếu nhất và quyền tối thiểu."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai coldStartMs",
+    "checks": [
+      "coldStartMs không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Ma trận thiết bị, bản dựng thử, hành trình và kết quả kiểm tra quyền"
+    ],
+    "outputs": [
+      "mobile-07",
+      "measurement.coldStartMs"
+    ]
+  },
+  "references": [
+    "engineering/packs/mobile.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

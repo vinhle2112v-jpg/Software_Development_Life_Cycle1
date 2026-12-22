@@ -1,0 +1,18 @@
+{
+  "VC-01-Scope.schema": 1,
+  "VC-02-Inventory.schema": 1,
+  "VC-03-Rule.schema": 64,
+  "VC-04-Scenario.schema": 12,
+  "VC-05-Expected.schema": 703,
+  "VC-06-Project.schema": 12,
+  "VC-07-Environment.schema": 1,
+  "VC-08-Trace.schema": 703,
+  "VC-09-Measurement.schema": 12,
+  "VC-10-Coverage.schema": 1,
+  "VC-11-Finding.schema": 6,
+  "VC-12-Cause.schema": 6,
+  "VC-13-Remediation.schema": 6,
+  "VC-14-Regression.schema": 703,
+  "VC-15-Report.schema": 16,
+  "VC-16-Acceptance.schema": 1
+}

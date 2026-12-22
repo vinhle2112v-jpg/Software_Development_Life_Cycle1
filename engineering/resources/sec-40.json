@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-40",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Secure Configuration",
+  "source": "internal:security/17.8.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt baseline phiên bản, người quản lý và cách xử lý sai lệch.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-40",
+    "options": [
+      "Cấu hình bất biến",
+      "Chính sách triển khai"
+    ],
+    "tradeoff": "Chốt baseline phiên bản, người quản lý và cách xử lý sai lệch."
+  },
+  "practice": {
+    "inputs": [
+      "SC-01",
+      "risk"
+    ],
+    "steps": [
+      "Chốt baseline phiên bản, người quản lý và cách xử lý sai lệch.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-40",
+    "checks": [
+      "So snapshot đã lọc của môi trường với baseline"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-40",
+      "verification.sec-40"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-40.md",
+    "engineering/security/contracts/profile.schema.json"
+  ]
+}

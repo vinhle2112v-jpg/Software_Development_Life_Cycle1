@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "desktop-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "desktop",
+  "groups": [
+    "ui"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Lưu tài liệu",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Lưu tài liệu — Ứng dụng máy tính",
+  "decision": {
+    "when": "Ứng dụng máy tính",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Lưu thủ công",
+      "Tự lưu bản nháp"
+    ],
+    "tradeoff": "Cần xử lý ghi đồng thời và hết dung lượng"
+  },
+  "practice": {
+    "inputs": [
+      "ui"
+    ],
+    "steps": [
+      "Chọn nơi lưu, kiểm tra quyền và ghi thay thế an toàn"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Mô phỏng đóng ứng dụng và kiểm tra bản trước"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

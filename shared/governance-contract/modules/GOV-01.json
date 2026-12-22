@@ -1,0 +1,51 @@
+{
+  "id": "GOV-01",
+  "name": "Project Constitution",
+  "version": "1.0",
+  "responsibility": "Chốt nguyên tắc bắt buộc và lý do. Khi sửa phải đối chiếu mọi baseline phụ thuộc và xin duyệt lại.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "rule",
+    "rationale"
+  ],
+  "outputs": [
+    "constitution_ref"
+  ],
+  "operations": {
+    "constitution": [
+      "rule",
+      "rationale"
+    ]
+  },
+  "dependencies": [],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "human",
+  "events": [
+    "constitution.recorded"
+  ],
+  "hooks": [
+    "on_request"
+  ],
+  "validation": "Chốt nguyên tắc bắt buộc và lý do. Khi sửa phải đối chiếu mọi baseline phụ thuộc và xin duyệt lại.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

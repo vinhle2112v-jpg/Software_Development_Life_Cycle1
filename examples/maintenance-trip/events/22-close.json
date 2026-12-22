@@ -1,0 +1,11 @@
+{
+  "actor": "owner",
+  "change_id": "CR-001",
+  "cycle": 1,
+  "digest": "51947d9f64ae07bf5a383770e1d7b0aebf626d3101abef06e3868ed66dbae2c6",
+  "id": "M22",
+  "op": "close",
+  "outcome": "SUCCESSFUL",
+  "reason": "demo",
+  "receipt": "DEMO"
+}

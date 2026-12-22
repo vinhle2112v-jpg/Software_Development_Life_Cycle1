@@ -1,0 +1,64 @@
+{
+  "contract": "1.0",
+  "id": "browser-trace",
+  "version": "1.0.0",
+  "kind": "tool-guide",
+  "domain": "performance",
+  "groups": [
+    "performance"
+  ],
+  "signals": [
+    "web"
+  ],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Đo bằng trình duyệt",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đo bằng trình duyệt — Đo hiệu năng trang",
+  "decision": {
+    "when": "Đo hiệu năng trang",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "DevTools Performance",
+      "Dữ liệu hiện trường"
+    ],
+    "tradeoff": "Trace phòng lab phụ thuộc cấu hình"
+  },
+  "practice": {
+    "inputs": [
+      "performance"
+    ],
+    "steps": [
+      "Ghi trace khi tải và tương tác với dữ liệu thử"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Lặp với cùng cấu hình và so thời gian tác vụ dài"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

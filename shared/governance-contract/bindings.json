@@ -1,0 +1,5962 @@
+{
+  "sdlc-acceptance": {
+    "version": "1.0",
+    "skill": "sdlc-acceptance",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "requirements"
+    ],
+    "writes": [
+      "acceptance"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-agent-assignment": {
+    "version": "1.0",
+    "skill": "sdlc-agent-assignment",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contracts",
+      "schedule"
+    ],
+    "writes": [
+      "assignments",
+      "reservations"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-api-design": {
+    "version": "1.0",
+    "skill": "sdlc-api-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "requirements",
+      "rules"
+    ],
+    "writes": [
+      "api_contracts"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-architecture": {
+    "version": "1.0",
+    "skill": "sdlc-architecture",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "baseline_spec",
+      "system_profile"
+    ],
+    "writes": [
+      "architecture"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-architecture-decision": {
+    "version": "1.0",
+    "skill": "sdlc-architecture-decision",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "decision_context"
+    ],
+    "writes": [
+      "architecture_decisions"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-business-rules": {
+    "version": "1.0",
+    "skill": "sdlc-business-rules",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "requirements"
+    ],
+    "writes": [
+      "rules"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-checkpoint-planning": {
+    "version": "1.0",
+    "skill": "sdlc-checkpoint-planning",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contracts",
+      "schedule"
+    ],
+    "writes": [
+      "checkpoints"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-clarification": {
+    "version": "1.0",
+    "skill": "sdlc-clarification",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "question",
+      "context"
+    ],
+    "writes": [
+      "decisions",
+      "questions"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-component-design": {
+    "version": "1.0",
+    "skill": "sdlc-component-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "architecture",
+      "requirements"
+    ],
+    "writes": [
+      "components"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-context-planning": {
+    "version": "1.0",
+    "skill": "sdlc-context-planning",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contracts",
+      "artifact_refs"
+    ],
+    "writes": [
+      "context_packages"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-data-design": {
+    "version": "1.0",
+    "skill": "sdlc-data-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "domain",
+      "rules"
+    ],
+    "writes": [
+      "data_model"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-definition": {
+    "version": "1.0",
+    "skill": "sdlc-definition",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "handoff",
+      "scope"
+    ],
+    "writes": [
+      "dossier",
+      "spec",
+      "review",
+      "approval"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-dependency-planning": {
+    "version": "1.0",
+    "skill": "sdlc-dependency-planning",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contracts"
+    ],
+    "writes": [
+      "dependency_graph"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-design": {
+    "version": "1.0",
+    "skill": "sdlc-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "baseline_spec"
+    ],
+    "writes": [
+      "design",
+      "design_baseline"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-design-approval": {
+    "version": "1.0",
+    "skill": "sdlc-design-approval",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "GOV-05",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "design",
+      "design_review",
+      "baseline_spec"
+    ],
+    "writes": [
+      "design_baseline"
+    ],
+    "human": true,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-design-review": {
+    "version": "1.0",
+    "skill": "sdlc-design-review",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "design",
+      "baseline_spec"
+    ],
+    "writes": [
+      "design_review"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-discovery": {
+    "version": "1.0",
+    "skill": "sdlc-discovery",
+    "phase": 1,
+    "required": [
+      "ART-01",
+      "ART-06",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-07",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "request"
+    ],
+    "writes": [
+      "discovery",
+      "open_questions"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-domain-modeling": {
+    "version": "1.0",
+    "skill": "sdlc-domain-modeling",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "requirements"
+    ],
+    "writes": [
+      "domain"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-estimation": {
+    "version": "1.0",
+    "skill": "sdlc-estimation",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contracts"
+    ],
+    "writes": [
+      "estimates",
+      "budgets"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-execution-planning": {
+    "version": "1.0",
+    "skill": "sdlc-execution-planning",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contracts",
+      "dependency_graph",
+      "estimates"
+    ],
+    "writes": [
+      "schedule"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-feasibility": {
+    "version": "1.0",
+    "skill": "sdlc-feasibility",
+    "phase": 1,
+    "required": [
+      "ART-01",
+      "ART-06",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-07",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "scope",
+      "constraints"
+    ],
+    "writes": [
+      "options",
+      "feasibility",
+      "blockers"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-handoff": {
+    "version": "1.0",
+    "skill": "sdlc-handoff",
+    "phase": 1,
+    "required": [
+      "ART-01",
+      "ART-06",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "GOV-05",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-07",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "discovery",
+      "feasibility",
+      "risks",
+      "evidence"
+    ],
+    "writes": [
+      "handoff",
+      "assessment"
+    ],
+    "human": true,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-inception": {
+    "version": "1.0",
+    "skill": "sdlc-inception",
+    "phase": 1,
+    "required": [
+      "ART-01",
+      "ART-06",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-07",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "request"
+    ],
+    "writes": [
+      "phase_one",
+      "handoff"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-infrastructure-design": {
+    "version": "1.0",
+    "skill": "sdlc-infrastructure-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "architecture",
+      "nfr"
+    ],
+    "writes": [
+      "infrastructure"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-integration-design": {
+    "version": "1.0",
+    "skill": "sdlc-integration-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "requirements"
+    ],
+    "writes": [
+      "integrations"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-logic-design": {
+    "version": "1.0",
+    "skill": "sdlc-logic-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "rules",
+      "scenarios"
+    ],
+    "writes": [
+      "algorithms"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-nfr": {
+    "version": "1.0",
+    "skill": "sdlc-nfr",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "scope"
+    ],
+    "writes": [
+      "nfr"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-plan-approval": {
+    "version": "1.0",
+    "skill": "sdlc-plan-approval",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "GOV-05",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "plan",
+      "plan_review",
+      "baselines"
+    ],
+    "writes": [
+      "plan_baseline"
+    ],
+    "human": true,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-plan-review": {
+    "version": "1.0",
+    "skill": "sdlc-plan-review",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "plan",
+      "baselines"
+    ],
+    "writes": [
+      "plan_review"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-planning": {
+    "version": "1.0",
+    "skill": "sdlc-planning",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "phase_one",
+      "baseline_spec",
+      "design_baseline"
+    ],
+    "writes": [
+      "plan",
+      "task_registry",
+      "plan_baseline"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-planning-analysis": {
+    "version": "1.0",
+    "skill": "sdlc-planning-analysis",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "phase_one",
+      "baseline_spec",
+      "design_baseline"
+    ],
+    "writes": [
+      "planning_context"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-prioritization": {
+    "version": "1.0",
+    "skill": "sdlc-prioritization",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contracts",
+      "dependency_graph"
+    ],
+    "writes": [
+      "priorities"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-reliability-design": {
+    "version": "1.0",
+    "skill": "sdlc-reliability-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "nfr",
+      "scenarios"
+    ],
+    "writes": [
+      "reliability"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-replanning": {
+    "version": "1.0",
+    "skill": "sdlc-replanning",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "plan",
+      "change"
+    ],
+    "writes": [
+      "plan_delta"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-requirements": {
+    "version": "1.0",
+    "skill": "sdlc-requirements",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "scope"
+    ],
+    "writes": [
+      "requirements"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-research": {
+    "version": "1.0",
+    "skill": "sdlc-research",
+    "phase": 1,
+    "required": [
+      "ART-01",
+      "ART-06",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-07",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "question_or_idea"
+    ],
+    "writes": [
+      "research",
+      "findings",
+      "blockers"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-risk": {
+    "version": "1.0",
+    "skill": "sdlc-risk",
+    "phase": 1,
+    "required": [
+      "ART-01",
+      "ART-06",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-07",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "scope",
+      "option"
+    ],
+    "writes": [
+      "risks",
+      "conditions"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-scenarios": {
+    "version": "1.0",
+    "skill": "sdlc-scenarios",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "requirements"
+    ],
+    "writes": [
+      "scenarios"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-security-design": {
+    "version": "1.0",
+    "skill": "sdlc-security-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "requirements",
+      "risks"
+    ],
+    "writes": [
+      "security_controls"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-spec-approval": {
+    "version": "1.0",
+    "skill": "sdlc-spec-approval",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "GOV-05",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "dossier",
+      "spec",
+      "review"
+    ],
+    "writes": [
+      "approval",
+      "baseline"
+    ],
+    "human": true,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-spec-review": {
+    "version": "1.0",
+    "skill": "sdlc-spec-review",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "dossier",
+      "spec"
+    ],
+    "writes": [
+      "review",
+      "findings"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-specification": {
+    "version": "1.0",
+    "skill": "sdlc-specification",
+    "phase": 2,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "dossier"
+    ],
+    "writes": [
+      "spec",
+      "trace"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-system-analysis": {
+    "version": "1.0",
+    "skill": "sdlc-system-analysis",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "baseline_spec"
+    ],
+    "writes": [
+      "system_profile"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-task-definition": {
+    "version": "1.0",
+    "skill": "sdlc-task-definition",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "work_breakdown",
+      "design_baseline"
+    ],
+    "writes": [
+      "task_contracts"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-technology-selection": {
+    "version": "1.0",
+    "skill": "sdlc-technology-selection",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "system_profile",
+      "requirements"
+    ],
+    "writes": [
+      "technology_stack"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-test-design": {
+    "version": "1.0",
+    "skill": "sdlc-test-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "acceptance",
+      "requirements"
+    ],
+    "writes": [
+      "test_plan"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-ui-design": {
+    "version": "1.0",
+    "skill": "sdlc-ui-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "ux_flows"
+    ],
+    "writes": [
+      "ui_system"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-ux-design": {
+    "version": "1.0",
+    "skill": "sdlc-ux-design",
+    "phase": 3,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "scenarios",
+      "requirements"
+    ],
+    "writes": [
+      "ux_flows"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-verification-planning": {
+    "version": "1.0",
+    "skill": "sdlc-verification-planning",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contracts",
+      "acceptance",
+      "test_plan"
+    ],
+    "writes": [
+      "verification_contracts"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-work-breakdown": {
+    "version": "1.0",
+    "skill": "sdlc-work-breakdown",
+    "phase": 4,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "planning_context",
+      "requirements"
+    ],
+    "writes": [
+      "work_breakdown"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-implementation": {
+    "version": "1.0",
+    "skill": "sdlc-implementation",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "plan_baseline",
+      "history"
+    ],
+    "writes": [
+      "implementation_run"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-task-intake": {
+    "version": "1.0",
+    "skill": "sdlc-task-intake",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "plan_status"
+    ],
+    "writes": [
+      "readiness"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-codebase-analysis": {
+    "version": "1.0",
+    "skill": "sdlc-codebase-analysis",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "workspace_ref"
+    ],
+    "writes": [
+      "codebase_map"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-environment-readiness": {
+    "version": "1.0",
+    "skill": "sdlc-environment-readiness",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "workspace_ref"
+    ],
+    "writes": [
+      "environment_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-test-implementation": {
+    "version": "1.0",
+    "skill": "sdlc-test-implementation",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "test_plan",
+      "acceptance"
+    ],
+    "writes": [
+      "test_changes"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-coding": {
+    "version": "1.0",
+    "skill": "sdlc-coding",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "codebase_map",
+      "environment_report"
+    ],
+    "writes": [
+      "implementation_record"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-refactoring": {
+    "version": "1.0",
+    "skill": "sdlc-refactoring",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "codebase_map"
+    ],
+    "writes": [
+      "refactor_record"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-integration": {
+    "version": "1.0",
+    "skill": "sdlc-integration",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "interface_refs"
+    ],
+    "writes": [
+      "integration_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-test-execution": {
+    "version": "1.0",
+    "skill": "sdlc-test-execution",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "environment_report",
+      "test_plan"
+    ],
+    "writes": [
+      "test_results"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-security-verification": {
+    "version": "1.0",
+    "skill": "sdlc-security-verification",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "security_controls"
+    ],
+    "writes": [
+      "security_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-quality-verification": {
+    "version": "1.0",
+    "skill": "sdlc-quality-verification",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "nfr",
+      "environment_report"
+    ],
+    "writes": [
+      "quality_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-regression-testing": {
+    "version": "1.0",
+    "skill": "sdlc-regression-testing",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "diff_ref",
+      "test_plan"
+    ],
+    "writes": [
+      "regression_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-spec-compliance": {
+    "version": "1.0",
+    "skill": "sdlc-spec-compliance",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "diff_ref",
+      "test_results"
+    ],
+    "writes": [
+      "compliance_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-debugging": {
+    "version": "1.0",
+    "skill": "sdlc-debugging",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "failure_ref",
+      "expected"
+    ],
+    "writes": [
+      "diagnosis"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-defect-resolution": {
+    "version": "1.0",
+    "skill": "sdlc-defect-resolution",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "diagnosis",
+      "task_contract",
+      "defect_id"
+    ],
+    "writes": [
+      "resolution"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-code-review": {
+    "version": "1.0",
+    "skill": "sdlc-code-review",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "diff_ref",
+      "test_results"
+    ],
+    "writes": [
+      "review"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-change-tracking": {
+    "version": "1.0",
+    "skill": "sdlc-change-tracking",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "execution_ref",
+      "diff_ref"
+    ],
+    "writes": [
+      "change_set"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-implementation-documentation": {
+    "version": "1.0",
+    "skill": "sdlc-implementation-documentation",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "diff_ref"
+    ],
+    "writes": [
+      "documentation"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-task-completion": {
+    "version": "1.0",
+    "skill": "sdlc-task-completion",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "task_contract",
+      "review",
+      "test_results"
+    ],
+    "writes": [
+      "completion"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-implementation-approval": {
+    "version": "1.0",
+    "skill": "sdlc-implementation-approval",
+    "phase": 5,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "GOV-05",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "plan_baseline",
+      "completions",
+      "integrated_evidence"
+    ],
+    "writes": [
+      "implementation_baseline"
+    ],
+    "human": true,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-release": {
+    "version": "1.0",
+    "skill": "sdlc-release",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "implementation_baseline",
+      "target"
+    ],
+    "writes": [
+      "release_run"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-release-intake": {
+    "version": "1.0",
+    "skill": "sdlc-release-intake",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "implementation_baseline",
+      "target"
+    ],
+    "writes": [
+      "release_intake"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-release-impact-analysis": {
+    "version": "1.0",
+    "skill": "sdlc-release-impact-analysis",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_intake",
+      "previous_release"
+    ],
+    "writes": [
+      "release_impact"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-release-planning": {
+    "version": "1.0",
+    "skill": "sdlc-release-planning",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_impact",
+      "release_intake"
+    ],
+    "writes": [
+      "release_plan"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-release-packaging": {
+    "version": "1.0",
+    "skill": "sdlc-release-packaging",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "implementation_baseline",
+      "release_plan"
+    ],
+    "writes": [
+      "release_manifest"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-pipeline-management": {
+    "version": "1.0",
+    "skill": "sdlc-pipeline-management",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_plan",
+      "pipeline_ref"
+    ],
+    "writes": [
+      "pipeline_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-environment-management": {
+    "version": "1.0",
+    "skill": "sdlc-environment-management",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "target",
+      "design_baseline"
+    ],
+    "writes": [
+      "environment_snapshot"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-configuration-management": {
+    "version": "1.0",
+    "skill": "sdlc-configuration-management",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "environment_snapshot",
+      "configuration_ref"
+    ],
+    "writes": [
+      "configuration_manifest"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-migration-management": {
+    "version": "1.0",
+    "skill": "sdlc-migration-management",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_plan",
+      "data_model"
+    ],
+    "writes": [
+      "migration_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-observability": {
+    "version": "1.0",
+    "skill": "sdlc-observability",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_plan",
+      "nfr"
+    ],
+    "writes": [
+      "observability_plan"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-recovery-planning": {
+    "version": "1.0",
+    "skill": "sdlc-recovery-planning",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_impact",
+      "environment_snapshot"
+    ],
+    "writes": [
+      "recovery_plan"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-deployment-rehearsal": {
+    "version": "1.0",
+    "skill": "sdlc-deployment-rehearsal",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_plan",
+      "recovery_plan"
+    ],
+    "writes": [
+      "rehearsal_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-release-readiness": {
+    "version": "1.0",
+    "skill": "sdlc-release-readiness",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_plan",
+      "environment_snapshot",
+      "recovery_plan"
+    ],
+    "writes": [
+      "readiness_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-release-approval": {
+    "version": "1.0",
+    "skill": "sdlc-release-approval",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "GOV-05",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "readiness_report",
+      "release_plan"
+    ],
+    "writes": [
+      "release_authorization"
+    ],
+    "human": true,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-deployment": {
+    "version": "1.0",
+    "skill": "sdlc-deployment",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "deployment_contract",
+      "release_authorization"
+    ],
+    "writes": [
+      "deployment_record"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-deployment-verification": {
+    "version": "1.0",
+    "skill": "sdlc-deployment-verification",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "deployment_record",
+      "acceptance"
+    ],
+    "writes": [
+      "deployment_verification"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-rollout-management": {
+    "version": "1.0",
+    "skill": "sdlc-rollout-management",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "deployment_verification",
+      "rollout_policy"
+    ],
+    "writes": [
+      "rollout_record"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-production-monitoring": {
+    "version": "1.0",
+    "skill": "sdlc-production-monitoring",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "observability_plan",
+      "deployment_record"
+    ],
+    "writes": [
+      "monitoring_summary"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-incident-management": {
+    "version": "1.0",
+    "skill": "sdlc-incident-management",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "symptom",
+      "environment_snapshot"
+    ],
+    "writes": [
+      "incident_record"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-rollback": {
+    "version": "1.0",
+    "skill": "sdlc-rollback",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "deployment_record",
+      "recovery_plan",
+      "authorization_ref"
+    ],
+    "writes": [
+      "rollback_record"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-service-recovery": {
+    "version": "1.0",
+    "skill": "sdlc-service-recovery",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "incident_record",
+      "recovery_plan",
+      "authorization_ref"
+    ],
+    "writes": [
+      "recovery_record"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-release-documentation": {
+    "version": "1.0",
+    "skill": "sdlc-release-documentation",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_manifest",
+      "deployment_record"
+    ],
+    "writes": [
+      "release_docs"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-operational-handoff": {
+    "version": "1.0",
+    "skill": "sdlc-operational-handoff",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "GOV-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "monitoring_summary",
+      "release_docs"
+    ],
+    "writes": [
+      "operational_handoff"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-release-closure": {
+    "version": "1.0",
+    "skill": "sdlc-release-closure",
+    "phase": 6,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "GOV-05",
+      "MEM-01",
+      "MEM-03",
+      "OBS-01",
+      "OBS-02",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "ART-04",
+      "ART-05",
+      "MEM-02",
+      "MEM-04",
+      "MEM-05",
+      "OBS-03",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_run",
+      "operational_handoff"
+    ],
+    "writes": [
+      "release_baseline"
+    ],
+    "human": true,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-maintenance": {
+    "version": "1.0",
+    "skill": "sdlc-maintenance",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "request",
+      "project_state"
+    ],
+    "writes": [
+      "maintenance_run"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-feedback-management": {
+    "version": "1.0",
+    "skill": "sdlc-feedback-management",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "feedback_source",
+      "project_state"
+    ],
+    "writes": [
+      "feedback_record"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-issue-triage": {
+    "version": "1.0",
+    "skill": "sdlc-issue-triage",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "feedback_record",
+      "baseline_refs"
+    ],
+    "writes": [
+      "triage_result"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-change-request": {
+    "version": "1.0",
+    "skill": "sdlc-change-request",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "origin_ref",
+      "baseline_refs"
+    ],
+    "writes": [
+      "change_request"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-maintenance-analysis": {
+    "version": "1.0",
+    "skill": "sdlc-maintenance-analysis",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "change_request",
+      "project_state"
+    ],
+    "writes": [
+      "maintenance_assessment"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-change-impact-analysis": {
+    "version": "1.0",
+    "skill": "sdlc-change-impact-analysis",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "change_request",
+      "maintenance_assessment"
+    ],
+    "writes": [
+      "change_impact"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-change-classification": {
+    "version": "1.0",
+    "skill": "sdlc-change-classification",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "change_impact",
+      "change_request"
+    ],
+    "writes": [
+      "routing_decision"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-change-approval": {
+    "version": "1.0",
+    "skill": "sdlc-change-approval",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "GOV-05",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "change_request",
+      "change_impact",
+      "routing_decision"
+    ],
+    "writes": [
+      "change_decision"
+    ],
+    "human": true,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-backlog-management": {
+    "version": "1.0",
+    "skill": "sdlc-backlog-management",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "origin_ref",
+      "project_state"
+    ],
+    "writes": [
+      "backlog_item"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-maintenance-planning": {
+    "version": "1.0",
+    "skill": "sdlc-maintenance-planning",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "change_decision",
+      "routing_decision"
+    ],
+    "writes": [
+      "maintenance_plan"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-change-orchestration": {
+    "version": "1.0",
+    "skill": "sdlc-change-orchestration",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "maintenance_plan",
+      "routing_decision"
+    ],
+    "writes": [
+      "change_execution"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-hotfix-management": {
+    "version": "1.0",
+    "skill": "sdlc-hotfix-management",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "incident_ref",
+      "change_request"
+    ],
+    "writes": [
+      "hotfix_plan"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-problem-management": {
+    "version": "1.0",
+    "skill": "sdlc-problem-management",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "incident_refs",
+      "evidence_refs"
+    ],
+    "writes": [
+      "problem_record"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-postmortem": {
+    "version": "1.0",
+    "skill": "sdlc-postmortem",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "incident_ref",
+      "evidence_refs"
+    ],
+    "writes": [
+      "postmortem"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-technical-debt": {
+    "version": "1.0",
+    "skill": "sdlc-technical-debt",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "origin_ref",
+      "evidence_refs"
+    ],
+    "writes": [
+      "debt_item"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-preventive-maintenance": {
+    "version": "1.0",
+    "skill": "sdlc-preventive-maintenance",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "project_state",
+      "policy_ref"
+    ],
+    "writes": [
+      "maintenance_schedule"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-dependency-lifecycle": {
+    "version": "1.0",
+    "skill": "sdlc-dependency-lifecycle",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "inventory",
+      "project_state"
+    ],
+    "writes": [
+      "dependency_assessment"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-adaptive-maintenance": {
+    "version": "1.0",
+    "skill": "sdlc-adaptive-maintenance",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "external_source",
+      "research_refs"
+    ],
+    "writes": [
+      "adaptation_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-product-improvement": {
+    "version": "1.0",
+    "skill": "sdlc-product-improvement",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "feedback_record",
+      "indicators"
+    ],
+    "writes": [
+      "improvement_proposal"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-performance-optimization": {
+    "version": "1.0",
+    "skill": "sdlc-performance-optimization",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "indicators",
+      "nfr"
+    ],
+    "writes": [
+      "optimization_report"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-version-lifecycle": {
+    "version": "1.0",
+    "skill": "sdlc-version-lifecycle",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "release_refs",
+      "inventory"
+    ],
+    "writes": [
+      "version_matrix"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-deprecation": {
+    "version": "1.0",
+    "skill": "sdlc-deprecation",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "version_matrix",
+      "usage_refs"
+    ],
+    "writes": [
+      "deprecation_plan"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-system-retirement": {
+    "version": "1.0",
+    "skill": "sdlc-system-retirement",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "GOV-05",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "inventory",
+      "project_state",
+      "policy_ref"
+    ],
+    "writes": [
+      "retirement_plan"
+    ],
+    "human": true,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-knowledge-management": {
+    "version": "1.0",
+    "skill": "sdlc-knowledge-management",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "source_refs",
+      "project_state"
+    ],
+    "writes": [
+      "knowledge_record"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-change-verification": {
+    "version": "1.0",
+    "skill": "sdlc-change-verification",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "GOV-05",
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "change_request",
+      "change_execution",
+      "evidence_refs"
+    ],
+    "writes": [
+      "outcome_assessment"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc-change-closure": {
+    "version": "1.0",
+    "skill": "sdlc-change-closure",
+    "phase": 7,
+    "required": [
+      "ART-01",
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-06",
+      "ART-07",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "GOV-05",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "OBS-01",
+      "OBS-02",
+      "OBS-03",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-03",
+      "RUN-04",
+      "RUN-05"
+    ],
+    "conditional": [
+      "MEM-05",
+      "QUA-05"
+    ],
+    "reads": [
+      "change_request",
+      "outcome_assessment",
+      "knowledge_record"
+    ],
+    "writes": [
+      "change_baseline"
+    ],
+    "human": true,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  },
+  "sdlc": {
+    "version": "1.0",
+    "skill": "sdlc",
+    "phase": 0,
+    "required": [
+      "ART-01",
+      "ART-06",
+      "GOV-01",
+      "GOV-02",
+      "GOV-03",
+      "GOV-04",
+      "MEM-01",
+      "MEM-02",
+      "MEM-03",
+      "MEM-04",
+      "MEM-05",
+      "OBS-01",
+      "QUA-01",
+      "QUA-02",
+      "QUA-03",
+      "QUA-04",
+      "RUN-01",
+      "RUN-02",
+      "RUN-04"
+    ],
+    "conditional": [
+      "ART-02",
+      "ART-03",
+      "ART-04",
+      "ART-05",
+      "ART-07",
+      "GOV-05",
+      "OBS-02",
+      "OBS-03",
+      "QUA-05",
+      "RUN-03",
+      "RUN-05"
+    ],
+    "reads": [
+      "request",
+      "project"
+    ],
+    "writes": [
+      "workflow",
+      "run",
+      "context"
+    ],
+    "human": false,
+    "contract": "../../shared/governance-contract/schema.json",
+    "runtime": "../../shared/governance-contract/govern.py"
+  }
+}

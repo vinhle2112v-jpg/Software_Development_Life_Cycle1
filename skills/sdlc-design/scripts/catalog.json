@@ -1,0 +1,228 @@
+{
+  "sdlc-acceptance": {
+    "phase": 2,
+    "outputs": [
+      "acceptance"
+    ]
+  },
+  "sdlc-api-design": {
+    "phase": 3,
+    "outputs": [
+      "api_contracts"
+    ]
+  },
+  "sdlc-architecture": {
+    "phase": 3,
+    "outputs": [
+      "architecture"
+    ]
+  },
+  "sdlc-architecture-decision": {
+    "phase": 3,
+    "outputs": [
+      "architecture_decisions"
+    ]
+  },
+  "sdlc-business-rules": {
+    "phase": 2,
+    "outputs": [
+      "rules"
+    ]
+  },
+  "sdlc-clarification": {
+    "phase": 2,
+    "outputs": [
+      "decisions",
+      "questions"
+    ]
+  },
+  "sdlc-component-design": {
+    "phase": 3,
+    "outputs": [
+      "components"
+    ]
+  },
+  "sdlc-data-design": {
+    "phase": 3,
+    "outputs": [
+      "data_model"
+    ]
+  },
+  "sdlc-definition": {
+    "phase": 2,
+    "outputs": [
+      "dossier",
+      "spec",
+      "review",
+      "approval"
+    ]
+  },
+  "sdlc-design": {
+    "phase": 3,
+    "outputs": [
+      "design",
+      "design_baseline"
+    ]
+  },
+  "sdlc-design-approval": {
+    "phase": 3,
+    "outputs": [
+      "design_baseline"
+    ]
+  },
+  "sdlc-design-review": {
+    "phase": 3,
+    "outputs": [
+      "design_review"
+    ]
+  },
+  "sdlc-discovery": {
+    "phase": 1,
+    "outputs": [
+      "discovery",
+      "open_questions"
+    ]
+  },
+  "sdlc-domain-modeling": {
+    "phase": 2,
+    "outputs": [
+      "domain"
+    ]
+  },
+  "sdlc-feasibility": {
+    "phase": 1,
+    "outputs": [
+      "options",
+      "feasibility",
+      "blockers"
+    ]
+  },
+  "sdlc-handoff": {
+    "phase": 1,
+    "outputs": [
+      "handoff",
+      "assessment"
+    ]
+  },
+  "sdlc-inception": {
+    "phase": 1,
+    "outputs": [
+      "phase_one",
+      "handoff"
+    ]
+  },
+  "sdlc-infrastructure-design": {
+    "phase": 3,
+    "outputs": [
+      "infrastructure"
+    ]
+  },
+  "sdlc-integration-design": {
+    "phase": 3,
+    "outputs": [
+      "integrations"
+    ]
+  },
+  "sdlc-logic-design": {
+    "phase": 3,
+    "outputs": [
+      "algorithms"
+    ]
+  },
+  "sdlc-nfr": {
+    "phase": 2,
+    "outputs": [
+      "nfr"
+    ]
+  },
+  "sdlc-reliability-design": {
+    "phase": 3,
+    "outputs": [
+      "reliability"
+    ]
+  },
+  "sdlc-requirements": {
+    "phase": 2,
+    "outputs": [
+      "requirements"
+    ]
+  },
+  "sdlc-research": {
+    "phase": 1,
+    "outputs": [
+      "research",
+      "findings",
+      "blockers"
+    ]
+  },
+  "sdlc-risk": {
+    "phase": 1,
+    "outputs": [
+      "risks",
+      "conditions"
+    ]
+  },
+  "sdlc-scenarios": {
+    "phase": 2,
+    "outputs": [
+      "scenarios"
+    ]
+  },
+  "sdlc-security-design": {
+    "phase": 3,
+    "outputs": [
+      "security_controls"
+    ]
+  },
+  "sdlc-spec-approval": {
+    "phase": 2,
+    "outputs": [
+      "approval",
+      "baseline"
+    ]
+  },
+  "sdlc-spec-review": {
+    "phase": 2,
+    "outputs": [
+      "review",
+      "findings"
+    ]
+  },
+  "sdlc-specification": {
+    "phase": 2,
+    "outputs": [
+      "spec",
+      "trace"
+    ]
+  },
+  "sdlc-system-analysis": {
+    "phase": 3,
+    "outputs": [
+      "system_profile"
+    ]
+  },
+  "sdlc-technology-selection": {
+    "phase": 3,
+    "outputs": [
+      "technology_stack"
+    ]
+  },
+  "sdlc-test-design": {
+    "phase": 3,
+    "outputs": [
+      "test_plan"
+    ]
+  },
+  "sdlc-ui-design": {
+    "phase": 3,
+    "outputs": [
+      "ui_system"
+    ]
+  },
+  "sdlc-ux-design": {
+    "phase": 3,
+    "outputs": [
+      "ux_flows"
+    ]
+  }
+}

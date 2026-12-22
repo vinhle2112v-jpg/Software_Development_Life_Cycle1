@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "testing-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "quality",
+  "groups": [
+    "verification"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Unit & property tests",
+  "source": "internal:packs/19.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Xác định bất biến và giá trị biên, lưu seed và ca nhỏ nhất tái hiện lỗi.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi thiếu nguồn đo failedUnitCases",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Phân tầng theo rủi ro và mức cô lập, chốt điều kiện đạt trước khi viết test."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "failedUnitCases"
+    ],
+    "steps": [
+      "Xác định bất biến và giá trị biên, lưu seed và ca nhỏ nhất tái hiện lỗi.",
+      "Phân tầng theo rủi ro và mức cô lập, chốt điều kiện đạt trước khi viết test."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai failedUnitCases",
+    "checks": [
+      "failedUnitCases bằng 0"
+    ],
+    "evidence": [
+      "Ma trận requirement–test, kết quả CI và bộ dữ liệu giả"
+    ],
+    "outputs": [
+      "testing-02",
+      "measurement.failedUnitCases"
+    ]
+  },
+  "references": [
+    "engineering/packs/testing.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

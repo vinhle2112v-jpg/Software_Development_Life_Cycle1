@@ -1,0 +1,55 @@
+{
+  "id": "ART-06",
+  "name": "Traceability",
+  "version": "1.0",
+  "responsibility": "Nối hai bản cụ thể theo chiều nguồn tới kết quả. Rà lại liên kết khi một đầu đổi phiên bản.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "other",
+    "relation"
+  ],
+  "outputs": [
+    "link_ref"
+  ],
+  "operations": {
+    "link": [
+      "target",
+      "other",
+      "relation"
+    ]
+  },
+  "dependencies": [
+    "ART-01"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "link.recorded"
+  ],
+  "hooks": [
+    "after_skill"
+  ],
+  "validation": "Nối hai bản cụ thể theo chiều nguồn tới kết quả. Rà lại liên kết khi một đầu đổi phiên bản.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

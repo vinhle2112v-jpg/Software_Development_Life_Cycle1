@@ -1,0 +1,16 @@
+{
+  "domain": [
+    {
+      "id": "DOM-001",
+      "text": "",
+      "kind": "",
+      "aliases": [],
+      "owner": "",
+      "source_of_truth": "",
+      "fields": [],
+      "relations": [],
+      "states": [],
+      "refs": []
+    }
+  ]
+}

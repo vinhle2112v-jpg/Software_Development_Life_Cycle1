@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-43",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Build & Supply Chain Security",
+  "source": "internal:security/17.9.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Gắn nguồn, SBOM, công cụ build và danh tính bên tạo artifact.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-43",
+    "options": [
+      "Build cô lập",
+      "Dịch vụ build được duyệt"
+    ],
+    "tradeoff": "Gắn nguồn, SBOM, công cụ build và danh tính bên tạo artifact."
+  },
+  "practice": {
+    "inputs": [
+      "SC-22",
+      "risk"
+    ],
+    "steps": [
+      "Gắn nguồn, SBOM, công cụ build và danh tính bên tạo artifact.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-43",
+    "checks": [
+      "Đối chiếu digest phát hành với bản dựng đã kiểm tra"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-43",
+      "verification.sec-43"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-43.md",
+    "engineering/security/contracts/verification.schema.json"
+  ]
+}

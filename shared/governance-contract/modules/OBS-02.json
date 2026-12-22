@@ -1,0 +1,55 @@
+{
+  "id": "OBS-02",
+  "name": "Observability & Metrics",
+  "version": "1.0",
+  "responsibility": "Đo theo scope và đơn vị. Phân biệt thiếu dữ liệu với giá trị bằng không.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "measure",
+    "value",
+    "unit"
+  ],
+  "outputs": [
+    "metric_ref"
+  ],
+  "operations": {
+    "metric": [
+      "measure",
+      "value",
+      "unit"
+    ]
+  },
+  "dependencies": [
+    "OBS-01"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "metric.recorded"
+  ],
+  "hooks": [
+    "on_complete"
+  ],
+  "validation": "Đo theo scope và đơn vị. Phân biệt thiếu dữ liệu với giá trị bằng không.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "be-01": {
+    "title": "HTTP & Protocols",
+    "release": "14.0.0",
+    "owner": "sdlc-api-design",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "fields": [
+      "method",
+      "path",
+      "headers",
+      "bodyLimit",
+      "timeoutMs"
+    ],
+    "research": "Đâu là nơi kết thúc TLS và thành phần nào giới hạn thời gian đầu tiên?",
+    "topics": [
+      "1",
+      "12"
+    ]
+  },
+  "be-02": {
+    "title": "API Engineering",
+    "release": "14.0.0",
+    "owner": "sdlc-api-design",
+    "groups": [
+      "api"
+    ],
+    "signals": [],
+    "fields": [
+      "style",
+      "contractVersion",
+      "operationId",
+      "cursor",
+      "compatibility"
+    ],
+    "research": "Ai sở hữu client và chu kỳ triển khai có độc lập không?",
+    "topics": [
+      "2"
+    ]
+  },
+  "be-03": {
+    "title": "Authentication",
+    "release": "14.1.0",
+    "owner": "sdlc-security-design",
+    "groups": [
+      "security"
+    ],
+    "signals": [
+      "auth",
+      "credentials"
+    ],
+    "fields": [
+      "scheme",
+      "issuer",
+      "audience",
+      "idleExpiry",
+      "revocation"
+    ],
+    "research": "Cần SSO, MFA và thu hồi phiên tức thời ở đâu?",
+    "topics": [
+      "3"
+    ]
+  },
+  "be-04": {
+    "title": "Authorization",
+    "release": "14.1.0",
+    "owner": "sdlc-security-design",
+    "groups": [
+      "actors",
+      "security"
+    ],
+    "signals": [],
+    "fields": [
+      "principal",
+      "actions",
+      "resources",
+      "tenant",
+      "denyPolicy"
+    ],
+    "research": "Ai được thao tác trên bản ghi thuộc đơn vị nào?",
+    "topics": [
+      "3",
+      "28"
+    ]
+  },
+  "be-05": {
+    "title": "Input & Validation",
+    "release": "14.0.0",
+    "owner": "sdlc-logic-design",
+    "groups": [
+      "input",
+      "validation",
+      "api"
+    ],
+    "signals": [],
+    "fields": [
+      "schema",
+      "limits",
+      "normalization",
+      "unknownFields",
+      "errors"
+    ],
+    "research": "Trường nào có thể vắng, null hoặc rỗng và quy tắc nào phụ thuộc nghiệp vụ?",
+    "topics": []
+  },
+  "be-06": {
+    "title": "Business Logic",
+    "release": "14.6.0",
+    "owner": "sdlc-logic-design",
+    "groups": [
+      "logic"
+    ],
+    "signals": [],
+    "fields": [
+      "invariant",
+      "owner",
+      "transitions",
+      "rejection"
+    ],
+    "research": "Bất biến nào phải đúng ngay cả khi tác vụ chạy qua nhiều kênh?",
+    "topics": []
+  },
+  "be-07": {
+    "title": "Error Handling",
+    "release": "14.6.0",
+    "owner": "sdlc-integration-design",
+    "groups": [
+      "errors"
+    ],
+    "signals": [],
+    "fields": [
+      "taxonomy",
+      "mapping",
+      "retryable",
+      "correlationId"
+    ],
+    "research": "Lỗi nào là vĩnh viễn, tạm thời hay chưa biết kết quả?",
+    "topics": [
+      "1"
+    ]
+  },
+  "be-08": {
+    "title": "Rate Limit & Quota",
+    "release": "14.3.0",
+    "owner": "sdlc-security-design",
+    "groups": [
+      "quota"
+    ],
+    "signals": [
+      "public"
+    ],
+    "fields": [
+      "key",
+      "limit",
+      "windowSeconds",
+      "burst",
+      "storage",
+      "exceeded"
+    ],
+    "research": "Định danh nào phù hợp với người dùng chung IP và giới hạn từ nhà cung cấp?",
+    "topics": [
+      "4"
+    ]
+  },
+  "be-09": {
+    "title": "Idempotency",
+    "release": "14.3.0",
+    "owner": "sdlc-reliability-design",
+    "groups": [
+      "concurrency",
+      "transaction"
+    ],
+    "signals": [
+      "mutation",
+      "finance"
+    ],
+    "fields": [
+      "scope",
+      "requestFingerprint",
+      "ttl",
+      "replay",
+      "conflict"
+    ],
+    "research": "Yêu cầu nào có thể được gửi lại sau khi đã commit?",
+    "topics": [
+      "5",
+      "21"
+    ]
+  },
+  "be-10": {
+    "title": "Database Engineering",
+    "release": "14.2.0",
+    "owner": "sdlc-data-design",
+    "groups": [
+      "data"
+    ],
+    "signals": [
+      "storage"
+    ],
+    "fields": [
+      "entities",
+      "accessPatterns",
+      "constraints",
+      "migration",
+      "retention"
+    ],
+    "research": "Dữ liệu liên hệ ra sao và cần nhất quán ở cấp nào?",
+    "topics": [
+      "6",
+      "13",
+      "27"
+    ]
+  },
+  "be-11": {
+    "title": "Query Optimization",
+    "release": "14.2.0",
+    "owner": "sdlc-data-design",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "fields": [
+      "queryShape",
+      "cardinality",
+      "index",
+      "pagination",
+      "batchSize"
+    ],
+    "research": "Độ chọn lọc, phân bố khóa và truy vấn nóng thực tế là gì?",
+    "topics": [
+      "7"
+    ]
+  },
+  "be-12": {
+    "title": "Transactions",
+    "release": "14.2.0",
+    "owner": "sdlc-data-design",
+    "groups": [
+      "transaction",
+      "concurrency"
+    ],
+    "signals": [
+      "mutation"
+    ],
+    "fields": [
+      "boundary",
+      "isolation",
+      "lockOrder",
+      "retry",
+      "rollback"
+    ],
+    "research": "Bất biến ACID nào cần bảo vệ và engine thực thi mức cô lập ra sao?",
+    "topics": [
+      "5",
+      "8",
+      "20",
+      "23"
+    ]
+  },
+  "be-13": {
+    "title": "Connection Management",
+    "release": "14.2.0",
+    "owner": "sdlc-infrastructure-design",
+    "groups": [
+      "data"
+    ],
+    "signals": [],
+    "fields": [
+      "poolMax",
+      "replicas",
+      "acquireTimeout",
+      "idleTimeout",
+      "reserve"
+    ],
+    "research": "Số kết nối khả dụng sau khi trừ dự phòng quản trị và tác vụ nền là bao nhiêu?",
+    "topics": [
+      "9",
+      "29"
+    ]
+  },
+  "be-14": {
+    "title": "Caching",
+    "release": "14.3.0",
+    "owner": "sdlc-architecture",
+    "groups": [],
+    "signals": [
+      "cache"
+    ],
+    "fields": [
+      "key",
+      "ttl",
+      "invalidation",
+      "consistency",
+      "fallback"
+    ],
+    "research": "Có dữ liệu đo tỷ lệ đọc lặp và độ cũ chấp nhận được không?",
+    "topics": [
+      "10"
+    ]
+  },
+  "be-15": {
+    "title": "Async Processing",
+    "release": "14.4.0",
+    "owner": "sdlc-execution-planning",
+    "groups": [],
+    "signals": [
+      "async",
+      "jobs"
+    ],
+    "fields": [
+      "queue",
+      "worker",
+      "concurrency",
+      "timeout",
+      "retry",
+      "deadLetter"
+    ],
+    "research": "Tác vụ có phải hoàn tất trước khi trả kết quả không?",
+    "topics": [
+      "16",
+      "19"
+    ]
+  },
+  "be-16": {
+    "title": "Event-Driven Architecture",
+    "release": "14.4.0",
+    "owner": "sdlc-integration-design",
+    "groups": [
+      "events"
+    ],
+    "signals": [
+      "pubsub",
+      "outbox"
+    ],
+    "fields": [
+      "schemaVersion",
+      "partition",
+      "delivery",
+      "dedupe",
+      "replay"
+    ],
+    "research": "Ai tiêu thụ, thứ tự nào quan trọng và có cần phát sự kiện cùng ghi dữ liệu không?",
+    "topics": [
+      "17",
+      "20",
+      "24"
+    ]
+  },
+  "be-17": {
+    "title": "Real-Time Communication",
+    "release": "14.4.0",
+    "owner": "sdlc-integration-design",
+    "groups": [],
+    "signals": [
+      "realtime"
+    ],
+    "fields": [
+      "direction",
+      "reconnect",
+      "heartbeat",
+      "resume",
+      "backpressure"
+    ],
+    "research": "Độ trễ chấp nhận được, số kết nối và hướng trao đổi là gì?",
+    "topics": [
+      "18"
+    ]
+  },
+  "be-18": {
+    "title": "Distributed Systems",
+    "release": "14.5.0",
+    "owner": "sdlc-architecture",
+    "groups": [],
+    "signals": [
+      "distributed",
+      "saga",
+      "replica",
+      "shard"
+    ],
+    "fields": [
+      "partitionKey",
+      "consistency",
+      "ownership",
+      "compensation",
+      "reconciliation"
+    ],
+    "research": "Khi mạng phân vùng, thao tác nào có thể từ chối hoặc chấp nhận đọc cũ?",
+    "topics": [
+      "13",
+      "14",
+      "15",
+      "23",
+      "24"
+    ]
+  },
+  "be-19": {
+    "title": "Resilience",
+    "release": "14.5.0",
+    "owner": "sdlc-reliability-design",
+    "groups": [
+      "recovery",
+      "dependencies"
+    ],
+    "signals": [],
+    "fields": [
+      "deadline",
+      "attempts",
+      "backoff",
+      "isolation",
+      "fallback"
+    ],
+    "research": "Điều gì còn an toàn khi chưa biết phía nhận đã commit chưa?",
+    "topics": [
+      "21",
+      "22",
+      "26"
+    ]
+  },
+  "be-20": {
+    "title": "Scalability",
+    "release": "14.5.0",
+    "owner": "sdlc-infrastructure-design",
+    "groups": [],
+    "signals": [
+      "scale",
+      "gateway",
+      "cdn"
+    ],
+    "fields": [
+      "peakRps",
+      "serviceTime",
+      "capacity",
+      "headroom",
+      "bottleneck"
+    ],
+    "research": "Nút thắt là CPU, kết nối, I/O hay giới hạn phụ thuộc?",
+    "topics": [
+      "11",
+      "12",
+      "14",
+      "29",
+      "30"
+    ]
+  },
+  "be-21": {
+    "title": "Application Security",
+    "release": "14.1.0",
+    "owner": "sdlc-security-verification",
+    "groups": [
+      "security",
+      "privacy"
+    ],
+    "signals": [],
+    "fields": [
+      "trustBoundary",
+      "controls",
+      "secrets",
+      "redaction",
+      "incident"
+    ],
+    "research": "Tài sản nào được bảo vệ, ai có quyền và dữ liệu đi qua biên nào?",
+    "topics": [
+      "3",
+      "28"
+    ]
+  },
+  "be-22": {
+    "title": "Observability",
+    "release": "14.6.0",
+    "owner": "sdlc-observability",
+    "groups": [
+      "audit",
+      "monitoring"
+    ],
+    "signals": [],
+    "fields": [
+      "sli",
+      "labels",
+      "correlation",
+      "alert",
+      "retention"
+    ],
+    "research": "Tín hiệu nào dẫn đến một hành động trực vận hành cụ thể?",
+    "topics": [
+      "25",
+      "30"
+    ]
+  },
+  "be-23": {
+    "title": "Application Architecture",
+    "release": "14.6.0",
+    "owner": "sdlc-architecture",
+    "groups": [],
+    "signals": [
+      "backend"
+    ],
+    "fields": [
+      "boundary",
+      "dependencies",
+      "ownership",
+      "deployment",
+      "migration"
+    ],
+    "research": "Thay đổi nào buộc triển khai cùng nhau và nhóm nào chịu trách nhiệm?",
+    "topics": [
+      "26",
+      "30"
+    ]
+  },
+  "be-24": {
+    "title": "Production Readiness",
+    "release": "14.6.0",
+    "owner": "sdlc-release-readiness",
+    "groups": [],
+    "signals": [
+      "backend"
+    ],
+    "fields": [
+      "readiness",
+      "liveness",
+      "drain",
+      "rollout",
+      "stop",
+      "rollback"
+    ],
+    "research": "Cần duy trì dịch vụ nào trong khi phiên bản cũ và mới cùng chạy?",
+    "topics": [
+      "11",
+      "19",
+      "27",
+      "30"
+    ]
+  }
+}

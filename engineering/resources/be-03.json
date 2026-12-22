@@ -1,0 +1,72 @@
+{
+  "contract": "1.0",
+  "id": "be-03",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "be-21"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Authentication",
+  "source": "internal:backend/14.1.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Authentication · Cần SSO, MFA và thu hồi phiên tức thời ở đâu?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện security @auth @credentials",
+    "avoid": "Tránh SSO khi chỉ có một nguồn danh tính nội bộ chưa cần liên kết.",
+    "options": [
+      "Phiên phía server cho web cùng miền",
+      "OIDC với Authorization Code và PKCE cho đăng nhập liên kết"
+    ],
+    "tradeoff": "JWT có thể giảm tra cứu nhưng việc thu hồi tức thời cần thêm trạng thái. Tránh SSO khi chỉ có một nguồn danh tính nội bộ chưa cần liên kết."
+  },
+  "practice": {
+    "inputs": [
+      "scheme",
+      "issuer",
+      "audience",
+      "idleExpiry",
+      "revocation"
+    ],
+    "steps": [
+      "Cần SSO, MFA và thu hồi phiên tức thời ở đâu?",
+      "Tách OAuth cấp quyền khỏi OIDC xác thực. Nếu dùng JWT, cấu hình thư viện kiểm tra chữ ký, thuật toán cho phép, issuer, audience và hạn. Dùng kho mật khẩu chuẩn của nền tảng, đổi mã phiên sau xác thực và thu hồi khi logout."
+    ],
+    "security": "Dùng TLS, cookie Secure HttpOnly phù hợp và chính sách CSRF, loại token khỏi log",
+    "performance": "Độ trễ xác minh và thời gian lan truyền thu hồi",
+    "failure": "Điểm cần tránh — Tin payload chỉ vì đã giải mã hoặc dùng access token thay ID token",
+    "checks": [
+      "Kiểm tra phiên hết hạn, bị thu hồi, tài khoản vô hiệu và MFA chưa hoàn tất đều không cấp truy cập.",
+      "Thử token thử nghiệm hết hạn, sai đối tượng nhận và tài khoản bị thu hồi quyền."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Độ trễ xác minh và thời gian lan truyền thu hồi",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-03",
+      "decision.be-03",
+      "verification.be-03"
+    ]
+  },
+  "references": [
+    "https://openid.net/specs/openid-connect-core-1_0.html",
+    "engineering/backend/topics.json#3"
+  ]
+}

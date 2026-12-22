@@ -1,0 +1,10 @@
+{
+  "maintenance_run": {
+    "scope": null,
+    "origin": null,
+    "route": null,
+    "gates": null,
+    "budget": null,
+    "pending": null
+  }
+}

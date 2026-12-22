@@ -1,0 +1,67 @@
+{
+  "contract": "1.0",
+  "id": "be-06",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "logic"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Business Logic",
+  "source": "internal:backend/14.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Business Logic · Bất biến nào phải đúng ngay cả khi tác vụ chạy qua nhiều kênh?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện logic",
+    "avoid": "Tránh tách dịch vụ cho một phép tính thuần.",
+    "options": [
+      "Hàm thuần cho phép tính",
+      "Aggregate khi có vòng đời và nhiều chuyển trạng thái"
+    ],
+    "tradeoff": "Aggregate bảo vệ thay đổi cùng biên giao dịch nhưng có thể tăng tranh chấp. Tránh tách dịch vụ cho một phép tính thuần."
+  },
+  "practice": {
+    "inputs": [
+      "invariant",
+      "owner",
+      "transitions",
+      "rejection"
+    ],
+    "steps": [
+      "Bất biến nào phải đúng ngay cả khi tác vụ chạy qua nhiều kênh?",
+      "Giao điều phối I/O cho application service, đưa bất biến vào domain service hoặc thực thể. Xác định trạng thái trước, sau và điểm commit. Tái sử dụng quy tắc cho API và job."
+    ],
+    "security": "Tách quyền người gọi khỏi giá trị do client tự khai",
+    "performance": "Số lần truy cập dữ liệu của một use case",
+    "failure": "Điểm cần tránh — Nhân đôi quy tắc tại controller và worker",
+    "checks": [
+      "Chạy bảng quyết định cho luồng hợp lệ và chuyển trạng thái bị cấm. Kiểm tra bất biến sau chuỗi thao tác."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Số lần truy cập dữ liệu của một use case",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-06",
+      "decision.be-06",
+      "verification.be-06"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-24",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Third-Party Client Security",
+  "source": "internal:security/17.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Kiểm kê SDK, nguồn script, quyền truy cập và điều kiện ngừng thu thập.",
+  "decision": {
+    "when": "analytics third-party",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-24",
+    "options": [
+      "Loại SDK",
+      "Chỉ gửi sự kiện đã lọc"
+    ],
+    "tradeoff": "Kiểm kê SDK, nguồn script, quyền truy cập và điều kiện ngừng thu thập."
+  },
+  "practice": {
+    "inputs": [
+      "SC-20",
+      "risk"
+    ],
+    "steps": [
+      "Kiểm kê SDK, nguồn script, quyền truy cập và điều kiện ngừng thu thập.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-24",
+    "checks": [
+      "Đối chiếu sự kiện giả trước và sau thu hồi đồng ý"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-24",
+      "verification.sec-24"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-24.md",
+    "engineering/security/contracts/third-party.schema.json"
+  ]
+}

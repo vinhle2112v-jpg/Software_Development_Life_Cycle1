@@ -1,0 +1,13 @@
+{
+  "actor": "maintainer",
+  "id": "M1",
+  "op": "feedback",
+  "record": {
+    "actual": "Bị từ chối",
+    "expected": "Sửa có lưu vết",
+    "id": "FB-002",
+    "source": "demo",
+    "summary": "Trưởng nhóm muốn điều chỉnh chi phí",
+    "version": "1.2.1"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "performance-04",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "performance",
+  "groups": [
+    "performance"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Resource efficiency",
+  "source": "internal:packs/28.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Quan sát mức dùng nhớ theo chu kỳ tải dài, so sau khi tải giảm.",
+  "decision": {
+    "when": "scale performance",
+    "avoid": "Chốt khi thiếu nguồn đo peakMemoryMiB",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Ghi môi trường, phân bố tải, kích thước tập mẫu và SLO trước khi đo."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "peakMemoryMiB"
+    ],
+    "steps": [
+      "Quan sát mức dùng nhớ theo chu kỳ tải dài, so sau khi tải giảm.",
+      "Ghi môi trường, phân bố tải, kích thước tập mẫu và SLO trước khi đo."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai peakMemoryMiB",
+    "checks": [
+      "peakMemoryMiB không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Bản ghi lab theo phân vị, cấu hình, tải và kết quả đối chiếu"
+    ],
+    "outputs": [
+      "performance-04",
+      "measurement.peakMemoryMiB"
+    ]
+  },
+  "references": [
+    "engineering/packs/performance.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

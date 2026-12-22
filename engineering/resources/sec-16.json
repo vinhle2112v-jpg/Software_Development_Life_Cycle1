@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-16",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Account Recovery & Revocation",
+  "source": "internal:security/17.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt cách xác nhận chủ tài khoản, thông báo khôi phục và phiên phải thu hồi.",
+  "decision": {
+    "when": "auth recovery",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-16",
+    "options": [
+      "Tự phục hồi",
+      "Hỗ trợ có kiểm tra"
+    ],
+    "tradeoff": "Chốt cách xác nhận chủ tài khoản, thông báo khôi phục và phiên phải thu hồi."
+  },
+  "practice": {
+    "inputs": [
+      "SC-10",
+      "risk"
+    ],
+    "steps": [
+      "Chốt cách xác nhận chủ tài khoản, thông báo khôi phục và phiên phải thu hồi.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-16",
+    "checks": [
+      "Xác nhận luồng hoàn tất không giữ quyền cũ ngoài chính sách"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-16",
+      "verification.sec-16"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-16.md",
+    "engineering/security/contracts/recovery.schema.json"
+  ]
+}

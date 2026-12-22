@@ -1,0 +1,68 @@
+{
+  "contract": "1.0",
+  "id": "api-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "api",
+  "groups": [
+    "api",
+    "input",
+    "output"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "http-semantics"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Hợp đồng HTTP",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Hợp đồng HTTP — Trao đổi qua HTTP",
+  "decision": {
+    "when": "Trao đổi qua HTTP",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Mở rộng tương thích",
+      "Tạo phiên bản mới"
+    ],
+    "tradeoff": "Phiên bản mới cần thời gian chuyển đổi client"
+  },
+  "practice": {
+    "inputs": [
+      "api",
+      "input",
+      "output"
+    ],
+    "steps": [
+      "Chốt method, đường dẫn, mã trạng thái và cấu trúc lỗi"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Kiểm tra schema cho phản hồi thành công và thất bại"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

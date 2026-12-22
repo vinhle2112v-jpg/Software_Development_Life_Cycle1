@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-15",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Credential Protection",
+  "source": "internal:security/17.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Tách bí mật khỏi log, dùng dịch vụ danh tính hoặc thư viện lưu mật khẩu được duyệt.",
+  "decision": {
+    "when": "credentials",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-15",
+    "options": [
+      "Nhà cung cấp danh tính",
+      "Thư viện chuẩn"
+    ],
+    "tradeoff": "Tách bí mật khỏi log, dùng dịch vụ danh tính hoặc thư viện lưu mật khẩu được duyệt."
+  },
+  "practice": {
+    "inputs": [
+      "SC-09",
+      "risk"
+    ],
+    "steps": [
+      "Tách bí mật khỏi log, dùng dịch vụ danh tính hoặc thư viện lưu mật khẩu được duyệt.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-15",
+    "checks": [
+      "Rà hồ sơ cấu hình và log với giá trị giả"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-15",
+      "verification.sec-15"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-15.md",
+    "engineering/security/contracts/credential.schema.json"
+  ]
+}

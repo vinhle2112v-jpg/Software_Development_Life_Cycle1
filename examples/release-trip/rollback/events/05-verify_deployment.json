@@ -1,0 +1,19 @@
+{
+  "actor": "ops",
+  "data_ref": "data",
+  "deployment_id": "prod-D1",
+  "digest": "75f286d5c377ff4990ea41f04e642edd600079fd5a9204425d80d4f395986ebc",
+  "environment": "prod",
+  "evidence": {
+    "observed_at": "2026-12-20T10:35:27.995002+00:00",
+    "path": "reports/REL-001-E5.json",
+    "valid_until": "2026-12-20T11:35:27.995011+00:00"
+  },
+  "health_ref": "health",
+  "id": "REL-001-E5",
+  "monitoring_ref": "monitor",
+  "op": "verify_deployment",
+  "result": "PASSED",
+  "smoke_ref": "smoke",
+  "stability_ref": "stable"
+}

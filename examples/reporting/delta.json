@@ -1,0 +1,20 @@
+{
+  "added": [],
+  "removed": [],
+  "changed": [
+    "BR-01 VIOLATED → SATISFIED"
+  ],
+  "evidence_updated": [
+    "AC-01",
+    "FR-01"
+  ],
+  "runs": [
+    "R1 → R2"
+  ],
+  "states": [
+    "compliance_status NON_COMPLIANT → COMPLIANT"
+  ],
+  "feedback": [
+    "REWORK-2"
+  ]
+}

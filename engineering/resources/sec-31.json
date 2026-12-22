@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-31",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "privacy",
+  "groups": [
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Consent & Preference Management",
+  "source": "internal:security/17.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ghi phiên bản thông báo, mục đích và thời điểm lựa chọn khi căn cứ yêu cầu đồng ý.",
+  "decision": {
+    "when": "consent analytics",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-31",
+    "options": [
+      "Theo mục đích",
+      "Theo nhóm lựa chọn"
+    ],
+    "tradeoff": "Ghi phiên bản thông báo, mục đích và thời điểm lựa chọn khi căn cứ yêu cầu đồng ý."
+  },
+  "practice": {
+    "inputs": [
+      "SC-18",
+      "risk"
+    ],
+    "steps": [
+      "Ghi phiên bản thông báo, mục đích và thời điểm lựa chọn khi căn cứ yêu cầu đồng ý.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-31",
+    "checks": [
+      "Thử rút đồng ý và kiểm tra tác vụ phụ thuộc ngừng theo chính sách"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-31",
+      "verification.sec-31"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-31.md",
+    "engineering/security/contracts/consent.schema.json"
+  ]
+}

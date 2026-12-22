@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "requirement": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "boundary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "flow": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "mitigation": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "owner",
+    "requirement",
+    "boundary",
+    "flow",
+    "mitigation"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,14 @@
+{
+  "CP-01": "identity-service",
+  "CP-02": [
+    "self"
+  ],
+  "CP-03": 1800,
+  "CP-06": "schema-01",
+  "CP-07": [
+    "sessionState"
+  ],
+  "CP-10": false,
+  "CP-15": "sandbox",
+  "CP-16": "SIM-TEST"
+}

@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-21",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Browser Security",
+  "source": "internal:security/17.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt nguồn được phép, chính sách header, cookie và giới hạn nhúng.",
+  "decision": {
+    "when": "web",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-21",
+    "options": [
+      "Cấu hình tại edge",
+      "Cấu hình tại ứng dụng"
+    ],
+    "tradeoff": "Chốt nguồn được phép, chính sách header, cookie và giới hạn nhúng."
+  },
+  "practice": {
+    "inputs": [
+      "SC-12",
+      "risk"
+    ],
+    "steps": [
+      "Chốt nguồn được phép, chính sách header, cookie và giới hạn nhúng.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-21",
+    "checks": [
+      "So header trong môi trường thử với danh sách nguồn được duyệt"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-21",
+      "verification.sec-21"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-21.md",
+    "engineering/security/contracts/client.schema.json"
+  ]
+}

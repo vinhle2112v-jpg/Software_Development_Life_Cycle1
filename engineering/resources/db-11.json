@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-11",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Query Engineering",
+  "source": "internal:database/16.3.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chỉ đọc trường cần dùng, bind tham số và cố định thứ tự có khóa phân giải.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-11",
+    "options": [
+      "Keyset",
+      "Offset có giới hạn"
+    ],
+    "tradeoff": "Chỉ đọc trường cần dùng, bind tham số và cố định thứ tự có khóa phân giải."
+  },
+  "practice": {
+    "inputs": [
+      "projection",
+      "predicates",
+      "ordering"
+    ],
+    "steps": [
+      "Chỉ đọc trường cần dùng, bind tham số và cố định thứ tự có khóa phân giải.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai query",
+    "checks": [
+      "Đọc qua nhiều trang có khóa sắp xếp trùng"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "query",
+      "verification.db-11"
+    ]
+  },
+  "references": [
+    "engineering/database/db-11.md",
+    "engineering/database/contracts/query.schema.json"
+  ]
+}

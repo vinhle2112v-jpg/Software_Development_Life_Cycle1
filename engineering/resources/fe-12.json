@@ -1,0 +1,70 @@
+{
+  "contract": "1.0",
+  "id": "fe-12",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "monitoring",
+    "audit"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Observability",
+  "source": "internal:frontend/15.7.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Observability · Dữ liệu nào thực sự cần thiết và có căn cứ thu thập?",
+  "decision": {
+    "when": "Giao diện có tín hiệu monitoring audit @analytics",
+    "avoid": "Bật session replay không có kiểm soát dữ liệu",
+    "options": [
+      "Chỉ số tổng hợp ít dữ liệu",
+      "Trace lấy mẫu khi cần điều tra chi tiết"
+    ],
+    "tradeoff": "Chỉ số tổng hợp ít dữ liệu · Trace lấy mẫu khi cần điều tra chi tiết"
+  },
+  "practice": {
+    "inputs": [
+      "metrics",
+      "redaction",
+      "sampling",
+      "alertOwner"
+    ],
+    "steps": [
+      "Dữ liệu nào thực sự cần thiết và có căn cứ thu thập?",
+      "Chốt schema sự kiện, loại trường nhạy cảm trước khi gửi, đặt ngân sách và người xử lý."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-12",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Bật session replay không có kiểm soát dữ liệu",
+    "checks": [
+      "Kiểm tra khi từ chối đồng ý và khi mất dịch vụ telemetry"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-12",
+      "verification.fe-12"
+    ]
+  },
+  "references": [
+    "https://opentelemetry.io/docs/",
+    "engineering/frontend/fe-12.md",
+    "topic-digest:664aad12d7efd2c16cc3b852e8f26c1215a641bf21089ecfd7d2851f58a70f00"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-19",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Abuse Prevention",
+  "source": "internal:security/17.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chọn khóa giới hạn, cửa sổ, ngân sách và cách phản hồi khi quá tải.",
+  "decision": {
+    "when": "public quota api",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-19",
+    "options": [
+      "Quota cố định",
+      "Cửa sổ trượt"
+    ],
+    "tradeoff": "Chọn khóa giới hạn, cửa sổ, ngân sách và cách phản hồi khi quá tải."
+  },
+  "practice": {
+    "inputs": [
+      "SC-11",
+      "risk"
+    ],
+    "steps": [
+      "Chọn khóa giới hạn, cửa sổ, ngân sách và cách phản hồi khi quá tải.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-19",
+    "checks": [
+      "Mô phỏng bộ đếm tại ngưỡng bằng đồng hồ giả"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-19",
+      "verification.sec-19"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-19.md",
+    "engineering/security/contracts/api.schema.json"
+  ]
+}

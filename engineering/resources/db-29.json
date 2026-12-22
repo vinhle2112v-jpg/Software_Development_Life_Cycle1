@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-29",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Pipeline & Quality",
+  "source": "internal:database/16.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chốt checkpoint, dữ liệu đến muộn, schema đầu vào và cách cô lập lỗi.",
+  "decision": {
+    "when": "pipeline cdc analytics",
+    "avoid": "Chốt khi chưa kiểm tra mục db-29",
+    "options": [
+      "Batch tăng dần",
+      "Streaming có checkpoint"
+    ],
+    "tradeoff": "Chốt checkpoint, dữ liệu đến muộn, schema đầu vào và cách cô lập lỗi."
+  },
+  "practice": {
+    "inputs": [
+      "watermark",
+      "dedup",
+      "quarantine"
+    ],
+    "steps": [
+      "Chốt checkpoint, dữ liệu đến muộn, schema đầu vào và cách cô lập lỗi.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai quality",
+    "checks": [
+      "Chạy lại batch có bản ghi muộn, trùng và sai kiểu"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "quality",
+      "verification.db-29"
+    ]
+  },
+  "references": [
+    "engineering/database/db-29.md",
+    "engineering/database/contracts/quality.schema.json"
+  ]
+}

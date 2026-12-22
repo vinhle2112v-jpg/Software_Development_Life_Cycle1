@@ -1,0 +1,7 @@
+{
+  "version": "1.0",
+  "name": "install",
+  "group": "installation",
+  "side_effect": "local",
+  "description": "installation / install"
+}

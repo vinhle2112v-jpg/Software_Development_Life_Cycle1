@@ -1,0 +1,37 @@
+{
+  "id": "AR-06",
+  "title": "Hợp đồng",
+  "data": {
+    "schemas": 100
+  },
+  "rules": {
+    "AUD-17": {
+      "id": "AUD-17",
+      "area": "Contract",
+      "title": "Cấu trúc",
+      "probe": "plan.task_contract",
+      "status": "PASS"
+    },
+    "AUD-18": {
+      "id": "AUD-18",
+      "area": "Contract",
+      "title": "Ngữ nghĩa",
+      "probe": "database.contract_values",
+      "status": "PASS"
+    },
+    "AUD-19": {
+      "id": "AUD-19",
+      "area": "Contract",
+      "title": "Tương thích",
+      "probe": "security17.four_packs",
+      "status": "PASS"
+    },
+    "AUD-20": {
+      "id": "AUD-20",
+      "area": "Contract",
+      "title": "Tiến hóa",
+      "probe": "maintenance.revised_contract",
+      "status": "PASS"
+    }
+  }
+}

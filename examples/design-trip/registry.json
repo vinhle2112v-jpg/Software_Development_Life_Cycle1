@@ -1,0 +1,115 @@
+{
+  "contract_version": "1.1",
+  "artifacts": [
+    {
+      "id": "SYS-01",
+      "type": "system_profile",
+      "owner_skill": "sdlc-system-analysis",
+      "version": "1.0.0",
+      "path": "artifacts/SYS-01.json",
+      "status": "ready",
+      "freshness": "CURRENT",
+      "depends_on": [],
+      "checks": [],
+      "refs": [
+        "SRC-01"
+      ],
+      "decision_ids": []
+    },
+    {
+      "id": "SEC-D-01",
+      "type": "security_controls",
+      "owner_skill": "sdlc-security-design",
+      "version": "1.0.0",
+      "path": "artifacts/SEC-D-01.json",
+      "status": "ready",
+      "freshness": "CURRENT",
+      "depends_on": [
+        "SYS-01"
+      ],
+      "checks": [],
+      "refs": [
+        "R-01",
+        "SEC-01",
+        "DEC-01"
+      ],
+      "decision_ids": [
+        "ADR-01"
+      ]
+    },
+    {
+      "id": "API-01",
+      "type": "api_contracts",
+      "owner_skill": "sdlc-api-design",
+      "version": "1.0.0",
+      "path": "artifacts/API-01.json",
+      "status": "ready",
+      "freshness": "CURRENT",
+      "depends_on": [
+        "SEC-D-01"
+      ],
+      "checks": [],
+      "refs": [
+        "FR-01",
+        "BRL-01"
+      ],
+      "decision_ids": [
+        "ADR-01"
+      ]
+    },
+    {
+      "id": "UX-01",
+      "type": "ux_flows",
+      "owner_skill": "sdlc-ux-design",
+      "version": "1.0.0",
+      "path": "artifacts/UX-01.json",
+      "status": "ready",
+      "freshness": "CURRENT",
+      "depends_on": [],
+      "checks": [
+        "API-01"
+      ],
+      "refs": [
+        "SCN-01"
+      ],
+      "decision_ids": []
+    },
+    {
+      "id": "ADR-D-01",
+      "type": "architecture_decisions",
+      "owner_skill": "sdlc-architecture-decision",
+      "version": "1.0.0",
+      "path": "artifacts/ADR-D-01.json",
+      "status": "ready",
+      "freshness": "CURRENT",
+      "depends_on": [],
+      "checks": [],
+      "refs": [
+        "DEC-01"
+      ],
+      "decision_ids": [
+        "ADR-01"
+      ]
+    },
+    {
+      "id": "TD-01",
+      "type": "test_plan",
+      "owner_skill": "sdlc-test-design",
+      "version": "1.0.0",
+      "path": "artifacts/TD-01.json",
+      "status": "ready",
+      "freshness": "CURRENT",
+      "depends_on": [
+        "API-01"
+      ],
+      "checks": [],
+      "refs": [
+        "AC-01",
+        "AC-02",
+        "AC-03"
+      ],
+      "decision_ids": []
+    }
+  ],
+  "history": []
+}

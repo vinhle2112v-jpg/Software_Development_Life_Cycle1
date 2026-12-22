@@ -1,0 +1,129 @@
+version: '1.8'
+request:
+  scope_id: <scope>
+  revision: 1
+  caller: user
+  task: <mục tiêu>
+  inputs: {}
+  stack: []
+  remaining_calls: 20
+  artifact_refs: []
+  changed_ids: []
+  policy_ref: shared/authority.json
+  task_id: null
+  plan_version: null
+  context_ref: null
+  budget: null
+  checkpoint_ref: null
+  reservation_ids: []
+  execution_id: null
+  workspace_ref: null
+  source_revision: null
+  change_ids: []
+  release_id: null
+  deployment_id: null
+  environment_id: null
+  authorization_ref: null
+  action_id: null
+  cost_limit: null
+  observed_revision: null
+  project_id: null
+  change_id: null
+  cycle: null
+  maintenance_id: null
+  origin_refs: []
+  baseline_before: null
+  route_ref: null
+  knowledge_refs: []
+  run_id: null
+  workflow_id: null
+  node_id: null
+  mode: null
+  adapter_ref: null
+  policy_digest: null
+  report_ref: null
+  rule_baseline: null
+  report_depth: null
+  feedback_refs: []
+  host_id: null
+  capability_ref: null
+  session_id: null
+  hook_refs: []
+  handoff_ref: null
+  installation_ref: null
+response:
+  scope_id: <scope>
+  revision: 1
+  status: NEEDS_INPUT
+  domain_status: WAITING_INPUT
+  outputs: {}
+  evidence_refs: []
+  blockers: []
+  questions: []
+  next: null
+  remaining_calls: 20
+  updated_artifacts: []
+  impact: []
+  authority: pending
+  event_refs: []
+  usage: null
+  checkpoint_ref: null
+  verification_refs: []
+  blocked_by: []
+  execution_ref: null
+  change_refs: []
+  defect_refs: []
+  gate_results: []
+  invalidated_evidence: []
+  release_ref: null
+  deployment_refs: []
+  incident_refs: []
+  operational_evidence: []
+  runtime_ref: null
+  recovery_ref: null
+  reconciliation_status: null
+  baseline_after: null
+  impact_ref: null
+  decision_refs: []
+  knowledge_updates: []
+  outcome: null
+  closure_ref: null
+  next_due: null
+  run_id: null
+  workflow_id: null
+  node_id: null
+  mode: null
+  adapter_ref: null
+  policy_digest: null
+  report_ref: null
+  report_digest: null
+  execution_status: null
+  compliance_status: null
+  acceptance_status: null
+  deviations: []
+  feedback_refs: []
+  host_id: null
+  capability_ref: null
+  session_id: null
+  hook_refs: []
+  handoff_ref: null
+  installation_ref: null
+statuses:
+- COMPLETED
+- NEEDS_INPUT
+- NEEDS_RESEARCH
+- BLOCKED
+rules:
+- outputs chỉ dùng khóa trong outputs của bên cung cấp
+- revision phải khớp request, khi khác cần đánh giá lại
+- remaining_calls không được tăng khi trả về
+- chỉ ghi nội dung trong writes
+- READ và VERIFY trước khi gọi lại
+- Không cấp quyền mới khi đọc contract cũ
+- Bằng chứng phải gắn với bản đã kiểm
+- Đối chiếu tác động ngoài trước retry
+- Chỉ lưu tham chiếu đã lọc và có phiên bản
+- Giữ lịch sử từng cycle
+- Xác minh hiệu quả theo tiêu chí gốc
+governance_contract: '1.0'
+governance_binding: skills/<skill_id>/contract.yaml#governance

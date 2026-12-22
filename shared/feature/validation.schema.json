@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "checks": true,
+    "failure": true,
+    "normalization": true
+  },
+  "required": [
+    "checks",
+    "failure"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Measurement",
+  "type": "object",
+  "properties": {
+    "metric": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value": {
+      "type": [
+        "string",
+        "integer",
+        "boolean",
+        "object",
+        "array",
+        "number",
+        "null"
+      ]
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "metric",
+    "value",
+    "unit"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-45",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Security Logging & Audit",
+  "source": "internal:security/17.10.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Ghi tác nhân, hành động, kết quả và trace ID. Loại bí mật và giới hạn quyền đọc.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-45",
+    "options": [
+      "Log tập trung",
+      "Sổ theo dịch vụ"
+    ],
+    "tradeoff": "Ghi tác nhân, hành động, kết quả và trace ID. Loại bí mật và giới hạn quyền đọc."
+  },
+  "practice": {
+    "inputs": [
+      "SC-23",
+      "risk"
+    ],
+    "steps": [
+      "Ghi tác nhân, hành động, kết quả và trace ID. Loại bí mật và giới hạn quyền đọc.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-45",
+    "checks": [
+      "So nhật ký thử với danh sách trường được phép và chính sách lưu"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-45",
+      "verification.sec-45"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-45.md",
+    "engineering/security/contracts/audit.schema.json"
+  ]
+}

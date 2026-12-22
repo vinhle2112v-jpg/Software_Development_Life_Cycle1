@@ -1,0 +1,33 @@
+{
+  "id": "SIM-01",
+  "name": "Landing Page",
+  "signals": [
+    "public",
+    "web"
+  ],
+  "risk": "low",
+  "brief": "Trang HTML tĩnh, không server ứng dụng, đăng nhập hay thu thập dữ liệu.",
+  "change": "Đổi tiêu đề trang",
+  "impact": "điều hướng, hiển thị, SEO",
+  "required": [
+    "design"
+  ],
+  "excluded": [
+    "api",
+    "cloud",
+    "distributed",
+    "ai",
+    "mobile",
+    "maintenance",
+    "devops"
+  ],
+  "controls": [
+    "fe-01",
+    "sec-21"
+  ],
+  "avoid": [
+    "be-04",
+    "db-26",
+    "sec-07"
+  ]
+}

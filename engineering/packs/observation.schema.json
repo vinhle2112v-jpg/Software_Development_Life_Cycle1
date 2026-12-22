@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "properties": {
+    "feature": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "test": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "metric": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "value": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000000000
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "feature",
+    "revision",
+    "test",
+    "metric",
+    "value",
+    "source"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "name": "generic",
+  "command": false,
+  "available": [
+    "file_read"
+  ],
+  "unknown": [
+    "shell"
+  ]
+}

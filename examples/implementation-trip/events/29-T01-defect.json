@@ -1,0 +1,12 @@
+{
+  "actor": "qa",
+  "defect": "DEF-001",
+  "evidence_ref": "T03",
+  "id": "E30",
+  "op": "defect",
+  "reason": "Nhóm đóng",
+  "regression_ref": "V03",
+  "severity": "MAJOR",
+  "status": "CLOSED",
+  "task": "T01"
+}

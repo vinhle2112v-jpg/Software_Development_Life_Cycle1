@@ -1,0 +1,69 @@
+{
+  "contract": "1.0",
+  "id": "be-17",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Real-Time Communication",
+  "source": "internal:backend/14.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Real-Time Communication · Độ trễ chấp nhận được, số kết nối và hướng trao đổi là gì?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện @realtime",
+    "avoid": "Ưu tiên polling khi dữ liệu ít đổi và chấp nhận trễ.",
+    "options": [
+      "Polling khi tần suất thấp",
+      "SSE cho server đẩy một chiều",
+      "WebSocket cho hai chiều liên tục"
+    ],
+    "tradeoff": "Kết nối lâu giảm độ trễ nhưng tiêu tốn bộ nhớ và cần phục hồi. Ưu tiên polling khi dữ liệu ít đổi và chấp nhận trễ."
+  },
+  "practice": {
+    "inputs": [
+      "direction",
+      "reconnect",
+      "heartbeat",
+      "resume",
+      "backpressure"
+    ],
+    "steps": [
+      "Độ trễ chấp nhận được, số kết nối và hướng trao đổi là gì?",
+      "Xác thực từng kênh, giới hạn bộ đệm và chính sách client chậm. Xác định heartbeat, mã sự kiện nối lại, backoff và cách đồng bộ toàn trạng thái khi mất lịch sử."
+    ],
+    "security": "Kiểm tra origin, quyền đăng ký và thu hồi quyền trong phiên",
+    "performance": "Kết nối mở, bộ đệm và độ trễ nhận tin",
+    "failure": "Điểm cần tránh — Giữ backlog vô hạn hoặc tự kết nối lại đồng loạt",
+    "checks": [
+      "Giả lập ngắt mạng, hết phiên và client đọc chậm. Kiểm tra khôi phục thứ tự và giải phóng kết nối.",
+      "Thử qua proxy thực tế với timeout nhàn rỗi và khôi phục sau mất mạng."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Kết nối mở, bộ đệm và độ trễ nhận tin",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-17",
+      "decision.be-17",
+      "verification.be-17"
+    ]
+  },
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc6455",
+    "engineering/backend/topics.json#18"
+  ]
+}

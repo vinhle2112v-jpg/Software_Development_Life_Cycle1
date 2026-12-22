@@ -1,0 +1,69 @@
+{
+  "contract": "1.0",
+  "id": "be-07",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "errors"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Error Handling",
+  "source": "internal:backend/14.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Error Handling · Lỗi nào là vĩnh viễn, tạm thời hay chưa biết kết quả?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện errors",
+    "avoid": "Giữ hợp đồng công khai khi chưa có kế hoạch chuyển đổi.",
+    "options": [
+      "Mã lỗi miền ổn định",
+      "Problem Details cho HTTP cần trường mở rộng"
+    ],
+    "tradeoff": "Problem Details chuẩn hóa lỗi qua HTTP nhưng phía tiêu thụ cũ có thể phụ thuộc định dạng riêng. Giữ hợp đồng công khai khi chưa có kế hoạch chuyển đổi."
+  },
+  "practice": {
+    "inputs": [
+      "taxonomy",
+      "mapping",
+      "retryable",
+      "correlationId"
+    ],
+    "steps": [
+      "Lỗi nào là vĩnh viễn, tạm thời hay chưa biết kết quả?",
+      "Phân biệt lỗi đầu vào, xung đột, thiếu quyền và lỗi phụ thuộc. Ánh xạ tại biên, giữ nguyên nhân nội bộ và trả mã liên kết. Khi kết quả chưa rõ, đối soát trước thử lại."
+    ],
+    "security": "Ẩn stack trace và thông tin kết nối",
+    "performance": "Tỷ lệ lỗi theo mã và số lần thử lại",
+    "failure": "Điểm cần tránh — Trả 200 cho mọi lỗi hoặc thử lại mọi ngoại lệ",
+    "checks": [
+      "Mô phỏng phụ thuộc timeout sau ghi. Kiểm tra mã lỗi, đối soát trạng thái và không lặp tác động.",
+      "Theo dấu qua proxy tới handler và xác nhận thời điểm giải phóng kết nối khi client ngắt."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Tỷ lệ lỗi theo mã và số lần thử lại",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-07",
+      "decision.be-07",
+      "verification.be-07"
+    ]
+  },
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc9457",
+    "engineering/backend/topics.json#1"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-32",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "privacy",
+  "groups": [
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Subject Rights",
+  "source": "internal:security/17.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Xác định cách tiếp nhận, xác minh, trả lời và ghi nhận yêu cầu theo quyền áp dụng.",
+  "decision": {
+    "when": "personal",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-32",
+    "options": [
+      "Cổng tự phục vụ",
+      "Quy trình hỗ trợ"
+    ],
+    "tradeoff": "Xác định cách tiếp nhận, xác minh, trả lời và ghi nhận yêu cầu theo quyền áp dụng."
+  },
+  "practice": {
+    "inputs": [
+      "SC-16",
+      "risk"
+    ],
+    "steps": [
+      "Xác định cách tiếp nhận, xác minh, trả lời và ghi nhận yêu cầu theo quyền áp dụng.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-32",
+    "checks": [
+      "Theo dõi một yêu cầu giả qua các bên nhận tới biên nhận hoàn tất"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-32",
+      "verification.sec-32"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-32.md",
+    "engineering/security/contracts/personal-data.schema.json"
+  ]
+}

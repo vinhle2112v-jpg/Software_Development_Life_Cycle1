@@ -1,0 +1,10 @@
+{
+  "recovery_plan": {
+    "restore_points": null,
+    "rto": null,
+    "rpo": null,
+    "triggers": null,
+    "authority": null,
+    "validation": null
+  }
+}

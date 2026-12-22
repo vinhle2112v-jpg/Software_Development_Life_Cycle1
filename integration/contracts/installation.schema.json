@@ -1,0 +1,63 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "framework": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "agent": {
+      "type": "string",
+      "enum": [
+        "codex",
+        "claude-code",
+        "generic",
+        "copilot",
+        "cursor",
+        "gemini",
+        "opencode"
+      ]
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "minimal",
+        "standard",
+        "full"
+      ]
+    },
+    "location": {
+      "type": "string",
+      "enum": [
+        "project",
+        "workspace",
+        "global"
+      ]
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "instructions": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "version",
+    "framework",
+    "agent",
+    "mode",
+    "location",
+    "files",
+    "instructions"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

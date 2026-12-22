@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-41",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Secure Coding Standards",
+  "source": "internal:security/17.9.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chọn quy chuẩn theo ngôn ngữ và framework, xác định quy tắc bắt buộc khi review.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-41",
+    "options": [
+      "Lint theo policy",
+      "Review có checklist"
+    ],
+    "tradeoff": "Chọn quy chuẩn theo ngôn ngữ và framework, xác định quy tắc bắt buộc khi review."
+  },
+  "practice": {
+    "inputs": [
+      "SC-22",
+      "risk"
+    ],
+    "steps": [
+      "Chọn quy chuẩn theo ngôn ngữ và framework, xác định quy tắc bắt buộc khi review.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-41",
+    "checks": [
+      "Gắn kết quả review với commit và phiên bản quy tắc"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-41",
+      "verification.sec-41"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-41.md",
+    "engineering/security/contracts/verification.schema.json"
+  ]
+}

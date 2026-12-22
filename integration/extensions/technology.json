@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "id": "sample-technology",
+  "kind": "technology",
+  "framework_major": 11,
+  "hints": [
+    "Kiểm tra lệnh test đã khai báo trong repository"
+  ],
+  "denied": [],
+  "requires": []
+}

@@ -1,0 +1,758 @@
+{
+  "sdlc-acceptance": {
+    "human": false,
+    "writes": [
+      "dossier.acceptance"
+    ]
+  },
+  "sdlc-adaptive-maintenance": {
+    "human": false,
+    "writes": [
+      "adaptation_report"
+    ]
+  },
+  "sdlc-agent-assignment": {
+    "human": false,
+    "writes": [
+      "assignments",
+      "reservations"
+    ]
+  },
+  "sdlc-api-design": {
+    "human": false,
+    "writes": [
+      "api_contracts",
+      "contracts/openapi.yaml"
+    ]
+  },
+  "sdlc-architecture": {
+    "human": false,
+    "writes": [
+      "architecture"
+    ]
+  },
+  "sdlc-architecture-decision": {
+    "human": false,
+    "writes": [
+      "architecture_decisions"
+    ]
+  },
+  "sdlc-backlog-management": {
+    "human": false,
+    "writes": [
+      "backlog_item"
+    ]
+  },
+  "sdlc-business-rules": {
+    "human": false,
+    "writes": [
+      "dossier.rules"
+    ]
+  },
+  "sdlc-change-approval": {
+    "human": true,
+    "writes": [
+      "change_decision"
+    ]
+  },
+  "sdlc-change-classification": {
+    "human": false,
+    "writes": [
+      "routing_decision"
+    ]
+  },
+  "sdlc-change-closure": {
+    "human": true,
+    "writes": [
+      "change_baseline"
+    ]
+  },
+  "sdlc-change-impact-analysis": {
+    "human": false,
+    "writes": [
+      "change_impact"
+    ]
+  },
+  "sdlc-change-orchestration": {
+    "human": false,
+    "writes": [
+      "change_execution"
+    ]
+  },
+  "sdlc-change-request": {
+    "human": false,
+    "writes": [
+      "change_request"
+    ]
+  },
+  "sdlc-change-tracking": {
+    "human": false,
+    "writes": [
+      "change_set"
+    ]
+  },
+  "sdlc-change-verification": {
+    "human": false,
+    "writes": [
+      "outcome_assessment"
+    ]
+  },
+  "sdlc-checkpoint-planning": {
+    "human": false,
+    "writes": [
+      "checkpoints"
+    ]
+  },
+  "sdlc-clarification": {
+    "human": false,
+    "writes": [
+      "dossier.decisions",
+      "dossier.questions"
+    ]
+  },
+  "sdlc-code-review": {
+    "human": false,
+    "writes": [
+      "review"
+    ]
+  },
+  "sdlc-codebase-analysis": {
+    "human": false,
+    "writes": [
+      "codebase_map"
+    ]
+  },
+  "sdlc-coding": {
+    "human": false,
+    "writes": [
+      "implementation_record"
+    ]
+  },
+  "sdlc-component-design": {
+    "human": false,
+    "writes": [
+      "components"
+    ]
+  },
+  "sdlc-configuration-management": {
+    "human": false,
+    "writes": [
+      "configuration_manifest"
+    ]
+  },
+  "sdlc-context-planning": {
+    "human": false,
+    "writes": [
+      "context_packages"
+    ]
+  },
+  "sdlc-data-design": {
+    "human": false,
+    "writes": [
+      "data_model"
+    ]
+  },
+  "sdlc-debugging": {
+    "human": false,
+    "writes": [
+      "diagnosis"
+    ]
+  },
+  "sdlc-defect-resolution": {
+    "human": false,
+    "writes": [
+      "resolution"
+    ]
+  },
+  "sdlc-definition": {
+    "human": false,
+    "writes": [
+      "dossier.metadata",
+      "dossier.sources",
+      "dossier.history",
+      "dossier.conditions",
+      "dossier.risks",
+      "dossier.scope",
+      "dossier.exclusions",
+      "dossier.assumptions",
+      "dossier.questions",
+      "dossier.omitted"
+    ]
+  },
+  "sdlc-dependency-lifecycle": {
+    "human": false,
+    "writes": [
+      "dependency_assessment"
+    ]
+  },
+  "sdlc-dependency-planning": {
+    "human": false,
+    "writes": [
+      "dependency_graph"
+    ]
+  },
+  "sdlc-deployment": {
+    "human": false,
+    "writes": [
+      "deployment_record"
+    ]
+  },
+  "sdlc-deployment-rehearsal": {
+    "human": false,
+    "writes": [
+      "rehearsal_report"
+    ]
+  },
+  "sdlc-deployment-verification": {
+    "human": false,
+    "writes": [
+      "deployment_verification"
+    ]
+  },
+  "sdlc-deprecation": {
+    "human": false,
+    "writes": [
+      "deprecation_plan"
+    ]
+  },
+  "sdlc-design": {
+    "human": false,
+    "writes": [
+      "registry.json",
+      "design.json",
+      "history"
+    ]
+  },
+  "sdlc-design-approval": {
+    "human": true,
+    "writes": [
+      "approval.json",
+      "baseline/"
+    ]
+  },
+  "sdlc-design-review": {
+    "human": false,
+    "writes": [
+      "review.json"
+    ]
+  },
+  "sdlc-discovery": {
+    "human": false,
+    "writes": [
+      "phase_one.discovery",
+      "phase_one.history"
+    ]
+  },
+  "sdlc-domain-modeling": {
+    "human": false,
+    "writes": [
+      "dossier.domain"
+    ]
+  },
+  "sdlc-environment-management": {
+    "human": false,
+    "writes": [
+      "environment_snapshot"
+    ]
+  },
+  "sdlc-environment-readiness": {
+    "human": false,
+    "writes": [
+      "environment_report"
+    ]
+  },
+  "sdlc-estimation": {
+    "human": false,
+    "writes": [
+      "estimates",
+      "budgets"
+    ]
+  },
+  "sdlc-execution-planning": {
+    "human": false,
+    "writes": [
+      "schedule"
+    ]
+  },
+  "sdlc-feasibility": {
+    "human": false,
+    "writes": [
+      "phase_one.options",
+      "phase_one.feasibility",
+      "phase_one.history"
+    ]
+  },
+  "sdlc-feedback-management": {
+    "human": false,
+    "writes": [
+      "feedback_record"
+    ]
+  },
+  "sdlc-handoff": {
+    "human": true,
+    "writes": [
+      "phase_one.research_input",
+      "phase_one.assessment",
+      "phase_one.decision",
+      "phase_one.handoff",
+      "phase_one.history",
+      "handoff.md"
+    ]
+  },
+  "sdlc-hotfix-management": {
+    "human": false,
+    "writes": [
+      "hotfix_plan"
+    ]
+  },
+  "sdlc-implementation": {
+    "human": false,
+    "writes": [
+      "implementation_run"
+    ]
+  },
+  "sdlc-implementation-approval": {
+    "human": true,
+    "writes": [
+      "implementation_baseline"
+    ]
+  },
+  "sdlc-implementation-documentation": {
+    "human": false,
+    "writes": [
+      "documentation"
+    ]
+  },
+  "sdlc-inception": {
+    "human": false,
+    "writes": [
+      "phase_one.history",
+      "phase_one.revision"
+    ]
+  },
+  "sdlc-incident-management": {
+    "human": false,
+    "writes": [
+      "incident_record"
+    ]
+  },
+  "sdlc-infrastructure-design": {
+    "human": false,
+    "writes": [
+      "infrastructure"
+    ]
+  },
+  "sdlc-integration": {
+    "human": false,
+    "writes": [
+      "integration_report"
+    ]
+  },
+  "sdlc-integration-design": {
+    "human": false,
+    "writes": [
+      "integrations"
+    ]
+  },
+  "sdlc-issue-triage": {
+    "human": false,
+    "writes": [
+      "triage_result"
+    ]
+  },
+  "sdlc-knowledge-management": {
+    "human": false,
+    "writes": [
+      "knowledge_record"
+    ]
+  },
+  "sdlc-logic-design": {
+    "human": false,
+    "writes": [
+      "algorithms"
+    ]
+  },
+  "sdlc-maintenance": {
+    "human": false,
+    "writes": [
+      "maintenance_run"
+    ]
+  },
+  "sdlc-maintenance-analysis": {
+    "human": false,
+    "writes": [
+      "maintenance_assessment"
+    ]
+  },
+  "sdlc-maintenance-planning": {
+    "human": false,
+    "writes": [
+      "maintenance_plan"
+    ]
+  },
+  "sdlc-migration-management": {
+    "human": false,
+    "writes": [
+      "migration_report"
+    ]
+  },
+  "sdlc-nfr": {
+    "human": false,
+    "writes": [
+      "dossier.nfr"
+    ]
+  },
+  "sdlc-observability": {
+    "human": false,
+    "writes": [
+      "observability_plan"
+    ]
+  },
+  "sdlc-operational-handoff": {
+    "human": false,
+    "writes": [
+      "operational_handoff"
+    ]
+  },
+  "sdlc-performance-optimization": {
+    "human": false,
+    "writes": [
+      "optimization_report"
+    ]
+  },
+  "sdlc-pipeline-management": {
+    "human": false,
+    "writes": [
+      "pipeline_report"
+    ]
+  },
+  "sdlc-plan-approval": {
+    "human": true,
+    "writes": [
+      "plan_baseline"
+    ]
+  },
+  "sdlc-plan-review": {
+    "human": false,
+    "writes": [
+      "plan_review"
+    ]
+  },
+  "sdlc-planning": {
+    "human": false,
+    "writes": [
+      "plan.json",
+      "registry.json"
+    ]
+  },
+  "sdlc-planning-analysis": {
+    "human": false,
+    "writes": [
+      "planning_context"
+    ]
+  },
+  "sdlc-postmortem": {
+    "human": false,
+    "writes": [
+      "postmortem"
+    ]
+  },
+  "sdlc-preventive-maintenance": {
+    "human": false,
+    "writes": [
+      "maintenance_schedule"
+    ]
+  },
+  "sdlc-prioritization": {
+    "human": false,
+    "writes": [
+      "priorities"
+    ]
+  },
+  "sdlc-problem-management": {
+    "human": false,
+    "writes": [
+      "problem_record"
+    ]
+  },
+  "sdlc-product-improvement": {
+    "human": false,
+    "writes": [
+      "improvement_proposal"
+    ]
+  },
+  "sdlc-production-monitoring": {
+    "human": false,
+    "writes": [
+      "monitoring_summary"
+    ]
+  },
+  "sdlc-quality-verification": {
+    "human": false,
+    "writes": [
+      "quality_report"
+    ]
+  },
+  "sdlc-recovery-planning": {
+    "human": false,
+    "writes": [
+      "recovery_plan"
+    ]
+  },
+  "sdlc-refactoring": {
+    "human": false,
+    "writes": [
+      "refactor_record"
+    ]
+  },
+  "sdlc-regression-testing": {
+    "human": false,
+    "writes": [
+      "regression_report"
+    ]
+  },
+  "sdlc-release": {
+    "human": false,
+    "writes": [
+      "release_run"
+    ]
+  },
+  "sdlc-release-approval": {
+    "human": true,
+    "writes": [
+      "release_authorization"
+    ]
+  },
+  "sdlc-release-closure": {
+    "human": true,
+    "writes": [
+      "release_baseline"
+    ]
+  },
+  "sdlc-release-documentation": {
+    "human": false,
+    "writes": [
+      "release_docs"
+    ]
+  },
+  "sdlc-release-impact-analysis": {
+    "human": false,
+    "writes": [
+      "release_impact"
+    ]
+  },
+  "sdlc-release-intake": {
+    "human": false,
+    "writes": [
+      "release_intake"
+    ]
+  },
+  "sdlc-release-packaging": {
+    "human": false,
+    "writes": [
+      "release_manifest"
+    ]
+  },
+  "sdlc-release-planning": {
+    "human": false,
+    "writes": [
+      "release_plan"
+    ]
+  },
+  "sdlc-release-readiness": {
+    "human": false,
+    "writes": [
+      "readiness_report"
+    ]
+  },
+  "sdlc-reliability-design": {
+    "human": false,
+    "writes": [
+      "reliability"
+    ]
+  },
+  "sdlc-replanning": {
+    "human": false,
+    "writes": [
+      "plan_delta"
+    ]
+  },
+  "sdlc-requirements": {
+    "human": false,
+    "writes": [
+      "dossier.requirements"
+    ]
+  },
+  "sdlc-research": {
+    "human": false,
+    "writes": [
+      "research.record"
+    ]
+  },
+  "sdlc-risk": {
+    "human": false,
+    "writes": [
+      "phase_one.risks",
+      "phase_one.history"
+    ]
+  },
+  "sdlc-rollback": {
+    "human": false,
+    "writes": [
+      "rollback_record"
+    ]
+  },
+  "sdlc-rollout-management": {
+    "human": false,
+    "writes": [
+      "rollout_record"
+    ]
+  },
+  "sdlc-scenarios": {
+    "human": false,
+    "writes": [
+      "dossier.scenarios"
+    ]
+  },
+  "sdlc-security-design": {
+    "human": false,
+    "writes": [
+      "security_controls"
+    ]
+  },
+  "sdlc-security-verification": {
+    "human": false,
+    "writes": [
+      "security_report"
+    ]
+  },
+  "sdlc-service-recovery": {
+    "human": false,
+    "writes": [
+      "recovery_record"
+    ]
+  },
+  "sdlc-spec-approval": {
+    "human": true,
+    "writes": [
+      "approval.json",
+      "baseline/"
+    ]
+  },
+  "sdlc-spec-compliance": {
+    "human": false,
+    "writes": [
+      "compliance_report"
+    ]
+  },
+  "sdlc-spec-review": {
+    "human": false,
+    "writes": [
+      "review.json"
+    ]
+  },
+  "sdlc-specification": {
+    "human": false,
+    "writes": [
+      "spec.md"
+    ]
+  },
+  "sdlc-system-analysis": {
+    "human": false,
+    "writes": [
+      "system_profile"
+    ]
+  },
+  "sdlc-system-retirement": {
+    "human": true,
+    "writes": [
+      "retirement_plan"
+    ]
+  },
+  "sdlc-task-completion": {
+    "human": false,
+    "writes": [
+      "completion"
+    ]
+  },
+  "sdlc-task-definition": {
+    "human": false,
+    "writes": [
+      "task_contracts"
+    ]
+  },
+  "sdlc-task-intake": {
+    "human": false,
+    "writes": [
+      "readiness"
+    ]
+  },
+  "sdlc-technical-debt": {
+    "human": false,
+    "writes": [
+      "debt_item"
+    ]
+  },
+  "sdlc-technology-selection": {
+    "human": false,
+    "writes": [
+      "technology_stack"
+    ]
+  },
+  "sdlc-test-design": {
+    "human": false,
+    "writes": [
+      "test_plan"
+    ]
+  },
+  "sdlc-test-execution": {
+    "human": false,
+    "writes": [
+      "test_results"
+    ]
+  },
+  "sdlc-test-implementation": {
+    "human": false,
+    "writes": [
+      "test_changes"
+    ]
+  },
+  "sdlc-ui-design": {
+    "human": false,
+    "writes": [
+      "ui_system"
+    ]
+  },
+  "sdlc-ux-design": {
+    "human": false,
+    "writes": [
+      "ux_flows"
+    ]
+  },
+  "sdlc-verification-planning": {
+    "human": false,
+    "writes": [
+      "verification_contracts"
+    ]
+  },
+  "sdlc-version-lifecycle": {
+    "human": false,
+    "writes": [
+      "version_matrix"
+    ]
+  },
+  "sdlc-work-breakdown": {
+    "human": false,
+    "writes": [
+      "work_breakdown"
+    ]
+  },
+  "sdlc": {
+    "human": false,
+    "writes": [
+      "workflow",
+      "run",
+      "context"
+    ]
+  }
+}

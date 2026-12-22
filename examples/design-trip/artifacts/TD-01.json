@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "id": "TD-AC-01",
+      "method": "functional",
+      "given": "Nhóm hoạt động, khoản An ghi chưa khóa",
+      "when": "An lưu số tiền mới hợp lệ",
+      "expected": "Số tiền mới xuất hiện khi đọc lại",
+      "acceptance_ids": [
+        "AC-01"
+      ]
+    },
+    {
+      "id": "TD-AC-02",
+      "method": "authorization",
+      "given": "Bình là trưởng nhóm, An ghi khoản",
+      "when": "Bình sửa qua từng kênh UI và API",
+      "expected": "Từ chối và giữ nguyên dữ liệu",
+      "acceptance_ids": [
+        "AC-02"
+      ]
+    },
+    {
+      "id": "TD-AC-03",
+      "method": "negative",
+      "given": "Nhóm đã đóng hoặc khoản bị khóa",
+      "when": "An sửa qua UI và API",
+      "expected": "Từ chối và giữ nguyên dữ liệu",
+      "acceptance_ids": [
+        "AC-03"
+      ]
+    }
+  ],
+  "isolation": [
+    "Fixture riêng mỗi test"
+  ],
+  "exit_criteria": [
+    "Mọi ca đạt trước phát hành"
+  ]
+}

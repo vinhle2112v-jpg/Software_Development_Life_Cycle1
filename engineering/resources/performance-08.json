@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "performance-08",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "performance",
+  "groups": [
+    "performance"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Regression",
+  "source": "internal:packs/28.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "So với baseline cùng cấu hình, kiểm tra độ nhiễu và lưu lý do chấp nhận thay đổi.",
+  "decision": {
+    "when": "scale performance",
+    "avoid": "Chốt khi thiếu nguồn đo latencyIncreaseBps",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Ghi môi trường, phân bố tải, kích thước tập mẫu và SLO trước khi đo."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "latencyIncreaseBps"
+    ],
+    "steps": [
+      "So với baseline cùng cấu hình, kiểm tra độ nhiễu và lưu lý do chấp nhận thay đổi.",
+      "Ghi môi trường, phân bố tải, kích thước tập mẫu và SLO trước khi đo."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai latencyIncreaseBps",
+    "checks": [
+      "latencyIncreaseBps không vượt ngưỡng duyệt"
+    ],
+    "evidence": [
+      "Bản ghi lab theo phân vị, cấu hình, tải và kết quả đối chiếu"
+    ],
+    "outputs": [
+      "performance-08",
+      "measurement.latencyIncreaseBps"
+    ]
+  },
+  "references": [
+    "engineering/packs/performance.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

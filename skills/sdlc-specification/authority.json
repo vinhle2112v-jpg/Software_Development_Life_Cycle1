@@ -1,0 +1,39 @@
+{
+  "agent": [
+    "convention",
+    "reuse",
+    "internal_algorithm",
+    "local_layout"
+  ],
+  "approval": [
+    "new_dependency",
+    "framework_change",
+    "architecture_change",
+    "database_engine",
+    "paid_service",
+    "breaking_api",
+    "external_data_transfer",
+    "irreversible_migration",
+    "security_boundary",
+    "technical_debt",
+    "design_baseline"
+  ],
+  "phase_2": [
+    "business_rule",
+    "behavior_change",
+    "acceptance_change",
+    "quality_commitment"
+  ],
+  "phase_1": [
+    "scope_change",
+    "market_change",
+    "product_goal"
+  ],
+  "precedence": [
+    "phase_1",
+    "phase_2",
+    "approval",
+    "agent"
+  ],
+  "unknown": "approval"
+}

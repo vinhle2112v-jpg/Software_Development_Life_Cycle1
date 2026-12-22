@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "architecture-24",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "architecture",
+  "groups": [
+    "logic"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Architecture Fitness Functions",
+  "source": "internal:packs/18.0.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đưa bất biến vào CI và dùng fixture vi phạm để xác nhận kiểm tra thực sự chặn.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi thiếu nguồn đo failedFitnessChecks",
+    "options": [
+      "Áp dụng và đo",
+      "Loại theo phạm vi đã duyệt nếu cho phép"
+    ],
+    "tradeoff": "Nêu ranh giới, mức tải, đội sở hữu và chi phí thay đổi. Ưu tiên cấu trúc đơn giản đáp ứng tiêu chí."
+  },
+  "practice": {
+    "inputs": [
+      "requirement",
+      "failedFitnessChecks"
+    ],
+    "steps": [
+      "Đưa bất biến vào CI và dùng fixture vi phạm để xác nhận kiểm tra thực sự chặn.",
+      "Nêu ranh giới, mức tải, đội sở hữu và chi phí thay đổi. Ưu tiên cấu trúc đơn giản đáp ứng tiêu chí."
+    ],
+    "security": "Chỉ lưu tham chiếu nguồn đã lọc dữ liệu.",
+    "performance": "Dùng mẫu có phạm vi xác định.",
+    "failure": "Mở change request khi sai failedFitnessChecks",
+    "checks": [
+      "failedFitnessChecks bằng 0"
+    ],
+    "evidence": [
+      "ADR đã duyệt, sơ đồ module và đồ thị import từ bản dựng"
+    ],
+    "outputs": [
+      "architecture-24",
+      "measurement.failedFitnessChecks"
+    ]
+  },
+  "references": [
+    "engineering/packs/architecture.md",
+    "engineering/packs/observation.schema.json"
+  ]
+}

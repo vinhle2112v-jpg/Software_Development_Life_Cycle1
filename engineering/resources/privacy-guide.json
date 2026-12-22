@@ -1,0 +1,62 @@
+{
+  "contract": "1.0",
+  "id": "privacy-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "privacy",
+  "groups": [
+    "privacy"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Tối thiểu hóa dữ liệu",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Tối thiểu hóa dữ liệu — Xử lý thông tin cá nhân",
+  "decision": {
+    "when": "Xử lý thông tin cá nhân",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Không thu thập",
+      "Thu thập giới hạn"
+    ],
+    "tradeoff": "Giữ lâu tăng chi phí và nghĩa vụ bảo vệ"
+  },
+  "practice": {
+    "inputs": [
+      "privacy"
+    ],
+    "steps": [
+      "Gắn trường với mục đích, căn cứ, thời hạn, quyền truy cập"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Đối chiếu tệp xuất, log và việc xóa theo hạn"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

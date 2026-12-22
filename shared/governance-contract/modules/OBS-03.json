@@ -1,0 +1,57 @@
+{
+  "id": "OBS-03",
+  "name": "Continuous Improvement",
+  "version": "1.0",
+  "responsibility": "Đề xuất cải tiến từ kết quả đo, xin duyệt thay đổi và đo lại trước khi áp dụng rộng.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "cause",
+    "proposal",
+    "owner"
+  ],
+  "outputs": [
+    "improvement_ref"
+  ],
+  "operations": {
+    "improvement": [
+      "target",
+      "cause",
+      "proposal",
+      "owner"
+    ]
+  },
+  "dependencies": [
+    "OBS-02"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "improvement.recorded"
+  ],
+  "hooks": [
+    "on_complete"
+  ],
+  "validation": "Đề xuất cải tiến từ kết quả đo, xin duyệt thay đổi và đo lại trước khi áp dụng rộng.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}

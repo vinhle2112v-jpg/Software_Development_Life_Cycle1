@@ -1,0 +1,109 @@
+{
+  "version": "1.0",
+  "build_ref": "demo",
+  "rollback_ref": "demo",
+  "scope_check_ref": "demo",
+  "handoff_ref": "demo",
+  "integrated_review_ref": "demo",
+  "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce",
+  "limitations": [],
+  "conditions": {
+    "C-01": {
+      "owner": "QA",
+      "status": "PENDING",
+      "evidence_ref": "V03"
+    }
+  },
+  "reports": {
+    "V03": {
+      "method": "demo",
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "Từ chối và giữ nguyên dữ liệu",
+      "report": "reports/30-V03.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "V02": {
+      "method": "demo",
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "Từ chối và giữ nguyên dữ liệu",
+      "report": "reports/30-V02.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@build": {
+      "method": "demo",
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "report": "reports/30-@build.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@scope": {
+      "method": "demo",
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "report": "reports/30-@scope.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@compliance": {
+      "method": "demo",
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "report": "reports/30-@compliance.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@quality": {
+      "method": "demo",
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "report": "reports/30-@quality.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@security": {
+      "method": "demo",
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "report": "reports/30-@security.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "V01": {
+      "method": "demo",
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "Số tiền mới xuất hiện khi đọc lại",
+      "report": "reports/30-V01.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@integration": {
+      "method": "demo",
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "report": "reports/30-@integration.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    },
+    "@regression": {
+      "method": "demo",
+      "actual": "demo",
+      "environment": "demo",
+      "expected": "demo",
+      "report": "reports/30-@regression.json",
+      "result": "PASSED",
+      "revision": "dfe6e6cfa0d39d05629576bedcdb348ae1e49d9d03b42a4b61858e89beef93ce"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "limits": {
+    "calls": 20,
+    "depth": 5,
+    "retries": 2,
+    "research_rounds": 3,
+    "reviews": 3,
+    "replans": 2,
+    "alternatives": 3,
+    "parallel": 1,
+    "expansions": 1,
+    "questions": 3,
+    "seconds": 3600,
+    "tools": 40,
+    "reserve_percent": 10,
+    "context_bytes": 8192
+  },
+  "research": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      5,
+      5,
+      2
+    ],
+    [
+      10,
+      10,
+      3
+    ],
+    [
+      15,
+      15,
+      3
+    ]
+  ],
+  "thresholds": [
+    60,
+    80,
+    90,
+    95,
+    100
+  ],
+  "mechanisms": {
+    "OPT-01": "Minimum sufficient process",
+    "OPT-02": "Process depth",
+    "OPT-03": "Scope boundaries",
+    "OPT-04": "Adaptive research",
+    "OPT-05": "Progressive context",
+    "OPT-06": "Context compression",
+    "OPT-07": "Dynamic budget",
+    "OPT-08": "Invocation limits",
+    "OPT-09": "No progress",
+    "OPT-10": "Documentation depth",
+    "OPT-11": "Question budget",
+    "OPT-12": "Execution slices",
+    "OPT-13": "Termination",
+    "OPT-14": "Reuse and delta",
+    "OPT-15": "Benchmarking"
+  }
+}

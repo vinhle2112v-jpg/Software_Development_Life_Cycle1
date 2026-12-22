@@ -1,0 +1,64 @@
+{
+  "contract": "1.0",
+  "id": "observability-guide",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "observability",
+  "groups": [
+    "monitoring",
+    "audit"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Dấu vết vận hành",
+  "source": "internal:engineering/13.6.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Dấu vết vận hành — Theo dõi nhiều thành phần",
+  "decision": {
+    "when": "Theo dõi nhiều thành phần",
+    "avoid": "Hoãn nếu chưa có căn cứ cho điều kiện áp dụng hoặc chuẩn dự án đã giải quyết đủ.",
+    "options": [
+      "Log tương quan",
+      "Trace lấy mẫu"
+    ],
+    "tradeoff": "Lấy mẫu giảm chi phí nhưng có thể mất sự kiện hiếm"
+  },
+  "practice": {
+    "inputs": [
+      "monitoring",
+      "audit"
+    ],
+    "steps": [
+      "Gắn mã yêu cầu, che dữ liệu và xác định cảnh báo"
+    ],
+    "security": "Kiểm tra quyền và loại bỏ dữ liệu nhạy cảm khỏi bằng chứng.",
+    "performance": "Đo chi phí trước và sau trong cùng điều kiện nếu thay đổi đường xử lý.",
+    "failure": "Dừng khi không đạt phép kiểm, ghi sai lệch và quay lại quyết định.",
+    "checks": [
+      "Đối soát một giao dịch mẫu qua các dịch vụ"
+    ],
+    "evidence": [
+      "test-id",
+      "revision",
+      "result"
+    ],
+    "outputs": [
+      "technical-decision",
+      "verification-record"
+    ]
+  },
+  "references": [
+    "shared/feature/README.md",
+    "shared/reporting/README.md"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "FI-01": {
+    "title": "Thiếu đầu vào",
+    "probe": "design.missing_spec"
+  },
+  "FI-02": {
+    "title": "Artifact sai cấu trúc",
+    "probe": "plan.task_contract"
+  },
+  "FI-03": {
+    "title": "Phiên bản cũ",
+    "probe": "reporting.old_revision"
+  },
+  "FI-04": {
+    "title": "Spec đổi sau duyệt",
+    "probe": "design.change_after_approval"
+  },
+  "FI-05": {
+    "title": "Task ngoài phạm vi",
+    "probe": "plan.source_or_scope"
+  },
+  "FI-06": {
+    "title": "Thiếu dependency",
+    "probe": "plan.hard_dependency_guard"
+  },
+  "FI-07": {
+    "title": "Chu trình",
+    "probe": "core.graph"
+  },
+  "FI-08": {
+    "title": "Approval hết hạn",
+    "probe": "release.expiry"
+  },
+  "FI-09": {
+    "title": "Sai approval",
+    "probe": "gate.wrong_approval"
+  },
+  "FI-10": {
+    "title": "Chính sách xung đột",
+    "probe": "engineering.conflict"
+  },
+  "FI-11": {
+    "title": "Thiếu bằng chứng",
+    "probe": "backend.evidence"
+  },
+  "FI-12": {
+    "title": "Bằng chứng thay đổi",
+    "probe": "gate.edited_after_review"
+  },
+  "FI-13": {
+    "title": "API không khớp",
+    "probe": "database.three_reviews"
+  },
+  "FI-14": {
+    "title": "Schema dữ liệu lệch",
+    "probe": "database.drift"
+  },
+  "FI-15": {
+    "title": "Control chưa đạt",
+    "probe": "security17.reports"
+  },
+  "FI-16": {
+    "title": "Tạm dừng công việc",
+    "probe": "implementation.pause"
+  },
+  "FI-17": {
+    "title": "Công cụ thiếu quyền",
+    "probe": "core.permission"
+  },
+  "FI-18": {
+    "title": "Thiếu token",
+    "probe": "core.forecast"
+  },
+  "FI-19": {
+    "title": "Phát hành thất bại",
+    "probe": "release.rollback"
+  },
+  "FI-20": {
+    "title": "Khôi phục",
+    "probe": "release.recovery"
+  }
+}

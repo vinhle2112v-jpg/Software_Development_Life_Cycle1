@@ -1,0 +1,75 @@
+{
+  "contract": "1.0",
+  "id": "be-16",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "backend",
+  "groups": [
+    "events"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Event-Driven Architecture",
+  "source": "internal:backend/14.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Event-Driven Architecture · Ai tiêu thụ, thứ tự nào quan trọng và có cần phát sự kiện cùng ghi dữ liệu không?",
+  "decision": {
+    "when": "Có phạm vi Backend và một trong các điều kiện events @pubsub @outbox",
+    "avoid": "Không cần khi không có sự kiện bắt buộc sau commit.",
+    "options": [
+      "Gọi đồng bộ khi cần kết quả ngay",
+      "Pub-sub khi nhiều consumer độc lập",
+      "Transactional outbox khi ghi và phát phải gắn kết"
+    ],
+    "tradeoff": "Outbox tránh mất sự kiện giữa hai lần ghi nhưng cần relay, dọn bản ghi và khử trùng. Không cần khi không có sự kiện bắt buộc sau commit."
+  },
+  "practice": {
+    "inputs": [
+      "schemaVersion",
+      "partition",
+      "delivery",
+      "dedupe",
+      "replay"
+    ],
+    "steps": [
+      "Ai tiêu thụ, thứ tự nào quan trọng và có cần phát sự kiện cùng ghi dữ liệu không?",
+      "Gắn ID, phiên bản schema, khóa thứ tự. Ghi outbox cùng giao dịch, relay phát lại có kiểm soát. Consumer dùng inbox hoặc khóa duy nhất trong cùng giao dịch xử lý."
+    ],
+    "security": "Tách chủ đề theo quyền và giới hạn dữ liệu trong payload",
+    "performance": "Độ trễ phát, consumer lag và số bản tin lặp",
+    "failure": "Điểm cần tránh — Giả định broker đảm bảo đúng một lần cho mọi tác động ngoài hệ thống",
+    "checks": [
+      "Mô phỏng crash giữa commit và publish, trùng và lệch thứ tự. Đối soát sự kiện, kết quả consumer và backlog.",
+      "Tạm dừng một nhóm rồi tiếp tục để kiểm tra lưu giữ, vị trí đọc và cách phát lại.",
+      "Dừng relay sau publish trước đánh dấu hoàn tất, kiểm tra consumer khử trùng bằng ID.",
+      "Cho bước giữa thất bại và chạy lại bước bù để xác nhận số dư cuối và luồng xử lý thủ công."
+    ],
+    "evidence": [
+      "test ID",
+      "revision",
+      "Độ trễ phát, consumer lag và số bản tin lặp",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.be-16",
+      "decision.be-16",
+      "verification.be-16"
+    ]
+  },
+  "references": [
+    "https://microservices.io/patterns/data/transactional-outbox.html",
+    "engineering/backend/topics.json#17",
+    "engineering/backend/topics.json#20",
+    "engineering/backend/topics.json#24"
+  ]
+}

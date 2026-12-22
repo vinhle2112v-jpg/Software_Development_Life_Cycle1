@@ -1,0 +1,29 @@
+{
+  "resources": [
+    "technical-skill",
+    "concept",
+    "pattern",
+    "anti-pattern",
+    "standard",
+    "guideline",
+    "checklist",
+    "tool-guide"
+  ],
+  "lifecycle": [
+    "DRAFT",
+    "VERIFIED",
+    "APPROVED",
+    "STALE",
+    "DEPRECATED",
+    "INCOMPATIBLE",
+    "SUPERSEDED",
+    "ARCHIVED"
+  ],
+  "levels": [
+    "index",
+    "summary",
+    "decision",
+    "implementation",
+    "references"
+  ]
+}

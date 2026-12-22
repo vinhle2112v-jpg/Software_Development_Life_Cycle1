@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-23",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Privacy",
+  "source": "internal:database/16.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Đối chiếu mục đích với căn cứ đã xác nhận, giảm trường thu thập và che dữ liệu.",
+  "decision": {
+    "when": "pii regulated credentials auth privacy",
+    "avoid": "Chốt khi chưa kiểm tra mục db-23",
+    "options": [
+      "Loại trường",
+      "Thay bằng mã tham chiếu"
+    ],
+    "tradeoff": "Đối chiếu mục đích với căn cứ đã xác nhận, giảm trường thu thập và che dữ liệu."
+  },
+  "practice": {
+    "inputs": [
+      "minimization",
+      "masking",
+      "legalBasis"
+    ],
+    "steps": [
+      "Đối chiếu mục đích với căn cứ đã xác nhận, giảm trường thu thập và che dữ liệu.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai privacy",
+    "checks": [
+      "Kiểm tra log và bản xuất bằng dữ liệu giả có dấu nhận diện"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "privacy",
+      "verification.db-23"
+    ]
+  },
+  "references": [
+    "engineering/database/db-23.md",
+    "engineering/database/contracts/privacy.schema.json"
+  ]
+}

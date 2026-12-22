@@ -1,0 +1,10 @@
+{
+  "observability_plan": {
+    "indicators": null,
+    "objectives": null,
+    "sources": null,
+    "windows": null,
+    "alerts": null,
+    "privacy": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "contract": "1.0",
+  "id": "fe-07",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Caching & Storage",
+  "source": "internal:frontend/15.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Caching & Storage · Dữ liệu nào được giữ sau đăng xuất và trong bao lâu?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @web @offline @client-cache",
+    "avoid": "Đưa thông tin xác thực vào kho JS lâu dài",
+    "options": [
+      "HTTP cache cho tài nguyên công khai",
+      "IndexedDB cho dữ liệu có cấu trúc đã được phép",
+      "Không lưu cho dữ liệu nhạy cảm"
+    ],
+    "tradeoff": "HTTP cache cho tài nguyên công khai · IndexedDB cho dữ liệu có cấu trúc đã được phép · Không lưu cho dữ liệu nhạy cảm"
+  },
+  "practice": {
+    "inputs": [
+      "storage",
+      "keys",
+      "expiry",
+      "invalidation"
+    ],
+    "steps": [
+      "Dữ liệu nào được giữ sau đăng xuất và trong bao lâu?",
+      "Chốt phạm vi khóa và thời hạn, xử lý quota và xóa dữ liệu theo phiên. Phân biệt cache trình duyệt và cache ứng dụng."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-07",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Đưa thông tin xác thực vào kho JS lâu dài",
+    "checks": [
+      "Đổi tài khoản, giả lập hết dung lượng và đối chiếu dữ liệu còn lại"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-07",
+      "verification.fe-07"
+    ]
+  },
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc9111",
+    "engineering/frontend/fe-07.md",
+    "topic-digest:48d1bbb8ab326fc54e5dd556b48db580ba989cc196b7caaa6bd3f3ea1126ecfc"
+  ]
+}

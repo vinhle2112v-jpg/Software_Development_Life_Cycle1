@@ -1,0 +1,72 @@
+{
+  "contract": "1.0",
+  "id": "fe-18",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [
+    "input",
+    "validation"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [
+    "fe-10"
+  ],
+  "conflicts": [],
+  "stack": {},
+  "title": "Forms & Validation",
+  "source": "internal:frontend/15.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Forms & Validation · Trường nào bắt buộc và khi nào lỗi được thông báo?",
+  "decision": {
+    "when": "Giao diện có tín hiệu input validation @form @credentials",
+    "avoid": "Chặn dán mật khẩu hoặc chỉ validate ở client",
+    "options": [
+      "HTML constraints cho quy tắc đơn giản",
+      "Schema cho quy tắc liên trường và đồng bộ server"
+    ],
+    "tradeoff": "HTML constraints cho quy tắc đơn giản · Schema cho quy tắc liên trường và đồng bộ server"
+  },
+  "practice": {
+    "inputs": [
+      "fields",
+      "autocomplete",
+      "errors",
+      "submit"
+    ],
+    "steps": [
+      "Trường nào bắt buộc và khi nào lỗi được thông báo?",
+      "Nối label, thông báo lỗi, autocomplete và inputmode. Hỗ trợ Enter, giữ dữ liệu được phép, chặn gửi trùng và báo lỗi server."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-18",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Chặn dán mật khẩu hoặc chỉ validate ở client",
+    "checks": [
+      "Thử trình quản lý mật khẩu, nhập sai, sửa lại và timeout sau submit"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-18",
+      "verification.fe-18"
+    ]
+  },
+  "references": [
+    "https://web.dev/learn/forms/",
+    "engineering/frontend/fe-18.md",
+    "topic-digest:72e64cfd474810f8997fcb9fd7adb90bcd37bd180571de7a14b868663a06a5b0"
+  ]
+}

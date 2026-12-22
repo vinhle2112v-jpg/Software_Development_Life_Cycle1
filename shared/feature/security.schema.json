@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "controls": true,
+    "credentials": true,
+    "threats": true
+  },
+  "required": [
+    "controls",
+    "credentials"
+  ],
+  "additionalProperties": false
+}

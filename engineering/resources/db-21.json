@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-21",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Classification",
+  "source": "internal:database/16.5.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Lập bảng nguồn, mục đích và người chịu trách nhiệm tới từng trường.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-21",
+    "options": [
+      "Nhãn theo cột",
+      "Nhãn toàn tập theo mức cao nhất"
+    ],
+    "tradeoff": "Lập bảng nguồn, mục đích và người chịu trách nhiệm tới từng trường."
+  },
+  "practice": {
+    "inputs": [
+      "classification",
+      "purpose",
+      "owner"
+    ],
+    "steps": [
+      "Lập bảng nguồn, mục đích và người chịu trách nhiệm tới từng trường.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai privacy",
+    "checks": [
+      "So danh mục với log, export và bản sao"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "privacy",
+      "verification.db-21"
+    ]
+  },
+  "references": [
+    "engineering/database/db-21.md",
+    "engineering/database/contracts/privacy.schema.json"
+  ]
+}

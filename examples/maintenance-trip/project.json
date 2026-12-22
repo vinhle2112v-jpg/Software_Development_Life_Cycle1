@@ -1,0 +1,19 @@
+{
+  "project_id": "TRIP-APP",
+  "scope_id": "TRIP-01",
+  "operators": [
+    "maintainer"
+  ],
+  "reviewers": [
+    "qa"
+  ],
+  "approvers": [
+    "owner"
+  ],
+  "category_approvers": {
+    "BUSINESS_RULE_CHANGE": [
+      "owner"
+    ]
+  },
+  "simulation": true
+}

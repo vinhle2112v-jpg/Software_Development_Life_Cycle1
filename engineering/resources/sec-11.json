@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-11",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Resource Ownership",
+  "source": "internal:security/17.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Gắn chủ sở hữu và phạm vi tổ chức với truy vấn, cache và công việc nền.",
+  "decision": {
+    "when": "multi-tenant auth",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-11",
+    "options": [
+      "Phạm vi hàng",
+      "Kho riêng"
+    ],
+    "tradeoff": "Gắn chủ sở hữu và phạm vi tổ chức với truy vấn, cache và công việc nền."
+  },
+  "practice": {
+    "inputs": [
+      "SC-06",
+      "risk"
+    ],
+    "steps": [
+      "Gắn chủ sở hữu và phạm vi tổ chức với truy vấn, cache và công việc nền.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-11",
+    "checks": [
+      "Dùng hai tenant giả lập xác nhận dữ liệu được cách ly"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-11",
+      "verification.sec-11"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-11.md",
+    "engineering/security/contracts/authorization.schema.json"
+  ]
+}

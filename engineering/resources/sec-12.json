@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-12",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Privileged Access Management",
+  "source": "internal:security/17.2.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Tách người yêu cầu, người duyệt và người thực thi quyền nhạy cảm.",
+  "decision": {
+    "when": "privileged",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-12",
+    "options": [
+      "Quyền theo ca",
+      "Quyền theo yêu cầu"
+    ],
+    "tradeoff": "Tách người yêu cầu, người duyệt và người thực thi quyền nhạy cảm."
+  },
+  "practice": {
+    "inputs": [
+      "SC-06",
+      "risk"
+    ],
+    "steps": [
+      "Tách người yêu cầu, người duyệt và người thực thi quyền nhạy cảm.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-12",
+    "checks": [
+      "Đối chiếu nhật ký cấp quyền với thời hạn và phê duyệt"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-12",
+      "verification.sec-12"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-12.md",
+    "engineering/security/contracts/authorization.schema.json"
+  ]
+}

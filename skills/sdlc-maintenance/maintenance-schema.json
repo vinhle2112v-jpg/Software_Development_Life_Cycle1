@@ -1,0 +1,122 @@
+{
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "maintenance_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recovery_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "window_start": {
+      "type": "string",
+      "minLength": 1
+    },
+    "window_end": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_version": {
+      "const": "1.0"
+    },
+    "strategy": {
+      "enum": [
+        "SCHEDULED",
+        "ON_DEMAND",
+        "EMERGENCY",
+        "BATCH",
+        "PREVENTIVE"
+      ]
+    },
+    "change_refs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "change_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cycle": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "change_id",
+          "cycle"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "task_refs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "environments": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "budget": {
+      "type": "object",
+      "properties": {
+        "effort_minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "token_limit": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "effort_minutes",
+        "token_limit"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "project_id",
+    "maintenance_id",
+    "owner",
+    "target_version",
+    "recovery_ref",
+    "window_start",
+    "window_end",
+    "contract_version",
+    "strategy",
+    "change_refs",
+    "task_refs",
+    "environments",
+    "budget"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Maintenance Contract 1.0"
+}

@@ -1,0 +1,67 @@
+{
+  "contract": "1.0",
+  "id": "fe-21",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "frontend",
+  "groups": [],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Animation & Motion",
+  "source": "internal:frontend/15.4.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Animation & Motion · Chuyển động giải thích thay đổi nào cho người dùng?",
+  "decision": {
+    "when": "Giao diện có tín hiệu @motion",
+    "avoid": "Phụ thuộc animationend để mở khóa thao tác",
+    "options": [
+      "CSS transition cho trạng thái đơn giản",
+      "Animation có điều khiển khi cần đồng bộ hoặc hủy"
+    ],
+    "tradeoff": "CSS transition cho trạng thái đơn giản · Animation có điều khiển khi cần đồng bộ hoặc hủy"
+  },
+  "practice": {
+    "inputs": [
+      "purpose",
+      "durationMs",
+      "reducedMotion",
+      "interruption"
+    ],
+    "steps": [
+      "Chuyển động giải thích thay đổi nào cho người dùng?",
+      "Ưu tiên transform và opacity khi phù hợp, giữ trạng thái cuối xác định và có biến thể giảm chuyển động."
+    ],
+    "security": "Đối chiếu quyền và lọc dữ liệu nhạy cảm trong bằng chứng fe-21",
+    "performance": "Ghi engine, thiết bị, mạng và chi phí của luồng đã chọn.",
+    "failure": "Phụ thuộc animationend để mở khóa thao tác",
+    "checks": [
+      "Ngắt giữa chuyển cảnh, bật giảm chuyển động và kiểm focus cùng trạng thái cuối"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "browser",
+      "viewport",
+      "sha256"
+    ],
+    "outputs": [
+      "contract.fe-21",
+      "verification.fe-21"
+    ]
+  },
+  "references": [
+    "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion",
+    "engineering/frontend/fe-21.md",
+    "topic-digest:7759a8314b6cec2f9d355683a1e8e084e0df051e7f6d9a7d7a3586b6080ea80d"
+  ]
+}

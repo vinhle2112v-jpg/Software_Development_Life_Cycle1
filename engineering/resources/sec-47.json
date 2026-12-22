@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-47",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Incident Response",
+  "source": "internal:security/17.10.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Phân loại ảnh hưởng, giao đầu mối, cô lập, khôi phục và đánh giá nghĩa vụ thông báo.",
+  "decision": {
+    "when": "all",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-47",
+    "options": [
+      "Runbook dịch vụ",
+      "Điều phối toàn dự án"
+    ],
+    "tradeoff": "Phân loại ảnh hưởng, giao đầu mối, cô lập, khôi phục và đánh giá nghĩa vụ thông báo."
+  },
+  "practice": {
+    "inputs": [
+      "SC-24",
+      "risk"
+    ],
+    "steps": [
+      "Phân loại ảnh hưởng, giao đầu mối, cô lập, khôi phục và đánh giá nghĩa vụ thông báo.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-47",
+    "checks": [
+      "Diễn tập trên bàn, lưu mốc thời gian và người xác nhận phục hồi"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-47",
+      "verification.sec-47"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-47.md",
+    "engineering/security/contracts/incident.schema.json"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "actor": "maintainer",
+  "assessment_ref": "four-states",
+  "change_id": "CR-001",
+  "coverage_ref": "reviewed-graph",
+  "cycle": 1,
+  "id": "M10",
+  "op": "analyze",
+  "rationale": "Quyền và lịch sử thay đổi",
+  "route": {
+    "criteria": [
+      "AC-04",
+      "AC-07"
+    ],
+    "entry": 2,
+    "level": "L3",
+    "phases": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "skills": [
+      "sdlc-definition",
+      "sdlc-design",
+      "sdlc-planning",
+      "sdlc-implementation",
+      "sdlc-release"
+    ]
+  }
+}

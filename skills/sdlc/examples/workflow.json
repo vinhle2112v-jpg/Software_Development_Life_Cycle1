@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "id": "R1",
+  "scope": "TRIP-01",
+  "intent": "research",
+  "profile": "STANDARD",
+  "nodes": [
+    {
+      "id": "N1",
+      "skill": "sdlc-research",
+      "action": "read",
+      "needs": [],
+      "reason": "direct goal"
+    }
+  ],
+  "skipped": [],
+  "stop": "goal"
+}

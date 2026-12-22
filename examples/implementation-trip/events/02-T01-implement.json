@@ -1,0 +1,11 @@
+{
+  "actor": "dev",
+  "diff_ref": "diff",
+  "documentation_ref": "docs",
+  "id": "E2",
+  "kind": "IMPLEMENTATION",
+  "op": "implement",
+  "reason": "demo",
+  "scope_check_ref": "scope",
+  "task": "T01"
+}

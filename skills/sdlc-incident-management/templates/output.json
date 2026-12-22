@@ -1,0 +1,11 @@
+{
+  "incident_record": {
+    "severity": null,
+    "affected": null,
+    "timeline": null,
+    "mitigation": null,
+    "recovery": null,
+    "defects": null,
+    "owner": null
+  }
+}

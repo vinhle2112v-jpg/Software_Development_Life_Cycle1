@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "type": "ux_flows",
+  "owner_skill": "sdlc-ux-design",
+  "version": "",
+  "path": "artifacts/ux_flows.json",
+  "status": "draft",
+  "freshness": "CURRENT",
+  "depends_on": [],
+  "checks": [],
+  "refs": [],
+  "decision_ids": []
+}

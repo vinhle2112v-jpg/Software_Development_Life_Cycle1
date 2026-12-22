@@ -1,0 +1,66 @@
+{
+  "contract": "1.0",
+  "id": "db-02",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "database",
+  "groups": [
+    "data"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Data Modeling",
+  "source": "internal:database/16.1.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Mô tả danh tính, trạng thái hợp lệ và chủ sở hữu từng aggregate trước khi chọn bảng.",
+  "decision": {
+    "when": "all",
+    "avoid": "Chốt khi chưa kiểm tra mục db-02",
+    "options": [
+      "Mô hình quan hệ",
+      "Tài liệu lồng"
+    ],
+    "tradeoff": "Mô tả danh tính, trạng thái hợp lệ và chủ sở hữu từng aggregate trước khi chọn bảng."
+  },
+  "practice": {
+    "inputs": [
+      "identity",
+      "invariant",
+      "boundary"
+    ],
+    "steps": [
+      "Mô tả danh tính, trạng thái hợp lệ và chủ sở hữu từng aggregate trước khi chọn bảng.",
+      "Ghi căn cứ chọn và điều kiện xem xét lại."
+    ],
+    "security": "Dùng dữ liệu giả, tách quyền và lọc bằng chứng.",
+    "performance": "Ghi phiên bản engine, phân bố và quy mô mẫu.",
+    "failure": "Chặn và đánh giá tác động nếu sai entity",
+    "checks": [
+      "Dựng bản ghi hợp lệ và trường hợp vi phạm bất biến"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "entity",
+      "verification.db-02"
+    ]
+  },
+  "references": [
+    "engineering/database/db-02.md",
+    "engineering/database/contracts/entity.schema.json"
+  ]
+}

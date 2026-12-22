@@ -1,0 +1,65 @@
+{
+  "contract": "1.0",
+  "id": "sec-38",
+  "version": "1.0.0",
+  "kind": "technical-skill",
+  "domain": "security",
+  "groups": [
+    "security"
+  ],
+  "signals": [],
+  "exclude": [],
+  "depends": [],
+  "conflicts": [],
+  "stack": {},
+  "title": "Secrets Management",
+  "source": "internal:security/17.8.0",
+  "license": "internal",
+  "reviewer": "bundled",
+  "reviewed": "bundled",
+  "expires": "release-bound",
+  "status": "VERIFIED",
+  "permissions": [
+    "read"
+  ],
+  "summary": "Chỉ giữ ID tham chiếu, quy định cấp, thay và thu hồi bí mật theo môi trường.",
+  "decision": {
+    "when": "credentials keys production external",
+    "avoid": "Tự duyệt hoặc bỏ qua bằng chứng cho CTRL-38",
+    "options": [
+      "Vault",
+      "Danh tính dịch vụ"
+    ],
+    "tradeoff": "Chỉ giữ ID tham chiếu, quy định cấp, thay và thu hồi bí mật theo môi trường."
+  },
+  "practice": {
+    "inputs": [
+      "SC-15",
+      "risk"
+    ],
+    "steps": [
+      "Chỉ giữ ID tham chiếu, quy định cấp, thay và thu hồi bí mật theo môi trường.",
+      "Ghi người chịu trách nhiệm và tiêu chí đo."
+    ],
+    "security": "Tách quyền, chỉ dùng dữ liệu giả và tham chiếu đã lọc.",
+    "performance": "Đo chi phí của kiểm soát trên luồng liên quan.",
+    "failure": "Chặn và yêu cầu xử lý CTRL-38",
+    "checks": [
+      "Xác nhận artifact và báo cáo chỉ chứa tham chiếu"
+    ],
+    "evidence": [
+      "test",
+      "revision",
+      "file",
+      "sha256"
+    ],
+    "outputs": [
+      "CTRL-38",
+      "verification.sec-38"
+    ]
+  },
+  "references": [
+    "engineering/security/sec-38.md",
+    "engineering/security/contracts/secrets.schema.json"
+  ]
+}

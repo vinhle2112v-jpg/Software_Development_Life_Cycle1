@@ -1,0 +1,54 @@
+{
+  "id": "QUA-01",
+  "name": "Quality Gates",
+  "version": "1.0",
+  "responsibility": "Yêu cầu bằng chứng phù hợp và giải quyết điểm chặn trong scope. Đánh giá lại khi revision đổi.",
+  "scope": [
+    "project",
+    "feature",
+    "change",
+    "environment"
+  ],
+  "applicability": "required or conditional via skill binding",
+  "enforcement": "mandatory when applicable",
+  "inputs": [
+    "target",
+    "evidence"
+  ],
+  "outputs": [
+    "gate_ref"
+  ],
+  "operations": {
+    "gate": [
+      "target",
+      "evidence"
+    ]
+  },
+  "dependencies": [
+    "QUA-04",
+    "QUA-02"
+  ],
+  "policies": [
+    "host",
+    "project",
+    "phase"
+  ],
+  "authority": "granted_actor",
+  "events": [
+    "gate.recorded"
+  ],
+  "hooks": [
+    "on_gate"
+  ],
+  "validation": "Yêu cầu bằng chứng phù hợp và giải quyết điểm chặn trong scope. Đánh giá lại khi revision đổi.",
+  "storage": ".spec/governance/ledger.sqlite",
+  "retention": "project retention policy, references only",
+  "invalidation": "scope, revision, policy or source changed",
+  "failure_behavior": "BLOCKED",
+  "recovery": "revalidate inputs and submit new event",
+  "budget": "shared project and scope limits",
+  "compatibility": [
+    "Skill Contract 1.8",
+    "Governance Contract 1.0"
+  ]
+}
