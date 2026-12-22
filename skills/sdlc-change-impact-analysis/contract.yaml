@@ -98,7 +98,7 @@ artifacts:
   writes: *id001
   produces: *id001
 contract_version: '1.8'
-version: 39.0.0
+version: 41.11.0
 context:
   strategy: progressive
   budget_policy: inherited
@@ -438,3 +438,7 @@ integration:
 feature: {"version": "1.0", "phase": 7, "focus": ["change"], "action": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng", "gate": "impact"}
 
 engineering: {"contract": "1.0", "domains": ["reliability"], "level": 2, "purpose": "reassess", "backend": [], "frontend": [], "database": [], "security": [], "specialties": ["distributed-01", "distributed-02", "distributed-03", "distributed-04", "distributed-05", "distributed-06", "distributed-07", "distributed-08", "maintenance-01", "maintenance-02", "maintenance-03", "maintenance-04", "maintenance-05", "maintenance-06", "maintenance-07", "maintenance-08", "orchestration-01", "orchestration-02", "orchestration-03", "orchestration-04", "orchestration-05", "orchestration-06", "orchestration-07", "orchestration-08"]}
+
+conversation:
+  contract: "1.0"
+  command: conversation

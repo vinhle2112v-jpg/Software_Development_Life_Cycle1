@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-risk
-version: 39.0.0
+version: 41.11.0
 phase: 1
 trigger: Đánh giá rủi ro dự án, tính năng, thay đổi hoặc phát hành phần mềm. Xác định
   kịch bản lỗi, mức ảnh hưởng, cách giảm thiểu, chủ trách nhiệm và mốc kiểm chứng.
@@ -368,3 +368,7 @@ integration:
 feature: {"version": "1.0", "phase": 1, "focus": ["privacy"], "action": "Gắn nguồn và quyết định cần nghiên cứu", "gate": "research"}
 
 engineering: {"contract": "1.0", "domains": ["architecture", "privacy"], "level": 1, "purpose": "research", "backend": ["be-21"], "frontend": ["fe-09"], "database": [], "security": ["sec-01", "sec-02", "sec-03", "sec-04", "sec-29", "sec-30", "sec-31", "sec-32", "sec-33", "sec-34", "sec-35", "sec-36"], "specialties": ["architecture-01", "architecture-02", "architecture-03", "architecture-04", "architecture-05", "architecture-06", "architecture-07", "architecture-08", "architecture-09", "architecture-10", "architecture-11", "architecture-12", "architecture-13", "architecture-14", "architecture-15", "architecture-16", "architecture-17", "architecture-18", "architecture-19", "architecture-20", "architecture-21", "architecture-22", "architecture-23", "architecture-24"]}
+
+conversation:
+  contract: "1.0"
+  command: conversation

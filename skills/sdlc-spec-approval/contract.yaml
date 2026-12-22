@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-spec-approval
-version: 39.0.0
+version: 41.11.0
 phase: 2
 trigger: Trình người có thẩm quyền duyệt đúng phiên bản đặc tả, lưu baseline và kiểm
   tra thay đổi trước khi chuyển sang thiết kế.
@@ -376,3 +376,7 @@ integration:
 feature: {"version": "1.0", "phase": 2, "focus": ["requirements", "rules", "acceptance"], "action": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu", "gate": "functional"}
 
 engineering: {"contract": "1.0", "domains": ["quality"], "level": 2, "purpose": "specify", "backend": [], "frontend": [], "database": [], "security": [], "specialties": ["testing-01", "testing-02", "testing-03", "testing-04", "testing-05", "testing-06", "testing-07", "testing-08", "maintenance-01", "maintenance-02", "maintenance-03", "maintenance-04", "maintenance-05", "maintenance-06", "maintenance-07", "maintenance-08"]}
+
+conversation:
+  contract: "1.0"
+  command: conversation

@@ -89,7 +89,7 @@ artifacts:
   writes: *id001
   produces: *id001
 contract_version: '1.8'
-version: 39.0.0
+version: 41.11.0
 context:
   strategy: progressive
   budget_policy: inherited
@@ -422,3 +422,7 @@ integration:
 feature: {"version": "1.0", "phase": 6, "focus": ["config", "monitoring", "recovery"], "action": "Đối chiếu bản dựng và bằng chứng trước khi phát hành", "gate": "release"}
 
 engineering: {"contract": "1.0", "domains": ["devops", "infrastructure", "observability", "reliability"], "level": 3, "purpose": "verify", "backend": ["be-19", "be-22"], "frontend": ["fe-12"], "database": [], "security": [], "specialties": ["devops-01", "devops-02", "devops-03", "devops-04", "devops-05", "devops-06", "devops-07", "devops-08", "cloud-01", "cloud-02", "cloud-03", "cloud-04", "cloud-05", "cloud-06", "cloud-07", "cloud-08", "sre-01", "sre-02", "sre-03", "sre-04", "sre-05", "sre-06", "sre-07", "sre-08", "distributed-01", "distributed-02", "distributed-03", "distributed-04", "distributed-05", "distributed-06", "distributed-07", "distributed-08"]}
+
+conversation:
+  contract: "1.0"
+  command: conversation

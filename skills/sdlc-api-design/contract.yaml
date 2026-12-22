@@ -45,7 +45,7 @@ on_cycle: return_to_caller
 reuse_when: current_and_compatible_spec
 approval_authority: human_only
 requires_human_approval: false
-version: 39.0.0
+version: 41.11.0
 contract_version: '1.8'
 artifacts:
   reads: &id003
@@ -387,3 +387,7 @@ integration:
 feature: {"version": "1.0", "phase": 3, "focus": ["api", "input", "output"], "action": "Đối chiếu thiết kế với hành vi đã duyệt", "gate": "technical"}
 
 engineering: {"contract": "1.0", "domains": ["api", "architecture"], "level": 2, "purpose": "design", "backend": ["be-01", "be-02", "be-05"], "frontend": ["fe-06", "fe-18"], "database": [], "security": ["sec-17", "sec-18", "sec-19", "sec-20"], "specialties": ["architecture-01", "architecture-02", "architecture-03", "architecture-04", "architecture-05", "architecture-06", "architecture-07", "architecture-08", "architecture-09", "architecture-10", "architecture-11", "architecture-12", "architecture-13", "architecture-14", "architecture-15", "architecture-16", "architecture-17", "architecture-18", "architecture-19", "architecture-20", "architecture-21", "architecture-22", "architecture-23", "architecture-24", "api-01", "api-02", "api-03", "api-04", "api-05", "api-06", "api-07", "api-08"]}
+
+conversation:
+  contract: "1.0"
+  command: conversation

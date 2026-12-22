@@ -17,7 +17,7 @@ def wrapper(name):
         + name
         + "` để đọc chỉ dẫn, `sdlc skill "
         + name
-        + " contract.yaml` cho hợp đồng. Chỉ mở tài liệu cần thiết bằng sdlc skill ID PATH. Kiểm tra phạm vi, phiên bản, quyền và ngân sách trước khi thực hiện. Chưa có CLI hoặc sai phiên bản thì chỉ tư vấn và nêu giới hạn. Không tự phê duyệt.\n"
+        + " contract.yaml` cho hợp đồng. Chỉ mở tài liệu cần thiết bằng sdlc skill ID PATH. Kiểm tra phạm vi, phiên bản, quyền và ngân sách trước khi thực hiện. Chưa có CLI hoặc sai phiên bản thì chỉ tư vấn và nêu giới hạn. Không tự phê duyệt. Tra cứu sdlc conversation context FEATURE và chỉ ghi lại nội dung được phép.\n"
     ).encode()
 
 

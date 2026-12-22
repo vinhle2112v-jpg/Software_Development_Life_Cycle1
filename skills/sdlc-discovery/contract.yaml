@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-discovery
-version: 39.0.0
+version: 41.11.0
 phase: 1
 trigger: Khám phá ý tưởng phần mềm, xác định người dùng, vấn đề, MVP, thước đo và
   giới hạn. Chọn khi cần định hình dự án hoặc tính năng trước khi nghiên cứu.
@@ -361,3 +361,7 @@ integration:
 feature: {"version": "1.0", "phase": 1, "focus": ["purpose"], "action": "Gắn nguồn và quyết định cần nghiên cứu", "gate": "research"}
 
 engineering: {"contract": "1.0", "domains": ["architecture"], "level": 1, "purpose": "research", "backend": [], "frontend": [], "database": [], "security": [], "specialties": ["architecture-01", "architecture-02", "architecture-03", "architecture-04", "architecture-05", "architecture-06", "architecture-07", "architecture-08", "architecture-09", "architecture-10", "architecture-11", "architecture-12", "architecture-13", "architecture-14", "architecture-15", "architecture-16", "architecture-17", "architecture-18", "architecture-19", "architecture-20", "architecture-21", "architecture-22", "architecture-23", "architecture-24"]}
+
+conversation:
+  contract: "1.0"
+  command: conversation

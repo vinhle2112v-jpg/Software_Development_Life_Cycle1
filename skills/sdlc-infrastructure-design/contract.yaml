@@ -43,7 +43,7 @@ on_cycle: return_to_caller
 reuse_when: current_and_compatible_spec
 approval_authority: human_only
 requires_human_approval: false
-version: 39.0.0
+version: 41.11.0
 contract_version: '1.8'
 artifacts:
   reads: &id003
@@ -384,3 +384,7 @@ integration:
 feature: {"version": "1.0", "phase": 3, "focus": ["monitoring", "config"], "action": "Đối chiếu thiết kế với hành vi đã duyệt", "gate": "technical"}
 
 engineering: {"contract": "1.0", "domains": ["architecture", "devops", "infrastructure", "observability"], "level": 2, "purpose": "design", "backend": ["be-13", "be-20", "be-22"], "frontend": ["fe-12"], "database": [], "security": ["sec-37", "sec-38", "sec-39", "sec-40"], "specialties": ["architecture-01", "architecture-02", "architecture-03", "architecture-04", "architecture-05", "architecture-06", "architecture-07", "architecture-08", "architecture-09", "architecture-10", "architecture-11", "architecture-12", "architecture-13", "architecture-14", "architecture-15", "architecture-16", "architecture-17", "architecture-18", "architecture-19", "architecture-20", "architecture-21", "architecture-22", "architecture-23", "architecture-24", "devops-01", "devops-02", "devops-03", "devops-04", "devops-05", "devops-06", "devops-07", "devops-08", "cloud-01", "cloud-02", "cloud-03", "cloud-04", "cloud-05", "cloud-06", "cloud-07", "cloud-08", "sre-01", "sre-02", "sre-03", "sre-04", "sre-05", "sre-06", "sre-07", "sre-08"]}
+
+conversation:
+  contract: "1.0"
+  command: conversation
