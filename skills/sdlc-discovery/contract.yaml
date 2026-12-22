@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-discovery
-version: 41.11.0
+version: 43.23.0
 phase: 1
 trigger: Khám phá ý tưởng phần mềm, xác định người dùng, vấn đề, MVP, thước đo và
   giới hạn. Chọn khi cần định hình dự án hoặc tính năng trước khi nghiên cứu.
@@ -365,3 +365,6 @@ engineering: {"contract": "1.0", "domains": ["architecture"], "level": 1, "purpo
 conversation:
   contract: "1.0"
   command: conversation
+
+memory_contract: "1.0"
+advice_contract: "1.0"

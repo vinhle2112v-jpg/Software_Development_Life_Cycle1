@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-risk
-version: 41.11.0
+version: 43.23.0
 phase: 1
 trigger: Đánh giá rủi ro dự án, tính năng, thay đổi hoặc phát hành phần mềm. Xác định
   kịch bản lỗi, mức ảnh hưởng, cách giảm thiểu, chủ trách nhiệm và mốc kiểm chứng.
@@ -372,3 +372,6 @@ engineering: {"contract": "1.0", "domains": ["architecture", "privacy"], "level"
 conversation:
   contract: "1.0"
   command: conversation
+
+memory_contract: "1.0"
+advice_contract: "1.0"

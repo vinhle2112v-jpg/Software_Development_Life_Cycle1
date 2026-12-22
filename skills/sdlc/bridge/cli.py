@@ -72,6 +72,8 @@ def diagnostics(root):
     engineering.update(frontend.assess_pack(INDEX))
     from .conversation import bindings
     engineering["conversation_bindings"] = len(bindings())
+    from .advice import bindings as advice_bindings, CAT
+    engineering.update(advisory_bindings=advice_bindings(), decision_groups=len(CAT))
     install = describe(root)
     return dict(
         c,
@@ -103,6 +105,12 @@ def agents():
 def dispatch(root, cmd, *args):
     root = Path(root).resolve()
     require(root.is_dir(), "missing root")
+    if cmd == "memory":
+        from .memory import cli
+        return cli(root,*args)
+    if cmd == "advice":
+        from .advice import cli
+        return cli(root,*args)
     if cmd in ("conversation", "chat"):
         from .conversation import cli
         return cli(root,*args)
@@ -263,9 +271,10 @@ def dispatch(root, cmd, *args):
 
         return serve(root, args)
     if cmd in ["help", "--help"]:
-        return """SDLC 41.11.0 • --root DIR before any command
+        return """SDLC 43.23.0 • --root DIR before any command
   database catalog|contracts|contract NAME|guide DB-ID|compare ENTITIES MAPS|plan ID|template ID|check ID FILE|report ID FILE REVISION
   security|privacy catalog|guide SEC-ID|controls|contracts|contract NAME|agent-check FILE|profile ID|plan ID|risk ID|applicability ID|inventory ID|assessment ID|cross-check ID|context ID N|template ID|check ID FILE|gate ID PHASE LEDGER ACTOR REVISION|verify ID FILE REVISION|report ID FILE REVISION|history ID|exceptions ID|impact ID
+  memory help | advice help
   conversation help | conversation bindings | conversation report
   ai help | ai status | ai history | ai dashboard
   audit all NEW_DIR | inventory | rules | regression | report [DIR [AR-ID]] | findings [DIR] | acceptance [DIR]
@@ -353,6 +362,7 @@ def entry():
                         "security",
                         "privacy",
                         "ai",
+                        "advice",
                         "audit",
                         "packs",
                     )

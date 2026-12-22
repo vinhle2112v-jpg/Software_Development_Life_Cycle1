@@ -17,7 +17,7 @@ from core.engine import (
 
 BASE = D.parents[1]
 I = BASE / "integration"
-V = "41.11.0"
+V = "43.23.0"
 HOSTS = load(I / "hosts.json")
 COMMANDS = load(I / "commands.json")
 

@@ -87,7 +87,7 @@ artifacts:
   writes: *id001
   produces: *id001
 contract_version: '1.8'
-version: 41.11.0
+version: 43.23.0
 context:
   strategy: progressive
   budget_policy: inherited
@@ -420,3 +420,6 @@ engineering: {"contract": "1.0", "domains": ["architecture", "infrastructure", "
 conversation:
   contract: "1.0"
   command: conversation
+
+memory_contract: "1.0"
+advice_contract: "1.0"

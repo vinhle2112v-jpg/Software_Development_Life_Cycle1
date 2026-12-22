@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-inception
-version: 41.11.0
+version: 43.23.0
 phase: 1
 trigger: Điều phối trọn Phase 1 khi khởi tạo dự án phần mềm, tiếp nhận tính năng hoặc
   đánh giá lại phạm vi trước Phase 2. Dùng khi cần chạy nhiều bước từ khám phá tới
@@ -378,3 +378,6 @@ engineering: {"contract": "1.0", "domains": ["architecture", "privacy"], "level"
 conversation:
   contract: "1.0"
   command: conversation
+
+memory_contract: "1.0"
+advice_contract: "1.0"

@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-research
-version: 41.11.0
+version: 43.23.0
 phase: 1
 trigger: Research trước khi chốt hoặc sửa đặc tả phần mềm. Dùng khi nhận ý tưởng,
   thêm tính năng, sửa lỗi có ảnh hưởng nghiệp vụ, hoặc khi bằng chứng cũ thay đổi.
@@ -375,3 +375,6 @@ engineering: {"contract": "1.0", "domains": ["architecture", "privacy"], "level"
 conversation:
   contract: "1.0"
   command: conversation
+
+memory_contract: "1.0"
+advice_contract: "1.0"

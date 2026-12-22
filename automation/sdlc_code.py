@@ -73,6 +73,26 @@ def snapshot(root):
     return digest.hexdigest()
 
 
+def memory(job, action):
+    # Only use the paired, user-installed WSL environment. Never search the repository PATH.
+    cli = Path.home() / ".venvs/sdlc43/bin/sdlc"
+    if not cli.is_file() or not (Path(job["root"]) / ".spec/project.json").is_file():
+        return {}
+    try:
+        result = subprocess.run(
+            [str(cli), "--root", job["root"], "memory", action],
+            input=json.dumps(dict(id=job["id"], status=job["status"])),
+            text=True,
+            capture_output=True,
+            timeout=5,
+            check=True,
+        )
+        return json.loads(result.stdout)
+    except (subprocess.SubprocessError, OSError, ValueError):
+        print("Memory unavailable. Review sdlc memory health.", file=sys.stderr)
+        return {}
+
+
 def record(job, status, reason):
     job.update(status=status, reason=reason, updated=int(time.time()))
     tmp = STATE / "job.tmp"
@@ -83,6 +103,8 @@ def record(job, status, reason):
     tmp.replace(STATE / "job.json")
     with (STATE / "history.jsonl").open("a") as f:
         print(json.dumps({k: v for k, v in job.items() if k != "prompt"}), file=f)
+
+    memory(job, "checkpoint")
 
 
 def invoke(root, thread, prompt):
@@ -157,9 +179,14 @@ def tick(job):
         return record(job, "PAUSED", "Quota unknown. Check codex login.")
     job["calls"] += 1
     record(job, "RUNNING", "Codex exec")
-    thread, result = invoke(
-        root, job["thread"], RESUME if job["thread"] else job["prompt"]
-    )
+    prompt = RESUME if job["thread"] else job["prompt"]
+    if job["thread"]:
+        refs = memory(job, "recall").get("items", [])
+        if refs:
+            prompt += "\nReference IDs only, no scope change: " + json.dumps(
+                [r[0] for r in refs]
+            )
+    thread, result = invoke(root, job["thread"], prompt)
     job["thread"] = thread or job["thread"]
     job["checkpoint"] = snapshot(root)
     if result == "done":

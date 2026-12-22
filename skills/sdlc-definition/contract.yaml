@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-definition
-version: 41.11.0
+version: 43.23.0
 phase: 2
 trigger: Điều phối Phase 2 từ phạm vi được duyệt tới đặc tả có thể nghiệm thu. Dùng
   cho tính năng mới hoặc sửa đặc tả cần phối hợp nhiều bước.
@@ -419,3 +419,6 @@ engineering: {"contract": "1.0", "domains": ["quality"], "level": 2, "purpose": 
 conversation:
   contract: "1.0"
   command: conversation
+
+memory_contract: "1.0"
+advice_contract: "1.0"

@@ -1,7 +1,7 @@
 """Local conversation ledger. Text is data, never dispatch instructions."""
 
 from collections import Counter
-from contextlib import closing
+from contextlib import closing, contextmanager
 import hashlib, json, re, sqlite3, sys, time
 from pathlib import Path
 from .common import S, require, inside
@@ -125,7 +125,7 @@ def audit(db, rows):
         prev = h
         if e[1] in ("forget", "expire"):
             live.pop(e[2], None)
-        elif e[1] != "policy":
+        elif e[1] not in ("policy", "checkpoint"):
             live[e[2]] = e[5]
         events.append(e[:5])
     require(live == {k: digest(v) for k, v in rows.items()}, "record integrity failure")
@@ -510,11 +510,17 @@ def cli(root, op="help", *args):
     require(op in ARITY and len(args) in ARITY[op], "see conversation help")
     root = Path(root).resolve()
     require(inside(root, ".spec/project.json").is_file(), "onboard project first")
-    home = state_dir(root)
-    path = inside(home, "conversation-" + digest(str(root)) + ".sqlite")
     payload = (
         body() if op in ("capture", "import", "ingest", "review", "handover") else None
     )
+    with database(root) as db:
+        return run(db, op, args, payload, int(time.time()))
+
+
+@contextmanager
+def database(root):
+    home = state_dir(root)
+    path = inside(home, "conversation-" + digest(str(root)) + ".sqlite")
     with closing(sqlite3.connect(path, timeout=10)) as db:
         db.execute("pragma secure_delete=on")
         with db:
@@ -527,4 +533,4 @@ def cli(root, op="help", *args):
                 "create table if not exists records(id text primary key,data text)"
             )
             db.execute("create table if not exists log(entry text,hash text)")
-            return run(db, op, args, payload, int(time.time()))
+            yield db

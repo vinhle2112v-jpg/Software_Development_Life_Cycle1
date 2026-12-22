@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "framework": "41.11.0",
+  "framework": "43.23.0",
   "agent": "generic",
   "mode": "minimal",
   "location": "project",

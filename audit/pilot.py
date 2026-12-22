@@ -41,7 +41,7 @@ def pilot(root, tests):
     ensure(
         doctor["health"] == "OK"
         and doctor["installation"]["installed"]
-        and doctor["version"] == "41.11.0",
+        and doctor["version"] == "43.23.0",
         "installation",
     )
     actions = [

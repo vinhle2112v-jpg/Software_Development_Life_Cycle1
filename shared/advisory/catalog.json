@@ -1,0 +1,301 @@
+{
+  "language": {
+    "domain": "fundamentals",
+    "options": [
+      "CSharp",
+      "Java",
+      "Python",
+      "TypeScript",
+      "Go"
+    ]
+  },
+  "backend": {
+    "domain": "backend",
+    "options": [
+      "ASP.NET-Core",
+      "Spring-Boot",
+      "FastAPI",
+      "NestJS"
+    ]
+  },
+  "frontend": {
+    "domain": "frontend",
+    "options": [
+      "React",
+      "Vue",
+      "Angular",
+      "Svelte"
+    ]
+  },
+  "mobile": {
+    "domain": "mobile",
+    "options": [
+      "Native",
+      "Flutter",
+      "React-Native"
+    ]
+  },
+  "runtime": {
+    "domain": "platform",
+    "options": [
+      "JVM",
+      "DotNET",
+      "Node.js",
+      "CPython"
+    ]
+  },
+  "architecture": {
+    "domain": "architecture",
+    "options": [
+      "Modular-Monolith",
+      "Monolith",
+      "Microservices"
+    ]
+  },
+  "patterns": {
+    "domain": "architecture",
+    "options": [
+      "Repository",
+      "Strategy",
+      "Adapter"
+    ]
+  },
+  "database": {
+    "domain": "database",
+    "options": [
+      "PostgreSQL",
+      "MySQL",
+      "SQL-Server",
+      "MongoDB"
+    ]
+  },
+  "orm": {
+    "domain": "database",
+    "options": [
+      "EF-Core",
+      "Hibernate",
+      "SQLAlchemy",
+      "Prisma"
+    ]
+  },
+  "cache": {
+    "domain": "performance",
+    "options": [
+      "None",
+      "In-process",
+      "Redis"
+    ]
+  },
+  "messaging": {
+    "domain": "reliability",
+    "options": [
+      "None",
+      "Outbox",
+      "RabbitMQ",
+      "Kafka"
+    ]
+  },
+  "api": {
+    "domain": "api",
+    "options": [
+      "REST",
+      "GraphQL",
+      "gRPC"
+    ]
+  },
+  "authentication": {
+    "domain": "security",
+    "options": [
+      "OIDC",
+      "Passkeys",
+      "Session"
+    ]
+  },
+  "authorization": {
+    "domain": "security",
+    "options": [
+      "RBAC",
+      "ABAC",
+      "Policy-engine"
+    ]
+  },
+  "security": {
+    "domain": "security",
+    "options": [
+      "Gateway",
+      "Service-level",
+      "Defense-in-depth"
+    ]
+  },
+  "privacy": {
+    "domain": "privacy",
+    "options": [
+      "Minimization",
+      "Pseudonymization",
+      "Segregation"
+    ]
+  },
+  "storage": {
+    "domain": "infrastructure",
+    "options": [
+      "Local",
+      "S3-compatible",
+      "Managed-blob"
+    ]
+  },
+  "search": {
+    "domain": "data",
+    "options": [
+      "Native-DB",
+      "Full-text",
+      "OpenSearch"
+    ]
+  },
+  "realtime": {
+    "domain": "api",
+    "options": [
+      "Polling",
+      "SSE",
+      "WebSocket"
+    ]
+  },
+  "jobs": {
+    "domain": "backend",
+    "options": [
+      "Scheduled",
+      "DB-queue",
+      "Managed-queue"
+    ]
+  },
+  "rendering": {
+    "domain": "frontend",
+    "options": [
+      "CSR",
+      "SSR",
+      "SSG"
+    ]
+  },
+  "state": {
+    "domain": "frontend",
+    "options": [
+      "Local",
+      "Server-cache",
+      "Store"
+    ]
+  },
+  "design-system": {
+    "domain": "ux",
+    "options": [
+      "Native",
+      "Existing",
+      "Library",
+      "Custom"
+    ]
+  },
+  "testing": {
+    "domain": "quality",
+    "options": [
+      "Built-in",
+      "pytest",
+      "Playwright",
+      "Vitest"
+    ]
+  },
+  "ci": {
+    "domain": "devops",
+    "options": [
+      "GitHub-Actions",
+      "GitLab-CI",
+      "Jenkins"
+    ]
+  },
+  "containers": {
+    "domain": "devops",
+    "options": [
+      "None",
+      "Docker",
+      "Podman"
+    ]
+  },
+  "cloud": {
+    "domain": "infrastructure",
+    "options": [
+      "Existing",
+      "AWS",
+      "Azure",
+      "GCP"
+    ]
+  },
+  "iac": {
+    "domain": "infrastructure",
+    "options": [
+      "None",
+      "Terraform",
+      "Pulumi"
+    ]
+  },
+  "monitoring": {
+    "domain": "observability",
+    "options": [
+      "Managed",
+      "Prometheus",
+      "OpenTelemetry"
+    ]
+  },
+  "logging": {
+    "domain": "observability",
+    "options": [
+      "Structured-logs",
+      "OpenTelemetry",
+      "Loki"
+    ]
+  },
+  "deployment": {
+    "domain": "devops",
+    "options": [
+      "Rolling",
+      "Blue-green",
+      "Canary"
+    ]
+  },
+  "scaling": {
+    "domain": "performance",
+    "options": [
+      "Vertical",
+      "Horizontal",
+      "Autoscale"
+    ]
+  },
+  "recovery": {
+    "domain": "reliability",
+    "options": [
+      "Snapshots",
+      "PITR",
+      "Standby"
+    ]
+  },
+  "ai": {
+    "domain": "ai",
+    "options": [
+      "None",
+      "Hosted",
+      "Local"
+    ]
+  },
+  "third-party": {
+    "domain": "platform",
+    "options": [
+      "None",
+      "Build",
+      "Buy"
+    ]
+  },
+  "dependencies": {
+    "domain": "fundamentals",
+    "options": [
+      "Built-in",
+      "Existing",
+      "New-package"
+    ]
+  }
+}

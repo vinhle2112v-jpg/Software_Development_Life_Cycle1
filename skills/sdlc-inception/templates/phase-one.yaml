@@ -1,5 +1,5 @@
 # Dùng null khi chưa biết. Thay các dòng mẫu bằng dữ liệu thực hoặc [] khi không áp dụng.
-workflow_version: "41.11.0"
+workflow_version: "43.23.0"
 scope_id: null
 revision: 1
 baseline_spec: null

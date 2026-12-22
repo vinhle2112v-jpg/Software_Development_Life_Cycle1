@@ -1,4 +1,4 @@
-# Plugin & Agent Integration 41.11.0
+# Plugin & Agent Integration 43.23.0
 
 Bản tích lũy dùng chung cho mọi dự án. Mỗi dự án tự định nghĩa scope, quy tắc, dữ liệu và người có thẩm quyền. Các ví dụ chỉ là dữ liệu thử. Tên và ID chuẩn nằm trong [danh mục 30 thành phần](modules.json).
 
@@ -18,7 +18,7 @@ Dùng Python 3.10+ có SQLite. Ví dụ shell POSIX dưới đây bắt đầu �
 python3 -B launch.py doctor
 python3 -m venv ../sdlc-env
 . ../sdlc-env/bin/activate
-python3 -m pip install --no-index dist/sdlc_framework_local-41.11.0-py3-none-any.whl
+python3 -m pip install --no-index dist/sdlc_framework_local-43.23.0-py3-none-any.whl
 mkdir ../demo-sdlc
 cd ../demo-sdlc
 sdlc install --agent codex --mode standard --dry-run

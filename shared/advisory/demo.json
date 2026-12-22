@@ -1,0 +1,89 @@
+{
+  "id": "ADR-1",
+  "group": "backend",
+  "owner": "PO",
+  "problem": "Fictional evaluation only",
+  "currency": "USD",
+  "months": 12,
+  "weights": {
+    "maintainability": 60,
+    "performance": 40
+  },
+  "max_metrics": {
+    "latency_ms": 200
+  },
+  "options": [
+    {
+      "name": "A",
+      "checks": {
+        "security": true,
+        "compliance": true,
+        "license": true,
+        "compatibility": true,
+        "scalability": true
+      },
+      "cost": {
+        "setup": 10,
+        "monthly": 10,
+        "migration": 0
+      },
+      "benchmark": {
+        "latency_ms": 140
+      },
+      "ratings": {
+        "maintainability": 9,
+        "performance": 6
+      },
+      "eol": "rolling",
+      "evidence": [
+        {
+          "file": "measure.txt",
+          "date": "2026-12-22",
+          "source": "local:fixture",
+          "finding": "Synthetic example, not real product data"
+        }
+      ],
+      "benefit": "Maintainer fit",
+      "risk": "Upgrade effort",
+      "exit": "Use standard interfaces"
+    },
+    {
+      "name": "B",
+      "checks": {
+        "security": true,
+        "compliance": true,
+        "license": true,
+        "compatibility": true,
+        "scalability": true
+      },
+      "cost": {
+        "setup": 10,
+        "monthly": 10,
+        "migration": 0
+      },
+      "benchmark": {
+        "latency_ms": 140
+      },
+      "ratings": {
+        "maintainability": 6,
+        "performance": 8
+      },
+      "eol": "rolling",
+      "evidence": [
+        {
+          "file": "measure.txt",
+          "date": "2026-12-22",
+          "source": "local:fixture",
+          "finding": "Synthetic example, not real product data"
+        }
+      ],
+      "benefit": "Throughput",
+      "risk": "Upgrade effort",
+      "exit": "Use standard interfaces"
+    }
+  ],
+  "review_trigger": "Workload or support change",
+  "refs": [
+    "REQ-1"
+  ]
+}

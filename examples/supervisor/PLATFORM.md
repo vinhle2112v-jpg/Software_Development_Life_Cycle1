@@ -1,4 +1,4 @@
-# Điều phối AI v41.11.0
+# Điều phối AI v43.23.0
 
 Đây là bản tích hợp thử nghiệm cục bộ cho một chủ máy, trước cổng nghiệm thu v40. Dữ liệu tài khoản, nội dung dự án, prompt, cơ sở dữ liệu và khóa không thuộc bộ phân phối. Chỉ cài trên máy và thư mục tin cậy. Xem [hướng dẫn cài và chạy](README.md).
 
@@ -7,7 +7,7 @@
 1. Dừng mọi watch hoặc service phiên bản trước. Đối chiếu các tác vụ RUNNING và mọi yêu cầu chưa rõ chi phí. Sao lưu riêng cả thư mục SDLC_STATE_DIR sau khi các kết nối đã đóng. Giữ CLI cũ.
 2. Từ source, chạy `python3 setup_project.py ../my-app --env ../venv39 --apply` với cùng scope của dự án. Đặt bin của môi trường mới trên PATH. Kiểm tra `sdlc version`.
 3. Từ dự án, chạy `sdlc ai check`. SQLite v1 sẽ tự sao lưu vào before-v2.sqlite rồi chuyển lên schema 2. Bước đầu bị chặn nếu còn RUNNING hoặc đã có tệp sao lưu cùng tên. Không dùng v33 truy cập trực tiếp kho v2.
-4. Chạy `sdlc ai status` và `sdlc ai inspect ID`. Nếu chỉ tiêu đề version trong SKILL.md thay đổi từ 33.0.0 sang 41.11.0, job đang dở có thể tiếp tục sau khi STALE và duyệt lại basis mới. Các đầu vào khác thay đổi sau khi đã có kết quả yêu cầu task mới. Không tự sửa digest. Giữ nguyên adapter đã được ghim.
+4. Chạy `sdlc ai status` và `sdlc ai inspect ID`. Nếu chỉ tiêu đề version trong SKILL.md thay đổi từ 33.0.0 sang 43.23.0, job đang dở có thể tiếp tục sau khi STALE và duyệt lại basis mới. Các đầu vào khác thay đổi sau khi đã có kết quả yêu cầu task mới. Không tự sửa digest. Giữ nguyên adapter đã được ghim.
 5. Rollback cài đặt và rollback dữ liệu là hai thao tác riêng. Chỉ khôi phục v1 với CLI cũ, kho mới và worker đã tắt. Đối chiếu các tác động bên ngoài sau mốc sao lưu trước khi cấp việc.
 
 ## Bảng điều khiển

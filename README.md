@@ -1,6 +1,8 @@
-# SDLC Skills 41.11.0 · Từ ý tưởng đến bảo trì và quản lý thay đổi
+# SDLC Skills 43.23.0 · Từ ý tưởng đến bảo trì và quản lý thay đổi
 
-[Quản lý hội thoại, quyết định và bàn giao v41.11.0](shared/conversation/README.md)
+[Ghi nhớ tự động v42 và tư vấn công nghệ v43](shared/advisory/README.md)
+
+[Quản lý hội thoại, quyết định và bàn giao v43.23.0](shared/conversation/README.md)
 
 [Cài trên Windows với WSL2 Ubuntu bằng một lệnh](INSTALL-WSL.md)
 
