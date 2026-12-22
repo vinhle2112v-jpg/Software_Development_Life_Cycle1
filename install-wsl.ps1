@@ -97,31 +97,39 @@ fi
 auth=$(codex login status 2>&1) || fail 'Codex login required.'
 [[ $auth == *ChatGPT* ]] || echo 'Existing login preserved. ChatGPT usage limits may be unavailable.'
 step=4
-echo '[4/7] SDLC v39.0.0'
+echo '[4/7] SDLC v41.11.0'
 repo="$HOME/tools/Software_Development_Life_Cycle1"
 url=https://github.com/vinhle2112v-jpg/Software_Development_Life_Cycle1.git
-rev=654169afdf4159f3e62b31b288e06e0bab73b835
+rev=12020a92305e08da9a70a47c48a5160c0f14bd6a
 if [[ ! -e $repo ]]; then
     git clone --no-checkout "$url" "$repo"
     git -C "$repo" checkout --detach "$rev"
 fi
 cd "$repo"
 [[ $(git rev-parse --show-toplevel) == "$PWD" && $(git remote get-url origin) == "$url" ]] || fail 'Existing folder has a different origin.'
+# Only advance the clean, detached checkout created by the previous installer.
+if ! git cat-file -e "$rev^{commit}" 2>/dev/null; then
+    git fetch --no-tags origin "$rev"
+fi
+if [[ $(git rev-parse HEAD) == 654169afdf4159f3e62b31b288e06e0bab73b835 ]] && ! git symbolic-ref -q HEAD >/dev/null; then
+    [[ -z $(git status --porcelain) ]] || fail 'Local changes in v39. Back up before upgrading.'
+    git checkout --detach --no-overwrite-ignore "$rev"
+fi
 paths=(dist reports/SHA256SUMS .agents/plugins plugins/codex examples/supervisor)
-git diff --quiet "$rev" -- "${paths[@]}" || fail 'Existing SDLC files differ from v39. No reset performed.'
+git diff --quiet "$rev" -- "${paths[@]}" || fail 'Existing SDLC files differ from v41. No reset performed.'
 [[ -z $(git ls-files --others --exclude-standard -- "${paths[@]}") ]] || fail 'Unexpected extra SDLC files. Inspect the checkout before retrying.'
 sha256sum -c reports/SHA256SUMS
 step=5
 echo '[5/7] CLI + doctor'
-venv="$HOME/.venvs/sdlc39"
+venv="$HOME/.venvs/sdlc41"
 if [[ ! -e $venv ]]; then python3 -m venv "$venv"; fi
-[[ -f $venv/pyvenv.cfg ]] || fail 'Invalid sdlc39 virtual environment.'
-"$venv/bin/python" -m pip install --no-index --no-deps dist/sdlc_framework_local-39.0.0-py3-none-any.whl
+[[ -f $venv/pyvenv.cfg ]] || fail 'Invalid sdlc41 virtual environment.'
+"$venv/bin/python" -m pip install --no-index --no-deps dist/sdlc_framework_local-41.11.0-py3-none-any.whl
 "$venv/bin/python" -m pip install PyYAML jsonschema
 export PATH="$venv/bin:$PATH"
-[[ $(sdlc version) == 39.0.0 ]] || fail 'Unexpected CLI version.'
-sdlc doctor | jq -e '{health,skills,modules} | select(.health=="OK" and .skills==121 and .modules==30)'
-line='export PATH="$HOME/.venvs/sdlc39/bin:$HOME/.local/bin:$PATH"'
+[[ $(sdlc version) == 41.11.0 ]] || fail 'Unexpected CLI version.'
+sdlc doctor | jq -e '{health,skills,modules,conversation_bindings} | select(.health=="OK" and .skills==121 and .modules==30 and .conversation_bindings==121)'
+line='export PATH="$HOME/.venvs/sdlc41/bin:$HOME/.local/bin:$PATH"'
 grep -Fxq "$line" ~/.bashrc 2>/dev/null || printf '\n%s\n' "$line" >> ~/.bashrc
 step=6
 echo '[6/7] Codex plugin'
@@ -133,7 +141,7 @@ elif [[ $source_path != "$repo" ]]; then
     fail 'sdlc-local already points to a different folder.'
 fi
 plugin=sdlc-framework@sdlc-local
-ready() { codex plugin list -m sdlc-local | grep -E '^sdlc-framework@sdlc-local[[:space:]]+installed, enabled[[:space:]]+39\.0\.0([[:space:]]|$)'; }
+ready() { codex plugin list -m sdlc-local | grep -E '^sdlc-framework@sdlc-local[[:space:]]+installed, enabled[[:space:]]+41\.11\.0([[:space:]]|$)'; }
 if ! ready; then
     codex plugin add "$plugin"
     ready || fail 'Check Codex plugin version and enablement.'
@@ -147,7 +155,7 @@ case $(jq -r .status <<< "$quota") in
     LIMITED) echo 'Usage limit reached. Wait for reset.' ;;
     *) echo 'Quota unknown. Check /status in Codex.' ;;
 esac
-# Install the worker independently of the pinned v39 working tree.
+# Install the worker independently of the pinned v41 working tree.
 worker=ea4d57af6e9757f5094e25c91ee9b319ca0b0e13
 if ! git cat-file -e "$worker^{commit}" 2>/dev/null; then
     git fetch --no-tags origin "$worker"
