@@ -1,5 +1,7 @@
 # SDLC Skills 39.0.0 · Từ ý tưởng đến bảo trì và quản lý thay đổi
 
+[Cài trên Windows với WSL2 Ubuntu bằng một lệnh](INSTALL-WSL.md)
+
 [Bảng điều khiển, phân việc, bộ nhớ và nâng cấp v39](examples/supervisor/PLATFORM.md) · Bản thử nghiệm, chờ nghiệm thu v40
 
 [Quản lý AI, hạn mức và khôi phục](examples/supervisor/README.md) · `sdlc ai help`
