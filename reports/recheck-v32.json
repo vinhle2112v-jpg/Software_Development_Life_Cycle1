@@ -1,0 +1,42 @@
+{
+  "version": "32.11.0",
+  "status": "PENDING",
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "P1",
+      "state": "RETESTED"
+    },
+    {
+      "id": "F02",
+      "severity": "P2",
+      "state": "RETESTED"
+    },
+    {
+      "id": "F03",
+      "severity": "P1",
+      "state": "RETESTED"
+    },
+    {
+      "id": "F04",
+      "severity": "P2",
+      "state": "RETESTED"
+    },
+    {
+      "id": "F05",
+      "severity": "P2",
+      "state": "RETESTED"
+    },
+    {
+      "id": "F09",
+      "severity": "P2",
+      "state": "OPEN"
+    }
+  ],
+  "current": [
+    "F09"
+  ],
+  "regressions": [],
+  "lost": [],
+  "releaseAuthorized": false
+}

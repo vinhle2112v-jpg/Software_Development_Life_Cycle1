@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "framework": "32.11.0",
+  "framework": "33.0.0",
   "project": "P",
   "scope": "F",
   "environment": "dev",

@@ -1,0 +1,10 @@
+{
+  "id":"REVIEW-01",
+  "skill":"sdlc-code-review",
+  "steps":["Tóm tắt phạm vi README và liệt kê các điểm còn mơ hồ.","Đề xuất tiêu chí kiểm thử dựa trên kết quả bước trước."],
+  "files":["README.md"],
+  "depends":[],
+  "priority":10,
+  "tokens":32000,
+  "micro_usd":0
+}

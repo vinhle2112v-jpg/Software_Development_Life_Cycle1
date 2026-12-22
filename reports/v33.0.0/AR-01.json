@@ -1,0 +1,52 @@
+{
+  "id": "AR-01",
+  "title": "Kiểm kê",
+  "data": {
+    "version": "33.0.0",
+    "digest": "7ca8ca2b13b797fcacc5b9db6948d185e50bf9f5cd048489cfbf2c41cf5113a9",
+    "files": 1781,
+    "modules": 30,
+    "skills": 121,
+    "resources": 273,
+    "phaseCounts": {
+      "2": 11,
+      "7": 26,
+      "4": 15,
+      "3": 18,
+      "5": 20,
+      "6": 24,
+      "1": 6,
+      "0": 1
+    }
+  },
+  "rules": {
+    "AUD-01": {
+      "id": "AUD-01",
+      "area": "Cấu trúc",
+      "title": "Tệp",
+      "probe": "core.links",
+      "status": "PASS"
+    },
+    "AUD-02": {
+      "id": "AUD-02",
+      "area": "Cấu trúc",
+      "title": "Registry",
+      "probe": "engineering.diagnostics",
+      "status": "PASS"
+    },
+    "AUD-03": {
+      "id": "AUD-03",
+      "area": "Cấu trúc",
+      "title": "Tham chiếu",
+      "probe": "core.producer",
+      "status": "PASS"
+    },
+    "AUD-04": {
+      "id": "AUD-04",
+      "area": "Cấu trúc",
+      "title": "Phiên bản",
+      "probe": "integration.doctor",
+      "status": "PASS"
+    }
+  }
+}

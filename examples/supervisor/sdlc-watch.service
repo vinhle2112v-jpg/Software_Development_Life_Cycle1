@@ -1,0 +1,14 @@
+[Unit]
+Description=SDLC proposal worker for a single project
+After=network-online.target
+[Service]
+Type=simple
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/absolute/venv/bin/sdlc --root /absolute/project ai watch 30
+Restart=on-failure
+RestartSec=60
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+[Install]
+WantedBy=default.target

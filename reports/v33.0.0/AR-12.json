@@ -1,0 +1,52 @@
+{
+  "id": "AR-12",
+  "title": "Bảo mật",
+  "data": [
+    {
+      "id": "T1",
+      "title": "Kiểm tra tồn tại ID task/test khi duyệt hồ sơ kỹ thuật",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "location": "bridge/security.py check"
+    },
+    {
+      "id": "T2",
+      "title": "Kiểm tra tham chiếu CP-16 không tồn tại ngay khi đối chiếu",
+      "expected": "BLOCKED",
+      "actual": "BLOCKED",
+      "status": "PASS",
+      "location": "bridge/security.py compare"
+    }
+  ],
+  "rules": {
+    "AUD-49": {
+      "id": "AUD-49",
+      "area": "Bảo mật",
+      "title": "Dữ liệu",
+      "probe": "security17.agent",
+      "status": "PASS"
+    },
+    "AUD-50": {
+      "id": "AUD-50",
+      "area": "Bảo mật",
+      "title": "Quyền",
+      "probe": "integration.guarded",
+      "status": "PASS"
+    },
+    "AUD-51": {
+      "id": "AUD-51",
+      "area": "Bảo mật",
+      "title": "Báo cáo",
+      "probe": "security17.reports",
+      "status": "PASS"
+    },
+    "AUD-52": {
+      "id": "AUD-52",
+      "area": "Bảo mật",
+      "title": "Control",
+      "probe": "security17.contract",
+      "status": "PASS"
+    }
+  }
+}

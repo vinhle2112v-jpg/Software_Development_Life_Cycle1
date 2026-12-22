@@ -1,4 +1,6 @@
-# SDLC Skills 32.11.0 · Từ ý tưởng đến bảo trì và quản lý thay đổi
+# SDLC Skills 33.0.0 · Từ ý tưởng đến bảo trì và quản lý thay đổi
+
+[Quản lý AI, hạn mức và khôi phục v33](examples/supervisor/README.md) · `sdlc ai help`
 
 [Cài đặt, nâng cấp và sử dụng v32](audit/GUIDE-v32.md) · [Báo cáo tái kiểm toán v32](audit/REPORT-v32.md)
 

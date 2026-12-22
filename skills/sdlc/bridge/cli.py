@@ -101,6 +101,9 @@ def agents():
 def dispatch(root, cmd, *args):
     root = Path(root).resolve()
     require(root.is_dir(), "missing root")
+    if cmd == "ai":
+        from .supervisor import main
+        return main(root,*args)
     if cmd in ("version", "--version"):
         return V
     if cmd in ("install", "uninstall", "rollback", "update", "migrate"):
@@ -255,9 +258,10 @@ def dispatch(root, cmd, *args):
 
         return serve(root, args)
     if cmd in ["help", "--help"]:
-        return """SDLC 32.11.0 • --root DIR before any command
+        return """SDLC 33.0.0 • --root DIR before any command
   database catalog|contracts|contract NAME|guide DB-ID|compare ENTITIES MAPS|plan ID|template ID|check ID FILE|report ID FILE REVISION
   security|privacy catalog|guide SEC-ID|controls|contracts|contract NAME|agent-check FILE|profile ID|plan ID|risk ID|applicability ID|inventory ID|assessment ID|cross-check ID|context ID N|template ID|check ID FILE|gate ID PHASE LEDGER ACTOR REVISION|verify ID FILE REVISION|report ID FILE REVISION|history ID|exceptions ID|impact ID
+  ai help | ai status | ai history | ai dashboard
   audit all NEW_DIR | inventory | rules | regression | report [DIR [AR-ID]] | findings [DIR] | acceptance [DIR]
   simulation catalog | run SIM-ID | run-all | failure FI-ID | checkpoint FILE COUNT | resume FILE | recovery-test
   benchmark routing | tokens | context | reuse | compare FIRST_DIR SECOND_DIR
@@ -342,6 +346,7 @@ def entry():
                         "database",
                         "security",
                         "privacy",
+                        "ai",
                         "audit",
                         "packs",
                     )

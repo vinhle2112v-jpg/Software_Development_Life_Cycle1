@@ -32,7 +32,7 @@ def main():
         parser.error(
             "Choose a separate target project and a new environment outside both repositories"
         )
-    wheel = here / "dist/sdlc_framework_local-32.11.0-py3-none-any.whl"
+    wheel = here / "dist/sdlc_framework_local-33.0.0-py3-none-any.whl"
     if not wheel.is_file():
         parser.error("Missing wheel. Run python3 build_local.py")
     entry = env / ("Scripts/sdlc.exe" if os.name == "nt" else "bin/sdlc")

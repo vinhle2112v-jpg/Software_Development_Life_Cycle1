@@ -2,7 +2,7 @@
   "skill": "1.8",
   "runtime": "1.0",
   "governance": "1.0",
-  "framework": "32.11.0",
+  "framework": "33.0.0",
   "reporting": "1.0",
   "integration": "1.0",
   "adapter": "1.1"

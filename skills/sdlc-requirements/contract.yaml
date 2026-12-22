@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-requirements
-version: 32.11.0
+version: 33.0.0
 phase: 2
 trigger: Phân tích yêu cầu phần mềm. Chuyển nhu cầu và phản hồi thành yêu cầu nguyên
   tử có nguồn và ưu tiên.
