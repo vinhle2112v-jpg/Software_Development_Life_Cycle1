@@ -2,6 +2,8 @@
 
 [Cài trên Windows với WSL2 Ubuntu bằng một lệnh](INSTALL-WSL.md)
 
+[Giám sát quota và tiếp tục phiên viết code](automation/README.md)
+
 [Bảng điều khiển, phân việc, bộ nhớ và nâng cấp v39](examples/supervisor/PLATFORM.md) · Bản thử nghiệm, chờ nghiệm thu v40
 
 [Quản lý AI, hạn mức và khôi phục](examples/supervisor/README.md) · `sdlc ai help`

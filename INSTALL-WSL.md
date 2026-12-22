@@ -3,7 +3,7 @@
 Dùng Windows 11 hoặc Windows 10 22H2 có hỗ trợ WSL2, bật ảo hóa CPU, có Internet và quyền quản trị. Mở **Windows PowerShell 64-bit → Run as administrator** bằng chính tài khoản bạn sẽ dùng. Dán cả dòng sau một lần.
 
 ```powershell
-& { $p = Join-Path $env:TEMP ("sdlc-" + [guid]::NewGuid() + ".ps1"); Invoke-WebRequest -UseBasicParsing 'https://raw.githubusercontent.com/vinhle2112v-jpg/Software_Development_Life_Cycle1/eee59fe6c1046c5426131fb1cc6be3015af166fd/install-wsl.ps1' -OutFile $p -ErrorAction Stop; if ((Get-FileHash $p -Algorithm SHA256).Hash -ne '301026f288cc8cecf03daae744151f187ba678288dc868762e8dc6cc90ee5a24') { throw 'SHA256 mismatch' }; powershell.exe -NoProfile -ExecutionPolicy Bypass -File $p }
+& { $p = Join-Path $env:TEMP ("sdlc-" + [guid]::NewGuid() + ".ps1"); Invoke-WebRequest -UseBasicParsing 'https://raw.githubusercontent.com/vinhle2112v-jpg/Software_Development_Life_Cycle1/8995418c45fc89c2aa1f4eba9d47de17bffb09d1/install-wsl.ps1' -OutFile $p -ErrorAction Stop; if ((Get-FileHash $p -Algorithm SHA256).Hash -ne '766b4f43bb6e29623618ab1261900e01c0562e61cc4072d27bf488e8ee0fe62c') { throw 'SHA256 mismatch' }; powershell.exe -NoProfile -ExecutionPolicy Bypass -File $p }
 ```
 
 Lệnh kiểm tra SHA-256 của [script](install-wsl.ps1) trước khi chạy. ExecutionPolicy chỉ áp dụng cho tiến trình cài. Trình cài Codex và các gói hệ thống tải từ mạng khi cần.
@@ -26,7 +26,7 @@ sdlc doctor
 codex plugin list -m sdlc-local
 ```
 
-Kỳ vọng phiên bản 39.0.0, health OK, 121 skill, 30 module và plugin installed, enabled. Chưa chọn dự án, chạy tác vụ AI hay bật lịch tự động. Nếu lỗi, xử lý thông báo tại bước dừng rồi chạy lại cùng lệnh.
+Kỳ vọng phiên bản 39.0.0, health OK, 121 skill, 30 module và plugin installed, enabled. Trình cài đăng ký [giám sát viết code](automation/README.md) trong Task Scheduler. Máy chưa có nhiệm vụ sẽ ở trạng thái IDLE. Chạy lại lệnh mới để nâng cấp bản cài trước. Nếu lỗi, xử lý thông báo tại bước dừng rồi chạy lại cùng lệnh.
 
 ## Kiểm thử trước khi phát hành
 
