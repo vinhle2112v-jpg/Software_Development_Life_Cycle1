@@ -147,10 +147,34 @@ case $(jq -r .status <<< "$quota") in
     LIMITED) echo 'Usage limit reached. Wait for reset.' ;;
     *) echo 'Quota unknown. Check /status in Codex.' ;;
 esac
-echo 'Setup complete. Open a new Ubuntu terminal. No project selected.'
+# Install the worker independently of the pinned v39 working tree.
+worker=ea4d57af6e9757f5094e25c91ee9b319ca0b0e13
+if ! git cat-file -e "$worker^{commit}" 2>/dev/null; then
+    git fetch --no-tags origin "$worker"
+fi
+(
+    stage=$(mktemp -d)
+    trap 'rm -rf "$stage"' EXIT
+    git archive "$worker" automation examples/supervisor/codex_adapter.py | tar -x -C "$stage"
+    bash "$stage/automation/install.sh"
+)
+echo 'Ubuntu setup complete. No project selected.'
 '@
 # Preserve the terminal for sudo and login. Avoid CRLF and Windows path mapping.
 $payload = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($linuxSetup.Replace([string][char]13,'')))
 Write-Host "Ubuntu WSL2: $distro"
 & $wsl -d $distro --exec /bin/bash -c "exec /bin/bash <(echo $payload | base64 -d)"
 if ($LASTEXITCODE -ne 0) { throw "Ubuntu setup failed ($LASTEXITCODE). Correct the error and rerun." }
+
+# Each tick exits immediately unless the owner approved a due job.
+$identity = [Security.Principal.WindowsIdentity]::GetCurrent()
+$name = "SDLC-Codex-$($identity.User.Value)-$distro"
+$principal = New-ScheduledTaskPrincipal -UserId $identity.Name -LogonType Interactive -RunLevel Limited
+$arguments = '-d ' + $distro + ' --cd ~ --exec /bin/bash -c "exec ~/.local/bin/sdlc-code tick"'
+$action = New-ScheduledTaskAction -Execute $wsl -Argument $arguments
+$login = New-ScheduledTaskTrigger -AtLogOn -User $identity.Name
+$timer = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(5) -RepetitionInterval (New-TimeSpan -Minutes 5)
+$settings = New-ScheduledTaskSettingsSet -MultipleInstances IgnoreNew -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Minutes 45)
+Register-ScheduledTask -TaskName $name -Action $action -Trigger @($login,$timer) -Principal $principal -Settings $settings -Force | Out-Null
+Start-ScheduledTask -TaskName $name
+Write-Host "Setup complete. Scheduled task: $name. Open Ubuntu and run sdlc-code status."
