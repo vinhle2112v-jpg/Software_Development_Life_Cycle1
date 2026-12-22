@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-feasibility
-version: 33.0.0
+version: 39.0.0
 phase: 1
 trigger: Đánh giá tính khả thi của MVP hoặc thay đổi phần mềm, so sánh phương án theo
   giá trị, kỹ thuật, chi phí, nguồn lực, pháp lý và giới hạn dự án.

@@ -1,0 +1,112 @@
+{
+  "id": "AR-08",
+  "title": "Điều phối",
+  "data": {
+    "metrics": {
+      "checks": 686,
+      "passed": 686,
+      "tp": 55,
+      "tn": 67,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "intents": [
+      {
+        "id": "I1",
+        "title": "Chỉ nghiên cứu dự án",
+        "expected": "research",
+        "actual": "research",
+        "status": "PASS",
+        "location": "core/engine.py analyze"
+      },
+      {
+        "id": "I2",
+        "title": "Sửa lỗi hiển thị",
+        "expected": "fix",
+        "actual": "fix",
+        "status": "PASS",
+        "location": "core/engine.py analyze"
+      },
+      {
+        "id": "I3",
+        "title": "Đổi màu nút đăng nhập",
+        "expected": "change",
+        "actual": "change",
+        "status": "PASS",
+        "location": "core/engine.py analyze"
+      },
+      {
+        "id": "I4",
+        "title": "Tiếp tục công việc hôm qua",
+        "expected": "resume",
+        "actual": "resume",
+        "status": "PASS",
+        "location": "core/engine.py analyze"
+      },
+      {
+        "id": "I5",
+        "title": "Tạm dừng và lưu trạng thái",
+        "expected": "pause",
+        "actual": "pause",
+        "status": "PASS",
+        "location": "core/engine.py analyze"
+      },
+      {
+        "id": "I6",
+        "title": "Hãy giải thích kiến trúc hiện tại",
+        "expected": "read",
+        "actual": "read",
+        "status": "PASS",
+        "location": "core/engine.py analyze"
+      },
+      {
+        "id": "I7",
+        "title": "Xem lịch sử thay đổi",
+        "expected": "history",
+        "actual": "history",
+        "status": "PASS",
+        "location": "core/engine.py analyze"
+      },
+      {
+        "id": "I8",
+        "title": "Thêm đăng nhập Google",
+        "expected": "feature",
+        "actual": "feature",
+        "status": "PASS",
+        "location": "core/engine.py analyze"
+      }
+    ]
+  },
+  "rules": {
+    "AUD-25": {
+      "id": "AUD-25",
+      "area": "Điều phối",
+      "title": "Ý định",
+      "probe": "core.cases",
+      "status": "PASS"
+    },
+    "AUD-26": {
+      "id": "AUD-26",
+      "area": "Điều phối",
+      "title": "Skill",
+      "probe": "core.every_skill",
+      "status": "PASS"
+    },
+    "AUD-27": {
+      "id": "AUD-27",
+      "area": "Điều phối",
+      "title": "Pack",
+      "probe": "packs.closure",
+      "status": "PASS"
+    },
+    "AUD-28": {
+      "id": "AUD-28",
+      "area": "Điều phối",
+      "title": "Lập lịch",
+      "probe": "plan.conflict",
+      "status": "PASS"
+    }
+  }
+}

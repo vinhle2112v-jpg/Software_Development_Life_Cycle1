@@ -1,8 +1,8 @@
-# Bằng chứng kiểm tra bản phân phối 33.0.0
+# Bằng chứng kiểm tra bản phân phối 39.0.0
 
-[Kết luận và giới hạn](SUPERVISOR.md) · [Đối chiếu sáu phát hiện](recheck.json) · [Dữ liệu chi tiết](v33.0.0/results.json) · [Mã kiểm tra tệp](SHA256SUMS)
+[Kết luận và giới hạn](PLATFORM.md) · [Đối chiếu sáu phát hiện](recheck.json) · [Dữ liệu chi tiết](v39.0.0/results.json) · [Mã kiểm tra tệp](SHA256SUMS)
 
-Kiểm toán từ bản giải nén sạch với 1781 tệp, 3643 liên kết, 116 schema và 1768 tệp so byte trong wheel. Python 3.12.14. Bộ unittest đạt 340 bài trong 52.943 giây. Không có lỗi kiểm kê. Trạng thái PENDING.
+Kiểm toán từ bản giải nén sạch với 1793 tệp, 3646 liên kết, 116 schema và 1780 tệp so byte trong wheel. Python 3.12.14. Bộ unittest đạt 354 bài trong 70.638 giây. Không có lỗi kiểm kê. Trạng thái PENDING.
 
 ## Ma trận mô phỏng
 
@@ -47,6 +47,6 @@ Kiểm tra lại từ gốc bản sao Git bằng các lệnh sau.
 
 ```sh
 sha256sum -c reports/SHA256SUMS
-python3 launch.py audit recheck reports/v33.0.0
-python3 launch.py audit report reports/v33.0.0
+python3 launch.py audit recheck reports/v39.0.0
+python3 launch.py audit report reports/v39.0.0
 ```

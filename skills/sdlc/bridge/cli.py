@@ -258,7 +258,7 @@ def dispatch(root, cmd, *args):
 
         return serve(root, args)
     if cmd in ["help", "--help"]:
-        return """SDLC 33.0.0 • --root DIR before any command
+        return """SDLC 39.0.0 • --root DIR before any command
   database catalog|contracts|contract NAME|guide DB-ID|compare ENTITIES MAPS|plan ID|template ID|check ID FILE|report ID FILE REVISION
   security|privacy catalog|guide SEC-ID|controls|contracts|contract NAME|agent-check FILE|profile ID|plan ID|risk ID|applicability ID|inventory ID|assessment ID|cross-check ID|context ID N|template ID|check ID FILE|gate ID PHASE LEDGER ACTOR REVISION|verify ID FILE REVISION|report ID FILE REVISION|history ID|exceptions ID|impact ID
   ai help | ai status | ai history | ai dashboard

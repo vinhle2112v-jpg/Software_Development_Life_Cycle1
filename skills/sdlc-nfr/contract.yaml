@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-nfr
-version: 33.0.0
+version: 39.0.0
 phase: 2
 trigger: Đặc tả yêu cầu phi chức năng. Dùng cho chất lượng, hiệu năng, an toàn, riêng
   tư, chi phí, khả năng tiếp cận và vận hành.

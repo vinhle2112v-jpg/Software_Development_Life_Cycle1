@@ -1,0 +1,13 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SDLC · Điều phối AI</title><link rel="stylesheet" href="/panel.css">
+<header><b><i>⌘</i> SDLC</b><span>Điều phối AI</span><small id="sync">Đang kết nối…</small></header>
+<main><div class="row"><div><label id="model">DỰ ÁN</label><h1 id="project">Tổng quan</h1></div><button id="toggle">Dừng cấp việc</button></div>
+<p id="error" role="alert"></p>
+<section id="cards"></section>
+<nav><button data-page="jobs" class="active">Công việc</button><button data-page="agents">Agent</button><button data-page="usage">Tài nguyên</button><button data-page="events">Lịch sử</button></nav>
+<div class="row"><h2 id="title">Hàng đợi</h2><input id="search" aria-label="Tìm kiếm" placeholder="Tìm theo tên, trạng thái…"></div>
+<div id="list"></div>
+<footer>Đề xuất chỉ đọc · Duyệt công việc không cấp quyền phát hành</footer>
+</main>
+<dialog><div class="row"><h2 id="task"></h2><button id="close">Đóng</button></div><pre id="details"></pre><div id="actions"></div></dialog>
+<script src="/panel.js"></script></html>

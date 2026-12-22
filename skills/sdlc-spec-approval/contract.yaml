@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-spec-approval
-version: 33.0.0
+version: 39.0.0
 phase: 2
 trigger: Trình người có thẩm quyền duyệt đúng phiên bản đặc tả, lưu baseline và kiểm
   tra thay đổi trước khi chuyển sang thiết kế.

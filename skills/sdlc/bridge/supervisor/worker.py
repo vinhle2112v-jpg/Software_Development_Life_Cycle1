@@ -5,6 +5,9 @@ from pathlib import Path
 from .store import State, snapshot, fingerprint, inside, require, number, digest
 
 
+from .control import allowed, active
+
+
 class Worker(State):
     def claim(self):
         self.recover()
@@ -13,10 +16,13 @@ class Worker(State):
             return None
         if a["quota"] == "LIMITED" and (not a["reset"] or self.now() < a["reset"]):
             return None
-        if self.db.execute(
-            "SELECT 1 FROM job WHERE root=? AND state='RUNNING'", (self.key,)
-        ).fetchone():
-            return None
+        busy = {
+            r[0]
+            for r in self.db.execute(
+                """SELECT coalesce(json_extract(spec,'$.assignment.name'),'') FROM job WHERE root=? AND state IN ('RUNNING','NEEDS_RECONCILIATION')""",
+                (self.key,),
+            )
+        }
         jobs = self.db.execute(
             """SELECT * FROM job WHERE root=? AND state IN ('READY','WAITING_QUOTA','WAITING_BUDGET') AND wake<=?
             ORDER BY json_extract(spec,'$.priority') DESC,rowid""",
@@ -25,9 +31,12 @@ class Worker(State):
         for row in jobs:
             j = dict(row)
             spec = json.loads(j["spec"])
+            if spec.get("assignment", {}).get("name", "") in busy:
+                continue
             if any(self.job(k)["state"] != "COMPLETED" for k in spec["depends"]):
                 continue
             try:
+                require(active(self, spec), "agent or context changed")
                 require(snapshot(self.root, spec) == j["basis"], "changed files")
                 require(
                     fingerprint(Path(a["adapter"])) == a["fingerprint"],
@@ -41,6 +50,7 @@ class Worker(State):
                     x["spent"] + x["reserved"] + spec["tokens"] > x["cap"]
                     for x in (a, p)
                 )
+                or not allowed(self, spec)
                 or a["cost"] + a["held"] + spec["micro_usd"] > a["cost_cap"]
             ):
                 if j["state"] != "WAITING_BUDGET":
@@ -96,6 +106,12 @@ class Worker(State):
             ),
             "ambiguous result",
         )
+        if (
+            status == "DONE"
+            and "expected" in spec
+            and output.strip() != spec["expected"][j["step"]].strip()
+        ):
+            status = "MISMATCH"
         self.record(j, status, tokens, cost, output)
         a = self.account()
         if status == "UNKNOWN":
@@ -123,6 +139,10 @@ class Worker(State):
             )
         if self.project()["stopped"] or a["stopped"]:
             return self.event(j, "CANCELLED", "stopped during flight, review receipt")
+        if status == "MISMATCH":
+            return self.event(
+                j, "PAUSED", "expected output mismatch, inspect and review"
+            )
         if status == "DONE":
             if a["quota"] == "LIMITED" and a["reset"] and a["reset"] <= self.now():
                 self.db.execute(
@@ -130,7 +150,7 @@ class Worker(State):
                     (a["name"],),
                 )
             try:
-                valid = snapshot(self.root, spec) == j["basis"]
+                valid = active(self, spec) and snapshot(self.root, spec) == j["basis"]
             except (ValueError, OSError):
                 valid = False
             if not valid:
@@ -208,6 +228,7 @@ class Worker(State):
             if (
                 current["state"] != "RUNNING"
                 or current["worker"] != j["worker"]
+                or not active(self, spec)
                 or self.project()["stopped"]
                 or account["stopped"]
                 or (
@@ -219,7 +240,7 @@ class Worker(State):
         request = dict(
             version=1,
             provider=a["provider"],
-            model=a["model"],
+            model=spec.get("assignment", {}).get("model", a["model"]),
             session=j["worker"],
             task=j["id"],
             step=j["step"],
@@ -227,7 +248,11 @@ class Worker(State):
             instruction=spec["steps"][j["step"]],
             skill=guidance,
             files=files,
-            previous=history[-2:],
+            previous=[
+                dict(context=r["body"], source=r["source"])
+                for r in spec.get("references", [])
+            ]
+            + history[-2:],
             tokens=spec["tokens"],
             micro_usd=spec["micro_usd"],
         )

@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-domain-modeling
-version: 33.0.0
+version: 39.0.0
 phase: 2
 trigger: Mô hình hóa miền nghiệp vụ. Thống nhất thuật ngữ, đối tượng, dữ liệu và vòng
   đời trước thiết kế.

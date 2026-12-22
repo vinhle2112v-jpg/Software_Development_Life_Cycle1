@@ -1,0 +1,48 @@
+{
+  "id": "AR-15",
+  "title": "Phát hiện và khắc phục",
+  "data": [
+    {
+      "id": "F09",
+      "severity": "P2",
+      "title": "Thiếu xác nhận L4 và L5",
+      "evidence": [
+        "AR-16"
+      ],
+      "hypothesis": "Lab chạy CLI với dữ liệu mô phỏng. Chưa có biên nhận từ host và môi trường vận hành.",
+      "action": "Pilot agent thật trên repo tách biệt, thu usage, quyền và log khi có môi trường được phép.",
+      "owner": "Product Owner",
+      "state": "OPEN"
+    }
+  ],
+  "rules": {
+    "AUD-57": {
+      "id": "AUD-57",
+      "area": "Bảo trì",
+      "title": "Phân loại",
+      "probe": "maintenance.bad_route",
+      "status": "PASS"
+    },
+    "AUD-58": {
+      "id": "AUD-58",
+      "area": "Bảo trì",
+      "title": "Tác động",
+      "probe": "maintenance.impact",
+      "status": "PASS"
+    },
+    "AUD-59": {
+      "id": "AUD-59",
+      "area": "Bảo trì",
+      "title": "Hồi quy",
+      "probe": "maintenance.reopen",
+      "status": "PASS"
+    },
+    "AUD-60": {
+      "id": "AUD-60",
+      "area": "Bảo trì",
+      "title": "Lịch sử",
+      "probe": "maintenance.history_integrity",
+      "status": "PASS"
+    }
+  }
+}

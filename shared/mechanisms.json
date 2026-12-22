@@ -1,5 +1,5 @@
 {
-  "version": "33.0.0",
+  "version": "39.0.0",
   "cli": "skills/sdlc-implementation/scripts/run.py",
   "mechanisms": [
     {

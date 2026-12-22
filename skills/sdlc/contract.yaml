@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc
-version: 33.0.0
+version: 39.0.0
 phase: 0
 trigger: Điều phối yêu cầu SDLC xuyên phase
 inputs:

@@ -1,0 +1,4 @@
+*
+!dist/
+dist/*
+!dist/sdlc_framework_local-39.0.0-py3-none-any.whl

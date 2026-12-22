@@ -1,0 +1,44 @@
+{
+  "id": "AR-04",
+  "title": "Quy trình",
+  "data": {
+    "2": 11,
+    "7": 26,
+    "4": 15,
+    "3": 18,
+    "5": 20,
+    "6": 24,
+    "1": 6,
+    "0": 1
+  },
+  "rules": {
+    "AUD-09": {
+      "id": "AUD-09",
+      "area": "Luồng",
+      "title": "Đầu phase",
+      "probe": "design.missing_spec",
+      "status": "PASS"
+    },
+    "AUD-10": {
+      "id": "AUD-10",
+      "area": "Luồng",
+      "title": "Cuối phase",
+      "probe": "gate.uncovered",
+      "status": "PASS"
+    },
+    "AUD-11": {
+      "id": "AUD-11",
+      "area": "Luồng",
+      "title": "Chuyển bước",
+      "probe": "release.no_skip",
+      "status": "PASS"
+    },
+    "AUD-12": {
+      "id": "AUD-12",
+      "area": "Luồng",
+      "title": "Hoàn chỉnh",
+      "probe": "core.cases",
+      "status": "PASS"
+    }
+  }
+}

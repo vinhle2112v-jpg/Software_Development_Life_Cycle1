@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-clarification
-version: 33.0.0
+version: 39.0.0
 phase: 2
 trigger: Làm rõ yêu cầu và ghi lại lựa chọn của chủ sản phẩm. Dùng khi có nhiều cách
   hiểu, mâu thuẫn hoặc giả định cần xác nhận.

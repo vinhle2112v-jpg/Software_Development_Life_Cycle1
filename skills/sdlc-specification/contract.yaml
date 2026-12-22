@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-specification
-version: 33.0.0
+version: 39.0.0
 phase: 2
 trigger: Tổng hợp đặc tả phần mềm từ các bản ghi có nguồn. Dùng để tạo hoặc cập nhật
   spec.md và bảng truy vết.

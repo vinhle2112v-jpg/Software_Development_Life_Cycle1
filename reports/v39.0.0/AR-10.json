@@ -1,0 +1,157 @@
+{
+  "id": "AR-10",
+  "title": "Liên pack",
+  "data": {
+    "mixed": {
+      "status": "PASS",
+      "trace": [
+        "All reviews bound 120 239",
+        "Pages 3 topics 120 waves [['architecture'], ['testing'], ['ai', 'api', 'design', 'devops', 'maintenance', 'orchestration', 'sre'], ['cloud', 'distributed', 'mobile', 'performance']]",
+        "frontend 20",
+        "backend 17",
+        "database 22",
+        "security 38",
+        "packs 120",
+        "be-01 blocked after evidence change",
+        "fe-18 blocked after evidence change",
+        "db-06 blocked after evidence change",
+        "sec-06 blocked after evidence change",
+        "architecture-09 blocked after evidence change",
+        "Release evidence restored and accepted in simulation"
+      ],
+      "error": ""
+    },
+    "probes": [
+      {
+        "id": "T1",
+        "title": "Kiểm tra tồn tại ID task/test khi duyệt hồ sơ kỹ thuật",
+        "expected": true,
+        "actual": true,
+        "status": "PASS",
+        "location": "bridge/security.py check"
+      },
+      {
+        "id": "T2",
+        "title": "Kiểm tra tham chiếu CP-16 không tồn tại ngay khi đối chiếu",
+        "expected": "BLOCKED",
+        "actual": "BLOCKED",
+        "status": "PASS",
+        "location": "bridge/security.py compare"
+      },
+      {
+        "id": "T3",
+        "title": "Sai frontend endpoint",
+        "expected": true,
+        "actual": true,
+        "status": "PASS",
+        "location": "bridge/frontend.py check"
+      },
+      {
+        "id": "T4",
+        "title": "Sai backend method",
+        "expected": true,
+        "actual": true,
+        "status": "PASS",
+        "location": "bridge/backend.py check"
+      },
+      {
+        "id": "T5",
+        "title": "Sai backend limit",
+        "expected": true,
+        "actual": true,
+        "status": "PASS",
+        "location": "bridge/backend.py check"
+      },
+      {
+        "id": "T6",
+        "title": "Mapping vật lý ghi 50, bản đồ logic vẫn là 100",
+        "expected": true,
+        "actual": true,
+        "status": "PASS",
+        "location": "bridge/database.py check"
+      },
+      {
+        "id": "T7",
+        "title": "Tham chiếu requirement không tồn tại",
+        "expected": true,
+        "actual": true,
+        "status": "PASS",
+        "location": "bridge/database.py check"
+      },
+      {
+        "id": "T8",
+        "title": "Website tĩnh chỉ có public, web và bật backend_review",
+        "expected": false,
+        "actual": false,
+        "status": "PASS",
+        "location": "bridge/backend.py selection"
+      },
+      {
+        "id": "T9",
+        "title": "Kế hoạch đã route có tách biệt quyền phát hành",
+        "expected": true,
+        "actual": true,
+        "status": "PASS",
+        "location": "bridge/engineering.py assess"
+      }
+    ]
+  },
+  "rules": {
+    "AUD-37": {
+      "id": "AUD-37",
+      "area": "Liên pack",
+      "title": "Nhất quán",
+      "probe": "database.three_reviews",
+      "status": "PASS"
+    },
+    "AUD-38": {
+      "id": "AUD-38",
+      "area": "Liên pack",
+      "title": "Thẩm quyền",
+      "probe": "plan.authority_routing",
+      "status": "PASS"
+    },
+    "AUD-39": {
+      "id": "AUD-39",
+      "area": "Liên pack",
+      "title": "Xung đột",
+      "probe": "frontend.conflict",
+      "status": "PASS"
+    },
+    "AUD-40": {
+      "id": "AUD-40",
+      "area": "Liên pack",
+      "title": "Tác động",
+      "probe": "maintenance.impact",
+      "status": "PASS"
+    },
+    "AUD-33": {
+      "id": "AUD-33",
+      "area": "Truy vết",
+      "title": "Đặc tả",
+      "probe": "feature.not_ready",
+      "status": "PASS"
+    },
+    "AUD-34": {
+      "id": "AUD-34",
+      "area": "Truy vết",
+      "title": "Yêu cầu",
+      "probe": "feature.transitive",
+      "status": "PASS"
+    },
+    "AUD-35": {
+      "id": "AUD-35",
+      "area": "Truy vết",
+      "title": "Tuân thủ",
+      "probe": "implementation.stale_code",
+      "status": "PASS"
+    },
+    "AUD-36": {
+      "id": "AUD-36",
+      "area": "Truy vết",
+      "title": "Nghiệm thu",
+      "probe": "gate.uncovered",
+      "status": "PASS"
+    }
+  }
+}

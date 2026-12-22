@@ -9,7 +9,11 @@ from .store import connect, require, snapshot, number, inside
 HELP = """ai init TRUSTED_CONFIG.json PROJECT_TOKENS | add TASK.json | inspect ID | approve ID BASIS
 ai overview | stop-all | tick | watch [SECONDS] | status | dashboard | history | output ID | stop | start
 ai pause ID | cancel ID | reconcile ID TOKENS MICRO_USD | quota available|limited [RESET_UNIX]
-ai budget PROJECT_TOKENS ACCOUNT_TOKENS ACCOUNT_MICRO_USD | freeze | thaw"""
+ai budget PROJECT_TOKENS ACCOUNT_TOKENS ACCOUNT_MICRO_USD | freeze | thaw
+ai agent NAME MODEL MAX_STEP_TOKENS RANK SKILL... | agents | enable NAME | disable NAME
+ai sync | ai window SECONDS TOKENS CALLS MICRO_USD | metrics | check | backup NEW_FILE | restore BACKUP
+ai remember KEY SOURCE EXPIRES_UNIX_OR_0 TEXT | memory [QUERY] | forget KEY
+ai review ID accept|reject REASON | handoff ID KEY | export ID NEW.txt CHECKSUM | serve [PORT] | pool WORKERS"""
 
 
 def report(s):
@@ -44,6 +48,23 @@ def run(s, op, *args):
         return s.register(json.loads(cfg.read_text()), int(args[1]))
     s.recover()
     a = s.account()
+    if op in (
+        "agent",
+        "agents",
+        "enable",
+        "disable",
+        "window",
+        "metrics",
+        "remember",
+        "memory",
+        "forget",
+        "review",
+        "handoff",
+        "export",
+    ):
+        from .control import admin
+
+        return admin(s, op, *args)
     if op == "stop-all":
         s.db.execute("UPDATE project SET stopped=1")
         s.db.execute(
@@ -154,13 +175,47 @@ def run(s, op, *args):
 def main(root, op="help", *args):
     if op == "help":
         return HELP
+    from .operations import backup, restore, inspect_db
+
+    if op == "restore":
+        return restore(root, args[0])
+    if op == "serve":
+        from .web import serve
+
+        return serve(root, int(args[0]) if args else 8765)
+    if op == "pool":
+        from concurrent.futures import ThreadPoolExecutor
+
+        n = number(int(args[0]), 1)
+        require(n <= 8, "at most 8 workers")
+        with ThreadPoolExecutor(max_workers=n) as pool:
+            return list(pool.map(lambda i: main(root, "tick"), range(n)))
     with closing(connect(root)) as db:
+        if op == "backup":
+            return backup(db, root, args[0])
+        if op == "check":
+            with Worker(root, db).tx():
+                return inspect_db(db)
         s = Worker(root, db)
+        if op == "sync":
+            from .monitor import poll
+
+            return poll(s, True)
         if op == "tick":
             return s.tick()
         if op == "watch":
             interval = number(int(args[0]) if args else 30, 1)
             while True:
+                a = s.account()
+                if (
+                    a["provider"] == "codex"
+                    and a["quota"] == "LIMITED"
+                    and not a["reset"]
+                    and a["reason"] != "operator"
+                ):
+                    from .monitor import poll
+
+                    poll(s)
                 result = s.tick()
                 if result["state"] != "IDLE":
                     print(json.dumps(result), flush=True)

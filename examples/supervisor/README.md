@@ -1,10 +1,10 @@
-# Quản lý AI cục bộ v33.0.0
+# Quản lý AI cục bộ v39.0.0
 
 Supervisor dành cho **một người dùng trên một máy**, chạy tác vụ tạo đề xuất văn bản theo các bước đã duyệt. Mỗi tác vụ chọn một trong 121 skill. Supervisor chuyển chỉ dẫn skill, nội dung các file được chọn, bước hiện tại và tối đa hai kết quả gần nhất đến adapter. Mỗi lần thử dùng phiên mới. Việc áp dụng code, kiểm tra gate, nghiệm thu sản phẩm và deploy vẫn thuộc quy trình SDLC của dự án. Trạng thái COMPLETED chỉ xác nhận đã nhận đủ kết quả văn bản. Không có quyền phát hành tự động.
 
 ## Dùng thử với dự án đã onboard
 
-Dùng Python 3.10+ với SQLite hỗ trợ JSON. Ví dụ chạy trên Linux từ gốc bản phân phối, với dự án riêng đã có README.md và .spec/project.json. Xem [hướng dẫn cài đặt](../../audit/GUIDE-v32.md) và sử dụng wheel 33.0.0. Nếu chưa onboard, dùng `sdlc --root ../my-app onboard LOCAL`. Chỉ sử dụng dữ liệu được phép đưa vào mô hình. Kiểm tra cả nội dung file và adapter trước khi duyệt.
+Dùng Python 3.10+ với SQLite hỗ trợ JSON. Ví dụ chạy trên Linux từ gốc bản phân phối, với dự án riêng đã có README.md và .spec/project.json. Xem [hướng dẫn cài đặt](../../audit/GUIDE-v32.md) và sử dụng wheel 39.0.0. Nếu chưa onboard, dùng `sdlc --root ../my-app onboard LOCAL`. Chỉ sử dụng dữ liệu được phép đưa vào mô hình. Kiểm tra cả nội dung file và adapter trước khi duyệt.
 
 ```sh
 APP="$(cd ../my-app && pwd)"
@@ -46,11 +46,11 @@ python3 examples/supervisor/codex_adapter.py --quota
 
 Để sử dụng, chọn trước khi init một dự án mới, đặt provider thành codex, account thành một bí danh ổn định cho đúng tài khoản, model thành tên model được hỗ trợ và adapter là đường dẫn tuyệt đối đến codex_adapter.py có quyền thực thi. Kiểm tra đúng tài khoản mặc định của tài khoản hệ điều hành chạy worker. Worker chỉ truyền PATH và SYSTEMROOT, không chuyển API key hoặc CODEX_HOME tùy chỉnh. Không đổi tài khoản giữa các lần chạy. Không dùng adapter này cho API trả phí. Lệnh chạy Codex ở chế độ read-only, ephemeral trong thư mục tạm với cấu hình người dùng bị bỏ qua. Đây không phải cách ly toàn bộ filesystem. Chỉ chạy adapter đáng tin cậy với tài khoản hệ điều hành giới hạn quyền. Không thực thi kết quả mô hình như mã.
 
-Adapter kiểm tra hai cửa sổ qua account/rateLimits/read trước mỗi lần chạy. Nếu cả hai đã cạn, chờ thời điểm reset muộn nhất. Thiếu thời điểm thì chờ xác nhận thủ công. Nếu không đọc được hạn mức, adapter Codex trả UNKNOWN, worker đóng băng tài khoản và pause việc hiện tại. Xử lý xác thực, kiểm tra lại --quota, thaw rồi duyệt lại. Không suy ra số token còn lại từ tỷ lệ sử dụng. Nếu giới hạn xuất hiện giữa lúc gọi model và kết quả chưa rõ, đối chiếu thủ công.
+Adapter kiểm tra hai cửa sổ qua account/rateLimits/read trước mỗi lần chạy. Nếu cả hai đã cạn, chờ thời điểm reset muộn nhất. Thiếu thời điểm thì watch kiểm tra lại theo chính sách [v39](PLATFORM.md). Nếu không đọc được hạn mức, adapter Codex trả UNKNOWN, worker đóng băng tài khoản và pause việc hiện tại. Xử lý xác thực, kiểm tra lại --quota, thaw rồi duyệt lại. Không suy ra số token còn lại từ tỷ lệ sử dụng. Nếu giới hạn xuất hiện giữa lúc gọi model và kết quả chưa rõ, đối chiếu thủ công.
 
 ## Phục hồi và ngân sách
 
-- Tác vụ mẫu [task.json](task.json) có ID duy nhất, bước theo thứ tự, priority lớn chạy trước, depends chỉ nhận ID đã tạo. Chỉ cấp việc khi mọi phụ thuộc COMPLETED. Tối đa một bước đang chạy mỗi dự án. Tránh chia việc có phụ thuộc thực tế thành các task độc lập.
+- Tác vụ mẫu [task.json](task.json) có ID duy nhất, bước theo thứ tự, priority lớn chạy trước, depends chỉ nhận ID đã tạo. Chỉ cấp việc khi mọi phụ thuộc COMPLETED. Tối đa một bước mỗi slot, mặc định một slot mỗi dự án. Tránh chia việc có phụ thuộc thực tế thành các task độc lập.
 - Giới hạn tokens và micro_usd trong task là mức giữ chỗ cho **mỗi lần gọi**. Cap dự án và tài khoản là tổng từ lúc đăng ký. Dùng cùng bí danh và cùng cấu hình cho các dự án chung tài khoản. `ai budget PROJECT_TOKENS ACCOUNT_TOKENS ACCOUNT_MICRO_USD` thay đổi cap, không xóa số đã dùng. Một USD bằng một triệu micro USD. Không tự tăng hạn mức. Adapter tích hợp khai báo 0 cho phí gọi trực tiếp trên máy hoặc gói thuê bao, chưa tính điện, phí thuê bao hay hóa đơn. Nhà cung cấp có thể trả mức dùng cao hơn dự kiến. Khi đó hệ thống ghi nhận thực tế, khóa tài khoản và dừng tác vụ. Không bảo đảm giới hạn cứng từng lời gọi.
 - Khi adapter xác nhận chưa bắt đầu và trả QUOTA, hệ thống giữ nguyên số bước đã xong. `ai quota limited RESET_UNIX` ghi nhận hạn mức theo thời điểm UTC tính bằng giây. Bỏ mốc nếu chưa biết. Sau khi kiểm tra nguồn, `ai quota available` đánh thức các job cùng tài khoản. Việc này không vô hiệu hóa kiểm tra trước khi gọi của Codex. Sau 3 lần từ chối liên tiếp phải duyệt lại.
 - Nếu tiến trình bị ngắt, chạy lại watch với cùng đường dẫn dự án và kho trạng thái. Bước đã lưu không chạy lại. Worker có 110 giây cho adapter và lease 135 giây. Sau khi lease hết, yêu cầu chưa rõ chuyển NEEDS_RECONCILIATION và giữ ngân sách. Xem log provider trước khi dùng `ai reconcile ID TOKENS MICRO_USD` để ghi số thực tế rồi duyệt lại hoặc hủy. Không tự thử lại yêu cầu không rõ kết quả.

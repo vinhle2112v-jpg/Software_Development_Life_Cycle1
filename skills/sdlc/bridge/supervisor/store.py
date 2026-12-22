@@ -20,14 +20,19 @@ CREATE TABLE IF NOT EXISTS job(
  step INTEGER DEFAULT 0, attempts INTEGER DEFAULT 0, fence INTEGER DEFAULT 0,
  lease INTEGER DEFAULT 0, worker TEXT, wake INTEGER DEFAULT 0,
  PRIMARY KEY(root,id));
-CREATE UNIQUE INDEX IF NOT EXISTS one_worker ON job(root) WHERE state='RUNNING';
+DROP INDEX IF EXISTS one_worker;
+CREATE UNIQUE INDEX IF NOT EXISTS worker_slot ON job(root,coalesce(json_extract(spec,'$.assignment.name'),'')) WHERE state='RUNNING';
+CREATE TABLE IF NOT EXISTS agents(root TEXT,name TEXT,model TEXT,cap INTEGER,rank INTEGER,skills TEXT,enabled INTEGER,PRIMARY KEY(root,name));
+CREATE TABLE IF NOT EXISTS memory(root TEXT,name TEXT,body TEXT,source TEXT,checksum TEXT,expires INTEGER,PRIMARY KEY(root,name));
+CREATE TABLE IF NOT EXISTS reviews(root TEXT,job TEXT,at INTEGER,verdict TEXT,reason TEXT,PRIMARY KEY(root,job));
+CREATE TABLE IF NOT EXISTS limits(account TEXT,seconds INTEGER,token_cap INTEGER,call_cap INTEGER,cost_cap INTEGER,PRIMARY KEY(account,seconds));
 CREATE TABLE IF NOT EXISTS events(
  seq INTEGER PRIMARY KEY, at INTEGER, root TEXT, job TEXT, before TEXT, after TEXT,
  reason TEXT, fence INTEGER, worker TEXT);
 CREATE TABLE IF NOT EXISTS receipts(
  root TEXT,job TEXT,fence INTEGER,step INTEGER,at INTEGER,status TEXT,
  tokens INTEGER,micro_usd INTEGER,output TEXT,checksum TEXT,PRIMARY KEY(root,job,fence));
-PRAGMA user_version=1;
+PRAGMA user_version=2;
 """
 
 
@@ -58,7 +63,7 @@ def fingerprint(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def snapshot(root, spec):
+def snapshot(root, spec, previous=False):
     from ..project import skill
 
     result = {}
@@ -86,10 +91,15 @@ def snapshot(root, spec):
         )
         path = inside(root, name)
         result[name] = fingerprint(path)
-    return digest([spec, result, skill(spec["skill"])])
+    guidance = skill(spec["skill"])
+    if previous:
+        guidance = guidance.replace(
+            "## Bộ chuyên môn v39.0.0", "## Bộ chuyên môn v33.0.0"
+        )
+    return digest([spec, result, guidance])
 
 
-def connect(root):
+def state_dir(root):
     path = (
         Path(os.environ.get("SDLC_STATE_DIR", Path.home() / ".local/state/sdlc-ai"))
         .expanduser()
@@ -101,6 +111,22 @@ def connect(root):
         os.name == "nt" or (path.stat().st_mode & 0o077) == 0,
         "private state directory required (0700)",
     )
+    return path
+
+
+@contextmanager
+def contextmanager_backup(path):
+    fd = os.open(path, os.O_EXCL | os.O_CREAT | os.O_WRONLY, 0o600)
+    os.close(fd)
+    backup = sqlite3.connect(path)
+    try:
+        yield backup
+    finally:
+        backup.close()
+
+
+def connect(root):
+    path = state_dir(root)
     file = path / "runtime.db"
     require(not file.is_symlink(), "linked state file")
     db = sqlite3.connect(file, timeout=10, isolation_level=None)
@@ -109,10 +135,28 @@ def connect(root):
     db.execute("PRAGMA journal_mode=WAL")
     db.execute("PRAGMA synchronous=FULL")
     require(
-        db.execute("PRAGMA user_version").fetchone()[0] in (0, 1),
+        db.execute("PRAGMA user_version").fetchone()[0] in (0, 1, 2),
         "incompatible database",
     )
-    db.executescript(DDL)
+    version = db.execute("PRAGMA user_version").fetchone()[0]
+    if version == 1:
+        require(
+            not db.execute("SELECT 1 FROM job WHERE state='RUNNING'").fetchone(),
+            "stop old workers and reconcile before migration",
+        )
+        old = path / "before-v2.sqlite"
+        require(
+            not old.exists() and not old.is_symlink(),
+            "preserve existing backup before migration",
+        )
+        with contextmanager_backup(old) as copy:
+            db.backup(copy)
+            require(
+                copy.execute("PRAGMA integrity_check").fetchone()[0] == "ok",
+                "invalid backup",
+            )
+    if version != 2:
+        db.executescript("BEGIN IMMEDIATE;" + DDL + "COMMIT;")
     return db
 
 
@@ -213,7 +257,7 @@ class State:
 
     def add(self, spec):
         require(
-            set(spec)
+            set(spec) - {"agent", "memory", "expected"}
             == {
                 "id",
                 "skill",
@@ -226,6 +270,10 @@ class State:
             },
             "invalid task fields",
         )
+        from .control import route
+
+        require(isinstance(spec.get("memory", []), list), "invalid memory")
+        spec = route(self, dict(spec))
         jid = ident(spec["id"])
         from ..common import S
 
@@ -239,6 +287,16 @@ class State:
                 "invalid " + k,
             )
         require(spec["steps"] and spec["files"], "need steps and inputs")
+        if "expected" in spec:
+            expected = spec["expected"]
+            require(
+                type(expected) == list
+                and len(expected) == len(spec["steps"])
+                and all(
+                    type(x) == str and x.strip() and len(x) <= 4096 for x in expected
+                ),
+                "one exact answer per step",
+            )
         snapshot(self.root, spec)
         total = 0
         for name in spec["files"]:
@@ -296,7 +354,12 @@ class State:
             pin = snapshot(self.root, spec)
             require(args[0] == pin, "review current basis via inspect")
             require(
-                j["basis"] == pin or j["step"] == 0,
+                j["basis"] == pin
+                or j["step"] == 0
+                or (
+                    state == "STALE"
+                    and j["basis"] == snapshot(self.root, spec, previous=True)
+                ),
                 "changed inputs after completed steps: create a new task",
             )
             return self.event(

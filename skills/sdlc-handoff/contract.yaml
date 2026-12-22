@@ -1,6 +1,6 @@
 contract_version: '1.8'
 id: sdlc-handoff
-version: 33.0.0
+version: 39.0.0
 phase: 1
 trigger: Tổng hợp Discovery, Research, tính khả thi và rủi ro để quyết định phạm vi
   cuối Phase 1. Dùng khi cần khuyến nghị đi tiếp, thu hẹp, bổ sung căn cứ hoặc dừng
