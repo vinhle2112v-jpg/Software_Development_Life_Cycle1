@@ -1,0 +1,240 @@
+{
+  "human_required": false,
+  "reference_version": "1.0",
+  "reference_policy": {
+    "trust": "data_only",
+    "freshness": "match_digest_and_check_baseline",
+    "on_stale": "BLOCKED",
+    "source": "references.md"
+  },
+  "output_rules": [
+    {
+      "id": "sdlc-rollback.rollback_record",
+      "field": "output:rollback_record",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh rollback_record",
+      "why": "Kiểm soát tác động phát hành",
+      "how": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    }
+  ],
+  "rule_pin": "7232fe5f7904fde40994e955e6afc9c4cc2aa199344f2d3ced75dc5c9c73554e",
+  "contract": "2.0",
+  "id": "sdlc-rollback",
+  "phase": 6,
+  "what": "Điều phối quay lại phiên bản hoặc mức phát hành trước",
+  "why": "Kiểm soát tác động phát hành",
+  "when": "Điều phối quay lại phiên bản hoặc mức phát hành trước",
+  "when_not": "Không phát hành khi chưa có quyền đúng môi trường",
+  "where": "specialist",
+  "who": {
+    "policy": "release-policy.json",
+    "required_for": [
+      "external_effect"
+    ],
+    "unknown": "approval"
+  },
+  "for_whom": "Điều phối và bên dùng rollback_record",
+  "inputs": [
+    "deployment_record",
+    "recovery_plan",
+    "authorization_ref"
+  ],
+  "outputs": [
+    "rollback_record"
+  ],
+  "how": "SKILL.md",
+  "budget_bytes": 16384,
+  "depth": "L0-L5",
+  "dependencies": {
+    "sdlc-risk": {
+      "mode": "READ",
+      "when": "Tra risks, conditions"
+    },
+    "sdlc-feasibility": {
+      "mode": "READ",
+      "when": "Tra options, feasibility, blockers"
+    },
+    "sdlc-nfr": {
+      "mode": "READ",
+      "when": "Tra nfr"
+    },
+    "sdlc-business-rules": {
+      "mode": "READ",
+      "when": "Tra rules"
+    },
+    "sdlc-domain-modeling": {
+      "mode": "READ",
+      "when": "Tra domain"
+    },
+    "sdlc-data-design": {
+      "mode": "READ",
+      "when": "Tra data_model"
+    },
+    "sdlc-reliability-design": {
+      "mode": "READ",
+      "when": "Tra reliability"
+    },
+    "sdlc-infrastructure-design": {
+      "mode": "READ",
+      "when": "Tra infrastructure"
+    },
+    "sdlc-architecture-decision": {
+      "mode": "READ",
+      "when": "Tra architecture_decisions"
+    },
+    "sdlc-checkpoint-planning": {
+      "mode": "READ",
+      "when": "Tra checkpoints"
+    },
+    "sdlc-execution-planning": {
+      "mode": "READ",
+      "when": "Tra schedule"
+    },
+    "sdlc-agent-assignment": {
+      "mode": "READ",
+      "when": "Tra assignments, reservations"
+    },
+    "sdlc-implementation-approval": {
+      "mode": "VERIFY",
+      "when": "Tra implementation_baseline"
+    },
+    "sdlc-change-tracking": {
+      "mode": "READ",
+      "when": "Tra change_set"
+    },
+    "sdlc-regression-testing": {
+      "mode": "READ",
+      "when": "Tra regression_report"
+    },
+    "sdlc-integration": {
+      "mode": "READ",
+      "when": "Tra integration_report"
+    },
+    "sdlc-recovery-planning": {
+      "mode": "CALL",
+      "when": "Tra recovery_plan"
+    },
+    "sdlc-release-approval": {
+      "mode": "VERIFY",
+      "when": "Tra release_authorization"
+    },
+    "sdlc-deployment-verification": {
+      "mode": "CALL",
+      "when": "Tra deployment_verification"
+    },
+    "sdlc-service-recovery": {
+      "mode": "CALL",
+      "when": "Tra recovery_record"
+    }
+  },
+  "alternatives": "current_inputs_and_scope",
+  "what_if": {
+    "retry_policy": "bounded_idempotent_only",
+    "resume_from_checkpoint": true,
+    "on_failure": "return_to_coordinator",
+    "plan_required": true
+  },
+  "verify": {
+    "required": true,
+    "checks": [
+      "schema",
+      "references",
+      "scope",
+      "evidence"
+    ]
+  },
+  "stop": {
+    "entry": [
+      "input_current",
+      "authorized"
+    ],
+    "exit": [
+      "output_verified",
+      "traceable"
+    ],
+    "phase_checks": [
+      "G6.5",
+      "G6.7",
+      "G6.8",
+      "G6.9"
+    ]
+  },
+  "next": "return_to_caller",
+  "revisit": [
+    "scope_revision",
+    "spec_digest",
+    "design_digest",
+    "workspace_revision",
+    "changed_refs",
+    "authority_policy",
+    "plan_checksum",
+    "source_manifest",
+    "environment_change",
+    "evidence_digest",
+    "implementation_checksum",
+    "release_digest",
+    "target_identity",
+    "authorization_revoked",
+    "evidence_expiry"
+  ],
+  "pattern": "Diễn tập phục hồi trước khi phát hành",
+  "anti_pattern": "Tự chạy lại một deployment chưa rõ kết quả",
+  "rules": [
+    "SCOPE",
+    "DATA",
+    "EVIDENCE",
+    "RELEASE",
+    "APPROVAL"
+  ],
+  "topics": {
+    "feature": {
+      "heading": "Feature Contract 1.0",
+      "when": "Có đặc tả tính năng",
+      "level": 3
+    },
+    "engineering": {
+      "heading": "Engineering Knowledge 1.0",
+      "when": "Có quyết định kỹ thuật",
+      "level": 4
+    },
+    "backend": {
+      "heading": "Backend Engineering 14.6",
+      "when": "Xử lý máy chủ",
+      "level": 4
+    },
+    "frontend": {
+      "heading": "Frontend Engineering 15.7",
+      "when": "Có giao diện",
+      "level": 4
+    },
+    "database": {
+      "heading": "Database Engineering 16.8",
+      "when": "Có lưu trữ",
+      "level": 4
+    },
+    "security": {
+      "heading": "Security & Privacy 17.12",
+      "when": "Có quyền, dữ liệu hoặc rủi ro",
+      "level": 3
+    },
+    "specialty": {
+      "heading": "Bộ chuyên môn v44.47.0",
+      "when": "Có pack chuyên môn phù hợp",
+      "level": 4
+    },
+    "conversation": {
+      "heading": "Hội thoại 1.0",
+      "when": "Cần truy vết hoặc bàn giao",
+      "level": 3
+    },
+    "advice": {
+      "heading": "Bộ nhớ và tư vấn kỹ thuật",
+      "when": "Cần chọn công nghệ hoặc lấy lại ngữ cảnh",
+      "level": 4
+    }
+  },
+  "lifecycle": "ACTIVE"
+}

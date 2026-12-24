@@ -4,7 +4,7 @@
 
 ## Cài và nâng cấp từ v8 hoặc v9
 
-Giữ bản sao gói cũ, tùy chỉnh riêng và dữ liệu dự án. Thay đồng bộ skills/ và shared/ trong cùng thư mục cha. Không chép đè .spec/. Dùng Skill Contract 1.8 và các hợp đồng phase 1.0. Bản này thêm governance vào từng contract.yaml và governance_version vào registry.yaml. Trình đọc cũ kiểm tra tập khóa tuyệt đối cần cho phép hai trường mở rộng. Khi quay lại v8, khôi phục hai thư mục cùng phiên bản và giữ riêng sổ governance để đối soát. Chưa có nhập tự động lịch sử cũ.
+Giữ bản sao gói cũ, tùy chỉnh riêng và dữ liệu dự án. Thay đồng bộ skills/ và shared/ trong cùng thư mục cha. Không chép đè .spec/. Dùng Skill Contract 2.0 và các hợp đồng phase 1.0. Bản này thêm governance vào từng contract.yaml và governance_version vào registry.yaml. Trình đọc cũ kiểm tra tập khóa tuyệt đối cần cho phép hai trường mở rộng. Khi quay lại v8, khôi phục hai thư mục cùng phiên bản và giữ riêng sổ governance để đối soát. Chưa có nhập tự động lịch sử cũ.
 
 Dùng Python 3.10 trở lên, thư viện chuẩn. Chạy từ gốc gói trong môi trường thử riêng.
 
@@ -30,7 +30,7 @@ Demo dùng thư mục tạm và chạy tất cả module. Ví dụ dòng lệnh 
 4. Trước mỗi tool, đọc hoặc ghi, kiểm tra chính sách host, quyền người dùng, giới hạn task, quy tắc phase và quyền cục bộ. Dùng authorize với read, draft, write hoặc release để ghi kết quả kiểm tra cục bộ. Quyền cuối cùng là giao của tất cả các cấp. Dừng nếu thiếu căn cứ. Các thao tác thực tế chạy qua host. Kiểm tra lại trước tác động bên ngoài. Không dùng LOCAL_CHECKS_PASSED làm phê duyệt.
 5. Ghi từng sự kiện bằng `event ROOT ACTOR SCOPE file.json`. Trường id duy nhất trong scope, op theo bảng tra, cộng đúng các trường của thao tác. Nhận JSON có actor, scope, module, thời gian và hash policy. Khi lỗi CLI trả mã khác 0 và BLOCKED. Host ghi audit riêng cho từ chối và lỗi, kể cả lỗi trước khi ghi được sổ. Kiểm tra history trước khi thử lại một sự kiện có kết quả chưa rõ. Không tự cấp quyền hoặc tự duyệt.
 6. Ghi artifact ứng với output khai báo, đặt source là tham chiếu ngoài có phiên bản. Tính digest SHA-256 chữ thường 64 ký tự trên byte thực của nguồn hoặc báo cáo. Ghi revision trỏ bản trước khi sửa, link và depends theo đúng chiều. Dùng evidence và gate trên từng bản. Để hoàn thành run, tạo link từ workflow đến đầu ra chính với relation=result. Chỉ chuyển VERIFYING sang COMPLETED sau khi kiểm tra đầy đủ các đầu ra phụ và gate nghiệp vụ. Với human=true cần approve còn hiệu lực trên đúng bản.
-7. Ghi baseline sau khi chạy verify thành công ở phase nguồn và đối chiếu seal. Lịch sử baseline cũ được bảo toàn. Khi dùng lại, so sánh phiên bản hiện hành với phase nguồn, kiểm tra thu hồi, thời hạn, thay đổi chính sách và bằng chứng. Trả kết quả theo Skill Contract 1.8 kèm ID bằng chứng và blockers.
+7. Ghi baseline sau khi chạy verify thành công ở phase nguồn và đối chiếu seal. Lịch sử baseline cũ được bảo toàn. Khi dùng lại, so sánh phiên bản hiện hành với phase nguồn, kiểm tra thu hồi, thời hạn, thay đổi chính sách và bằng chứng. Trả kết quả theo Skill Contract 2.0 kèm ID bằng chứng và blockers.
 
 ## Quy ước dữ liệu và truy vấn
 

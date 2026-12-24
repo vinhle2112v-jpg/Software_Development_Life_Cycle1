@@ -1,10 +1,10 @@
-# Quản lý AI cục bộ v43.23.0
+# Quản lý AI cục bộ v44.47.0
 
 Supervisor dành cho **một người dùng trên một máy**, chạy tác vụ tạo đề xuất văn bản theo các bước đã duyệt. Mỗi tác vụ chọn một trong 121 skill. Supervisor chuyển chỉ dẫn skill, nội dung các file được chọn, bước hiện tại và tối đa hai kết quả gần nhất đến adapter. Mỗi lần thử dùng phiên mới. Việc áp dụng code, kiểm tra gate, nghiệm thu sản phẩm và deploy vẫn thuộc quy trình SDLC của dự án. Trạng thái COMPLETED chỉ xác nhận đã nhận đủ kết quả văn bản. Không có quyền phát hành tự động.
 
 ## Dùng thử với dự án đã onboard
 
-Dùng Python 3.10+ với SQLite hỗ trợ JSON. Ví dụ chạy trên Linux từ gốc bản phân phối, với dự án riêng đã có README.md và .spec/project.json. Xem [hướng dẫn cài đặt](../../audit/GUIDE-v32.md) và sử dụng wheel 43.23.0. Nếu chưa onboard, dùng `sdlc --root ../my-app onboard LOCAL`. Chỉ sử dụng dữ liệu được phép đưa vào mô hình. Kiểm tra cả nội dung file và adapter trước khi duyệt.
+Dùng Python 3.10+ với SQLite hỗ trợ JSON. Ví dụ chạy trên Linux từ gốc bản phân phối, với dự án riêng đã có README.md và .spec/project.json. Xem [hướng dẫn cài đặt](../../audit/GUIDE-v32.md) và sử dụng wheel 44.47.0. Nếu chưa onboard, dùng `sdlc --root ../my-app onboard LOCAL`. Chỉ sử dụng dữ liệu được phép đưa vào mô hình. Kiểm tra cả nội dung file và adapter trước khi duyệt.
 
 ```sh
 APP="$(cd ../my-app && pwd)"

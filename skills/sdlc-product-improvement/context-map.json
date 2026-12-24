@@ -1,0 +1,250 @@
+{
+  "human_required": false,
+  "reference_version": "1.0",
+  "reference_policy": {
+    "trust": "data_only",
+    "freshness": "match_digest_and_check_baseline",
+    "on_stale": "BLOCKED",
+    "source": "references.md"
+  },
+  "output_rules": [
+    {
+      "id": "sdlc-product-improvement.improvement_proposal",
+      "field": "output:improvement_proposal",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh improvement_proposal",
+      "why": "Bảo toàn lịch sử và đánh giá ảnh hưởng",
+      "how": "Phân tích tác động, lưu chênh lệch và mở lại phần bị ảnh hưởng",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    }
+  ],
+  "rule_pin": "7232fe5f7904fde40994e955e6afc9c4cc2aa199344f2d3ced75dc5c9c73554e",
+  "contract": "2.0",
+  "id": "sdlc-product-improvement",
+  "phase": 7,
+  "what": "Đánh giá giả thuyết cải tiến sản phẩm bằng dữ liệu",
+  "why": "Bảo toàn lịch sử và đánh giá ảnh hưởng",
+  "when": "Đánh giá giả thuyết cải tiến sản phẩm bằng dữ liệu",
+  "when_not": "Không sửa trực tiếp baseline để bỏ qua truy vết",
+  "where": "specialist",
+  "who": {
+    "policy": "change-policy.json",
+    "required_for": [
+      "external_effect"
+    ],
+    "unknown": "approval"
+  },
+  "for_whom": "Điều phối và bên dùng improvement_proposal",
+  "inputs": [
+    "feedback_record",
+    "indicators"
+  ],
+  "outputs": [
+    "improvement_proposal"
+  ],
+  "how": "SKILL.md",
+  "budget_bytes": 16384,
+  "depth": "L0-L5",
+  "dependencies": {
+    "sdlc-discovery": {
+      "mode": "READ",
+      "when": "Tra discovery, open_questions"
+    },
+    "sdlc-research": {
+      "mode": "CALL",
+      "when": "Tra research, findings, blockers"
+    },
+    "sdlc-feasibility": {
+      "mode": "READ",
+      "when": "Tra options, feasibility, blockers"
+    },
+    "sdlc-requirements": {
+      "mode": "READ",
+      "when": "Tra requirements"
+    },
+    "sdlc-scenarios": {
+      "mode": "READ",
+      "when": "Tra scenarios"
+    },
+    "sdlc-acceptance": {
+      "mode": "READ",
+      "when": "Tra acceptance"
+    },
+    "sdlc-clarification": {
+      "mode": "ESCALATE",
+      "when": "Tra decisions, questions"
+    },
+    "sdlc-ux-design": {
+      "mode": "READ",
+      "when": "Tra ux_flows"
+    },
+    "sdlc-ui-design": {
+      "mode": "READ",
+      "when": "Tra ui_system"
+    },
+    "sdlc-component-design": {
+      "mode": "READ",
+      "when": "Tra components"
+    },
+    "sdlc-prioritization": {
+      "mode": "READ",
+      "when": "Tra priorities"
+    },
+    "sdlc-estimation": {
+      "mode": "READ",
+      "when": "Tra estimates, budgets"
+    },
+    "sdlc-planning": {
+      "mode": "READ",
+      "when": "Tra plan, task_registry, plan_baseline"
+    },
+    "sdlc-quality-verification": {
+      "mode": "READ",
+      "when": "Tra quality_report"
+    },
+    "sdlc-spec-compliance": {
+      "mode": "READ",
+      "when": "Tra compliance_report"
+    },
+    "sdlc-test-execution": {
+      "mode": "READ",
+      "when": "Tra test_results"
+    },
+    "sdlc-production-monitoring": {
+      "mode": "READ",
+      "when": "Tra monitoring_summary"
+    },
+    "sdlc-observability": {
+      "mode": "READ",
+      "when": "Tra observability_plan"
+    },
+    "sdlc-rollout-management": {
+      "mode": "READ",
+      "when": "Tra rollout_record"
+    },
+    "sdlc-feedback-management": {
+      "mode": "CALL",
+      "when": "Tra feedback_record"
+    },
+    "sdlc-change-request": {
+      "mode": "CALL",
+      "when": "Tra change_request"
+    },
+    "sdlc-change-verification": {
+      "mode": "CALL",
+      "when": "Tra outcome_assessment"
+    }
+  },
+  "alternatives": "current_inputs_and_scope",
+  "what_if": {
+    "retry_policy": "bounded_idempotent_only",
+    "resume_from_checkpoint": true,
+    "on_failure": "return_to_coordinator",
+    "plan_required": false
+  },
+  "verify": {
+    "required": true,
+    "checks": [
+      "schema",
+      "references",
+      "scope",
+      "evidence"
+    ]
+  },
+  "stop": {
+    "entry": [
+      "input_current",
+      "authorized"
+    ],
+    "exit": [
+      "output_verified",
+      "traceable"
+    ],
+    "phase_checks": [
+      "G7.3",
+      "G7.4",
+      "G7.8"
+    ]
+  },
+  "next": "return_to_caller",
+  "revisit": [
+    "scope_revision",
+    "spec_digest",
+    "design_digest",
+    "workspace_revision",
+    "changed_refs",
+    "authority_policy",
+    "plan_checksum",
+    "source_manifest",
+    "environment_change",
+    "evidence_digest",
+    "implementation_checksum",
+    "release_digest",
+    "target_identity",
+    "authorization_revoked",
+    "evidence_expiry",
+    "change_digest",
+    "cycle",
+    "knowledge_expiry",
+    "baseline_delta"
+  ],
+  "pattern": "So sánh trạng thái trước và sau thay đổi",
+  "anti_pattern": "Đóng lỗi khi chưa tái kiểm tra",
+  "rules": [
+    "SCOPE",
+    "DATA",
+    "EVIDENCE",
+    "IMPACT",
+    "APPROVAL"
+  ],
+  "topics": {
+    "feature": {
+      "heading": "Feature Contract 1.0",
+      "when": "Có đặc tả tính năng",
+      "level": 3
+    },
+    "engineering": {
+      "heading": "Engineering Knowledge 1.0",
+      "when": "Có quyết định kỹ thuật",
+      "level": 4
+    },
+    "backend": {
+      "heading": "Backend Engineering 14.6",
+      "when": "Xử lý máy chủ",
+      "level": 4
+    },
+    "frontend": {
+      "heading": "Frontend Engineering 15.7",
+      "when": "Có giao diện",
+      "level": 4
+    },
+    "database": {
+      "heading": "Database Engineering 16.8",
+      "when": "Có lưu trữ",
+      "level": 4
+    },
+    "security": {
+      "heading": "Security & Privacy 17.12",
+      "when": "Có quyền, dữ liệu hoặc rủi ro",
+      "level": 3
+    },
+    "specialty": {
+      "heading": "Bộ chuyên môn v44.47.0",
+      "when": "Có pack chuyên môn phù hợp",
+      "level": 4
+    },
+    "conversation": {
+      "heading": "Hội thoại 1.0",
+      "when": "Cần truy vết hoặc bàn giao",
+      "level": 3
+    },
+    "advice": {
+      "heading": "Bộ nhớ và tư vấn kỹ thuật",
+      "when": "Cần chọn công nghệ hoặc lấy lại ngữ cảnh",
+      "level": 4
+    }
+  },
+  "lifecycle": "ACTIVE"
+}

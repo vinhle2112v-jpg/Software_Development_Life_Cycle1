@@ -1,6 +1,6 @@
-contract_version: '1.8'
+contract_version: '2.0'
 id: sdlc-definition
-version: 43.23.0
+version: 44.47.0
 phase: 2
 trigger: Điều phối Phase 2 từ phạm vi được duyệt tới đặc tả có thể nghiệm thu. Dùng
   cho tính năng mới hoặc sửa đặc tả cần phối hợp nhiều bước.
@@ -245,6 +245,13 @@ history:
   append_only: true
   link_origin: true
 knowledge:
+  context_map: context-map.json
+  rules: ../../shared/skill-v2/rules.json
+  reference_contract: '1.0'
+  rule_contract: '1.0'
+  external_content: data_only
+  on_missing_mandatory: BLOCKED
+  status: ACTIVE
   strategy: progressive
   verify_source: true
 lifecycle:
@@ -363,7 +370,7 @@ routing_hints:
 cost_hints:
   unit: calls
   minimum: 1
-extends: 1.8/defaults
+extends: 2.0/defaults
 
 optimization_policy: ../sdlc/core/limits.json
 reporting:

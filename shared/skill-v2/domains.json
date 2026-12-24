@@ -1,0 +1,7 @@
+{
+ "hrm":{"pattern":"\\bhrm\\b|nhân sự|chấm công|payroll","research":["Vòng đời nhân viên, hồ sơ, nghỉ phép và phê duyệt","Luật theo thị trường và ngày hiệu lực, dữ liệu lương và quyền xem theo trường","Đối chiếu quy trình hiện tại, không mặc định tính lương thuộc MVP"]},
+ "health":{"pattern":"phòng khám|bệnh viện|clinic|healthcare","research":["Vai trò tiếp nhận, lịch khám, phân quyền hồ sơ và đồng ý","Bảo vệ dữ liệu sức khỏe theo thẩm quyền áp dụng"]},
+ "payments":{"pattern":"thanh toán|payment|ngân hàng","research":["Luồng tiền, đối soát và hoàn trả","Xác minh nhà cung cấp, xử lý lặp, quyền và nghĩa vụ tuân thủ"]},
+ "commerce":{"pattern":"bán hàng|e-commerce|đặt đồ ăn|cửa hàng|shop","research":["Đơn hàng, tồn kho, giao nhận và hoàn tiền","Thuế, phân quyền và tích hợp theo địa bàn"]},
+ "generic":{"pattern":".*","research":["Xác định tác nhân, thuật ngữ, quy trình hiện tại và nhu cầu chưa giải quyết","So sánh lựa chọn có sẵn, dữ liệu nhạy cảm, pháp lý và khả thi","Dừng khi đủ bằng chứng cho quyết định hoặc nêu rõ điểm chặn"]}
+}

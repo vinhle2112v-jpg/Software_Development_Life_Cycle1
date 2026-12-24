@@ -1,6 +1,6 @@
 {
   "name": "sdlc-framework",
-  "version": "43.23.0",
+  "version": "44.47.0",
   "description": "Spec-driven lifecycle with evidence, scope and human review",
   "skills": "./skills/"
 }

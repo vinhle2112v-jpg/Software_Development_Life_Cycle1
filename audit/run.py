@@ -320,7 +320,7 @@ def inventory():
         checks = dict(
             identity=k == doc["id"] == d.name,
             version=doc["version"] == F.V,
-            contract=doc["contract_version"] == "1.8",
+            contract=doc["contract_version"] == "2.0",
             route=route == k,
             outputs=item["outputs"] == doc["outputs"] == F.S[k]["outputs"],
             modes=doc["calls"].keys() == doc["reference_modes"].keys(),

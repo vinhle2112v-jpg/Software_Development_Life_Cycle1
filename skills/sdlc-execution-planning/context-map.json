@@ -1,0 +1,183 @@
+{
+  "human_required": false,
+  "reference_version": "1.0",
+  "reference_policy": {
+    "trust": "data_only",
+    "freshness": "match_digest_and_check_baseline",
+    "on_stale": "BLOCKED",
+    "source": "references.md"
+  },
+  "output_rules": [
+    {
+      "id": "sdlc-execution-planning.schedule",
+      "field": "output:schedule",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh schedule",
+      "why": "Chia việc để có thể kiểm chứng độc lập",
+      "how": "Gắn trường đặc tả với task, test và phụ thuộc",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    }
+  ],
+  "rule_pin": "7232fe5f7904fde40994e955e6afc9c4cc2aa199344f2d3ced75dc5c9c73554e",
+  "contract": "2.0",
+  "id": "sdlc-execution-planning",
+  "phase": 4,
+  "what": "Sắp milestone, wave và chiến lược triển khai có xét năng lực thực tế.",
+  "why": "Chia việc để có thể kiểm chứng độc lập",
+  "when": "Sắp milestone, wave và chiến lược triển khai có xét năng lực thực tế.",
+  "when_not": "Không giao việc thiếu đầu vào hoặc điều kiện hoàn thành",
+  "where": "specialist",
+  "who": {
+    "policy": "authority.json",
+    "required_for": [],
+    "unknown": "approval"
+  },
+  "for_whom": "Điều phối và bên dùng schedule",
+  "inputs": [
+    "task_contracts",
+    "dependency_graph",
+    "estimates"
+  ],
+  "outputs": [
+    "schedule"
+  ],
+  "how": "SKILL.md",
+  "budget_bytes": 16384,
+  "depth": "L0-L5",
+  "dependencies": {
+    "sdlc-feasibility": {
+      "mode": "READ",
+      "when": "Khi cần options, feasibility, blockers"
+    },
+    "sdlc-risk": {
+      "mode": "READ",
+      "when": "Khi cần risks, conditions"
+    },
+    "sdlc-handoff": {
+      "mode": "READ",
+      "when": "Khi cần handoff, assessment"
+    },
+    "sdlc-requirements": {
+      "mode": "READ",
+      "when": "Khi cần requirements"
+    },
+    "sdlc-scenarios": {
+      "mode": "READ",
+      "when": "Khi cần scenarios"
+    },
+    "sdlc-acceptance": {
+      "mode": "READ",
+      "when": "Khi cần acceptance"
+    },
+    "sdlc-architecture": {
+      "mode": "READ",
+      "when": "Khi cần architecture"
+    },
+    "sdlc-component-design": {
+      "mode": "READ",
+      "when": "Khi cần components"
+    },
+    "sdlc-infrastructure-design": {
+      "mode": "READ",
+      "when": "Khi cần infrastructure"
+    },
+    "sdlc-test-design": {
+      "mode": "READ",
+      "when": "Khi cần test_plan"
+    }
+  },
+  "alternatives": "current_inputs_and_scope",
+  "what_if": {
+    "retry_policy": "bounded_idempotent_only",
+    "resume_from_checkpoint": true,
+    "on_failure": "return_to_coordinator",
+    "plan_required": false
+  },
+  "verify": {
+    "required": true,
+    "checks": [
+      "schema",
+      "references",
+      "scope",
+      "evidence"
+    ]
+  },
+  "stop": {
+    "entry": [
+      "input_current",
+      "authorized"
+    ],
+    "exit": [
+      "output_verified",
+      "traceable"
+    ]
+  },
+  "next": "return_to_caller",
+  "revisit": [
+    "scope_revision",
+    "spec_digest",
+    "design_digest",
+    "workspace_revision",
+    "changed_refs",
+    "authority_policy"
+  ],
+  "pattern": "Tách phần phụ thuộc trước khi giao việc",
+  "anti_pattern": "Lập lịch với phụ thuộc vòng",
+  "rules": [
+    "SCOPE",
+    "DATA",
+    "EVIDENCE",
+    "PLAN",
+    "APPROVAL"
+  ],
+  "topics": {
+    "feature": {
+      "heading": "Feature Contract 1.0",
+      "when": "Có đặc tả tính năng",
+      "level": 3
+    },
+    "engineering": {
+      "heading": "Engineering Knowledge 1.0",
+      "when": "Có quyết định kỹ thuật",
+      "level": 4
+    },
+    "backend": {
+      "heading": "Backend Engineering 14.6",
+      "when": "Xử lý máy chủ",
+      "level": 4
+    },
+    "frontend": {
+      "heading": "Frontend Engineering 15.7",
+      "when": "Có giao diện",
+      "level": 4
+    },
+    "database": {
+      "heading": "Database Engineering 16.8",
+      "when": "Có lưu trữ",
+      "level": 4
+    },
+    "security": {
+      "heading": "Security & Privacy 17.12",
+      "when": "Có quyền, dữ liệu hoặc rủi ro",
+      "level": 3
+    },
+    "specialty": {
+      "heading": "Bộ chuyên môn v44.47.0",
+      "when": "Có pack chuyên môn phù hợp",
+      "level": 4
+    },
+    "conversation": {
+      "heading": "Hội thoại 1.0",
+      "when": "Cần truy vết hoặc bàn giao",
+      "level": 3
+    },
+    "advice": {
+      "heading": "Bộ nhớ và tư vấn kỹ thuật",
+      "when": "Cần chọn công nghệ hoặc lấy lại ngữ cảnh",
+      "level": 4
+    }
+  },
+  "lifecycle": "ACTIVE"
+}

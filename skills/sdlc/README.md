@@ -1,4 +1,4 @@
-# SDLC 43.23.0 · Framework Core
+# SDLC 44.47.0 · Framework Core
 
 Xem [Plugin & Agent Integration](../../integration/README.md) trước khi dùng. Hướng dẫn bên dưới mô tả runtime tương thích v10.3.0.
 

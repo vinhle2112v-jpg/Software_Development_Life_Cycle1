@@ -1,0 +1,181 @@
+{
+  "human_required": false,
+  "reference_version": "1.0",
+  "reference_policy": {
+    "trust": "data_only",
+    "freshness": "match_digest_and_check_baseline",
+    "on_stale": "BLOCKED",
+    "source": "references.md"
+  },
+  "output_rules": [
+    {
+      "id": "sdlc-technology-selection.technology_stack",
+      "field": "output:technology_stack",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh technology_stack",
+      "why": "Giữ thiết kế nhất quán với yêu cầu",
+      "how": "Đối chiếu thiết kế với hành vi đã duyệt",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    }
+  ],
+  "rule_pin": "7232fe5f7904fde40994e955e6afc9c4cc2aa199344f2d3ced75dc5c9c73554e",
+  "contract": "2.0",
+  "id": "sdlc-technology-selection",
+  "phase": 3,
+  "what": "Chọn stack hoặc dependency phù hợp yêu cầu, hệ thống, ngân sách và năng lực đội ngũ.",
+  "why": "Giữ thiết kế nhất quán với yêu cầu",
+  "when": "Chọn stack hoặc dependency phù hợp yêu cầu, hệ thống, ngân sách và năng lực đội ngũ.",
+  "when_not": "Không đổi baseline để hợp thức hóa thiết kế",
+  "where": "specialist",
+  "who": {
+    "policy": "authority.json",
+    "required_for": [
+      "new_dependency",
+      "framework_change",
+      "paid_service"
+    ],
+    "unknown": "approval"
+  },
+  "for_whom": "Điều phối và bên dùng technology_stack",
+  "inputs": [
+    "system_profile",
+    "requirements"
+  ],
+  "outputs": [
+    "technology_stack"
+  ],
+  "how": "SKILL.md",
+  "budget_bytes": 16384,
+  "depth": "L0-L5",
+  "dependencies": {
+    "sdlc-research": {
+      "mode": "CALL",
+      "when": "Khi cần research, findings, blockers"
+    },
+    "sdlc-feasibility": {
+      "mode": "READ",
+      "when": "Khi cần options, feasibility, blockers"
+    },
+    "sdlc-risk": {
+      "mode": "READ",
+      "when": "Khi cần risks, conditions"
+    },
+    "sdlc-handoff": {
+      "mode": "READ",
+      "when": "Khi cần handoff, assessment"
+    },
+    "sdlc-nfr": {
+      "mode": "READ",
+      "when": "Khi cần nfr"
+    },
+    "sdlc-requirements": {
+      "mode": "READ",
+      "when": "Khi cần requirements"
+    },
+    "sdlc-clarification": {
+      "mode": "READ",
+      "when": "Khi cần decisions, questions"
+    },
+    "sdlc-acceptance": {
+      "mode": "READ",
+      "when": "Khi cần acceptance"
+    },
+    "sdlc-architecture-decision": {
+      "mode": "CALL",
+      "when": "Khi cần architecture_decisions"
+    }
+  },
+  "alternatives": "current_and_compatible_spec",
+  "what_if": {
+    "retry_policy": "bounded_idempotent_only",
+    "resume_from_checkpoint": true,
+    "on_failure": "return_to_coordinator",
+    "plan_required": false
+  },
+  "verify": {
+    "required": true,
+    "checks": [
+      "schema",
+      "references",
+      "scope",
+      "evidence"
+    ]
+  },
+  "stop": {
+    "entry": [
+      "input_current",
+      "authorized"
+    ],
+    "exit": [
+      "output_verified",
+      "traceable"
+    ]
+  },
+  "next": "return_to_caller",
+  "revisit": [
+    "spec_digest",
+    "source_revision",
+    "linked_artifact",
+    "authority_policy",
+    "decision"
+  ],
+  "pattern": "So sánh phương án và kiểm tra tương thích",
+  "anti_pattern": "Chọn công nghệ chỉ vì quen thuộc",
+  "rules": [
+    "SCOPE",
+    "DATA",
+    "EVIDENCE",
+    "COMPAT",
+    "APPROVAL"
+  ],
+  "topics": {
+    "feature": {
+      "heading": "Feature Contract 1.0",
+      "when": "Có đặc tả tính năng",
+      "level": 3
+    },
+    "engineering": {
+      "heading": "Engineering Knowledge 1.0",
+      "when": "Có quyết định kỹ thuật",
+      "level": 4
+    },
+    "backend": {
+      "heading": "Backend Engineering 14.6",
+      "when": "Xử lý máy chủ",
+      "level": 4
+    },
+    "frontend": {
+      "heading": "Frontend Engineering 15.7",
+      "when": "Có giao diện",
+      "level": 4
+    },
+    "database": {
+      "heading": "Database Engineering 16.8",
+      "when": "Có lưu trữ",
+      "level": 4
+    },
+    "security": {
+      "heading": "Security & Privacy 17.12",
+      "when": "Có quyền, dữ liệu hoặc rủi ro",
+      "level": 3
+    },
+    "specialty": {
+      "heading": "Bộ chuyên môn v44.47.0",
+      "when": "Có pack chuyên môn phù hợp",
+      "level": 4
+    },
+    "conversation": {
+      "heading": "Hội thoại 1.0",
+      "when": "Cần truy vết hoặc bàn giao",
+      "level": 3
+    },
+    "advice": {
+      "heading": "Bộ nhớ và tư vấn kỹ thuật",
+      "when": "Cần chọn công nghệ hoặc lấy lại ngữ cảnh",
+      "level": 4
+    }
+  },
+  "lifecycle": "ACTIVE"
+}

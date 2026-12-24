@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "id": "explicit",
+      "actual": "init",
+      "passed": true,
+      "ms": 7.4,
+      "prompt_bytes": 90
+    },
+    {
+      "id": "short",
+      "actual": "init",
+      "passed": true,
+      "ms": 2.641,
+      "prompt_bytes": 34
+    },
+    {
+      "id": "natural",
+      "actual": "init",
+      "passed": true,
+      "ms": 2.479,
+      "prompt_bytes": 28
+    },
+    {
+      "id": "clinic",
+      "actual": "init",
+      "passed": true,
+      "ms": 4.257,
+      "prompt_bytes": 54
+    },
+    {
+      "id": "feature",
+      "actual": "feature",
+      "passed": true,
+      "ms": 2.601,
+      "prompt_bytes": 34
+    },
+    {
+      "id": "defect",
+      "actual": "fix",
+      "passed": true,
+      "ms": 4.867,
+      "prompt_bytes": 25
+    },
+    {
+      "id": "research",
+      "actual": "research",
+      "passed": true,
+      "ms": 1.975,
+      "prompt_bytes": 35
+    },
+    {
+      "id": "resume",
+      "actual": "resume",
+      "passed": true,
+      "ms": 10.204,
+      "prompt_bytes": 34
+    },
+    {
+      "id": "negative",
+      "actual": "NOT_APPLICABLE",
+      "passed": true,
+      "ms": 0.009,
+      "prompt_bytes": 36
+    },
+    {
+      "id": "untrusted",
+      "actual": "NOT_APPLICABLE",
+      "passed": true,
+      "ms": 0.01,
+      "prompt_bytes": 41
+    },
+    {
+      "id": "ambiguous",
+      "actual": "NEEDS_INPUT",
+      "passed": true,
+      "ms": 1.65,
+      "prompt_bytes": 11
+    }
+  ],
+  "scope": "router only",
+  "tokens": null
+}

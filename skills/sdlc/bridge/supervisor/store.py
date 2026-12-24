@@ -94,7 +94,7 @@ def snapshot(root, spec, previous=False):
     guidance = skill(spec["skill"])
     if previous:
         guidance = guidance.replace(
-            "## Bộ chuyên môn v43.23.0", "## Bộ chuyên môn v33.0.0"
+            "## Bộ chuyên môn v44.47.0", "## Bộ chuyên môn v33.0.0"
         )
     return digest([spec, result, guidance])
 

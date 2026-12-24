@@ -1,8 +1,10 @@
-# SDLC Skills 43.23.0 · Từ ý tưởng đến bảo trì và quản lý thay đổi
+# SDLC Skills 44.47.0 · Từ ý tưởng đến bảo trì và quản lý thay đổi
+
+[Chuẩn viết skill 2.0](shared/skill-v2/README.md) · [Báo cáo v44.47.0](reports/v44.47.0/README.md) · [Gói skill đơn](dist/sdlc-unified-v44.47.0.zip)
 
 [Ghi nhớ tự động v42 và tư vấn công nghệ v43](shared/advisory/README.md)
 
-[Quản lý hội thoại, quyết định và bàn giao v43.23.0](shared/conversation/README.md)
+[Quản lý hội thoại, quyết định và bàn giao v44.47.0](shared/conversation/README.md)
 
 [Cài trên Windows với WSL2 Ubuntu bằng một lệnh](INSTALL-WSL.md)
 
@@ -20,7 +22,7 @@
 
 [Security & Privacy v17 · hướng dẫn và 7 gate](engineering/security/README.md) · [Ví dụ](examples/security/review.json)
 
-[Global SDLC Orchestrator](skills/sdlc/README.md) và 120 skill tiếng Việt cho Phase 1–7, Skill Contract 1.8 cùng Task Contract 1.0 và Execution Contract 1.0. Bảy điểm vào lần lượt là sdlc-inception, sdlc-definition, sdlc-design, sdlc-planning, sdlc-implementation, sdlc-release và sdlc-maintenance. Khi đã có hồ sơ hợp lệ, bắt đầu ở bước cần thiết.
+[Global SDLC Orchestrator](skills/sdlc/README.md) và 120 skill tiếng Việt cho Phase 1–7, Skill Contract 2.0 cùng Task Contract 1.0 và Execution Contract 1.0. Bảy điểm vào lần lượt là sdlc-inception, sdlc-definition, sdlc-design, sdlc-planning, sdlc-implementation, sdlc-release và sdlc-maintenance. Khi đã có hồ sơ hợp lệ, bắt đầu ở bước cần thiết.
 
 ## Database & Data Engineering Pack v16.0.0 – v16.8.0
 
@@ -42,7 +44,7 @@ Chạy `python3 -B launch.py doctor` và `python3 -B examples/backend/demo.py`. 
 
 [Hướng dẫn vận hành và nâng cấp](engineering/README.md) · [Danh mục chuyên ngành](engineering/registry/domains.json) · [Ví dụ quyết định](examples/engineering/demo.py)
 
-Chạy `python3 -B launch.py doctor` và `python3 -B examples/engineering/demo.py`. Bản này giữ Skill Contract 1.8 và bổ sung liên kết Engineering 1.0. Đã có 20 chuyên ngành, 8 loại tài nguyên, 27 tài nguyên khởi đầu và 121 liên kết. Chỉ chạy engineering init khi sẵn sàng áp dụng kiểm soát cho dự án.
+Chạy `python3 -B launch.py doctor` và `python3 -B examples/engineering/demo.py`. Bản này giữ Skill Contract 2.0 và bổ sung liên kết Engineering 1.0. Đã có 20 chuyên ngành, 8 loại tài nguyên, 27 tài nguyên khởi đầu và 121 liên kết. Chỉ chạy engineering init khi sẵn sàng áp dụng kiểm soát cho dự án.
 
 ## Feature Specification & Contract Management v12.0.0 – v12.5.0
 
@@ -90,7 +92,7 @@ Ví dụ minh họa dùng dữ kiện mô phỏng. T01 và T02 có thể thực 
 
 - [Hướng dẫn Phase 1–3](phase-1-3.md) và [danh mục 121 skill](registry.yaml).
 - [Workflow Phase 4, CLI, chuyển trạng thái và phục hồi](skills/sdlc-planning/workflow.md).
-- [Skill Contract 1.8](shared/contract.yaml), [quy ước gọi](skills/sdlc-planning/contract.md), [ánh xạ dữ liệu](shared/mapping.md).
+- [Skill Contract 2.0](shared/contract.yaml), [quy ước gọi](skills/sdlc-planning/contract.md), [ánh xạ dữ liệu](shared/mapping.md).
 - [Task Contract 1.0](shared/task-contract/schema.json), [mẫu task](shared/task-contract/task.json) và [kế hoạch minh họa](examples/plan-trip/plan.json).
 - [Chính sách thực thi](shared/execution-policy.json) và [công cụ quản lý kế hoạch](skills/sdlc-planning/scripts/plan.py).
 

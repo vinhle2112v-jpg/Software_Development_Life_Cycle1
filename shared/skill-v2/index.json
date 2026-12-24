@@ -1,0 +1,849 @@
+{
+  "sdlc-acceptance": {
+    "SKILL.md": "9d3e78ca215cb6ae5df51596b85f7262841f822fda5d6f2ca555789f5684e825",
+    "references.md": "49bb9830dc7635b42586171c899eef73f34e09f27608f4416a1c3b6eda747af5",
+    "context-map.json": "7e06d511b174379d3d1cd822aa6708fa499b743b117e470a911704ee12d6f71d",
+    "contract.yaml": "e906cd869c6317da4781348b913d6c8c6e93cb709301665852cae9e921a491d4",
+    "contract.md": "1bddeeef01746f3319ed3a31efbbfe6321e599ad571856775abbbe5181727836"
+  },
+  "sdlc-adaptive-maintenance": {
+    "SKILL.md": "b448ac96356b1c2cc51a19d8115987c92254851ab62e7957faeade703fa809d8",
+    "references.md": "99f103d56ff9f29a49db126f12dbb7ef6a6eb8aea99dd2b421cb48c1696c58e6",
+    "context-map.json": "4023a53d57210a278ace7f96d09531839da9c850c4ff850fed203b379c69be26",
+    "contract.yaml": "e276d84ae4e1524518ce134a09401c70f44f68467aa474f1adb9b6f65b7853fc",
+    "contract.md": "3bb87f35b8fbfd78ae387f5865afb1383f1d12e07999cf7dd1e64b963d46f45d"
+  },
+  "sdlc-agent-assignment": {
+    "SKILL.md": "d92659d549eb60456407e1c09eef6bc5e1e7e086a3e05b317a46839259f445a9",
+    "references.md": "e0f67cf102481777d6fa2b7858fcc85d35b8944dc163f4f915f9055812a00466",
+    "context-map.json": "acd40546c8ff1cb9bf5129bffa23d549fb39a4441f9a8d116d6d13d891bccf68",
+    "contract.yaml": "4dcf32d14c58b6e58afa719ce7fbfb93f4f23dec840bbbb2a96f90baac635d78",
+    "contract.md": "3e10e2f5bea9f9722fc7b863074af5bbb6e56b287f36b0fe3d3feb96d19d8594"
+  },
+  "sdlc-api-design": {
+    "SKILL.md": "d603c112e8da7828c64e1862bf4e1733dab4fa075a6677fe6387b8e941fc6a40",
+    "references.md": "493c85c686bd743aa9e9a7139076038f6f06d8be15c4191beaf23dacdddda1de",
+    "context-map.json": "87b7b4585eec6aa63f1d30a6b8cdd29ec844b992423e48cef6959e1de900259f",
+    "contract.yaml": "e7fa9375c3a391f7a18031f375cc9f4666acbe94c11956fbafcd3d6e89fe02ae",
+    "contract.md": "c55a141bc8c03c607351071445875e7b8302fb6be3be7c8c1aeb159ae50cacd8"
+  },
+  "sdlc-architecture": {
+    "SKILL.md": "1eed814b56df9f2741ade175b6a1fedead51ff7280d70e9e1a500bfc20d02f6b",
+    "references.md": "9a0a5119471c575ef2ec43666a1540897da7d0f5bea33cf8400fa8b72eb8a8cf",
+    "context-map.json": "8f0f216ef9d46528b9203d296c7470e0bc940ffb8aa6877a64245391edcf1888",
+    "contract.yaml": "0acc5975aa7ea16edf20809bdc539094c52f6edd992138a30399f59f8e8b4f67",
+    "contract.md": "439b95ea0eb3f323911f8c1554f11e3c38c830071c80a293ede00e0585858f91"
+  },
+  "sdlc-architecture-decision": {
+    "SKILL.md": "627368deefbd70d0c3d68e4e218c332021c35ecb9e505b6bfa4aa52e24f096f6",
+    "references.md": "07f4a64f8f29f61cea196352628165fdca67a1988f3829dd45f169af721e6af4",
+    "context-map.json": "31481035b5462e72d2f23a47885787f7abebcfff459bd348cb39bdafadbe644b",
+    "contract.yaml": "faf744f100c85a7c111bd2e2328bf2c97e6e08c27f8964f02f0e1f5f11389587",
+    "contract.md": "ae3e56e3e0adea8399cc03846465bf3a04562f2a64d4f96abbf0864818f7bdb5"
+  },
+  "sdlc-backlog-management": {
+    "SKILL.md": "6632d3b87c0cd400c87ac6ee625b34b856006e0d6d4f6a05e2b17525da15f211",
+    "references.md": "7eb0ce3c1320773b24b3b739d998a19f7923970f259538b0eaf1fcaccae85785",
+    "context-map.json": "285f9cd861f4ef44a6c5fa128c6c3cc59e0b296d2ea4e81add6499c910ef06f1",
+    "contract.yaml": "222cc1ab88ca772eb1b202e5c1c42398ee64386c92089d012cbf02ea819c57a3",
+    "contract.md": "cf0a989e5cdf7c664775e63e1f626a8e07d95552eef08c1d329238714c5c31b8"
+  },
+  "sdlc-business-rules": {
+    "SKILL.md": "d2a51961b72d30171f50b03b02c8ec86f8cd18c445d2b415d90f2252baa609cd",
+    "references.md": "e81c9d2979060b1093f1c7a7718ca5da251191a754dba20dc0d7db6d72286d39",
+    "context-map.json": "b7502c299153dfa30860bf8a7e8a19d0205eca64fe090b431df6092590373385",
+    "contract.yaml": "552896023ee766520d64ba7020314341de700af708b23a5ec7721e835dbfbcba",
+    "contract.md": "f3347b6ea252f13c40008cbe4ea5855a0c36f5c9cfefcadacf8a1ab7fd4dcb1f"
+  },
+  "sdlc-change-approval": {
+    "SKILL.md": "bf6664cb292c12153144cbaa3ae36a0ef1fda7b20b7931a9bbdd8fdcdb6d2a34",
+    "references.md": "d3c6cfcbfe086cea2da7d38f6547212d991576b0874b931b22c9e2f7852d7875",
+    "context-map.json": "1499b33e4e7199c802f4ca4b8ee72edb2cc30694717c2c2a5b81004bbeb8c025",
+    "contract.yaml": "2c75def9a204de1122da19d6a016970372bd974a6da4bec5996d46754b519d3a",
+    "contract.md": "ddfe1c06da9593cff134724c3d59551f01056d230d6048f7f085ff3f4da311e1"
+  },
+  "sdlc-change-classification": {
+    "SKILL.md": "450fe3f49bdf6ec0bf003b263963295ff612bafa07a47b01acf73d98c0c4b647",
+    "references.md": "064c41429714abf2c6910f3fdd85c259fa16c7a2aa1870e76addd76725f3c14d",
+    "context-map.json": "15b174537bf0e9ef56e0b27412db3dd4888ff838155e6b851af9831965b18a5c",
+    "contract.yaml": "e38cb7c8dc1aa2d4519b968e640912aa7b4a20097b0e93994a9ff8c00da53187",
+    "contract.md": "d88dbb02531cc7aa4f4c00c9559677361ed235969f398dcee34198370f9dcb1f"
+  },
+  "sdlc-change-closure": {
+    "SKILL.md": "0f9ed7954605e9cc9402d9e3ed85ed5bd9b90c083bc11e8625b5ea8e7a81874d",
+    "references.md": "ca101042acf57c40ba073e5dcda158a09ffa1774d0e68ada838a7fd8af4daace",
+    "context-map.json": "23d1c075114b7f6cf6b387bb11cda083cf2e77df119b2d9269cad3f0fc7225f9",
+    "contract.yaml": "d87d3fc932967b64c39b13f8f9994fd0da04aaa646ffe2724bebff1baf6fe5d4",
+    "contract.md": "9eda2e369ebf4fcdbc224a690cd6587bccdb8cdd401529f255ba6c5472efc97d"
+  },
+  "sdlc-change-impact-analysis": {
+    "SKILL.md": "11b15e61d473908cfcd8c7f61b4345a3ad7fae04df8c8de6d7311e275626fad9",
+    "references.md": "703fcc638207205acd3312e27d6be00339d137b29716a70f097b806cc39d435b",
+    "context-map.json": "c940fbe158e0364eb54182cf0b2654c85033eb3c2d58174a100e298466dd2369",
+    "contract.yaml": "a66c73e73ebb8df21e6b58e276a27e6dbf4d3b4a90173777a4b9629e8f07a526",
+    "contract.md": "3b67c3cb61bf6e83dad8acc3cfd42c202a0c73b0b7114a44db972184ecec494a"
+  },
+  "sdlc-change-orchestration": {
+    "SKILL.md": "69d926c28681ab7e28cefb393a35bbf2e801baa8928770cf1d1ad1261a4edb13",
+    "references.md": "1e6611889bf0976844189ab8690b9f93cc317ee7e6b2d14e2da8477a4ccdf805",
+    "context-map.json": "29db3fcc327bb4d5c64ad74819a9dd5d1582a5c71f17728a48e2669d0e94a2d2",
+    "contract.yaml": "70cfd40cf0acc710badc8c83e23a7bd41f1b9ba6f5f89cad3df7cdb24ccfadb8",
+    "contract.md": "f4c01699a9f8b239905ed60b8db52aec538ff5cb1d49f6a8d9f9413f8bdf8991"
+  },
+  "sdlc-change-request": {
+    "SKILL.md": "e78dac7c6f5303059eb51d5580e2bbcdf3c5ae8d4bced961251df1253df012b9",
+    "references.md": "22160dc131ba974d0b9bae133530c73533c9f880194ad235adb737f395f7680f",
+    "context-map.json": "779acd1cd09b3f4e3e782e8eacf33a742f9d8273ba92e3a2e504be033dece839",
+    "contract.yaml": "fd6d29249573d7694ca0aabd1ecd0df7e157851ea68d82c5063af6d2adf6148e",
+    "contract.md": "177cd57e509c6784957f9af27efecce2a9f9678332c984a48be3ad0ce8cb2460"
+  },
+  "sdlc-change-tracking": {
+    "SKILL.md": "09ae86811f160492b2f217bd9a6addd2c91c71de4b2cb59a43d84d226f23beec",
+    "references.md": "b55841a2bcf40cd37c346086e0ed948dc297a61b2cbd7372690f54ba66b17e48",
+    "context-map.json": "0b90ff5e9ae67bcefaf9c5c01381c15ded7845a2a20db91ac2f9a0ab7ce63f0e",
+    "contract.yaml": "90957738e157e0b0096c8aaa349b5430c1a4fd3bd2024555d277e9b896db50ca",
+    "contract.md": "9acb20a91006d7b90fd44a6430bd93638a86b3723fd21132b68458844c6b06f6"
+  },
+  "sdlc-change-verification": {
+    "SKILL.md": "9a4bbd8b75c07548cafd943f38fb964fea3ba8af24bc36b105853bfcb52fedd3",
+    "references.md": "7664df571557c9ff4495cbb6ea591c2745853c126cc55d0e82d08185a9341b29",
+    "context-map.json": "e893419e540ed6816d19d15948c843ce1629f98f6fe618c3431c44d3c317b0ee",
+    "contract.yaml": "168794684b47741272434b0ee876c54042390f55c002c0046c177f256b29a4df",
+    "contract.md": "aab56570ea4281efae3535d76788d8c8151430fc10c0c45fcd153bf78e61849e"
+  },
+  "sdlc-checkpoint-planning": {
+    "SKILL.md": "b57479278bf02ff154a4c7a850f197b67f4719c1c7d5a3eb51c0bc946ec6f843",
+    "references.md": "5842accd29ac9e8ec81267c4db397112dc62785e783319288355d118c30467f9",
+    "context-map.json": "668715549385332e458ee4f6375210e5cbf2c123a826d8f127be1b129ecd3c0a",
+    "contract.yaml": "471ff8b52a22d3d30b2dfcfc134a351451cfda31f0117ea0095b085493812443",
+    "contract.md": "df835d7baa13fbbe44bfd43bd1ceabd95eb27053affcdf3a49476e3fad3c946b"
+  },
+  "sdlc-clarification": {
+    "SKILL.md": "2f39be151097bd451afdeba634bf3912529f19dfd4737245f1de4c6ff4b1b281",
+    "references.md": "6f5d597a3fc56127b8a25735759a6dfaab4d1bf3efdc1000f26a3032d6dcce26",
+    "context-map.json": "157c0910c87232563e1ae298a14baf6fc07b9880221d60873026f28c430e69e5",
+    "contract.yaml": "b2064d1db35a6717255e2798b18d7d78dc6f83b7d1ea6b29ed37e6c1fa67836f",
+    "contract.md": "e87578b1d50761a46836f326204b3cd5b242b6a3e9df16d5183de32e71da874c"
+  },
+  "sdlc-code-review": {
+    "SKILL.md": "64fa40ab7cbe0177677ef0606de854035143dd19e7cfaaf0497a710057db2a93",
+    "references.md": "7daf816b8f620646f265cf38269a919261cddc6ebeb6cf0b3416add08676e9f2",
+    "context-map.json": "e0bdbcbc3582118570d7b0a22bdd44abf81739ad2d5145f4e5fbcb6a0019b81d",
+    "contract.yaml": "cb7db261001acbf434aec40541ab7270efc59d59d9202600ac0b05674f51bb32",
+    "contract.md": "d1033b1c31073ded77598d06fc1c1c883167e79a38c519a02717ddaab22482c1"
+  },
+  "sdlc-codebase-analysis": {
+    "SKILL.md": "c1ac867c3e365f05acd5f1a9b74edab572984a878417c72a16a409288018066b",
+    "references.md": "cf983cd0e481b150921d8370bd7a4faea2bc592831055d288e40bef01d0a15e9",
+    "context-map.json": "4d78318fe091f471ce211cbc370bdda0ff974e82f4b3271994600cb6fd434bcc",
+    "contract.yaml": "5bf9c7477fa38413f04a6d977cdde6975caeb0f6766be4e8768663abdad6d9bc",
+    "contract.md": "680c479516cd03359d598ae74a72cc94a00ce9b3b6863db1a7ee79975508dbea"
+  },
+  "sdlc-coding": {
+    "SKILL.md": "50461deab2d9830d806d8028753758ffefce68e83bc1aa78fa7b3d1a6f61c371",
+    "references.md": "1b5964d71970fa7988e00e1170c333261b058bcb3f909e4927b331ffee739178",
+    "context-map.json": "791a168638c912c2fa33c4f789d2ba88d0dcac2fc36180cd7f47e90eb49b64b0",
+    "contract.yaml": "18bc01c8548e8ced7f3cf5ecd4449443d968d3c6b4193e5c3ad18e02c5249d3c",
+    "contract.md": "f13e57323e23c72e09d7204a8ece1e615b0db2e9d78d919ea858482f71e73ce0"
+  },
+  "sdlc-component-design": {
+    "SKILL.md": "82d9482fad5c153824e50601ad09a00f1fdebc01d7a275aa8381d5e1fc58dc8d",
+    "references.md": "18af7474c0cbf22f4670f2d256e3eed0168787fad86f109026e721d102d65fd7",
+    "context-map.json": "143695c1c6cf64660cfe8a99ddbb840e3d598702c3b44c0980119291c428de7b",
+    "contract.yaml": "b5958fd038ac0cdeb20b562e0236462bf0b58c49058e6c0d71654422ce57511f",
+    "contract.md": "5c4fb24f564dbadb250e8508c7f29636ed0618209f05ab043256c26beb9342d8"
+  },
+  "sdlc-configuration-management": {
+    "SKILL.md": "cfa3ac5697d8b7ede15c6a66df3d55b9cb36f052bb13dc06c9a0e110e5d65c79",
+    "references.md": "0ef3894a1dfa06099626d2d156764cca6bdb1b0c95e0e682d3157fb431c2a9f5",
+    "context-map.json": "c54f84fd83b974d9f5122fe085a6e16d1b4af6c32d825217d5c36ab1d6f42780",
+    "contract.yaml": "2e6843d6a23340fe859dc9772c38de38d80527f36cc85eaee8702a587f838dc1",
+    "contract.md": "5a0b9c7e41914008c50f00b8fb60c6dffc3df32e2c1ff4892bc27a0aa6a3b78e"
+  },
+  "sdlc-context-planning": {
+    "SKILL.md": "68f56f5aec417a5c7c778985d871ed569c0f4ecc0290dc2ae2f9adc36caf8087",
+    "references.md": "904e3943ca7c56c0f5904fe3abcf18aef3033ca087233382a131c2db4767dedb",
+    "context-map.json": "e384016c6be0c886c618fa1b22681af24229e6534433dca04a8c1d91fed8a507",
+    "contract.yaml": "e32c9690410313f9437e4322ef66b62e8b01152897ff11e91feb0462960d3cb6",
+    "contract.md": "f2614318f1e6c3ccc7a34757b39f7149b1275604b195386d62a1ace0aa4f81bf"
+  },
+  "sdlc-data-design": {
+    "SKILL.md": "14a797c9e16e4316121960bb1ef5c95dc7330e08c80ede6d3ce1b899d689c94c",
+    "references.md": "2153807c69716acf8fd71fffff0ad5d3a01796ae38c2b4ab27217b1a6f28156e",
+    "context-map.json": "adbb8271d6958f03f9a6f7cca5fbafab4f580dfab55d37a107a4eafbb88bf145",
+    "contract.yaml": "13f999d728f453b39908d868d11f11db131767f291adaf25251179f91d8d3714",
+    "contract.md": "60b381c147103c7705f88c49f0608cb85ea50837240d76dc557b8991b8c269ae"
+  },
+  "sdlc-debugging": {
+    "SKILL.md": "29b7e132ce71278057ab19803cf4bdd91a6b6a31a27d07964201b88350263d83",
+    "references.md": "b5314abdab770b21605fdf24d6d2a858d88c40708d9dcaf436ccf7e91596f848",
+    "context-map.json": "0860e2c92af2cfea205c9b0a77d5ee307309de9a05f9ebf97fe1ea3168f3cb4f",
+    "contract.yaml": "adef1f66debe3b820f3cf40725ac3db452c3b4adb70ea43a64e092cbb01a4888",
+    "contract.md": "cf2e7948f32899d19463e22e95d1aae20627c7a88438c86d41c9cc12dcd8c22c"
+  },
+  "sdlc-defect-resolution": {
+    "SKILL.md": "3627ccd911d94e16c6a40d5a17feaa9c638097ac3a8751510262c6bdec7558e3",
+    "references.md": "0501da8b8214ee47446b59e451ea8a41d832ab7a25d13ad6f183860b8e94b8ac",
+    "context-map.json": "80c836a540f6855df5aa1a2725f4d1018cb9c224d50f7c00657509d2804be583",
+    "contract.yaml": "6f4fd0f0af6abf03508423a0705abfee859152ad30b7821e87a2b1cd91fd2c86",
+    "contract.md": "a0bf318d52c0516678589728db5932e63dba929b53b03035f43c29a86b5a03a4"
+  },
+  "sdlc-definition": {
+    "SKILL.md": "320944b66508b66b081028a6ce1c92c8bea8d7919f00180845ea635903569f51",
+    "references.md": "336a4f0235f41dcd400875bac6d00f9a1afa7a685d0e8123af2c49fb9a4db1d7",
+    "context-map.json": "953fbd542875cbe7b1f8decc9deeb1c58188f2d9957a32ee725490c9c1df77ef",
+    "contract.yaml": "b6c2f7ec40c9db0a5b0a7273f606a6d7d077ad6cc1ac1e25d83042323a3dd9d7",
+    "contract.md": "14670eaaa40677c1f7a328c8f4303b654e940960c42e63c61c68e52b6fcfa9e9"
+  },
+  "sdlc-dependency-lifecycle": {
+    "SKILL.md": "0522bd4516235e2bd39d1d23372bc43cdaa01cafbd4a9df9665f4dfaa7ba9836",
+    "references.md": "19c6ed485e5797ce19d9c3d5dddc826533970f857c4de922a40cb47cb60341c6",
+    "context-map.json": "8343d4f0fd881d003f56eef700972b087d8154af5dbda325ade2e475f95ae404",
+    "contract.yaml": "dc5b53516167796aa6986500efd98c0cafefb0d623f391cf12efbad46210fbec",
+    "contract.md": "f8701daa0406dcd98b483b2d9a8d1c22b98a5157736859025fb28241045640c5"
+  },
+  "sdlc-dependency-planning": {
+    "SKILL.md": "8217d3fc14856256bdea1f489ab7c9e4da6b10522e4d83da4008f7719b5cf235",
+    "references.md": "e94ad3fd2f1141814eefd26afb2187de0dad40ba3286822f756bc75a49cf6d97",
+    "context-map.json": "5a4faddb3134c5cd0d332a53629f57fdfe3529a29ad3bc7fa0ae792cd68f2716",
+    "contract.yaml": "ab989bb1f110dd74c5dac23b26ece0648c69b26f381982e2a76e1f66069b4dca",
+    "contract.md": "44cb25dca61bbf7fd6f0ac2a30ff1839aea83085effed4b15e27b2841f9eb0ba"
+  },
+  "sdlc-deployment": {
+    "SKILL.md": "329a9495fece6932d2ece3cc0435a4d6f2f7613f855e42b05ae9a9b751634834",
+    "references.md": "44dbb60cb7c45ab87ac7671f0583c7eb7c19928fdf8a2ddd9bb0c697eb04e694",
+    "context-map.json": "62eef0615fa26b143ee63b785f2748af651fe7fcf291ea6afe23124e7bc42888",
+    "contract.yaml": "ea532faba83295da378eb7c88efb787cb3f748bc28ab942b9311e421cdbfa322",
+    "contract.md": "15d5f009aaff1996a45339d493f0b9096e6aa827d7373c2d8e8a353e04d7d7f3"
+  },
+  "sdlc-deployment-rehearsal": {
+    "SKILL.md": "ffb2171061e9dd606cf00830521984430ec22095469af5a8e4f40ccbb271a729",
+    "references.md": "f8476280071c906384ed07fa0b37514023ec99ffaa3a2c47bfde5c8055125983",
+    "context-map.json": "2d4cc8961c5066a8d60b88483e26473f9b02e1aad0441890dbb6ae2412658edd",
+    "contract.yaml": "a0e5f507b5528612c99a20486a4c240d78dce701fcbab0d7518118982b2cf470",
+    "contract.md": "779a8adf0ac25565ffe077919a5d42bba7c3f9fc8da77d6ea4e644c6ff900539"
+  },
+  "sdlc-deployment-verification": {
+    "SKILL.md": "8881b898213c3ef2ec59125c8dc4a4f7a8962797c887d3b78d76e10de9f188cf",
+    "references.md": "ca2ef3fa1e099f221c4c6f055747b6e76f29fe253f17bb7682ace8e31c2743be",
+    "context-map.json": "b966b4f692af761ac22aeba8740b1d6a6e0722bb7e78f83bbb9855c6e9e438db",
+    "contract.yaml": "ab9569730c6cb7f21cd03847140179ad470c77c676b2ddfe479acefc2bf4f848",
+    "contract.md": "c77b0e5e8b1a6d6363779e5efd09bd372ca72ce2c9d1c175e412798bcaa7abe7"
+  },
+  "sdlc-deprecation": {
+    "SKILL.md": "d5eeb871142ba30649e137d1fe1feefe25c349ef1ba75c025e2286b0fbcba7f7",
+    "references.md": "eb19711c320dc4a9de78d4a0df9e85e541c92d8a9ef2f2ca8f7de2f7da7d6d4b",
+    "context-map.json": "0838ff65aab135015eb32ba4597966e208a0002ca43478c5585f8b5650541c89",
+    "contract.yaml": "95411f80e83f7f1798d75463c3c705ca504b1a27ce198a3ce2746e08bc72275c",
+    "contract.md": "25c098c40595b2ca00aaa859b1ce1a63f00fcb9581e2c8641a4a20a793492ac0"
+  },
+  "sdlc-design": {
+    "SKILL.md": "d13de13b480d4958b3cd6249f698d783666897c35895a4892ae1bceccbf31d72",
+    "references.md": "0b2f80a15c8c4c42874d402decaa75c1e16a49207eeadcb3f37c4a7c5e6b1580",
+    "context-map.json": "acaf37857d8aa94ab034cbd0740d7e04d7dcda671c15b86b2080eac5b57d2ab1",
+    "contract.yaml": "d3bc694d17c1e127dca45219b0e3f7f85ba51acd9178771ea38bbef998c6ee46",
+    "contract.md": "f820526847319f2d6099ead4ff0a4e6807fac78ded51b51568fab43d1fb34253"
+  },
+  "sdlc-design-approval": {
+    "SKILL.md": "99e40f5684121cd884a11134d835f1276d99c35e62e9f78125adb360e7f06f1d",
+    "references.md": "479e9033bc7ab172cf8a93283190d4cfaead8e117bc3862568947035fd4e7faa",
+    "context-map.json": "b551a1fcb40a0e1b04b7ee15e8777ed38b4e5155587e7b58602185e9da2dfb62",
+    "contract.yaml": "08a3751d4f7a9518c13ecbcd3f5a29a0346ef8e3da1ef917d62c9254e9fb5f0c",
+    "contract.md": "7c1778eec034f54f7be119df358f6ced432797ef1c789d62b8c0eb4e01f5de6e"
+  },
+  "sdlc-design-review": {
+    "SKILL.md": "ecce9fc1438ccb79e1210fd5eb6b6fa8af2c6d5426f0bb9fc736d95ffdc70383",
+    "references.md": "b721f69448e4bf28ee7aaa08f9caca198f7b1371206182908d919771c70d6140",
+    "context-map.json": "91e5c1f46dc2b2d5322538c0d1fbeef441fee401cdd62a4f4588626baeeec2ed",
+    "contract.yaml": "ac184c056f0f4cc919b25f22238a357f0a2caae7a17b13a55e36677cb0fa86f2",
+    "contract.md": "67b8e07f7c38cf0ab20e26dda6db6bfa78b76bf0d0d620a7392d7f08e85585e5"
+  },
+  "sdlc-discovery": {
+    "SKILL.md": "3ddf36256908902aac6a58cb49c111b1c579573de7c926a9ed669b3ff13ed5c9",
+    "references.md": "ce6ad3d14c8e12b4e8f5a76d38f42c7515e81522f2fbbb7782d71e27d6b22e6c",
+    "context-map.json": "e98f71071bafdd1a2e1eacd39f2929fdb6ad73f9121aba5f9f2746dc5139d40e",
+    "contract.yaml": "6845251d3adfbe5cc2f192f4c7b83944fe15a17f82ba3d725d3dabfe8f23df9e",
+    "contract.md": "394d277669d13e271f57eb02972c832c9ac4d32b4784045643ce666ec650d4b4"
+  },
+  "sdlc-domain-modeling": {
+    "SKILL.md": "e03376e855a21b80b7eaeaa09a98ec5749b034fc51f1909551610249f9139d05",
+    "references.md": "6f7d4a4eaf076fc58bd946e7b241579713070ad8c368c78ba70ac9500d282df8",
+    "context-map.json": "f582381c83179cfc08631206639392a0f17bcb26df37f537fb69b57ab97defc5",
+    "contract.yaml": "58e08b56ac30da7e724111d50c29057b045380ff040bd4571cf4db4077ddd79a",
+    "contract.md": "1a712c77781d2abcb9fe6ca91385cf1eeeb15db9987bd5f257720f1fe220959a"
+  },
+  "sdlc-environment-management": {
+    "SKILL.md": "aab63a8c1ee8e2675a2a009467ab9630c064f62ee3ff4a6a34285e9e074000df",
+    "references.md": "1951fd625520579a37f69e076bd723bc8209c5f2e4046250e59ca9857b42f2a3",
+    "context-map.json": "23cab78a7dbbb2c61d68b26fe56ea9d0ac4655d86490d3c12057813ff5becd99",
+    "contract.yaml": "7ac77754bdb6304f51cbf411b82fd55015aa7f6ec2fa7c0f5c951ca5f7a4e58c",
+    "contract.md": "cef6d8b13085a03a3b8f132afd6ed049ec2a077a3294f1b05502a53767358f44"
+  },
+  "sdlc-environment-readiness": {
+    "SKILL.md": "13e02e24442cb68564f05f1a2d5a8f17a3f914467c2560fe8001e6d4e05bcd86",
+    "references.md": "b5b34a1f3fd6402570ce9f6bd35543d7361e30e26a1dba2e1743ef5cc3c0ee05",
+    "context-map.json": "1bd53a62d46a1e3fd5ab0b122574c33dadf8092f2e3924cdaf44be5fbad462a6",
+    "contract.yaml": "53f60945a6a3eddaec8ab7592b0472e64b0070e27b03e373c9d9e78aab04487d",
+    "contract.md": "4c7311190786dd94fae9bae1816d913e2f6c0d2c3d053c0549bbd6bc4b6e7685"
+  },
+  "sdlc-estimation": {
+    "SKILL.md": "20b678dcb45d1eed2d4392ca0180cf5acd8f66a88d8ad99498d9b6e8a158b5bf",
+    "references.md": "c0db315b8aaa36f90dc1091e8834550c2d2e96ef604e194d3c7329728f40129d",
+    "context-map.json": "11572899a7aa3988bcf6f0fe1a8b5839c748579bdc24c03fb7d135f94e34d768",
+    "contract.yaml": "99d22a3b8c6869abc3737cb7d262859d53b5cc3f59d7fdb310b1750005e6be32",
+    "contract.md": "12dff97fd109b111bcb3bf71a0f8175246cebeb8bf77f21806540cfa09f4ee62"
+  },
+  "sdlc-execution-planning": {
+    "SKILL.md": "b68fbb58994cbe43f4e37282dab27f82f3812b76ebc8cfe01f8f074c7ad496c9",
+    "references.md": "9575c4262361a02d97bca6c05c7e42c2e6b92903598af708172374e5eccd1427",
+    "context-map.json": "4b24d7ae7b4ede7809338e09ea657497fc0a5e2dd5060ea140e1d529551ab4ff",
+    "contract.yaml": "42b1178fbbaa7179a592829db50c97a797966fe66f6ef1478da2f68cd2f49b23",
+    "contract.md": "61e14f68b8c1a5302c5c5889d63b7fc583622c1cec038bceca09f999ce7ed8a8"
+  },
+  "sdlc-feasibility": {
+    "SKILL.md": "7798d5ff7a821bd9d1867e4023e783dedad8f0205f319a3af6b5dc4f30bc937b",
+    "references.md": "9e4ef7282674fe0d8f21ac13b316626a4e44c0ff8f4399c5cddfe7c36cd68d7e",
+    "context-map.json": "b633663108135097c229c1bb279372b3f009124cbf461e961c4f543279941743",
+    "contract.yaml": "a59659791969e927caf4e1d69f8660001773880e24e30a603c720d66cd474b25",
+    "contract.md": "f89b36a658355ee5e6c662fce878bb6239f1ac5365618665f9387ca77b9b3be3"
+  },
+  "sdlc-feedback-management": {
+    "SKILL.md": "3b9c6ca58aaf3bfaf588cf62c8e8b70157d7fe02a2900fd79bb2326e7423897c",
+    "references.md": "4827db33f9febd34b9037982b029bd4b755fa17c090044e195071f6886e4d0f6",
+    "context-map.json": "14df1556fef77187d307a790f681ef20bad317a59b12d92ddd56cf080a8178dd",
+    "contract.yaml": "8c969f7dd9d5e25aee3948946806269d791e87faea0e568bf8bbd0641b9cee32",
+    "contract.md": "7bd1057a136ee446ad5540c3445ba541d432fb15ea1d154ecbae1f8b6fb80250"
+  },
+  "sdlc-handoff": {
+    "SKILL.md": "c74ff7824a71f9135c7fcfaad554170befda06cbf6f9942566e719e223808942",
+    "references.md": "0cca9d376596db95f93e5fa41a32fd372a45f8822f9c580b60c5145c1c8e6656",
+    "context-map.json": "640e4f88629eacb1241600eea29539f8e285de6ce2dea46daebe8bf3caaf1570",
+    "contract.yaml": "93508b855e87b4c866f3bd0fdabe3a0bd23e96ada1c8edb9f061d15eed88127f",
+    "contract.md": "4e268d373ee3546855a53a684d7042441390bd3b2a141148ff36dc01673895c6"
+  },
+  "sdlc-hotfix-management": {
+    "SKILL.md": "7b7fe78e45d0192c3db36ccb6208eec1ca05db9be180e92119868a6fd3f23bda",
+    "references.md": "f4f681f0dab9ce6b6da2830b9faafcc7764fbe6e26dfeea245d927e297bf0c51",
+    "context-map.json": "5d70e52dc57f8323764257d67f433b77ee3fea82ade84b7b2f17c45051cbed90",
+    "contract.yaml": "22d491d86b907b8a16483e9ca2eeb1b496ab32045c71e7fd58d42ac7f6284478",
+    "contract.md": "1f7dbd8a0838b755c1e13e90506cc4a8d8835cbd3a1585b08fed0ee4cd66a92f"
+  },
+  "sdlc-implementation": {
+    "SKILL.md": "bb9acfc6bc14b6af020aff55dd575f8bb8ab9584d2c222ec14b40e22ff8afb69",
+    "references.md": "de73873efc48151c633fc1a1784ce77c1cd048dfb6e1bede17969787b52f5ac0",
+    "context-map.json": "e389b998964ed34de0c218457380d6e8f4bcb87889a9d508de5e83ec172a90c2",
+    "contract.yaml": "0d16e7ba5431a02bc2c914b664dead1e88f83383ac5e940c99b3b86bdf1369ab",
+    "contract.md": "4d170a80f6867badc70c14433668e9b81674c5425516760dd2145c4cbe008f09"
+  },
+  "sdlc-implementation-approval": {
+    "SKILL.md": "f28ddf01929cfe47c51f426c920c028180316d917e753ccb1bab5fb4c0566c7c",
+    "references.md": "168c0d5805b5316d7ddbd11eaec8ef13ba1d91d69f765a9c0301285cb807a91c",
+    "context-map.json": "5487c4c670248736d70ae6c7e2e06e8fd5169658fd5d42e5ba77c6619c63c88d",
+    "contract.yaml": "1b6308b34b74e582b99d92a37d4c853ea3e1ffdbf0941ac890d6be4439fe75e3",
+    "contract.md": "e6136b8822e086eb426fab14c4eba839c999bf61524dadc9c4d04f784c7b90ac"
+  },
+  "sdlc-implementation-documentation": {
+    "SKILL.md": "f4bb8b41c728cd64ec6ab8f10abe13864e62d38553a8baa8b83209074764bba1",
+    "references.md": "90e70d9650fa4bb8454a6871c9c471fbd4cd6deebf0002b9293d1ff5199ae38c",
+    "context-map.json": "7c50959f2d97c07d9bd48dff3270c7d56779587aa86ebb7984b6470d1a24cea5",
+    "contract.yaml": "7df7e8b8b0b03af00527a38fac18cfcaa6f50368b548c2af077e3acdadbedbb3",
+    "contract.md": "85d21ff17af21fe9c8803cf48466ae5e05746e2b2f1f885916a035468a52042e"
+  },
+  "sdlc-inception": {
+    "SKILL.md": "6ba0f9422c8d0a5945f3026b32a7bfea61306a44c09cc005654bdeb29ad39a02",
+    "references.md": "bf74dac31469cff8292a20845b43abdadab993914296a2a78260eff292c08eda",
+    "context-map.json": "f0bf06936a5c5dd99609a315c7cf80fac9580f398b91f4082c4a71f635f0528e",
+    "contract.yaml": "57a602f92643df706f8c8a0e9a286176db49bd66c43dbc299796edb1c7ed6f16",
+    "contract.md": "bcac340cd814316738856c0a06276eb4275dd3c62db63e209f1faff420887e7f"
+  },
+  "sdlc-incident-management": {
+    "SKILL.md": "dfad61258f3ac91680e1e4ec2045d540b1b6962ee64e4255c2812549fbba6ce8",
+    "references.md": "f2ea56938c633734680e451dd68b27a09d09918a77e4f1441701d7d0f42e94e5",
+    "context-map.json": "1a2181b910b6aa9849111530edb5e4e9c0c38fdd05552c579c2b326a5671b779",
+    "contract.yaml": "bba89dcaffcb67eef5dd37f8eaae0af76680d6ed064599edb7fad54f0817f94d",
+    "contract.md": "8401b30da97f00a504b19205e90d7c94e31db86caacf0e6564118588dd74e545"
+  },
+  "sdlc-infrastructure-design": {
+    "SKILL.md": "c41ffbdd9c274f76bc8428ed4c5c185dc72f0b3eb6d63e73ed6271737c5cf5e2",
+    "references.md": "71b97515dbe98a660b6e4f46a54c638e5bce5f7d88557cc96076bb18d6747710",
+    "context-map.json": "cc7d03d6a2c93ec87c449cc3733861e8403aa160ba0f8faec5c916322a4308dc",
+    "contract.yaml": "fd21e916619e1e83ee85812ec684234eafa4901fefb6d53a0cb19765c743d063",
+    "contract.md": "9ea4cf0f528c5cef0af95b85aa6a5a9ceaf5dac398142b737c7e642179ff4451"
+  },
+  "sdlc-integration": {
+    "SKILL.md": "4211121c18d4649ae7b61885c6fe2da8b9472666b13db118d0c7d0d02bf55204",
+    "references.md": "ac41e9263ae86573799a914d38242b8469646216b0f789adb95b42fc16467fba",
+    "context-map.json": "7cd7ab8adf3b71e4a1ff73661acdb60fca4321885cd4168e6934b0e80415a27d",
+    "contract.yaml": "b2b9caf3265829b9c80468d1d71fa416ed617758c79cfc7a54733e56af4fc54d",
+    "contract.md": "fa9b35d445b2b9cc271f7d1d4e52a48ecfd6cb26ac5df524fa6788604c6122e0"
+  },
+  "sdlc-integration-design": {
+    "SKILL.md": "8a7aefc21d9727a47a8c80acee3d3a5f6c57d72d47e2687595170d4bb1261f05",
+    "references.md": "01a62b0dc7c61e48a1bdf58ec56537eabd126615d15e223ab25ba71b91ceb0c0",
+    "context-map.json": "5f5046a28ee0de5df3b17c6520a0e2bc806c9dab8a2ad4d711b487c556513202",
+    "contract.yaml": "9774d447a983a80a5db7f40cfc22d59fdb1823c6d80df87f27944edee838c533",
+    "contract.md": "006b133907590d639b6fa4e000b29a7ce54b45bc6bf37da0a8611b94b5910679"
+  },
+  "sdlc-issue-triage": {
+    "SKILL.md": "8f9f1de2f921348c9e685f559f863cacc4a141af02b9dec1f20c210be99b3517",
+    "references.md": "9483a04a01d584a4deb32df3225af45621bf36b4dbe271795c8d34118681af68",
+    "context-map.json": "f953a55db9c50950c3897becb597cb9e541e424ccc6e26b2e09653abe3b44a9a",
+    "contract.yaml": "249e77976ef71ccad4aa9c0e0e562140bc85268216efde66ae2dc5a4d8252cf4",
+    "contract.md": "ab53cedd9fd55adaf56016ff13858c4596da66241ba9f3a8ae5c5f925fe35af3"
+  },
+  "sdlc-knowledge-management": {
+    "SKILL.md": "60b851bdc86ca3a467aaa3c9f749f5dfeb3a44c48946e48c2f553d5b3ccce5c0",
+    "references.md": "740878719db9b30410d8de7ae747e12f11c7afd1d415b6935042c9eb643a937b",
+    "context-map.json": "c2b85370dc4ca5c7b4e96c39d250306eb717d1a3ffd945833575c93a30198c21",
+    "contract.yaml": "5fd9f8f2e6d094fa1b6155295ce67e0048b383600ce920076263c6c23b4a627b",
+    "contract.md": "46ed71abf9810583a7683c5071f8a7f37f87fc8aca26190e9ea3a459ebb9e71f"
+  },
+  "sdlc-logic-design": {
+    "SKILL.md": "9fbbd5f28beec8e7af8559f243a5a49761c2e893502ddbeac86f3725bb0061ac",
+    "references.md": "4b0494f11ff842659f0020b749010a2a2cc6961d2c5dbe366db9d3fef727ee22",
+    "context-map.json": "dd1f36cf97a0cd82db7adf89ba881f24c2abc7195989f2913548db1dbe2e982b",
+    "contract.yaml": "838147b22a0e24c8009bf458e4e8ead45386b89fd169b045d3d979be443954c7",
+    "contract.md": "06bc818cb2846560da6b0644173d5e6c4f1f730014ac0de25fff9720c5f05e1c"
+  },
+  "sdlc-maintenance": {
+    "SKILL.md": "9ac1163fe98f58bbbaeb94ee1d45a015770639ff0cc3a551172c6b8a88e3ba31",
+    "references.md": "2bc73b96c4e7880e9a637cd1f25e5fa4f5fe351f622c2860a2d978455b63e2f6",
+    "context-map.json": "33c6ffb4c9955a4f9c29476bf94b1786f827e9776ad755b7755fc29717590836",
+    "contract.yaml": "58c195a1d7f562cf14a9799dd6fc142432cdea9dc48fdfe34bf537059707df6f",
+    "contract.md": "507f57c594c11e8e6a6f319daf178a1e35e3370561ef34ca9bcca6745ee2bad4"
+  },
+  "sdlc-maintenance-analysis": {
+    "SKILL.md": "9832542664604fb4a3968926cce4530462de509e6612ad3635999fdfed690412",
+    "references.md": "5c89b4c9f9cf895c7b71c62aa4ab80641b5755e2a73f84ba29e9a8b3e30616de",
+    "context-map.json": "4492e47df62b7d69a7d26fd3125dc7d733c76b444cc9480383ae0ed66a95f918",
+    "contract.yaml": "481a1ec49e11d5c5962d9047797e6936c375ee7c6f6ae43513781527fc06315c",
+    "contract.md": "f605932ae330235ab1587a65d6d2ad2c7794f9dd60dd967cb12130ebff6d5b1e"
+  },
+  "sdlc-maintenance-planning": {
+    "SKILL.md": "dd755b30fe51b21ddd6063a74d36f186513b1a5f18bd55990ba71834b35592d3",
+    "references.md": "f766cdd428889b2c9fbc66d71c8ab3637633901b1e022b310469492883586e6d",
+    "context-map.json": "9dc235358d459d719763e736649f3a5c68d0f10e818bdae3690d2324d3ba4a80",
+    "contract.yaml": "ef32dd4a10759049dab102bddecb2367227affa618e32f6a95574265bb8e43d2",
+    "contract.md": "ef3e6e5bc73eb2e07e4db91bc35e9bf4bb18605e35e60be487734ac582698671"
+  },
+  "sdlc-migration-management": {
+    "SKILL.md": "e8da3bd05630060eb6f5a0e760e2441d908b40f4ee9b47a5636540659aa59329",
+    "references.md": "ec5ad66b13c9e47e6a5c8d500a6ad6ad2468c87f5e660ed4e6d1ef7cadf4d775",
+    "context-map.json": "019a71ad1ce7f6eca6058185e73077c5375fb9b810591f19b5cc9f34c0834c42",
+    "contract.yaml": "2e0a84945dfd54e6a79f43258f151a4aebb19c14b56a1612786b56c335a82f93",
+    "contract.md": "ff51888dcad76ff8b4d7211464ea7fe96d7f832fa878241d13017f99f53b9978"
+  },
+  "sdlc-nfr": {
+    "SKILL.md": "67a97aeeadcbd12de285f6ab92c38e8caa1d19c6368d1c41bb2798b43480c6e7",
+    "references.md": "dd4002a9cf45a074cb9ae601570a9089694ee5a963a09721e544b77cba16bb9f",
+    "context-map.json": "2495e314abbba3fb868e79680a565bd19d88cd68da347a46e721ce869e9e340c",
+    "contract.yaml": "f3dc4ffb4bf41c73e91961881aff1a45cfff33008f3ef9ddd035906e263da743",
+    "contract.md": "9472d6b654edc1d02ec3ef7e9800ce749cb5812929913c9dab3805996a1dae9f"
+  },
+  "sdlc-observability": {
+    "SKILL.md": "637449cac571ce6aa36f82f825ae650253966e7817e0f50f06c28ada66fda009",
+    "references.md": "23b0e2248f7af7cdd1f8466f1af50591d49d91120c566012af3c36cb4eea46af",
+    "context-map.json": "0051e207da476b58acaa5583251e5e1e08885fc7e4af42e140f97137201b48ae",
+    "contract.yaml": "d658b5191bffa30ead6f511cf7fd4c6dc83ff0fc0cdf0f029a2b152a5454881a",
+    "contract.md": "d5bab32a9ea5c475b1f240a4202fc86736ed0612685ef6a5fac1d316b8efb75e"
+  },
+  "sdlc-operational-handoff": {
+    "SKILL.md": "5bf8a32224fc2c0ab78bb4423bab78c30fca63600685c8911e293780d9bb24c2",
+    "references.md": "7de996f8de8e38035061c8ae91878802c5178ecf13ab083bea84e2e014663d06",
+    "context-map.json": "53391a5b12a39836a6fe8e1bc1a6c222b9df012a04e8367ec1da0a45b90de553",
+    "contract.yaml": "45492c82c981bba01f933dc7102d5d259d6b81028397c5e151c50772955c15ad",
+    "contract.md": "915f98fc0ab779216ad837f118edfd7f701c35f3c89e147b3cd49fa96007a66d"
+  },
+  "sdlc-performance-optimization": {
+    "SKILL.md": "ee90d0653c09ef8a236b4fab20a79b29c07ef3d2f049fabca2c874e81ed82f8a",
+    "references.md": "ff262bfe21b0b34ca1612c568b9b3d96b8728c8c66c834ea030e1432124d5f70",
+    "context-map.json": "2993ccac6dafc2c23f65731b75b7468f1fc3a522b30c4dd91878cfbadf88a924",
+    "contract.yaml": "6757902eefbb51311abbb28c41cf599cfc5d858ed1378c249817a3d44af833a0",
+    "contract.md": "7a0dc641090272205a8d6a0bd4caa50a2ec61a67a7591b8899891a9a005a01ef"
+  },
+  "sdlc-pipeline-management": {
+    "SKILL.md": "7b7989f4565ea6a8869b7f4a5542905434ddb0baf3528a9d450d45096ff4b50e",
+    "references.md": "4333dbf8e7a90a41de180e0d34848152d2763bc8d79eb914a3306b3d841dd002",
+    "context-map.json": "524e8438b5b62b2c66bae45d174066ecdd9a791bea3377e2315acff1bea12ee4",
+    "contract.yaml": "53e7bd8fbe687a21e28193db3b17503a832d6f9870e9457884da096ba82d198a",
+    "contract.md": "68a56c5b727fdc6668216bb54a4ab793082be738e4fe4a52f25e3dcdf01dc803"
+  },
+  "sdlc-plan-approval": {
+    "SKILL.md": "56ff5e5cb2559157000a2cce63ceb35a09a92487ca482eed591a50b4712ce150",
+    "references.md": "49a3941545a43c83fe35168d574022515b20ea28b9c6e98c7a465ed936e8acab",
+    "context-map.json": "b52aeefdd6b2ea5ce21117658675cded0f6dc5252d36fb160ed5ebf350dd7563",
+    "contract.yaml": "68a0d247b9860644523de66df4b39c7aeeb42ac200feb8eed84ee478628ec270",
+    "contract.md": "60b0f56e70e88559847474aada40350918756d15f70cdd146f9acffd0d2d3148"
+  },
+  "sdlc-plan-review": {
+    "SKILL.md": "292640725379ef62334573059ffb2ff82da2d0df11c5972c2a75e7f7a51c9141",
+    "references.md": "96c31a49a1a563eb99b74dcd7d5477230ab483ad8c2cef6aa9cd976d84f1d774",
+    "context-map.json": "8e943c33d54b11fdf4ff910ebc3cf89a83e96d62097f832965243e8d3c018097",
+    "contract.yaml": "408334dba4f6041664c4fccda57f9be85f7f8e7072e4dc8c6c653a6ec9f1c519",
+    "contract.md": "c6bc30662d50017c1834ee21aa6a36dcb2bacd89a5dda27487c2edb2f8448691"
+  },
+  "sdlc-planning": {
+    "SKILL.md": "cf28be387e65bc051d36df01b2f052e4efa1df5c01a2470345f51d82d2e57aab",
+    "references.md": "99255b9fe867e3dc202995d9bb00e3df1fa8ec8a10d7e6ea911549bfd716132d",
+    "context-map.json": "5f8ae6800dab6e04e7e4c8f5c82f9f4e71ddf1137b36465a1d10e92be52391fa",
+    "contract.yaml": "cf96d3b5272a57375195aee7d0dede0e6e345bfef074febb004511e36074919e",
+    "contract.md": "374a4156aa8a6058af092e29cb3e523fdbb6ac34d9a38f578600c0036b280d7d"
+  },
+  "sdlc-planning-analysis": {
+    "SKILL.md": "dbc7f29df0931cf9d1841b1ca7ccc8cc565645e2f18e4b1b786657ef6f65f1bf",
+    "references.md": "d40eb4634a3190580fc07e1eacdb59932f9663ff99898f4679912cfa585a0521",
+    "context-map.json": "0250fc1fe0539b6e913ad3e84782417509f1ca37d98eff640211dbb30f0d552f",
+    "contract.yaml": "36e5dbcebe958c5e204124b2bd31d7870d8511cb9f3591cab60e0f134141ca08",
+    "contract.md": "e366bf85070cb0f77607a972506768d703f8d78c9cbcb17357e94cead5c13f43"
+  },
+  "sdlc-postmortem": {
+    "SKILL.md": "3bb6fc56505406c84e4d6fcdcd7dd7822862475290082c1ebafc22b1d155109c",
+    "references.md": "6a11b6ee152ac5356f6841efb2af1cc060084a26f9a947cd84d01695b9cf7a7e",
+    "context-map.json": "be4e591b810a57b491a016b25ebb2b78b2795b723a7eaed31366afe25471ce2a",
+    "contract.yaml": "7deb99a3432db70fd9c66cd9545384151ad4f890598092440a457a2961865e73",
+    "contract.md": "95506c28f14e0867a40947289954c2866ec6a5b61fafce8c155a77a26c874ce8"
+  },
+  "sdlc-preventive-maintenance": {
+    "SKILL.md": "add333f22956fda83bc8b7302bc3c05ad9e75500cb10cc55b04d76e778af5a9b",
+    "references.md": "8d5e857c16fa2387196cb37f5286620bcdf1510dddd75b62ffb880c92d19a9a6",
+    "context-map.json": "cb5e77af11b64033ea3f5135d85d82edea7357c25271701b5a2f3254589a5e5f",
+    "contract.yaml": "2394b4cde8552142ff9b4b6209a4698a0c81faff05976e03de2880ca3272b7ac",
+    "contract.md": "e4e9607e8c168c3c1f16c6afc71c12ae9af3fd2baf8ac822abcb7e747129df37"
+  },
+  "sdlc-prioritization": {
+    "SKILL.md": "7dedb50a3e51fd295565783287744bc156bcb11a5d6f719a0af21ed1e484ec9a",
+    "references.md": "cd7505fffa14a82ef0cb062ade54daa3844838479faa576fd29276309161dfea",
+    "context-map.json": "eaacb5c4d0bc6adc1bb5a9aecf76f366a45dccfa316e503ab119067a50dccdea",
+    "contract.yaml": "82b7822388bc9467ef6bf5e631774b94c8ab16444f638b4b0cb9b757f601de92",
+    "contract.md": "d4098b1d1622101d2b3113fa43ecb8434d0c165217ee80bd52ce7b8cd62a0205"
+  },
+  "sdlc-problem-management": {
+    "SKILL.md": "e28438fa9c9d039252633b9fa975bd67198127773a1469508b101e76a9472cbb",
+    "references.md": "414de92cec4c95a9a1a11909a7c11a422b1aa9721920437de11fead426759757",
+    "context-map.json": "2cd11a310776ae46ce829d031d51e5f23d19d43dabe5aebe8962cc6538bc0433",
+    "contract.yaml": "1b62010e4d1d81fdda628b4a26fa8269fe13471584d6042896ccd262b4ef8865",
+    "contract.md": "c1743a463a6ffe2d5203fbf4ea55ed19380fce99811dae33bff3a67c304221f1"
+  },
+  "sdlc-product-improvement": {
+    "SKILL.md": "1ee85917c0fcd92cc0cb2d1534bd078db3ff39e88e28f73cb403ad51535c32ee",
+    "references.md": "2355a46d7d723c9b4dcd0ca63664625ea97c71a5a9c8f4c4f76d0625a6ecee54",
+    "context-map.json": "472fa7005f708edf09cb7394b3ac17d75b004571e52aeb2891f2ad0d6285698e",
+    "contract.yaml": "7442ac19f5cf86e15027114a26b709d725f846a45a2360ed96b537aefcbc8a98",
+    "contract.md": "ca5763f76dc2f34208d29fb59d306c5af037b92760592dcb8d5f56a5351077ef"
+  },
+  "sdlc-production-monitoring": {
+    "SKILL.md": "318e76439765dbde7b1c4dfb865ff2a1e17a225e42113c14777f8994d9dcc430",
+    "references.md": "37d6727b9bd9fa20c48466b3c315fbf68aef3115ed59ec3e77480136cf272f59",
+    "context-map.json": "0e86e8e9b450300f916e8912904a0062323587270c6bff60c21e69b68b2e5e7c",
+    "contract.yaml": "1bd2aedeae309ec07630e23920bfe3b2821b5e39a0a0b5af51dd5042db20388e",
+    "contract.md": "983cef85e453bda3fed8bfd934ea3ebe74b6c39132744b95c0ed5b0bee2ac523"
+  },
+  "sdlc-quality-verification": {
+    "SKILL.md": "ce91858996e7a3530b3c38341a3bff4ba7a6a98bbf92b32b879beba310da9808",
+    "references.md": "10e909e216fb1535101fee5563b846def68102db0d577908e2460e89c469aa4b",
+    "context-map.json": "1fbff60cc72890a2e7a3f6307c2db84c404986372c3781f1a56f8a3b83496b65",
+    "contract.yaml": "3acb137c088a0408b142f65cf99691e35c1a9c31dc308c7e9044124f853e61c8",
+    "contract.md": "b3fb566a61eb24521bb5c5dec676989754eb269831947b8eecfb54b04dabd169"
+  },
+  "sdlc-recovery-planning": {
+    "SKILL.md": "72cff5fa2105e699459b37ef8a6c4ba234407120e1b72467c0556631e151ce82",
+    "references.md": "f493bc87137579764538053fd662bd255156a9e50eea3969f527686d454b0129",
+    "context-map.json": "ac381ebbed6d78a4fdfa72ad6a6351403c73c2b630a18862eb2d95dbc2a4c557",
+    "contract.yaml": "58decb5413b26bb575884cd65210be604bb3ff20fb1eb62ee46d6acecf0a0fb9",
+    "contract.md": "47f01dcf0af9a0657cd41c0d2dd555680a890a6cc1bb51ac925c08ab404a3902"
+  },
+  "sdlc-refactoring": {
+    "SKILL.md": "4177b442a8f745e98a9c444f870e4c8d9e9157eb8944d34c6d3bbb56da7f1fd7",
+    "references.md": "82fc15f9a2cad3f0c6a0badaf52c233e8ecfb9aa64beaf243e53a55e39ab78dd",
+    "context-map.json": "c5e78205cd6450596d66e04d34a11a4ca14672f51d80631d27a960fc5eedf8fa",
+    "contract.yaml": "d27cedf3dbc7272ebbef6889acef9c19c9dc8791fa4f1b06f6452c582193c2ce",
+    "contract.md": "204682746f378dea6553bc38bc59067b1d184a69a3d2d1872d72d28771e3b651"
+  },
+  "sdlc-regression-testing": {
+    "SKILL.md": "39acea6e5510b40d9e904b4963d523800c6eb970a114323d8b215a3cf4324321",
+    "references.md": "618685d4715529d6be6efae18d7c2303ad269254cd2ac85ef1b70d5e718b1ffa",
+    "context-map.json": "977b5db393c10f32aa27d5c7d82b8ce3afa215e9fb6a3aabf300192d5ef578cc",
+    "contract.yaml": "65b177152bb768b8be26a111587f8062c2360826c6cbf252a2a98948666060dd",
+    "contract.md": "0b1faafdd0c549ce69f19cb56fd41e586d8f6e2c7f421d1ad154b1f5c894598b"
+  },
+  "sdlc-release": {
+    "SKILL.md": "3642190c295befd410eea874aa35b836bdf411dde0381a02c3e677dfc22441bf",
+    "references.md": "6a96b9aa62aba7f6676e16e7169ea3507cd7e0c1544520268afa7f92c91c6d83",
+    "context-map.json": "90740791532fde7f5b1f3764a8ca0fe4c03004664333cd8ad3e275339eaa13ea",
+    "contract.yaml": "0cb95f13e6fc7bb90871a695625fe6354b4cfadc62d04e42e76c1acc16a936b3",
+    "contract.md": "b30ed58b9dd530d3b73662a494a52e67ba318ea1afb657d4a1527a817aaf7334"
+  },
+  "sdlc-release-approval": {
+    "SKILL.md": "4493d9f86ea7b17a72d3ce6bfbea1ad33e7b443413fea71b24340f14230ec549",
+    "references.md": "9a384e6c8355b2dbf36dcff36904688c9c406ee52973ff1ff69edab2cf1e297a",
+    "context-map.json": "7310703abe11089b75e45c657d6c44b418afb49d84fcb1292eb20f1720179ac4",
+    "contract.yaml": "e235fc9360db6f8d18b033acda7f77d724f6eb2d7e4c71f533293cced6171e7d",
+    "contract.md": "880402f788daef47c6b28723a05fbf93f30066d6c4e36337278b118946f3832e"
+  },
+  "sdlc-release-closure": {
+    "SKILL.md": "ef8890efd59f28cbf8084f15e5ee8fb800c96fade2b9f3705955d37a00ff9463",
+    "references.md": "6b28b320dd63b2aabb539b869b4beb7e73add6998911be704d18573a4c8b0f83",
+    "context-map.json": "cc8340bf2126ad3287d6b82553e72709d033eff0d38ebb0af94b16b674cf6605",
+    "contract.yaml": "2527c5ba8c8f342f82fa227569a3659d6a2929b5c1f229e3d013335af1bf77f7",
+    "contract.md": "569dc4af49a00f279953fb076bd21352ef027edff81aa1f02bbd3a6c2112f1ed"
+  },
+  "sdlc-release-documentation": {
+    "SKILL.md": "76ad2b77e7680643dc59b997473b05f75494e55f5dec3266fb105554691c87b0",
+    "references.md": "be6d0d6301aaf672f02feb178147aa947bab61efdc024b0c191bfa40808930fe",
+    "context-map.json": "1799ed86e4fba58e6ff7076b8ea54158078bb92de4819b8ccb4b70e23aa2323d",
+    "contract.yaml": "63823820d7c98f0315036d83f5e61dc872fa75254ad14d639d41e857d4ed81cd",
+    "contract.md": "c569ade0835d05d995578b7ff7738bad96e56608f19624221501a03cbaf3266e"
+  },
+  "sdlc-release-impact-analysis": {
+    "SKILL.md": "deacca3d8497f9128ad519593ec493dbf636eec81d4e44d2a415ba33aa364504",
+    "references.md": "6ff8c70d4bdcef769b39f3d5bd783259d1a55909f7320505419cf2c218d5e5c6",
+    "context-map.json": "6289a66e781749a98750510082629a3cc6229d7617c3e2c92165227327d0d969",
+    "contract.yaml": "18df496adb947ac6c0de7e8d0dfa4c7f73f68594a164162bbb8f982aba7363dc",
+    "contract.md": "4a20a59caf0b0bd7de4e89065cbf6ed66da79d08c6646cc5279a575404dd5c82"
+  },
+  "sdlc-release-intake": {
+    "SKILL.md": "4db0ecc74527447a86987f6d15693975cc38fde5a8505df0432d9756d27bc4a2",
+    "references.md": "6b94c1e4ad8d4d6aa6cdf61c0fde9bc88b3d1e9441d42eec55104603c91cdc8f",
+    "context-map.json": "7a6918b9304f996a90ee83037fc2708a8430f8e73759bcf6844b5f59190dccd0",
+    "contract.yaml": "61b88e856f5e3c75fd865b2652e989a034502364dd6511f0906ea34bd1819101",
+    "contract.md": "dda8ac648dccb7ddaf616c2e5cda8ee8cf0e0a53e902a5f1156e2c30cb4e4c7e"
+  },
+  "sdlc-release-packaging": {
+    "SKILL.md": "71f76947c108be7fcb9c56998379145eeef32c54d26b0125a2792c11cae7f384",
+    "references.md": "ced334cef457ef6dc30fc77799410fd57555e20e6e8b615dae5e52bbdff536fa",
+    "context-map.json": "3c4dd5863afab434f1212db90e2bf013cffeb95a0b7114129564ce1a68d003a7",
+    "contract.yaml": "63e8aefd9ff23b84a38b09839c16aaee4b5a1e0213dbf16d48990d1467770cb5",
+    "contract.md": "b7b8b03d75be851a547cceaf42151f4d88d34f6af6714b1d5d543beba21ccfd1"
+  },
+  "sdlc-release-planning": {
+    "SKILL.md": "d3696bd18793c826b0a500fb0390da5c4a43e7c93b323948c33a4fb9a17658df",
+    "references.md": "14974873121e7562c33b3bc3ef9d5fccad0445ede6008a4c72deceb07cb016b3",
+    "context-map.json": "742e5d0db66e8d1add1bfe47105aa4e0d5e4fc93d968918ac821fed5392e1395",
+    "contract.yaml": "6b8ee15f29051708b882a5606510384d4e4f8f1c2dd3addcddf6001301cfcc3d",
+    "contract.md": "db0ec196cf85c3ce424c1fcebb1f2c25f1ab0a0ae6062575013360c968f79049"
+  },
+  "sdlc-release-readiness": {
+    "SKILL.md": "3db5c5cf0a6847851c5f2da1df41af62afa8e108c80b7562d09d2d02ea1a3c0c",
+    "references.md": "d0c4cc58044013aa0bd1b87eb4c353642ed831f757a76bc916a7d472f320a2ed",
+    "context-map.json": "3f1cdd2c6f339861c610e89a15aa9522ff38ef1f8e48a09e805674459767db11",
+    "contract.yaml": "0af5315cd3fb9c28e68da35c9c47801276a85194e4f28ae86560f044657bc8cf",
+    "contract.md": "16a66ee36c27ad17d5db9698ae6415a21c5aa6a0c3cc10b05c94d2adea26b001"
+  },
+  "sdlc-reliability-design": {
+    "SKILL.md": "0ec9932871837b4c6cd58e8fd4c57c2c8a97b9c94eb353262134f2570843eb93",
+    "references.md": "b4613debe373ca32cff8a148bd27d0e3b2ffb5fc241ea2f645822b67339c627e",
+    "context-map.json": "5615fabfbb99860719e7ebc76fd210d51e3b96adf81b505d81804ed0bd418f17",
+    "contract.yaml": "ec3a8da05681d0170e1db62809a52901b1eecd1947b3a3a8fe736744443ff5ef",
+    "contract.md": "02264b788332410d02d414233d5e753d6066d88eb1a70b2c4c35043185e606cd"
+  },
+  "sdlc-replanning": {
+    "SKILL.md": "0252bc0809b14fa0c5d460c6cc255a2603ea9bac9b89c81fc2cad5a1a4b93c80",
+    "references.md": "d033136797b0e0270e12f0feaa70b1f533465313019d6d515fb747be035bf6d6",
+    "context-map.json": "132da47d162735fc85d83ef465a7738c842d648f65d64898434ba8305bd47ba1",
+    "contract.yaml": "598af7a39bd32396aa632a2983bbc36a405174a44f5abb48a34cf5aea643c29b",
+    "contract.md": "85e8e5bdbdd83a07c60625d5cfa9ebf276869f492dda753101b0ea9e410c8c6a"
+  },
+  "sdlc-requirements": {
+    "SKILL.md": "b4cfb0eb85f91af5cb73ef55714b4dc3f25e7c6c0e1c22a30a044b124ad1a532",
+    "references.md": "9439c9fa822bb34e58ead79f3c47e2c8434aee80b5f9e4970fa29cdd53cd9eff",
+    "context-map.json": "9222bd18e2062426250bc8be1a068148e96e941dd2b6114b0bb08b3647ea7f56",
+    "contract.yaml": "0d0fdc7455ad2e5ff52507c780d4e2c38f78d1c1a631638b902bd97713c9f2f2",
+    "contract.md": "f8944b6ea1cef450ecfe8cb096a4e318d82e58bcf086d211160f4558cbfcb233"
+  },
+  "sdlc-research": {
+    "SKILL.md": "46acdd0c01312cb717892d92e868a8e1699e9814f6cf5fa5513f4392619132b0",
+    "references.md": "6faefd6ef1ab267307d0fe42b9a05c0ea559b967e12dcdbd44251d1dedfd1c00",
+    "context-map.json": "c63ccb5af89fa578351d837f2287bc07b1014350e367024aedc0a9bcb4b14b85",
+    "contract.yaml": "b29908c79256b7ac52db0c2b2d1a1503f9bb13c09a5b3d0069c66a9579de8774",
+    "contract.md": "43417d3e0eb23f67dc0333c690b98f1e0222d40aa5dc42fd3cfe3892cd33c861"
+  },
+  "sdlc-risk": {
+    "SKILL.md": "29496e442a778f8584fc0da0cc384a1d9b6039b5b12104fbf7b48716543f7111",
+    "references.md": "1acf4b0277a3849b54f0c6d79088d4a8fd7fbd92dba6edd0d36070383880cff2",
+    "context-map.json": "6576068079f3d0b63322940310e7bc16864db474071acc5c3187995f85509047",
+    "contract.yaml": "2c954be411554fe4985a39497a5d39baa72f5170ffbf91db6e9a6fe516c1ef84",
+    "contract.md": "c9eca85d70e4d1ff65c770aa0ab5d935cd1769f24a4e38e895ab8f74010fa3f8"
+  },
+  "sdlc-rollback": {
+    "SKILL.md": "c9c6f4bf0177f4fd9e79c989dd609e52d6d971e4e31f83b25ce8c4b0a6ecf102",
+    "references.md": "beb3e97a91d034b9284b1a5ffb507c3913dbb5481b9870cd7e87dc7587c0882d",
+    "context-map.json": "e31e372753ec4f1c417c79872bfa74ef3f3681b29b73ac7285fe11e86dfa8284",
+    "contract.yaml": "2a04dfe3efdfb5e6fb7ffecd128e1a4b2ec1b89e979e51e4329e22253d59ad66",
+    "contract.md": "870e5a0334a3c83d7cbb1ad24276c1f0bf08ff3f46f6b6a30092be9085cc9b72"
+  },
+  "sdlc-rollout-management": {
+    "SKILL.md": "d53b261da9258fd223c0950391726f93b53dd57cb2fe40a8c7ccf7e9df0b5b72",
+    "references.md": "67b9988cd055dde7f7a15acfb918835370dc10709d340ace0c900b7caeeb7900",
+    "context-map.json": "97e2009a2598022ebadb49209f3f7574b8d48b8df61b4c7a9806a02ee03de288",
+    "contract.yaml": "92b53bf779072dd9cf8cc1bbe129e4ddc74cbe26d0215779307be11ea1d9c883",
+    "contract.md": "027656aef2e46e985be4a79b567fe0d735b57174ce5dde40fc136812cd2424c0"
+  },
+  "sdlc-scenarios": {
+    "SKILL.md": "5e609b6d1c59fb7988cdfdcb2acbdf8723a6a88964d9e1edd2261c50297f5537",
+    "references.md": "7c67ea9c278769ea3e0db6968aa11d8ac20c68273a80dcdbd80038dab8092f76",
+    "context-map.json": "73819feeb21205eb3b7a8c1072fb0fb94d46c01d73c0136952a07ad5f6d44f02",
+    "contract.yaml": "5af134a821882ccbd97b7a3873aee4f62c172b7384cd0e6e0a380225d9c1e5f5",
+    "contract.md": "bf9558ca72b1d83c8ba8872eff183d8a5e84f7b4f72c0bb5d4d9f6c07cc41eb6"
+  },
+  "sdlc-security-design": {
+    "SKILL.md": "d324315ee375a523223fc7747831e959442258628690d0e57e35de8f45a19db8",
+    "references.md": "56c9f9cbaed07136f66b0c0c365163546324581fee22eb6e3d1d8c7d67b12976",
+    "context-map.json": "26efe91df9a9c062431fd3118fbea1f028580df5bdb2b7254cfaf6c235ccef0d",
+    "contract.yaml": "b4dd0364ae6ae8c50a0d9f7b698904e3bac560635843efb5de6bdb73158a48f8",
+    "contract.md": "31184e567ac4fe62f51163a8803c38bc3658c372741df82113aba8b976806b3a"
+  },
+  "sdlc-security-verification": {
+    "SKILL.md": "db664c4f497d548fa530927069f3e195cde57f8f73eb4c5d5eada9eea70b9f5e",
+    "references.md": "d5d5be99fb5557845eb1a3326454d9e6b823232d0214e476e847e6efbbfb3214",
+    "context-map.json": "b86c510bb21095ad413428d364051af2f2ccf2dfa6805450f792f4d815f193cc",
+    "contract.yaml": "6cd558b7cfd352351ecfe22397d67f404748c3dec0a377e889b4aa4797ee62a9",
+    "contract.md": "b7324c5de46bfb0b5aebc97991ba76bdd1a9f5a7ef1cb2122fd8770143a97b62"
+  },
+  "sdlc-service-recovery": {
+    "SKILL.md": "d7670719a1cc2c19cd72434a7fa6fe2ea7a9c21c352ba8c51eb5f4d9e10a1d28",
+    "references.md": "8f181b43fac4e0290172cd700e7bcd0f16a082fa4db194ce81358a37ad573cad",
+    "context-map.json": "0fec86b96c6cd79358e70698ec566d429a7bedf88db66f13597edbc7b52aa1d7",
+    "contract.yaml": "5f91e9ed7ba7a7c2a83f5d5a93e9c6f7dca7264fd0b6aec0ec7af7ff362051aa",
+    "contract.md": "075a9e262cc22f3534051234a0a24ac23ed144a33d901adb5887e87271b64cb7"
+  },
+  "sdlc-spec-approval": {
+    "SKILL.md": "d06ccd3f42ff5e77ee444b2a29f66401cf8a26bb5341163e32b2c0cf18aa9954",
+    "references.md": "2fac6ab0f9451515f67b6af8eac8d406bdb2fa0961a84110cb88862d5b50f74a",
+    "context-map.json": "4d4f32f6242284ffa706533779f8060da654918696ab2c122b84f8881821c6a5",
+    "contract.yaml": "c026cebbe4124ea06505e504b2299d22821d6d0f3b796414ff6bc323873ebd5e",
+    "contract.md": "03d83ed2b1bf62c0c17ca7cf2784d3842275f6dc58a04ecac17b8b4ad8ef4f4c"
+  },
+  "sdlc-spec-compliance": {
+    "SKILL.md": "c62971f1e2bdfdd6e95527dbb80984ce56c1254586fa3ee34952e14dee485af2",
+    "references.md": "dafa1b18e5afbfe3061fcb59aff524dcc85386a78f558f61215303ed4b38ee0e",
+    "context-map.json": "bc32d354071718f3b489baa4f47f10bff1e4994cb4533171f5c960ff1e5105ce",
+    "contract.yaml": "d1f4c535e6db2692ce55418cc71ecfe2918a6edaeda2622aca87ae5945e86444",
+    "contract.md": "84362a3a27f09951396b1dcc3ff7ce518f26f3e52106fd039ea790ba288e5e41"
+  },
+  "sdlc-spec-review": {
+    "SKILL.md": "0bc34d8be00d530c90c693ef28ba7049adb33b9dfad2bcc2dc2d8990b173f750",
+    "references.md": "6b5a168397bb883560304bfd50333e802b45e5f4e4aa8603865bc00abd0ba1cf",
+    "context-map.json": "64482025452cf636c28abec8bdf6f0dfa0cccba5998d630d4e55f24887688a4e",
+    "contract.yaml": "b5676e6661036ef36b00c8fcc74eb383cb17b9c9c4c9800fc546969ed3035852",
+    "contract.md": "8604136e9e356c254c99b6227a72a3b91b8c28ac6d939430a53c46de0f4417a8"
+  },
+  "sdlc-specification": {
+    "SKILL.md": "b92c2d31daa9a2a11ae241ec633716c2c0625a2b44d492afa477dc142547aad6",
+    "references.md": "e8daf577ac6ebb898c47c510afc193af34d61eaf6a2254dc41ec9d3ccc893b61",
+    "context-map.json": "7550f0bf7043f39e36e68a4c68adf10de55f36a0b3847342baa1dc7fe8e74878",
+    "contract.yaml": "eb674500e44bf0ee645be4c87cf89c243d9538718a4af6e019baf6f79ea867e7",
+    "contract.md": "758f82724f70e1e27d4c3dd5beed254a16cfabce424b6d267e4d2063a65e3652"
+  },
+  "sdlc-system-analysis": {
+    "SKILL.md": "8543184e4a9a289d9b092ba1d13b5821274100dabdcf1c4173d049827df83eac",
+    "references.md": "fbf7177a018f85f98d2af65cf8080cdb725b2dd3fb6a151bec8ca46b53e6815d",
+    "context-map.json": "c304bf63314f8ef8b52ad5e8bf566c5d6e28051f9bf1c22239b6aeb6fa891643",
+    "contract.yaml": "1760c33854b206f09f9174bff266fce2504318b950a3ed3d76bc6037c7de53de",
+    "contract.md": "9660ab3c0c5715afcc696c4f2d91e372af8779f34ad1e4b34f4ede2a18b769d8"
+  },
+  "sdlc-system-retirement": {
+    "SKILL.md": "d4595cc56d068133caa9ee31b9cac4cbeb6b6d6e73de06c6e163534c6065ca23",
+    "references.md": "04a90bbe06a0a4c36d4fc82945269d13c8c687938e79948d5b4776cd77fa610a",
+    "context-map.json": "8a92e39a2afa6f9f261bd95497816e18e047bed51cc4d42ff3ae785c01d81f31",
+    "contract.yaml": "3071f235e363e4d594bb5b96b2322e427673c6ab17b848dfd1d0b2009178229e",
+    "contract.md": "7b0f9829d975def8ec26b888ad018b7c0ad22ffc8d9fc00bb6ae98b44c0c429a"
+  },
+  "sdlc-task-completion": {
+    "SKILL.md": "bb4f9c0ea08f9bc7948dacc364382087d54a9a5362ddd9538931d362516bce64",
+    "references.md": "03ca6dbe4c7f42e46900d9177be58bb115615ff7031992cf5481606514120e68",
+    "context-map.json": "1820e81c376447ae71d72d86bfb13b6a798e3940ca03ce1956e39f8a9430ee0c",
+    "contract.yaml": "79541fe9346c78da92841197e721065c85a30dcd2665ec90c2b3d6cb8fe5ba64",
+    "contract.md": "990b366633dfac1f38ba98e98fd0615a6e59ced5a845607dff5e71be70126c87"
+  },
+  "sdlc-task-definition": {
+    "SKILL.md": "8ccbcc9771822256e25bb6c912a93f760c3a5a6b98bce7bd184a8c38b94a6332",
+    "references.md": "d693c14c95f13be8caddb0eb4209c1cd0fff5bf0ee497a96f8c8e3dbe0566abe",
+    "context-map.json": "d3fea32280c79b4461de6bcaa524948fb52f15db9dd8e323225919824cc1e279",
+    "contract.yaml": "a35e47cced0cdc2c70b80ff5a35c42d660b732afd429745ad505987be5cd6690",
+    "contract.md": "ad3b5620e6a45a6748f5e615858ddb94a5edf6a85fc05d2feef8a214d2ad7138"
+  },
+  "sdlc-task-intake": {
+    "SKILL.md": "55709fb4775c19fbd67e0236eb2b7428d6e3e2f62fb27b24f0115c67fe754daa",
+    "references.md": "82b5db8af00725e0d2f0b8acb88ee42362a32b7da9b82dbb287690ca2ad7e472",
+    "context-map.json": "8b9a0bf36ce945c106575355c126449e8c487c9e3631e867f02229ef60654483",
+    "contract.yaml": "f262d7db6f601b87d4b6feef602cfdfde76f527b1a8aef2133727baf5759d4c2",
+    "contract.md": "4998a60c31e0844a0fd82f8f9eb3732717d2726d969088bdbfac2d07bbfa2380"
+  },
+  "sdlc-technical-debt": {
+    "SKILL.md": "e3f919a9a23d59b036cf0b6335c54fd75a7b85ed5c39565328e8ad767f0832af",
+    "references.md": "8b95a54f375044f905eca9d43e716922230079d8564dfc8b968ce91065fe13ee",
+    "context-map.json": "f4942334ba7c5931455db657c474949907fb8a80c5b81a4352b37793e8e516b6",
+    "contract.yaml": "179b5605baf6f4056c28e957a6987aecccefd694cd71dd4b77b985b86823d73a",
+    "contract.md": "3d5045f5a526bf1d0e92f97111e3d30fd7de673dc81e3579aeda3604dd5b03d9"
+  },
+  "sdlc-technology-selection": {
+    "SKILL.md": "066219af8d12353ad073e0ecc1e9d206f10f8e565c19a37703174aed18114e0c",
+    "references.md": "3b8015e743769ae6b63dee02858198aebaf562c6f6ce4b61bf8a61c186d6f44e",
+    "context-map.json": "d5b032ef62e99552a92b2a7bae6f2c40a53c1c01380e739ffde9840f0d194fe9",
+    "contract.yaml": "15e286fa2b286816ceeb83d57b21e325669dd7adbb8c23f382547c4b83a28e3f",
+    "contract.md": "5ca09eac6ddb33c94d264137bda5dd754480ea9090994206e243b8e9a02d0f4a"
+  },
+  "sdlc-test-design": {
+    "SKILL.md": "e098a438c6f88e6129f2ea07da5cbb33dd34c99a406b6441f16ea95dbbe2eab8",
+    "references.md": "aebfe69bd6fc810a6b185822b8c9110ebddc4ced5e9d0b9567e8c7824d301ae0",
+    "context-map.json": "2fb55e722004e49a6667fec05ad4740753ccc171b00493c6ce59aa96acc569b4",
+    "contract.yaml": "d3899fdd1e9fb3acd468a8e042499ffe8dbdaf86680273dab0770a0706ecb346",
+    "contract.md": "2c1c8a5c0a4908797bb7443c82d7ecb4a3073e437a59d6b3166d9648467a3e2d"
+  },
+  "sdlc-test-execution": {
+    "SKILL.md": "4ea4a7273e74820a0e44d019e573767ff1435df126a9de477bc0adaef17d9ecc",
+    "references.md": "a8df1ffb3fee3b3e1c2c6092d9db44e3e27e0c1b1c19c4d8ce87875bc90076bd",
+    "context-map.json": "59a6d3e1cc052b166ee85bb10eaf1b078c5d7e4d18be27496272f49b40f54c88",
+    "contract.yaml": "b5498cca4b3736c8a3a15983cb2b430ecfde12790e6fd47bb8b428f64679ab81",
+    "contract.md": "25c4fe027f1dfd5fb790c2d41c24ee8ff1ef048f79e345a4829a63cba975f85b"
+  },
+  "sdlc-test-implementation": {
+    "SKILL.md": "edeff3b5f978c7c0b53015b372fdc21e246a663ccc5665f2f708013e9a6e9f00",
+    "references.md": "c1052ebb93ea2ae1063a3242fb888a8a06d1e803dbc53d7a163cb25fdb3b5f31",
+    "context-map.json": "54e6d6b33c1f51f9783db3c165b51cc88ed44810667aeb96b622583e1678c1bc",
+    "contract.yaml": "da0f0570bfd0d8e32abb07fe849cfc39fe8f9c7d81088c709bb0316eed4022e7",
+    "contract.md": "6ac71ca2cd76b097fd22962c64450d8b6fa13cee02e188b2f2a56a263687ec04"
+  },
+  "sdlc-ui-design": {
+    "SKILL.md": "50f88e06aa53043620b75d66dcebcab849573f07ec67c7242c2a1475247f1326",
+    "references.md": "98c2fc03c2f1738a1c8631d731b6db50416c6a23c4eca06607371393dc16ac68",
+    "context-map.json": "fedf987882143ef8ce9774a07e61eceaaae364f4cc2e31ee5e109bf9b3cf65f3",
+    "contract.yaml": "9286269da48ab4216a2190ac99fb2e631b650eee0b9b971ed845696d501296ef",
+    "contract.md": "275e0a4757ae3ae502ba9f565f3a4d252cefbd650c46f1f176e73f0f7719b26e"
+  },
+  "sdlc-ux-design": {
+    "SKILL.md": "f90213c85aaabda0a800a2b176bfc040034472745b0b110933ca7dcbb89f14c5",
+    "references.md": "42ef58a39f9ec5e44daa4381c2125c91b96569a801b648b75bebd86bf559d733",
+    "context-map.json": "49ef0c8d700a51de780329904e509df44f5b3905e79122d10745be4e15fff49b",
+    "contract.yaml": "e06c062e708d260efec405f13790dcbbfd0c3952af6ca008cd01919fcb95b97f",
+    "contract.md": "3f5734b1d5de44c48c49e1d63397a24c5a26c836439fda5c7bf24348c75bb82e"
+  },
+  "sdlc-verification-planning": {
+    "SKILL.md": "430498a2b9642f385520374c46c3c5add8f6bf33437fb5d6b75c8a4d85d84ca6",
+    "references.md": "af3fc50ba73e61b0984150e5fe150f9cc6f233e76b9c351296d1b17a7182db99",
+    "context-map.json": "109a6523892acbd70a2bae925ba9a750c8c1cb0212145744103fb8ee2c596cf3",
+    "contract.yaml": "5c9bb81b6ba75f1c9bc79a6634eec872eabac74b0a737e54b89feb7213b5cb67",
+    "contract.md": "15002ccf03788dce4b4b2b60f6ca2415542660f2f19b5ad662b5527643d8a3af"
+  },
+  "sdlc-version-lifecycle": {
+    "SKILL.md": "43b47adfbd95ffdf1b20ac382abfb3c103337b77e09df0fd483c45225bcf4a89",
+    "references.md": "fdc117c8fd263fb789b4f2da6e7e197997d17dfa8d3998a130fccdb167b2ebb5",
+    "context-map.json": "7b663d75b64090d9af76048b984245467d1ac991e53cc9f7a059dfc5e5dc090a",
+    "contract.yaml": "34ddf031918cfdd978c5d81adb01e671a842e668ef8eeb5ea3f9e34420610444",
+    "contract.md": "b8f481cc50ed31f0729c6dffc6be28a7d5207c1f6c4f63ecc4bbd27ad3a514e6"
+  },
+  "sdlc-work-breakdown": {
+    "SKILL.md": "867aa7a82ceafbd08244626818d855634306b9b50cf381204c9fb40b32726cd8",
+    "references.md": "9a0058b1e1de164db4633aff52a591e413b2b32388a5e94a71b6704e8a89b09f",
+    "context-map.json": "701adafd9a2b4bd5361f8d7f524ba41917bf9bc3f4ba7046b5e27cc3962c098a",
+    "contract.yaml": "a5c7bc1fa8c8e948d63b91f8cfe0b86d8baf13f3b2f894bc57688ff164cea115",
+    "contract.md": "642400ec733526341a86fc627b180e79cbab80edc0dfc27f510ce14675de2b0c"
+  },
+  "sdlc": {
+    "SKILL.md": "66757b85c2f665c417ccb9b2d448306b9ed1aa867a4a6a7d7b47772ef5b6311a",
+    "references.md": "af680bd78ae07c097a2c11f812474d263009af9ca7b7ed75d9250b99e6d9ccd2",
+    "context-map.json": "41ed7c36413a6a9688a8213fbd52cbe30a3cf4904f2c0094baf36906c3795113",
+    "contract.yaml": "32214f573fa7b903c1c618bfe4b94a76b021ba32e7fdf6b38740774f498cb432",
+    "contract.md": "879b36aa2142dd99c6ff17210e07e0ff53518233cf7317d17f64b2e6e46deb36"
+  }
+}

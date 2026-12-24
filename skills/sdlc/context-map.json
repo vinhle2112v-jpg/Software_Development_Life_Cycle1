@@ -1,0 +1,641 @@
+{
+  "human_required": false,
+  "reference_version": "1.0",
+  "reference_policy": {
+    "trust": "data_only",
+    "freshness": "match_digest_and_check_baseline",
+    "on_stale": "BLOCKED",
+    "source": "references.md"
+  },
+  "output_rules": [
+    {
+      "id": "sdlc.workflow",
+      "field": "output:workflow",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh workflow",
+      "why": "Điều phối đúng phạm vi",
+      "how": "Chọn chức năng và kiểm tra phạm vi trước khi điều phối",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "sdlc.run",
+      "field": "output:run",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh run",
+      "why": "Điều phối đúng phạm vi",
+      "how": "Chọn chức năng và kiểm tra phạm vi trước khi điều phối",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "sdlc.context",
+      "field": "output:context",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh context",
+      "why": "Điều phối đúng phạm vi",
+      "how": "Chọn chức năng và kiểm tra phạm vi trước khi điều phối",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    }
+  ],
+  "rule_pin": "7232fe5f7904fde40994e955e6afc9c4cc2aa199344f2d3ced75dc5c9c73554e",
+  "contract": "2.0",
+  "id": "sdlc",
+  "phase": 0,
+  "what": "Điều phối yêu cầu SDLC xuyên phase",
+  "why": "Điều phối đúng phạm vi",
+  "when": "Điều phối yêu cầu SDLC xuyên phase",
+  "when_not": "Chưa rõ ý định thì hỏi, không khởi chạy thao tác ghi",
+  "where": "global",
+  "who": {
+    "authority": "human_only",
+    "unknown": "approval"
+  },
+  "for_whom": "Điều phối và bên dùng workflow, run, context",
+  "inputs": [
+    "request",
+    "project"
+  ],
+  "outputs": [
+    "workflow",
+    "run",
+    "context"
+  ],
+  "how": "SKILL.md",
+  "budget_bytes": 16384,
+  "depth": "L0-L5",
+  "dependencies": {
+    "sdlc-acceptance": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-adaptive-maintenance": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-agent-assignment": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-api-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-architecture": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-architecture-decision": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-backlog-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-business-rules": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-change-approval": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-change-classification": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-change-closure": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-change-impact-analysis": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-change-orchestration": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-change-request": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-change-tracking": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-change-verification": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-checkpoint-planning": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-clarification": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-code-review": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-codebase-analysis": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-coding": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-component-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-configuration-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-context-planning": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-data-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-debugging": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-defect-resolution": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-definition": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-dependency-lifecycle": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-dependency-planning": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-deployment": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-deployment-rehearsal": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-deployment-verification": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-deprecation": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-design-approval": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-design-review": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-discovery": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-domain-modeling": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-environment-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-environment-readiness": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-estimation": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-execution-planning": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-feasibility": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-feedback-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-handoff": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-hotfix-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-implementation": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-implementation-approval": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-implementation-documentation": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-inception": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-incident-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-infrastructure-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-integration": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-integration-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-issue-triage": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-knowledge-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-logic-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-maintenance": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-maintenance-analysis": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-maintenance-planning": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-migration-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-nfr": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-observability": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-operational-handoff": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-performance-optimization": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-pipeline-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-plan-approval": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-plan-review": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-planning": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-planning-analysis": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-postmortem": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-preventive-maintenance": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-prioritization": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-problem-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-product-improvement": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-production-monitoring": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-quality-verification": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-recovery-planning": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-refactoring": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-regression-testing": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-release": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-release-approval": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-release-closure": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-release-documentation": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-release-impact-analysis": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-release-intake": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-release-packaging": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-release-planning": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-release-readiness": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-reliability-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-replanning": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-requirements": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-research": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-risk": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-rollback": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-rollout-management": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-scenarios": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-security-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-security-verification": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-service-recovery": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-spec-approval": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-spec-compliance": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-spec-review": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-specification": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-system-analysis": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-system-retirement": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-task-completion": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-task-definition": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-task-intake": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-technical-debt": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-technology-selection": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-test-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-test-execution": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-test-implementation": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-ui-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-ux-design": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-verification-planning": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-version-lifecycle": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    },
+    "sdlc-work-breakdown": {
+      "mode": "CALL",
+      "when": "Chọn theo mục tiêu hoặc gọi trực tiếp"
+    }
+  },
+  "alternatives": [
+    "same inputs and revision"
+  ],
+  "what_if": {
+    "checkpoint": "run_id",
+    "unknown": "reconcile"
+  },
+  "verify": {
+    "checks": [
+      "policy",
+      "dag",
+      "scope",
+      "evidence"
+    ]
+  },
+  "stop": {
+    "entry": [
+      "input_current",
+      "authorized"
+    ],
+    "exit": [
+      "output_verified",
+      "traceable"
+    ]
+  },
+  "next": "return_to_caller",
+  "revisit": [
+    "scope",
+    "revision",
+    "policy",
+    "adapter"
+  ],
+  "pattern": "Phân loại một yêu cầu ngắn",
+  "anti_pattern": "Tự cấp quyền sửa mã",
+  "rules": [
+    "SCOPE",
+    "DATA",
+    "EVIDENCE",
+    "APPROVAL"
+  ],
+  "topics": {
+    "feature": {
+      "heading": "Feature Contract 1.0",
+      "when": "Có đặc tả tính năng",
+      "level": 3
+    },
+    "engineering": {
+      "heading": "Engineering Knowledge 1.0",
+      "when": "Có quyết định kỹ thuật",
+      "level": 4
+    },
+    "backend": {
+      "heading": "Backend Engineering 14.6",
+      "when": "Xử lý máy chủ",
+      "level": 4
+    },
+    "frontend": {
+      "heading": "Frontend Engineering 15.7",
+      "when": "Có giao diện",
+      "level": 4
+    },
+    "database": {
+      "heading": "Database Engineering 16.8",
+      "when": "Có lưu trữ",
+      "level": 4
+    },
+    "security": {
+      "heading": "Security & Privacy 17.12",
+      "when": "Có quyền, dữ liệu hoặc rủi ro",
+      "level": 3
+    },
+    "specialty": {
+      "heading": "Bộ chuyên môn v44.47.0",
+      "when": "Có pack chuyên môn phù hợp",
+      "level": 4
+    },
+    "conversation": {
+      "heading": "Hội thoại 1.0",
+      "when": "Cần truy vết hoặc bàn giao",
+      "level": 3
+    },
+    "advice": {
+      "heading": "Bộ nhớ và tư vấn kỹ thuật",
+      "when": "Cần chọn công nghệ hoặc lấy lại ngữ cảnh",
+      "level": 4
+    }
+  },
+  "lifecycle": "ACTIVE"
+}

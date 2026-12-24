@@ -1,4 +1,4 @@
-# Plugin & Agent Integration 43.23.0
+# Plugin & Agent Integration 44.47.0
 
 Bản tích lũy dùng chung cho mọi dự án. Mỗi dự án tự định nghĩa scope, quy tắc, dữ liệu và người có thẩm quyền. Các ví dụ chỉ là dữ liệu thử. Tên và ID chuẩn nằm trong [danh mục 30 thành phần](modules.json).
 
@@ -18,7 +18,7 @@ Dùng Python 3.10+ có SQLite. Ví dụ shell POSIX dưới đây bắt đầu �
 python3 -B launch.py doctor
 python3 -m venv ../sdlc-env
 . ../sdlc-env/bin/activate
-python3 -m pip install --no-index dist/sdlc_framework_local-43.23.0-py3-none-any.whl
+python3 -m pip install --no-index dist/sdlc_framework_local-44.47.0-py3-none-any.whl
 mkdir ../demo-sdlc
 cd ../demo-sdlc
 sdlc install --agent codex --mode standard --dry-run
@@ -57,7 +57,7 @@ Với bản chép tay 10.3.0, hoàn tất các phiên đang mở và giữ môi 
 
 ## Hợp đồng và quyền thực thi
 
-[Liên kết 121 skill](bindings.json) được ghi trong Skill Contract 1.8. Mỗi loại dưới đây có contracts/NAME.schema.json và examples/NAME.json. Dùng sdlc integration-check adapter integration/examples/adapter.json từ gốc gói để thử.
+[Liên kết 121 skill](bindings.json) được ghi trong Skill Contract 2.0. Mỗi loại dưới đây có contracts/NAME.schema.json và examples/NAME.json. Dùng sdlc integration-check adapter integration/examples/adapter.json từ gốc gói để thử.
 
 | Hợp đồng | Bên cung cấp và bên kiểm tra |
 |---|---|

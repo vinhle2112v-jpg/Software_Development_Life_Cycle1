@@ -1,8 +1,8 @@
 {
-  "skill": "1.8",
+  "skill": "2.0",
   "runtime": "1.0",
   "governance": "1.0",
-  "framework": "43.23.0",
+  "framework": "44.47.0",
   "reporting": "1.0",
   "integration": "1.0",
   "conversation": "1.0",

@@ -1,0 +1,220 @@
+{
+  "human_required": false,
+  "reference_version": "1.0",
+  "reference_policy": {
+    "trust": "data_only",
+    "freshness": "match_digest_and_check_baseline",
+    "on_stale": "BLOCKED",
+    "source": "references.md"
+  },
+  "output_rules": [
+    {
+      "id": "sdlc-release-intake.release_intake",
+      "field": "output:release_intake",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh release_intake",
+      "why": "Kiểm soát tác động phát hành",
+      "how": "Đối chiếu bản dựng và bằng chứng trước khi phát hành",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    }
+  ],
+  "rule_pin": "7232fe5f7904fde40994e955e6afc9c4cc2aa199344f2d3ced75dc5c9c73554e",
+  "contract": "2.0",
+  "id": "sdlc-release-intake",
+  "phase": 6,
+  "what": "Tiếp nhận phiên bản đã nghiệm thu và các điều kiện đến hạn",
+  "why": "Kiểm soát tác động phát hành",
+  "when": "Tiếp nhận phiên bản đã nghiệm thu và các điều kiện đến hạn",
+  "when_not": "Không phát hành khi chưa có quyền đúng môi trường",
+  "where": "specialist",
+  "who": {
+    "policy": "release-policy.json",
+    "required_for": [
+      "external_effect"
+    ],
+    "unknown": "approval"
+  },
+  "for_whom": "Điều phối và bên dùng release_intake",
+  "inputs": [
+    "implementation_baseline",
+    "target"
+  ],
+  "outputs": [
+    "release_intake"
+  ],
+  "how": "SKILL.md",
+  "budget_bytes": 16384,
+  "depth": "L0-L5",
+  "dependencies": {
+    "sdlc-handoff": {
+      "mode": "READ",
+      "when": "Tra handoff, assessment"
+    },
+    "sdlc-risk": {
+      "mode": "READ",
+      "when": "Tra risks, conditions"
+    },
+    "sdlc-spec-approval": {
+      "mode": "VERIFY",
+      "when": "Tra approval, baseline"
+    },
+    "sdlc-acceptance": {
+      "mode": "READ",
+      "when": "Tra acceptance"
+    },
+    "sdlc-nfr": {
+      "mode": "READ",
+      "when": "Tra nfr"
+    },
+    "sdlc-design-approval": {
+      "mode": "VERIFY",
+      "when": "Tra design_baseline"
+    },
+    "sdlc-architecture-decision": {
+      "mode": "READ",
+      "when": "Tra architecture_decisions"
+    },
+    "sdlc-plan-approval": {
+      "mode": "VERIFY",
+      "when": "Tra plan_baseline"
+    },
+    "sdlc-verification-planning": {
+      "mode": "READ",
+      "when": "Tra verification_contracts"
+    },
+    "sdlc-task-definition": {
+      "mode": "READ",
+      "when": "Tra task_contracts"
+    },
+    "sdlc-implementation-approval": {
+      "mode": "VERIFY",
+      "when": "Tra implementation_baseline"
+    },
+    "sdlc-spec-compliance": {
+      "mode": "READ",
+      "when": "Tra compliance_report"
+    },
+    "sdlc-task-completion": {
+      "mode": "READ",
+      "when": "Tra completion"
+    },
+    "sdlc-change-tracking": {
+      "mode": "READ",
+      "when": "Tra change_set"
+    },
+    "sdlc-release-impact-analysis": {
+      "mode": "CALL",
+      "when": "Tra release_impact"
+    },
+    "sdlc-release-readiness": {
+      "mode": "VERIFY",
+      "when": "Tra readiness_report"
+    }
+  },
+  "alternatives": "current_inputs_and_scope",
+  "what_if": {
+    "retry_policy": "bounded_idempotent_only",
+    "resume_from_checkpoint": true,
+    "on_failure": "return_to_coordinator",
+    "plan_required": false
+  },
+  "verify": {
+    "required": true,
+    "checks": [
+      "schema",
+      "references",
+      "scope",
+      "evidence"
+    ]
+  },
+  "stop": {
+    "entry": [
+      "input_current",
+      "authorized"
+    ],
+    "exit": [
+      "output_verified",
+      "traceable"
+    ],
+    "phase_checks": [
+      "G6.1"
+    ]
+  },
+  "next": "return_to_caller",
+  "revisit": [
+    "scope_revision",
+    "spec_digest",
+    "design_digest",
+    "workspace_revision",
+    "changed_refs",
+    "authority_policy",
+    "plan_checksum",
+    "source_manifest",
+    "environment_change",
+    "evidence_digest",
+    "implementation_checksum",
+    "release_digest",
+    "target_identity",
+    "authorization_revoked",
+    "evidence_expiry"
+  ],
+  "pattern": "Diễn tập phục hồi trước khi phát hành",
+  "anti_pattern": "Tự chạy lại một deployment chưa rõ kết quả",
+  "rules": [
+    "SCOPE",
+    "DATA",
+    "EVIDENCE",
+    "RELEASE",
+    "APPROVAL"
+  ],
+  "topics": {
+    "feature": {
+      "heading": "Feature Contract 1.0",
+      "when": "Có đặc tả tính năng",
+      "level": 3
+    },
+    "engineering": {
+      "heading": "Engineering Knowledge 1.0",
+      "when": "Có quyết định kỹ thuật",
+      "level": 4
+    },
+    "backend": {
+      "heading": "Backend Engineering 14.6",
+      "when": "Xử lý máy chủ",
+      "level": 4
+    },
+    "frontend": {
+      "heading": "Frontend Engineering 15.7",
+      "when": "Có giao diện",
+      "level": 4
+    },
+    "database": {
+      "heading": "Database Engineering 16.8",
+      "when": "Có lưu trữ",
+      "level": 4
+    },
+    "security": {
+      "heading": "Security & Privacy 17.12",
+      "when": "Có quyền, dữ liệu hoặc rủi ro",
+      "level": 3
+    },
+    "specialty": {
+      "heading": "Bộ chuyên môn v44.47.0",
+      "when": "Có pack chuyên môn phù hợp",
+      "level": 4
+    },
+    "conversation": {
+      "heading": "Hội thoại 1.0",
+      "when": "Cần truy vết hoặc bàn giao",
+      "level": 3
+    },
+    "advice": {
+      "heading": "Bộ nhớ và tư vấn kỹ thuật",
+      "when": "Cần chọn công nghệ hoặc lấy lại ngữ cảnh",
+      "level": 4
+    }
+  },
+  "lifecycle": "ACTIVE"
+}

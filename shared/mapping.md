@@ -1,4 +1,4 @@
-# Chuyển dữ liệu qua Skill Contract 1.8
+# Chuyển dữ liệu qua Skill Contract 2.0
 
 Dùng [khung trao đổi](contract.yaml) và [ví dụ](../examples/exchange.yaml). Bên gọi trích đúng dữ liệu cần thiết. Tên input là vai trò nghiệp vụ, có thể ánh xạ từ hồ sơ hoặc câu trả lời. Kiểm tra cả status, domain_status và blockers trước khi chuyển bước. Nếu thiếu dữ liệu, chỉ yêu cầu đúng phần thiếu.
 

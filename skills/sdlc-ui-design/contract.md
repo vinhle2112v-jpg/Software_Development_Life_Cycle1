@@ -1,4 +1,4 @@
-# Skill Contract 1.8
+# Skill Contract 2.0
 
 Khi gọi riêng, nhận yêu cầu hoặc dữ liệu tương đương trong chat. Khi tích hợp, dùng contract.yaml cạnh SKILL.md. Tìm skill theo id trong host hoặc ../<id>/SKILL.md từ thư mục này. Áp dụng chỉ dẫn trong cùng phiên. Chỉ đọc đúng phần cần cho quyết định. Khi chỉ được giao một bước, trả next thay vì chạy thêm ngoài phạm vi.
 
@@ -82,7 +82,7 @@ Khi có lưu trữ, dùng sdlc database plan ID và sdlc engineering context ID 
 
 Đối chiếu sdlc security plan ID và sdlc engineering context ID sdlc-ui-design. Theo [Security và Privacy](../../engineering/security/README.md), ghi control, test, actor, bằng chứng đã lọc và chuyển mọi ngoại lệ sang Governance.
 
-## Bộ chuyên môn v43.23.0
+## Bộ chuyên môn v44.47.0
 
 Xem [hướng dẫn](../../engineering/packs/README.md), dùng sdlc packs plan ID và sdlc engineering context ID sdlc-ui-design. Gắn chỉ số với requirement, task, test và bằng chứng. Khi phép đo vượt ngưỡng, chuyển chủ sở hữu xử lý trước phát hành.
 
@@ -91,3 +91,7 @@ Dùng `sdlc conversation context FEATURE 4096` trước khi hỏi lại. Với d
 
 ## Bộ nhớ và tư vấn kỹ thuật
 Tra `sdlc memory recall`, đặc tả và `sdlc advice profile sdlc-ui-design` trước khi hỏi. Tôn trọng phạm vi ghi nhớ đã bật. Chỉ hỏi thông tin có ảnh hưởng mà chưa thể xác định. Đề xuất phương án qua `sdlc advice evaluate`, so sánh cùng tiêu chí, nêu nguồn, chi phí và đánh đổi. Kiểm tra `sdlc advice check ID` trước khi dùng ADR. Chỉ chủ dự án duyệt thay đổi.
+
+## Áp dụng 2.0
+
+Đọc [bản đồ](context-map.json) để xác định điều kiện, căn cứ và đầu ra riêng. Kế thừa [quy tắc](../../shared/skill-v2/rules.json). Đọc [chi tiết](references.md) theo chủ đề. Thiếu bằng chứng hoặc vượt ngân sách bắt buộc thì lưu điểm dừng và trả BLOCKED. Xem [hợp đồng chung](../../shared/skill-v2/README.md).

@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "id": "sdlc-framework",
-  "framework": "43.23.0",
+  "framework": "44.47.0",
   "entry": "sdlc",
   "skills": 121,
   "python": "3.10",

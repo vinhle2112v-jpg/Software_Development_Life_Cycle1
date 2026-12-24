@@ -60,7 +60,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-acceptance/context-map.json"
   },
   "sdlc-adaptive-maintenance": {
     "role": "specialist",
@@ -176,7 +178,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-adaptive-maintenance/context-map.json"
   },
   "sdlc-agent-assignment": {
     "role": "specialist",
@@ -252,7 +256,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-agent-assignment/context-map.json"
   },
   "sdlc-api-design": {
     "role": "specialist",
@@ -349,7 +355,9 @@
         "api",
         "realtime"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-api-design/context-map.json"
   },
   "sdlc-architecture": {
     "role": "specialist",
@@ -461,7 +469,9 @@
         "iac",
         "dependencies"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-architecture/context-map.json"
   },
   "sdlc-architecture-decision": {
     "role": "specialist",
@@ -557,7 +567,9 @@
         "iac",
         "dependencies"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-architecture-decision/context-map.json"
   },
   "sdlc-backlog-management": {
     "role": "specialist",
@@ -673,7 +685,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-backlog-management/context-map.json"
   },
   "sdlc-business-rules": {
     "role": "specialist",
@@ -736,7 +750,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-business-rules/context-map.json"
   },
   "sdlc-change-approval": {
     "role": "specialist",
@@ -852,7 +868,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-change-approval/context-map.json"
   },
   "sdlc-change-classification": {
     "role": "specialist",
@@ -968,7 +986,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-change-classification/context-map.json"
   },
   "sdlc-change-closure": {
     "role": "specialist",
@@ -1084,7 +1104,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-change-closure/context-map.json"
   },
   "sdlc-change-impact-analysis": {
     "role": "specialist",
@@ -1157,7 +1179,9 @@
         "messaging",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-change-impact-analysis/context-map.json"
   },
   "sdlc-change-orchestration": {
     "role": "specialist",
@@ -1273,7 +1297,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-change-orchestration/context-map.json"
   },
   "sdlc-change-request": {
     "role": "specialist",
@@ -1389,7 +1415,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-change-request/context-map.json"
   },
   "sdlc-change-tracking": {
     "role": "specialist",
@@ -1456,7 +1484,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-change-tracking/context-map.json"
   },
   "sdlc-change-verification": {
     "role": "specialist",
@@ -1572,7 +1602,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-change-verification/context-map.json"
   },
   "sdlc-checkpoint-planning": {
     "role": "specialist",
@@ -1647,7 +1679,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-checkpoint-planning/context-map.json"
   },
   "sdlc-clarification": {
     "role": "specialist",
@@ -1714,7 +1748,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-clarification/context-map.json"
   },
   "sdlc-code-review": {
     "role": "specialist",
@@ -1782,7 +1818,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-code-review/context-map.json"
   },
   "sdlc-codebase-analysis": {
     "role": "specialist",
@@ -1850,7 +1888,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-codebase-analysis/context-map.json"
   },
   "sdlc-coding": {
     "role": "specialist",
@@ -1917,7 +1957,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-coding/context-map.json"
   },
   "sdlc-component-design": {
     "role": "specialist",
@@ -2021,7 +2063,9 @@
         "iac",
         "dependencies"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-component-design/context-map.json"
   },
   "sdlc-configuration-management": {
     "role": "specialist",
@@ -2119,7 +2163,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-configuration-management/context-map.json"
   },
   "sdlc-context-planning": {
     "role": "specialist",
@@ -2194,7 +2240,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-context-planning/context-map.json"
   },
   "sdlc-data-design": {
     "role": "specialist",
@@ -2329,7 +2377,9 @@
         "database",
         "orm"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-data-design/context-map.json"
   },
   "sdlc-debugging": {
     "role": "specialist",
@@ -2396,7 +2446,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-debugging/context-map.json"
   },
   "sdlc-defect-resolution": {
     "role": "specialist",
@@ -2463,7 +2515,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-defect-resolution/context-map.json"
   },
   "sdlc-definition": {
     "role": "phase",
@@ -2531,7 +2585,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-definition/context-map.json"
   },
   "sdlc-dependency-lifecycle": {
     "role": "specialist",
@@ -2647,7 +2703,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-dependency-lifecycle/context-map.json"
   },
   "sdlc-dependency-planning": {
     "role": "specialist",
@@ -2722,7 +2780,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-dependency-planning/context-map.json"
   },
   "sdlc-deployment": {
     "role": "specialist",
@@ -2820,7 +2880,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-deployment/context-map.json"
   },
   "sdlc-deployment-rehearsal": {
     "role": "specialist",
@@ -2918,7 +2980,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-deployment-rehearsal/context-map.json"
   },
   "sdlc-deployment-verification": {
     "role": "specialist",
@@ -3016,7 +3080,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-deployment-verification/context-map.json"
   },
   "sdlc-deprecation": {
     "role": "specialist",
@@ -3132,7 +3198,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-deprecation/context-map.json"
   },
   "sdlc-design": {
     "role": "phase",
@@ -3230,7 +3298,9 @@
         "iac",
         "dependencies"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-design/context-map.json"
   },
   "sdlc-design-approval": {
     "role": "specialist",
@@ -3326,7 +3396,9 @@
         "iac",
         "dependencies"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-design-approval/context-map.json"
   },
   "sdlc-design-review": {
     "role": "specialist",
@@ -3422,7 +3494,9 @@
         "iac",
         "dependencies"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-design-review/context-map.json"
   },
   "sdlc-discovery": {
     "role": "specialist",
@@ -3495,7 +3569,9 @@
         "architecture",
         "patterns"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-discovery/context-map.json"
   },
   "sdlc-domain-modeling": {
     "role": "specialist",
@@ -3560,7 +3636,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-domain-modeling/context-map.json"
   },
   "sdlc-environment-management": {
     "role": "specialist",
@@ -3658,7 +3736,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-environment-management/context-map.json"
   },
   "sdlc-environment-readiness": {
     "role": "specialist",
@@ -3725,7 +3805,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-environment-readiness/context-map.json"
   },
   "sdlc-estimation": {
     "role": "specialist",
@@ -3801,7 +3883,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-estimation/context-map.json"
   },
   "sdlc-execution-planning": {
     "role": "specialist",
@@ -3878,7 +3962,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-execution-planning/context-map.json"
   },
   "sdlc-feasibility": {
     "role": "specialist",
@@ -3970,7 +4056,9 @@
         "patterns",
         "privacy"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-feasibility/context-map.json"
   },
   "sdlc-feedback-management": {
     "role": "specialist",
@@ -4086,7 +4174,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-feedback-management/context-map.json"
   },
   "sdlc-handoff": {
     "role": "specialist",
@@ -4176,7 +4266,9 @@
         "patterns",
         "privacy"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-handoff/context-map.json"
   },
   "sdlc-hotfix-management": {
     "role": "specialist",
@@ -4292,7 +4384,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-hotfix-management/context-map.json"
   },
   "sdlc-implementation": {
     "role": "phase",
@@ -4360,7 +4454,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-implementation/context-map.json"
   },
   "sdlc-implementation-approval": {
     "role": "specialist",
@@ -4427,7 +4523,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-implementation-approval/context-map.json"
   },
   "sdlc-implementation-documentation": {
     "role": "specialist",
@@ -4494,7 +4592,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-implementation-documentation/context-map.json"
   },
   "sdlc-inception": {
     "role": "phase",
@@ -4585,7 +4685,9 @@
         "patterns",
         "privacy"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-inception/context-map.json"
   },
   "sdlc-incident-management": {
     "role": "specialist",
@@ -4687,7 +4789,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-incident-management/context-map.json"
   },
   "sdlc-infrastructure-design": {
     "role": "specialist",
@@ -4806,7 +4910,9 @@
         "logging",
         "deployment"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-infrastructure-design/context-map.json"
   },
   "sdlc-integration": {
     "role": "specialist",
@@ -4873,7 +4979,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-integration/context-map.json"
   },
   "sdlc-integration-design": {
     "role": "specialist",
@@ -4968,7 +5076,9 @@
         "cloud",
         "iac"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-integration-design/context-map.json"
   },
   "sdlc-issue-triage": {
     "role": "specialist",
@@ -5084,7 +5194,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-issue-triage/context-map.json"
   },
   "sdlc-knowledge-management": {
     "role": "specialist",
@@ -5200,7 +5312,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-knowledge-management/context-map.json"
   },
   "sdlc-logic-design": {
     "role": "specialist",
@@ -5288,7 +5402,9 @@
         "jobs",
         "dependencies"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-logic-design/context-map.json"
   },
   "sdlc-maintenance": {
     "role": "phase",
@@ -5415,7 +5531,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-maintenance/context-map.json"
   },
   "sdlc-maintenance-analysis": {
     "role": "specialist",
@@ -5531,7 +5649,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-maintenance-analysis/context-map.json"
   },
   "sdlc-maintenance-planning": {
     "role": "specialist",
@@ -5647,7 +5767,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-maintenance-planning/context-map.json"
   },
   "sdlc-migration-management": {
     "role": "specialist",
@@ -5747,7 +5869,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-migration-management/context-map.json"
   },
   "sdlc-nfr": {
     "role": "specialist",
@@ -5823,7 +5947,9 @@
         "testing",
         "scaling"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-nfr/context-map.json"
   },
   "sdlc-observability": {
     "role": "specialist",
@@ -5926,7 +6052,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-observability/context-map.json"
   },
   "sdlc-operational-handoff": {
     "role": "specialist",
@@ -6024,7 +6152,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-operational-handoff/context-map.json"
   },
   "sdlc-performance-optimization": {
     "role": "specialist",
@@ -6152,7 +6282,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-performance-optimization/context-map.json"
   },
   "sdlc-pipeline-management": {
     "role": "specialist",
@@ -6251,7 +6383,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-pipeline-management/context-map.json"
   },
   "sdlc-plan-approval": {
     "role": "specialist",
@@ -6326,7 +6460,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-plan-approval/context-map.json"
   },
   "sdlc-plan-review": {
     "role": "specialist",
@@ -6401,7 +6537,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-plan-review/context-map.json"
   },
   "sdlc-planning": {
     "role": "phase",
@@ -6479,7 +6617,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-planning/context-map.json"
   },
   "sdlc-planning-analysis": {
     "role": "specialist",
@@ -6554,7 +6694,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-planning-analysis/context-map.json"
   },
   "sdlc-postmortem": {
     "role": "specialist",
@@ -6670,7 +6812,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-postmortem/context-map.json"
   },
   "sdlc-preventive-maintenance": {
     "role": "specialist",
@@ -6786,7 +6930,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-preventive-maintenance/context-map.json"
   },
   "sdlc-prioritization": {
     "role": "specialist",
@@ -6861,7 +7007,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-prioritization/context-map.json"
   },
   "sdlc-problem-management": {
     "role": "specialist",
@@ -6977,7 +7125,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-problem-management/context-map.json"
   },
   "sdlc-product-improvement": {
     "role": "specialist",
@@ -7093,7 +7243,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-product-improvement/context-map.json"
   },
   "sdlc-production-monitoring": {
     "role": "specialist",
@@ -7193,7 +7345,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-production-monitoring/context-map.json"
   },
   "sdlc-quality-verification": {
     "role": "specialist",
@@ -7260,7 +7414,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-quality-verification/context-map.json"
   },
   "sdlc-recovery-planning": {
     "role": "specialist",
@@ -7360,7 +7516,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-recovery-planning/context-map.json"
   },
   "sdlc-refactoring": {
     "role": "specialist",
@@ -7427,7 +7585,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-refactoring/context-map.json"
   },
   "sdlc-regression-testing": {
     "role": "specialist",
@@ -7494,7 +7654,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-regression-testing/context-map.json"
   },
   "sdlc-release": {
     "role": "phase",
@@ -7606,7 +7768,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-release/context-map.json"
   },
   "sdlc-release-approval": {
     "role": "specialist",
@@ -7704,7 +7868,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-release-approval/context-map.json"
   },
   "sdlc-release-closure": {
     "role": "specialist",
@@ -7802,7 +7968,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-release-closure/context-map.json"
   },
   "sdlc-release-documentation": {
     "role": "specialist",
@@ -7900,7 +8068,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-release-documentation/context-map.json"
   },
   "sdlc-release-impact-analysis": {
     "role": "specialist",
@@ -7998,7 +8168,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-release-impact-analysis/context-map.json"
   },
   "sdlc-release-intake": {
     "role": "specialist",
@@ -8096,7 +8268,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-release-intake/context-map.json"
   },
   "sdlc-release-packaging": {
     "role": "specialist",
@@ -8194,7 +8368,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-release-packaging/context-map.json"
   },
   "sdlc-release-planning": {
     "role": "specialist",
@@ -8292,7 +8468,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-release-planning/context-map.json"
   },
   "sdlc-release-readiness": {
     "role": "specialist",
@@ -8391,7 +8569,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-release-readiness/context-map.json"
   },
   "sdlc-reliability-design": {
     "role": "specialist",
@@ -8479,7 +8659,9 @@
         "messaging",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-reliability-design/context-map.json"
   },
   "sdlc-replanning": {
     "role": "specialist",
@@ -8554,7 +8736,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-replanning/context-map.json"
   },
   "sdlc-requirements": {
     "role": "specialist",
@@ -8624,7 +8808,9 @@
         "security",
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-requirements/context-map.json"
   },
   "sdlc-research": {
     "role": "specialist",
@@ -8716,7 +8902,9 @@
         "patterns",
         "privacy"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-research/context-map.json"
   },
   "sdlc-risk": {
     "role": "specialist",
@@ -8808,7 +8996,9 @@
         "patterns",
         "privacy"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-risk/context-map.json"
   },
   "sdlc-rollback": {
     "role": "specialist",
@@ -8906,7 +9096,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-rollback/context-map.json"
   },
   "sdlc-rollout-management": {
     "role": "specialist",
@@ -9004,7 +9196,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-rollout-management/context-map.json"
   },
   "sdlc-scenarios": {
     "role": "specialist",
@@ -9068,7 +9262,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-scenarios/context-map.json"
   },
   "sdlc-security-design": {
     "role": "specialist",
@@ -9213,7 +9409,9 @@
         "monitoring",
         "logging"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-security-design/context-map.json"
   },
   "sdlc-security-verification": {
     "role": "specialist",
@@ -9287,7 +9485,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-security-verification/context-map.json"
   },
   "sdlc-service-recovery": {
     "role": "specialist",
@@ -9385,7 +9585,9 @@
         "deployment",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-service-recovery/context-map.json"
   },
   "sdlc-spec-approval": {
     "role": "specialist",
@@ -9451,7 +9653,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-spec-approval/context-map.json"
   },
   "sdlc-spec-compliance": {
     "role": "specialist",
@@ -9519,7 +9723,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-spec-compliance/context-map.json"
   },
   "sdlc-spec-review": {
     "role": "specialist",
@@ -9586,7 +9792,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-spec-review/context-map.json"
   },
   "sdlc-specification": {
     "role": "specialist",
@@ -9652,7 +9860,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-specification/context-map.json"
   },
   "sdlc-system-analysis": {
     "role": "specialist",
@@ -9748,7 +9958,9 @@
         "iac",
         "dependencies"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-system-analysis/context-map.json"
   },
   "sdlc-system-retirement": {
     "role": "specialist",
@@ -9865,7 +10077,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-system-retirement/context-map.json"
   },
   "sdlc-task-completion": {
     "role": "specialist",
@@ -9932,7 +10146,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-task-completion/context-map.json"
   },
   "sdlc-task-definition": {
     "role": "specialist",
@@ -10007,7 +10223,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-task-definition/context-map.json"
   },
   "sdlc-task-intake": {
     "role": "specialist",
@@ -10074,7 +10292,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-task-intake/context-map.json"
   },
   "sdlc-technical-debt": {
     "role": "specialist",
@@ -10190,7 +10410,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-technical-debt/context-map.json"
   },
   "sdlc-technology-selection": {
     "role": "specialist",
@@ -10289,7 +10511,9 @@
         "iac",
         "dependencies"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-technology-selection/context-map.json"
   },
   "sdlc-test-design": {
     "role": "specialist",
@@ -10381,7 +10605,9 @@
         "patterns",
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-test-design/context-map.json"
   },
   "sdlc-test-execution": {
     "role": "specialist",
@@ -10449,7 +10675,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-test-execution/context-map.json"
   },
   "sdlc-test-implementation": {
     "role": "specialist",
@@ -10516,7 +10744,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-test-implementation/context-map.json"
   },
   "sdlc-ui-design": {
     "role": "specialist",
@@ -10626,7 +10856,9 @@
         "state",
         "design-system"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-ui-design/context-map.json"
   },
   "sdlc-ux-design": {
     "role": "specialist",
@@ -10719,7 +10951,9 @@
         "state",
         "design-system"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-ux-design/context-map.json"
   },
   "sdlc-verification-planning": {
     "role": "specialist",
@@ -10794,7 +11028,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-verification-planning/context-map.json"
   },
   "sdlc-version-lifecycle": {
     "role": "specialist",
@@ -10910,7 +11146,9 @@
         "iac",
         "recovery"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-version-lifecycle/context-map.json"
   },
   "sdlc-work-breakdown": {
     "role": "specialist",
@@ -10985,7 +11223,9 @@
       "groups": [
         "testing"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc-work-breakdown/context-map.json"
   },
   "sdlc": {
     "role": "global",
@@ -11162,6 +11402,8 @@
         "language",
         "dependencies"
       ]
-    }
+    },
+    "contract_version": "2.0",
+    "context_map": "skills/sdlc/context-map.json"
   }
 }

@@ -375,7 +375,7 @@ def context(p, skill, refs, ids, budget, stamp):
     while len(encoded(data)) + 110 > budget and data["memory"]:
         data["memory"].pop()
     data["level"] = 7 if data["memory"] else 5
-    data["key"] = digest([data, stamp, "1.8"])
+    data["key"] = digest([data, stamp, "2.0"])
     data["estimated_tokens"] = len(encoded(data)) + 32
     require(data["estimated_tokens"] <= budget, "context budget")
     return check("context", data)
@@ -493,7 +493,7 @@ def run(l, p, q, a, event):
     )
     require(re.fullmatch("[a-zA-Z0-9_.-]{1,48}", q["id"]), "run id")
     adapter(a, l.a, "read")
-    stamp = digest([p, q, a, l.p, w, opt.CONFIG, "43.23.0"])
+    stamp = digest([p, q, a, l.p, w, opt.CONFIG, "44.47.0"])
     with l.db:
         l.db.execute("BEGIN IMMEDIATE")
         l.db.execute(

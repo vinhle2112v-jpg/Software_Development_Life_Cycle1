@@ -3,7 +3,7 @@ name: sdlc
 description: Điều phối SDLC, đặc tả, thay đổi, nghiệm thu và kiểm tra bằng chứng.
 ---
 
-Dùng CLI sdlc đã được người dùng cài từ gói 43.23.0. Chạy sdlc version rồi sdlc skill sdlc. Đọc hướng dẫn và chỉ mở skill kế tiếp theo mục tiêu. Sử dụng sdlc ask để dự kiến lộ trình. Kiểm tra quyền, baseline và giới hạn trước thao tác. Nếu thiếu CLI, dừng trước mọi thay đổi. Không tự cấp quyền hoặc tự nghiệm thu.
+Dùng CLI sdlc đã được người dùng cài từ gói 44.47.0. Chạy sdlc version rồi sdlc skill sdlc. Đọc hướng dẫn và chỉ mở skill kế tiếp theo mục tiêu. Sử dụng sdlc ask để dự kiến lộ trình. Kiểm tra quyền, baseline và giới hạn trước thao tác. Nếu thiếu CLI, dừng trước mọi thay đổi. Không tự cấp quyền hoặc tự nghiệm thu.
 
 Với dự án có .spec/features.json, dùng sdlc feature list và sdlc feature check ID. Gửi feature ID trong request. Xác minh gate trước khi code.
 

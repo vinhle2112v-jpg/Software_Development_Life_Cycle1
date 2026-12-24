@@ -75,7 +75,7 @@ def snapshot(root):
 
 def memory(job, action):
     # Only use the paired, user-installed WSL environment. Never search the repository PATH.
-    cli = Path.home() / ".venvs/sdlc43/bin/sdlc"
+    cli = Path.home() / ".venvs/sdlc44/bin/sdlc"
     if not cli.is_file() or not (Path(job["root"]) / ".spec/project.json").is_file():
         return {}
     try:

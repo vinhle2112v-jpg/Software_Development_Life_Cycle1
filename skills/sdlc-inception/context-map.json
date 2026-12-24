@@ -1,0 +1,173 @@
+{
+  "human_required": false,
+  "reference_version": "1.0",
+  "reference_policy": {
+    "trust": "data_only",
+    "freshness": "match_digest_and_check_baseline",
+    "on_stale": "BLOCKED",
+    "source": "references.md"
+  },
+  "output_rules": [
+    {
+      "id": "sdlc-inception.phase_one",
+      "field": "output:phase_one",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh phase_one",
+      "why": "Giảm bất định trước khi chốt phạm vi",
+      "how": "Gắn nguồn và quyết định cần nghiên cứu",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "sdlc-inception.handoff",
+      "field": "output:handoff",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh handoff",
+      "why": "Giảm bất định trước khi chốt phạm vi",
+      "how": "Gắn nguồn và quyết định cần nghiên cứu",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    }
+  ],
+  "rule_pin": "7232fe5f7904fde40994e955e6afc9c4cc2aa199344f2d3ced75dc5c9c73554e",
+  "contract": "2.0",
+  "id": "sdlc-inception",
+  "phase": 1,
+  "what": "Điều phối trọn Phase 1 khi khởi tạo dự án phần mềm, tiếp nhận tính năng hoặc đánh giá lại phạm vi trước Phase 2. Dùng khi cần chạy nhiều bước từ khám phá tới bàn giao.",
+  "why": "Giảm bất định trước khi chốt phạm vi",
+  "when": "Điều phối trọn Phase 1 khi khởi tạo dự án phần mềm, tiếp nhận tính năng hoặc đánh giá lại phạm vi trước Phase 2. Dùng khi cần chạy nhiều bước từ khám phá tới bàn giao.",
+  "when_not": "Đừng coi giả định là yêu cầu đã duyệt",
+  "where": "phase",
+  "who": {
+    "policy": "authority.json",
+    "required_for": [],
+    "unknown": "approval"
+  },
+  "for_whom": "Điều phối và bên dùng phase_one, handoff",
+  "inputs": [
+    "request"
+  ],
+  "outputs": [
+    "phase_one",
+    "handoff"
+  ],
+  "how": "SKILL.md",
+  "budget_bytes": 16384,
+  "depth": "L0-L5",
+  "dependencies": {
+    "sdlc-discovery": {
+      "mode": "CALL",
+      "when": "mục tiêu mới"
+    },
+    "sdlc-research": {
+      "mode": "CALL",
+      "when": "thiếu căn cứ"
+    },
+    "sdlc-feasibility": {
+      "mode": "CALL",
+      "when": "kiểm tra lựa chọn"
+    },
+    "sdlc-risk": {
+      "mode": "CALL",
+      "when": "tác động"
+    },
+    "sdlc-handoff": {
+      "mode": "CALL",
+      "when": "quyết định Phase 1"
+    }
+  },
+  "alternatives": "same_scope_revision_and_current_evidence",
+  "what_if": {
+    "retry_policy": "bounded_idempotent_only",
+    "resume_from_checkpoint": true,
+    "on_failure": "return_to_coordinator",
+    "plan_required": false
+  },
+  "verify": {
+    "required": true,
+    "checks": [
+      "schema",
+      "references",
+      "scope",
+      "evidence"
+    ]
+  },
+  "stop": {
+    "entry": [
+      "input_current",
+      "authorized"
+    ],
+    "exit": [
+      "output_verified",
+      "traceable"
+    ]
+  },
+  "next": "return_to_caller",
+  "revisit": [
+    "scope_revision",
+    "linked_evidence",
+    "upstream_decision",
+    "linked_artifact",
+    "authority_policy",
+    "source_revision"
+  ],
+  "pattern": "Đối chiếu giả định với nguồn và liệt kê khoảng trống",
+  "anti_pattern": "Sao chép phạm vi sản phẩm khác",
+  "rules": [
+    "SCOPE",
+    "DATA",
+    "EVIDENCE",
+    "SOURCE",
+    "APPROVAL"
+  ],
+  "topics": {
+    "feature": {
+      "heading": "Feature Contract 1.0",
+      "when": "Có đặc tả tính năng",
+      "level": 3
+    },
+    "engineering": {
+      "heading": "Engineering Knowledge 1.0",
+      "when": "Có quyết định kỹ thuật",
+      "level": 4
+    },
+    "backend": {
+      "heading": "Backend Engineering 14.6",
+      "when": "Xử lý máy chủ",
+      "level": 4
+    },
+    "frontend": {
+      "heading": "Frontend Engineering 15.7",
+      "when": "Có giao diện",
+      "level": 4
+    },
+    "database": {
+      "heading": "Database Engineering 16.8",
+      "when": "Có lưu trữ",
+      "level": 4
+    },
+    "security": {
+      "heading": "Security & Privacy 17.12",
+      "when": "Có quyền, dữ liệu hoặc rủi ro",
+      "level": 3
+    },
+    "specialty": {
+      "heading": "Bộ chuyên môn v44.47.0",
+      "when": "Có pack chuyên môn phù hợp",
+      "level": 4
+    },
+    "conversation": {
+      "heading": "Hội thoại 1.0",
+      "when": "Cần truy vết hoặc bàn giao",
+      "level": 3
+    },
+    "advice": {
+      "heading": "Bộ nhớ và tư vấn kỹ thuật",
+      "when": "Cần chọn công nghệ hoặc lấy lại ngữ cảnh",
+      "level": 4
+    }
+  },
+  "lifecycle": "ACTIVE"
+}

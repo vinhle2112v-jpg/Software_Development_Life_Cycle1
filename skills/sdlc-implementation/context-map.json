@@ -1,0 +1,279 @@
+{
+  "human_required": false,
+  "reference_version": "1.0",
+  "reference_policy": {
+    "trust": "data_only",
+    "freshness": "match_digest_and_check_baseline",
+    "on_stale": "BLOCKED",
+    "source": "references.md"
+  },
+  "output_rules": [
+    {
+      "id": "sdlc-implementation.implementation_run",
+      "field": "output:implementation_run",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh implementation_run",
+      "why": "Xác minh thay đổi theo task đã duyệt",
+      "how": "Kiểm tra hai baseline trước khi code, ghi bằng chứng theo trường",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    }
+  ],
+  "rule_pin": "7232fe5f7904fde40994e955e6afc9c4cc2aa199344f2d3ced75dc5c9c73554e",
+  "contract": "2.0",
+  "id": "sdlc-implementation",
+  "phase": 5,
+  "what": "Điều phối triển khai và xác minh kế hoạch đã chốt",
+  "why": "Xác minh thay đổi theo task đã duyệt",
+  "when": "Điều phối triển khai và xác minh kế hoạch đã chốt",
+  "when_not": "Không báo hoàn thành nếu chưa kiểm tra hành vi",
+  "where": "phase",
+  "who": {
+    "policy": "authority.json",
+    "required_for": [],
+    "unknown": "approval"
+  },
+  "for_whom": "Điều phối và bên dùng implementation_run",
+  "inputs": [
+    "plan_baseline",
+    "history"
+  ],
+  "outputs": [
+    "implementation_run"
+  ],
+  "how": "SKILL.md",
+  "budget_bytes": 16384,
+  "depth": "L0-L5",
+  "dependencies": {
+    "sdlc-inception": {
+      "mode": "READ",
+      "when": "Tra phase_one, handoff"
+    },
+    "sdlc-handoff": {
+      "mode": "READ",
+      "when": "Tra handoff, assessment"
+    },
+    "sdlc-risk": {
+      "mode": "READ",
+      "when": "Tra risks, conditions"
+    },
+    "sdlc-definition": {
+      "mode": "READ",
+      "when": "Tra dossier, spec, review, approval"
+    },
+    "sdlc-spec-approval": {
+      "mode": "VERIFY",
+      "when": "Tra approval, baseline"
+    },
+    "sdlc-design": {
+      "mode": "READ",
+      "when": "Tra design, design_baseline"
+    },
+    "sdlc-design-approval": {
+      "mode": "VERIFY",
+      "when": "Tra design_baseline"
+    },
+    "sdlc-planning": {
+      "mode": "READ",
+      "when": "Tra plan, task_registry, plan_baseline"
+    },
+    "sdlc-execution-planning": {
+      "mode": "READ",
+      "when": "Tra schedule"
+    },
+    "sdlc-agent-assignment": {
+      "mode": "READ",
+      "when": "Tra assignments, reservations"
+    },
+    "sdlc-plan-approval": {
+      "mode": "VERIFY",
+      "when": "Tra plan_baseline"
+    },
+    "sdlc-replanning": {
+      "mode": "ESCALATE",
+      "when": "Tra plan_delta"
+    },
+    "sdlc-task-intake": {
+      "mode": "CALL",
+      "when": "Tra readiness"
+    },
+    "sdlc-codebase-analysis": {
+      "mode": "CALL",
+      "when": "Tra codebase_map"
+    },
+    "sdlc-environment-readiness": {
+      "mode": "CALL",
+      "when": "Tra environment_report"
+    },
+    "sdlc-test-implementation": {
+      "mode": "CALL",
+      "when": "Tra test_changes"
+    },
+    "sdlc-coding": {
+      "mode": "CALL",
+      "when": "Tra implementation_record"
+    },
+    "sdlc-refactoring": {
+      "mode": "CALL",
+      "when": "Tra refactor_record"
+    },
+    "sdlc-integration": {
+      "mode": "CALL",
+      "when": "Tra integration_report"
+    },
+    "sdlc-test-execution": {
+      "mode": "CALL",
+      "when": "Tra test_results"
+    },
+    "sdlc-security-verification": {
+      "mode": "CALL",
+      "when": "Tra security_report"
+    },
+    "sdlc-quality-verification": {
+      "mode": "CALL",
+      "when": "Tra quality_report"
+    },
+    "sdlc-regression-testing": {
+      "mode": "CALL",
+      "when": "Tra regression_report"
+    },
+    "sdlc-spec-compliance": {
+      "mode": "CALL",
+      "when": "Tra compliance_report"
+    },
+    "sdlc-debugging": {
+      "mode": "CALL",
+      "when": "Tra diagnosis"
+    },
+    "sdlc-defect-resolution": {
+      "mode": "CALL",
+      "when": "Tra resolution"
+    },
+    "sdlc-code-review": {
+      "mode": "CALL",
+      "when": "Tra review"
+    },
+    "sdlc-change-tracking": {
+      "mode": "CALL",
+      "when": "Tra change_set"
+    },
+    "sdlc-implementation-documentation": {
+      "mode": "CALL",
+      "when": "Tra documentation"
+    },
+    "sdlc-task-completion": {
+      "mode": "CALL",
+      "when": "Tra completion"
+    },
+    "sdlc-implementation-approval": {
+      "mode": "CALL",
+      "when": "Tra implementation_baseline"
+    }
+  },
+  "alternatives": "current_inputs_and_scope",
+  "what_if": {
+    "retry_policy": "bounded_idempotent_only",
+    "resume_from_checkpoint": true,
+    "on_failure": "return_to_coordinator",
+    "plan_required": false
+  },
+  "verify": {
+    "required": true,
+    "checks": [
+      "schema",
+      "references",
+      "scope",
+      "evidence"
+    ]
+  },
+  "stop": {
+    "entry": [
+      "input_current",
+      "authorized"
+    ],
+    "exit": [
+      "output_verified",
+      "traceable"
+    ],
+    "phase_checks": [
+      "G5.1",
+      "G5.2",
+      "G5.3",
+      "G5.4",
+      "G5.5",
+      "G5.6",
+      "G5.7"
+    ]
+  },
+  "next": "return_to_caller",
+  "revisit": [
+    "scope_revision",
+    "spec_digest",
+    "design_digest",
+    "workspace_revision",
+    "changed_refs",
+    "authority_policy",
+    "plan_checksum",
+    "source_manifest",
+    "environment_change",
+    "evidence_digest"
+  ],
+  "pattern": "Chạy kiểm thử hồi quy theo phạm vi",
+  "anti_pattern": "Dùng số test thay cho bằng chứng đúng đặc tả",
+  "rules": [
+    "SCOPE",
+    "DATA",
+    "EVIDENCE",
+    "TEST",
+    "APPROVAL"
+  ],
+  "topics": {
+    "feature": {
+      "heading": "Feature Contract 1.0",
+      "when": "Có đặc tả tính năng",
+      "level": 3
+    },
+    "engineering": {
+      "heading": "Engineering Knowledge 1.0",
+      "when": "Có quyết định kỹ thuật",
+      "level": 4
+    },
+    "backend": {
+      "heading": "Backend Engineering 14.6",
+      "when": "Xử lý máy chủ",
+      "level": 4
+    },
+    "frontend": {
+      "heading": "Frontend Engineering 15.7",
+      "when": "Có giao diện",
+      "level": 4
+    },
+    "database": {
+      "heading": "Database Engineering 16.8",
+      "when": "Có lưu trữ",
+      "level": 4
+    },
+    "security": {
+      "heading": "Security & Privacy 17.12",
+      "when": "Có quyền, dữ liệu hoặc rủi ro",
+      "level": 3
+    },
+    "specialty": {
+      "heading": "Bộ chuyên môn v44.47.0",
+      "when": "Có pack chuyên môn phù hợp",
+      "level": 4
+    },
+    "conversation": {
+      "heading": "Hội thoại 1.0",
+      "when": "Cần truy vết hoặc bàn giao",
+      "level": 3
+    },
+    "advice": {
+      "heading": "Bộ nhớ và tư vấn kỹ thuật",
+      "when": "Cần chọn công nghệ hoặc lấy lại ngữ cảnh",
+      "level": 4
+    }
+  },
+  "lifecycle": "ACTIVE"
+}

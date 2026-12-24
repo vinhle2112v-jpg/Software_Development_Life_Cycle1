@@ -4,7 +4,7 @@
 
 v10.1.0 tách ví dụ khỏi quy tắc mặc định. Chỉ dùng nghiệp vụ từ dự án, quyết định có nguồn và yêu cầu đã xác nhận. Ví dụ trong examples/ không có quyền đặt baseline, mặc định hay quyền truy cập. Tín hiệu chuyên ngành do hồ sơ Project khai báo qua risk_terms dạng danh sách chuỗi. So khớp chuỗi con, không phân biệt hoa thường. Kết quả chỉ nâng mức lên tối thiểu HIGH_ASSURANCE. Nếu không có từ khóa vẫn phải xem xét rủi ro theo nghiệp vụ thực. Dùng một thư mục Governance riêng cho từng dự án và một scope riêng cho mỗi môi trường. Core ràng buộc scope với project ID và environment từ lần chạy đầu.
 
-v10.2.0 bổ sung [cấu hình](core/limits.json) và [runtime](core/optimize.py). 121 skill dùng chung policy. Giữ Skill Contract 1.8, Governance 1.0 và 6 Runtime Contract 1.0. Hai schema Request và Project có thêm trường tùy chọn. Cập nhật trình đọc từ chối khóa lạ. Hoàn tất hoặc đối soát các run cũ bằng gói cũ trước khi chuyển phiên bản. Dấu kiểm tra run gắn phiên bản và policy nên không tiếp tục trực tiếp phiên đang dở của v10.0.0. Sao lưu .spec/ và thay đồng bộ skills/ cùng shared/. Giữ nguyên các baseline của phase.
+v10.2.0 bổ sung [cấu hình](core/limits.json) và [runtime](core/optimize.py). 121 skill dùng chung policy. Giữ Skill Contract 2.0, Governance 1.0 và 6 Runtime Contract 1.0. Hai schema Request và Project có thêm trường tùy chọn. Cập nhật trình đọc từ chối khóa lạ. Hoàn tất hoặc đối soát các run cũ bằng gói cũ trước khi chuyển phiên bản. Dấu kiểm tra run gắn phiên bản và policy nên không tiếp tục trực tiếp phiên đang dở của v10.0.0. Sao lưu .spec/ và thay đồng bộ skills/ cùng shared/. Giữ nguyên các baseline của phase.
 
 ## Chạy thử
 

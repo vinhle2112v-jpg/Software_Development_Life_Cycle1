@@ -161,6 +161,8 @@ def enforce(root, request):
     adapter(a, request["actor"], action)
     require(a["version"] == "1.1", "adapter 1.1 required")
     name = request["skill"]
+    from .guide import guard
+    guard(name)
     binding = load(I / "bindings.json")[name]
     caps = set(binding["required"]) | set(request.get("requires", []))
     if action in ["draft", "write"]:

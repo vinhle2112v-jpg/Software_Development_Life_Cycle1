@@ -6,6 +6,8 @@ from .common import *
 
 def wrapper(name):
     title = S[name]["trigger"].splitlines()[0][:250]
+    if name == "sdlc":
+        title = "Dùng cho ý tưởng sản phẩm phần mềm, thay đổi, sửa lỗi, kiểm thử, triển khai và tiếp tục dự án. Điều phối theo đặc tả."
     return (
         "---\nname: "
         + name
@@ -131,7 +133,7 @@ def prepare(root, op, options):
             dict(
                 framework=V,
                 agent=host,
-                skill="1.8",
+                skill="2.0",
                 adapter="1.1",
                 schema="1.0",
                 mode=mode,

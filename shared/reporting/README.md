@@ -6,7 +6,7 @@ Khi đọc báo cáo, kiểm tra đúng scope và phiên bản đầu tiên. Xem
 
 ## Nâng cấp
 
-Sao lưu sổ SQLite và cấu hình, hoàn tất hoặc đối soát lượt v10.2 trước khi thay đồng bộ skills/ và shared/. Skill Contract 1.8 mở rộng trường báo cáo của 121 skill. Các hợp đồng nghiệp vụ, Governance và Runtime vẫn dùng 1.0. Không tự tạo báo cáo hồi tố cho các lượt trước v10.3 vì thiếu dữ liệu nguồn. Cấu hình policy mới làm thay đổi hash của policy, cần xác minh lại các hồ sơ phụ thuộc. Thử trong thư mục riêng trước khi dùng thật. Yêu cầu Python 3.10 trở lên.
+Sao lưu sổ SQLite và cấu hình, hoàn tất hoặc đối soát lượt v10.2 trước khi thay đồng bộ skills/ và shared/. Skill Contract 2.0 mở rộng trường báo cáo của 121 skill. Các hợp đồng nghiệp vụ, Governance và Runtime vẫn dùng 1.0. Không tự tạo báo cáo hồi tố cho các lượt trước v10.3 vì thiếu dữ liệu nguồn. Cấu hình policy mới làm thay đổi hash của policy, cần xác minh lại các hồ sơ phụ thuộc. Thử trong thư mục riêng trước khi dùng thật. Yêu cầu Python 3.10 trở lên.
 
 Chạy từ gốc gói bằng `python3 -B examples/reporting/demo.py`. Chương trình dùng sổ tạm, dữ liệu giả lập, không gửi ra ngoài. Năm bản lần lượt ghi nhận sai lệch, yêu cầu sửa, kiểm chứng mới, đóng phản hồi và nghiệm thu. [Bản JSON cuối](../../examples/reporting/report.json) dùng cùng dữ liệu với [bảng đối chiếu](../../examples/reporting/compliance.json). ID và biên nhận minh họa không dùng được cho phiên thật.
 

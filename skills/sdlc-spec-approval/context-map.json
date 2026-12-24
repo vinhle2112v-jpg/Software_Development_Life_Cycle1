@@ -1,0 +1,177 @@
+{
+  "human_required": true,
+  "reference_version": "1.0",
+  "reference_policy": {
+    "trust": "data_only",
+    "freshness": "match_digest_and_check_baseline",
+    "on_stale": "BLOCKED",
+    "source": "references.md"
+  },
+  "output_rules": [
+    {
+      "id": "sdlc-spec-approval.approval",
+      "field": "output:approval",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh approval",
+      "why": "Định nghĩa hành vi có thể kiểm thử",
+      "how": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "sdlc-spec-approval.baseline",
+      "field": "output:baseline",
+      "level": "MUST",
+      "authority": "contract",
+      "what": "Xác minh baseline",
+      "why": "Định nghĩa hành vi có thể kiểm thử",
+      "how": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+      "verify": "output+sha256",
+      "failure": "BLOCKED"
+    }
+  ],
+  "rule_pin": "7232fe5f7904fde40994e955e6afc9c4cc2aa199344f2d3ced75dc5c9c73554e",
+  "contract": "2.0",
+  "id": "sdlc-spec-approval",
+  "phase": 2,
+  "what": "Trình người có thẩm quyền duyệt đúng phiên bản đặc tả, lưu baseline và kiểm tra thay đổi trước khi chuyển sang thiết kế.",
+  "why": "Định nghĩa hành vi có thể kiểm thử",
+  "when": "Trình người có thẩm quyền duyệt đúng phiên bản đặc tả, lưu baseline và kiểm tra thay đổi trước khi chuyển sang thiết kế.",
+  "when_not": "Không chọn công nghệ thay cho yêu cầu nghiệp vụ",
+  "where": "specialist",
+  "who": {
+    "policy": "authority.json",
+    "required_for": [
+      "human_confirmation"
+    ],
+    "unknown": "approval"
+  },
+  "for_whom": "Điều phối và bên dùng approval, baseline",
+  "inputs": [
+    "dossier",
+    "spec",
+    "review"
+  ],
+  "outputs": [
+    "approval",
+    "baseline"
+  ],
+  "how": "SKILL.md",
+  "budget_bytes": 16384,
+  "depth": "L0-L5",
+  "dependencies": {
+    "sdlc-handoff": {
+      "mode": "READ",
+      "when": "điều kiện đổi"
+    },
+    "sdlc-risk": {
+      "mode": "READ",
+      "when": "rủi ro mới"
+    },
+    "sdlc-research": {
+      "mode": "CALL",
+      "when": "bằng chứng hết hạn"
+    },
+    "sdlc-feasibility": {
+      "mode": "READ",
+      "when": "giới hạn thay đổi"
+    },
+    "sdlc-spec-review": {
+      "mode": "CALL",
+      "when": "review lại"
+    }
+  },
+  "alternatives": "same_scope_revision_and_current_evidence",
+  "what_if": {
+    "retry_policy": "bounded_idempotent_only",
+    "resume_from_checkpoint": true,
+    "on_failure": "return_to_coordinator",
+    "plan_required": false
+  },
+  "verify": {
+    "required": true,
+    "checks": [
+      "schema",
+      "references",
+      "scope",
+      "evidence"
+    ]
+  },
+  "stop": {
+    "entry": [
+      "input_current",
+      "authorized"
+    ],
+    "exit": [
+      "output_verified",
+      "traceable"
+    ]
+  },
+  "next": "return_to_caller",
+  "revisit": [
+    "scope_revision",
+    "linked_evidence",
+    "upstream_decision",
+    "linked_artifact",
+    "authority_policy",
+    "source_revision"
+  ],
+  "pattern": "Gắn từng yêu cầu với tình huống biên",
+  "anti_pattern": "Bỏ qua trường hợp từ chối",
+  "rules": [
+    "SCOPE",
+    "DATA",
+    "EVIDENCE",
+    "ACCEPTANCE",
+    "APPROVAL"
+  ],
+  "topics": {
+    "feature": {
+      "heading": "Feature Contract 1.0",
+      "when": "Có đặc tả tính năng",
+      "level": 3
+    },
+    "engineering": {
+      "heading": "Engineering Knowledge 1.0",
+      "when": "Có quyết định kỹ thuật",
+      "level": 4
+    },
+    "backend": {
+      "heading": "Backend Engineering 14.6",
+      "when": "Xử lý máy chủ",
+      "level": 4
+    },
+    "frontend": {
+      "heading": "Frontend Engineering 15.7",
+      "when": "Có giao diện",
+      "level": 4
+    },
+    "database": {
+      "heading": "Database Engineering 16.8",
+      "when": "Có lưu trữ",
+      "level": 4
+    },
+    "security": {
+      "heading": "Security & Privacy 17.12",
+      "when": "Có quyền, dữ liệu hoặc rủi ro",
+      "level": 3
+    },
+    "specialty": {
+      "heading": "Bộ chuyên môn v44.47.0",
+      "when": "Có pack chuyên môn phù hợp",
+      "level": 4
+    },
+    "conversation": {
+      "heading": "Hội thoại 1.0",
+      "when": "Cần truy vết hoặc bàn giao",
+      "level": 3
+    },
+    "advice": {
+      "heading": "Bộ nhớ và tư vấn kỹ thuật",
+      "when": "Cần chọn công nghệ hoặc lấy lại ngữ cảnh",
+      "level": 4
+    }
+  },
+  "lifecycle": "ACTIVE"
+}
