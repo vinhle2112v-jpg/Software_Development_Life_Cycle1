@@ -33,3 +33,7 @@ sha256sum -c reports/SHA256SUMS
 ```
 
 Kiểm tra hash cần bản checkout Git có đủ ba tệp dist. ZIP mã nguồn chứa wheel và loại trừ bộ cài WSL, checksum ngoài và hai ZIP để tránh tự đóng gói.
+
+## Bộ cài
+
+PowerShell đã qua kiểm tra cú pháp, chọn WSL và payload trong tests/install-wsl.tests.ps1. Trong HOME cô lập trên Linux, chạy phần Bash nâng cấp từ db87a02 rồi chạy lần thứ hai. Cả hai trả health OK, 121 context_maps và Codex CLI báo plugin installed, enabled 44.47.0. Mô phỏng sudo và đăng nhập. Quota trả UNKNOWN. Chưa chạy trên Windows qua khởi động lại, Task Scheduler hoặc một phiên tài khoản Codex thật.
