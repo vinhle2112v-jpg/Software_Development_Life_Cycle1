@@ -97,10 +97,10 @@ fi
 auth=$(codex login status 2>&1) || fail 'Codex login required.'
 [[ $auth == *ChatGPT* ]] || echo 'Existing login preserved. ChatGPT usage limits may be unavailable.'
 step=4
-echo '[4/7] SDLC v43.23.0'
+echo '[4/7] SDLC v44.47.0'
 repo="$HOME/tools/Software_Development_Life_Cycle1"
 url=https://github.com/vinhle2112v-jpg/Software_Development_Life_Cycle1.git
-rev=db87a02b1537e1fc8e27cfd5b55c4275b5afe610
+rev=1c0397d7e7a4f34e46a02f545946d79ad9f44252
 if [[ ! -e $repo ]]; then
     git clone --no-checkout "$url" "$repo"
     git -C "$repo" checkout --detach "$rev"
@@ -111,25 +111,25 @@ cd "$repo"
 if ! git cat-file -e "$rev^{commit}" 2>/dev/null; then
     git fetch --no-tags origin "$rev"
 fi
-if [[ $(git rev-parse HEAD) == 12020a92305e08da9a70a47c48a5160c0f14bd6a || $(git rev-parse HEAD) == 654169afdf4159f3e62b31b288e06e0bab73b835 ]] && ! git symbolic-ref -q HEAD >/dev/null; then
+if [[ $(git rev-parse HEAD) == db87a02b1537e1fc8e27cfd5b55c4275b5afe610 || $(git rev-parse HEAD) == 12020a92305e08da9a70a47c48a5160c0f14bd6a || $(git rev-parse HEAD) == 654169afdf4159f3e62b31b288e06e0bab73b835 ]] && ! git symbolic-ref -q HEAD >/dev/null; then
     [[ -z $(git status --porcelain) ]] || fail 'Local changes in prior version. Back up before upgrading.'
     git checkout --detach --no-overwrite-ignore "$rev"
 fi
 paths=(dist reports/SHA256SUMS .agents/plugins plugins/codex examples/supervisor)
-git diff --quiet "$rev" -- "${paths[@]}" || fail 'Existing SDLC files differ from v43. No reset performed.'
+git diff --quiet "$rev" -- "${paths[@]}" || fail 'Existing SDLC files differ from v44. No reset performed.'
 [[ -z $(git ls-files --others --exclude-standard -- "${paths[@]}") ]] || fail 'Unexpected extra SDLC files. Inspect the checkout before retrying.'
 sha256sum -c reports/SHA256SUMS
 step=5
 echo '[5/7] CLI + doctor'
-venv="$HOME/.venvs/sdlc43"
+venv="$HOME/.venvs/sdlc44"
 if [[ ! -e $venv ]]; then python3 -m venv "$venv"; fi
-[[ -f $venv/pyvenv.cfg ]] || fail 'Invalid sdlc43 virtual environment.'
-"$venv/bin/python" -m pip install --no-index --no-deps dist/sdlc_framework_local-43.23.0-py3-none-any.whl
+[[ -f $venv/pyvenv.cfg ]] || fail 'Invalid sdlc44 virtual environment.'
+"$venv/bin/python" -m pip install --no-index --no-deps dist/sdlc_framework_local-44.47.0-py3-none-any.whl
 "$venv/bin/python" -m pip install PyYAML jsonschema
 export PATH="$venv/bin:$PATH"
-[[ $(sdlc version) == 43.23.0 ]] || fail 'Unexpected CLI version.'
-sdlc doctor | jq -e '{health,skills,modules,conversation_bindings,advisory_bindings} | select(.health=="OK" and .skills==121 and .modules==30 and .conversation_bindings==121 and .advisory_bindings==121)'
-line='export PATH="$HOME/.venvs/sdlc43/bin:$HOME/.local/bin:$PATH"'
+[[ $(sdlc version) == 44.47.0 ]] || fail 'Unexpected CLI version.'
+sdlc doctor | jq -e '{health,skills,modules,conversation_bindings,advisory_bindings,context_maps,skill_contract} | select(.health=="OK" and .skills==121 and .modules==30 and .conversation_bindings==121 and .advisory_bindings==121 and .context_maps==121 and .skill_contract=="2.0")'
+line='export PATH="$HOME/.venvs/sdlc44/bin:$HOME/.local/bin:$PATH"'
 grep -Fxq "$line" ~/.bashrc 2>/dev/null || printf '\n%s\n' "$line" >> ~/.bashrc
 step=6
 echo '[6/7] Codex plugin'
@@ -141,7 +141,7 @@ elif [[ $source_path != "$repo" ]]; then
     fail 'sdlc-local already points to a different folder.'
 fi
 plugin=sdlc-framework@sdlc-local
-ready() { codex plugin list -m sdlc-local | grep -E '^sdlc-framework@sdlc-local[[:space:]]+installed, enabled[[:space:]]+43\.23\.0([[:space:]]|$)'; }
+ready() { codex plugin list -m sdlc-local | grep -E '^sdlc-framework@sdlc-local[[:space:]]+installed, enabled[[:space:]]+44\.47\.0([[:space:]]|$)'; }
 if ! ready; then
     codex plugin add "$plugin"
     ready || fail 'Check Codex plugin version and enablement.'
@@ -155,7 +155,7 @@ case $(jq -r .status <<< "$quota") in
     LIMITED) echo 'Usage limit reached. Wait for reset.' ;;
     *) echo 'Quota unknown. Check /status in Codex.' ;;
 esac
-# Install the worker independently of the pinned v43 working tree.
+# Install the worker independently of the pinned v44 working tree.
 worker="$rev"
 if ! git cat-file -e "$worker^{commit}" 2>/dev/null; then
     git fetch --no-tags origin "$worker"
