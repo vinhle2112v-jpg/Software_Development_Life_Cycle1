@@ -86,6 +86,7 @@ def memory(job, action):
             capture_output=True,
             timeout=5,
             check=True,
+            encoding="utf-8",
         )
         return json.loads(result.stdout)
     except (subprocess.SubprocessError, OSError, ValueError):
@@ -96,12 +97,12 @@ def memory(job, action):
 def record(job, status, reason):
     job.update(status=status, reason=reason, updated=int(time.time()))
     tmp = STATE / "job.tmp"
-    with tmp.open("w") as f:
+    with tmp.open("w", encoding="utf-8") as f:
         json.dump(job, f)
         f.flush()
         os.fsync(f.fileno())
     tmp.replace(STATE / "job.json")
-    with (STATE / "history.jsonl").open("a") as f:
+    with (STATE / "history.jsonl").open("a", encoding="utf-8") as f:
         print(json.dumps({k: v for k, v in job.items() if k != "prompt"}), file=f)
 
     memory(job, "checkpoint")
@@ -209,7 +210,7 @@ def verify():
         thread, status = invoke(
             root, None, "Write only proof.txt containing " + token + " then stop."
         )
-        if status != "done" or (root / "proof.txt").read_text().strip() != token:
+        if status != "done" or (root / "proof.txt").read_text(encoding="utf-8").strip() != token:
             raise SystemExit("FAIL first turn: " + status)
         (root / "proof.txt").unlink()
         if read_quota()["status"] != "AVAILABLE":
@@ -222,7 +223,7 @@ def verify():
         if (
             same != thread
             or status != "done"
-            or (root / "proof.txt").read_text().strip() != token
+            or (root / "proof.txt").read_text(encoding="utf-8").strip() != token
         ):
             raise SystemExit("FAIL resume: " + status)
         print(
@@ -247,7 +248,7 @@ def main():
     if args.action in ("start", "retry", "verify") and not args.approve:
         parser.error("Explicit --approve required")
     path = STATE / "job.json"
-    with (STATE / "lock").open("a") as lock:
+    with (STATE / "lock").open("a", encoding="utf-8") as lock:
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
@@ -256,7 +257,7 @@ def main():
             raise SystemExit("Worker busy. Wait for current turn.")
         if args.action == "verify":
             return verify()
-        job = json.loads(path.read_text()) if path.exists() else {}
+        job = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         if args.action == "start":
             if job.get("status") not in (None, "DONE", "CANCELLED"):
                 parser.error("Job already active")

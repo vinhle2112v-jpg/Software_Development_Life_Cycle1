@@ -175,14 +175,16 @@ def demo(path, export=None):
                 rules=rules,
             ).items():
                 (export / (name + ".json")).write_text(
-                    json.dumps(value, ensure_ascii=False, indent=2) + "\n"
+                    json.dumps(value, ensure_ascii=False, indent=2) + "\n",
+                    encoding="utf-8",
                 )
             (export / "review.md").write_text(
                 md(first, "REP-3")
                 + "\n\n---\n\n"
                 + md(third, "REP-2")
                 + "\n\n---\n\n"
-                + md(last, "REP-1")
+                + md(last, "REP-1"),
+                encoding="utf-8",
             )
         return review(h, "history", "@DEMO")
     finally:

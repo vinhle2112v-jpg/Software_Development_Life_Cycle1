@@ -1,5 +1,6 @@
 """Check a dossier, bind review to its content, and snapshot confirmed approval."""
 import argparse
+import sys
 import datetime
 import hashlib
 import json
@@ -157,19 +158,19 @@ def run(command, path):
     require(approval["digest"] == content and approval["review_digest"] == reviewed, "Cần duyệt lại")
     checksum = digest(data, FILES)
     if command == "verify":
-        require((path / "checksum").read_text().strip() == checksum, "Baseline đã thay đổi")
+        require((path / "checksum").read_text(encoding="utf-8").strip() == checksum, "Baseline đã thay đổi")
         print("VERIFIED", checksum)
         return
     target = path / "baseline"
     if target.exists():
-        require((target / "checksum").read_text().strip() == checksum, "Đã có baseline khác. Tạo version mới.")
+        require((target / "checksum").read_text(encoding="utf-8").strip() == checksum, "Đã có baseline khác. Tạo version mới.")
         run("verify", path)
         return
     tmp = Path(tempfile.mkdtemp(dir=path))
     try:
         for name, raw in data.items():
             (tmp / name).write_bytes(raw)
-        (tmp / "checksum").write_text(checksum)
+        (tmp / "checksum").write_text(checksum, encoding="utf-8")
         require(all((path / name).read_bytes() == raw for name, raw in data.items()), "Tệp vừa thay đổi")
         os.rename(tmp, target)
     finally:
@@ -179,6 +180,9 @@ def run(command, path):
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["check", "review", "seal", "verify"])
     parser.add_argument("directory", type=Path)

@@ -223,7 +223,7 @@ def cli(root, op, *args):
     if op == "catalog":
         return CARDS
     if op == "modern-web-guidance":
-        return (B / "modern-web-guidance.md").read_text()
+        return (B / "modern-web-guidance.md").read_text(encoding="utf-8")
     if op == "topics":
         if not args:
             return TOPICS
@@ -234,7 +234,7 @@ def cli(root, op, *args):
         return TOPICS[args[0].upper()]
     if op == "guide":
         return (
-            (B / (ident(args[0].lower()) + ".md")).read_text()
+            (B / (ident(args[0].lower()) + ".md")).read_text(encoding="utf-8")
             if args[0].lower() in CARDS
             else CARDS[args[0]]
         )

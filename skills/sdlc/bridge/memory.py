@@ -39,7 +39,7 @@ def settings(root):
 
 def config(root):
     path = settings(root)
-    return json.loads(path.read_text()) if path.exists() else None
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
 def context(rows, cfg, session, query="", skip=None):
@@ -179,7 +179,7 @@ def event(db, root, cfg, e):
         return {}
     items = context(rows, cfg, sid, text or "", mid)
     pref = inside(state_dir(root), "language.txt")
-    language = pref.read_text().strip() if pref.is_file() else None
+    language = pref.read_text(encoding="utf-8").strip() if pref.is_file() else None
     if language in ("vi", "en"):
         items.insert(0, ["preferred-language", language])
     hint = ""
@@ -247,7 +247,7 @@ def cli(root, op="help", *args):
     cfg = config(root)
     if op == "preference":
         require(args in (("vi",), ("en",), ("off",)), "vi|en|off")
-        inside(state_dir(root), "language.txt").write_text(args[0])
+        inside(state_dir(root), "language.txt").write_text(args[0], encoding="utf-8")
         return dict(global_language=args[0])
     if op == "disable":
         path.unlink(missing_ok=True)
@@ -269,7 +269,8 @@ def cli(root, op="help", *args):
         import tempfile
 
         with tempfile.NamedTemporaryFile(
-            dir=path.parent, delete=False, mode="w"
+            dir=path.parent, delete=False, mode="w",
+            encoding="utf-8",
         ) as tmp:
             json.dump(cfg, tmp)
         Path(tmp.name).replace(path)

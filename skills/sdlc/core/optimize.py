@@ -19,7 +19,7 @@ def key(x):
     return hashlib.sha256(raw(x)).hexdigest()
 
 
-CONFIG = json.loads(Path(__file__).with_name("limits.json").read_text())
+CONFIG = json.loads(Path(__file__).with_name("limits.json").read_text(encoding="utf-8"))
 
 
 def limits(q):

@@ -21,7 +21,7 @@ class Gates(unittest.TestCase):
         owner = "spec-review" if command in ("check", "review") else "spec-approval"
         script = ROOT / "skills" / ("sdlc-" + owner) / "scripts/gate.py"
         result = subprocess.run([sys.executable, script, command, self.path],
-                                capture_output=True, text=True)
+                                capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(result.returncode, 0 if success else 1, result.stderr)
         if not success:
             self.assertIn("BLOCKED", result.stderr)
@@ -59,7 +59,7 @@ class Gates(unittest.TestCase):
 
     def test_edited_after_review(self):
         self.review()
-        with (self.path / "spec.md").open("a") as spec:
+        with (self.path / "spec.md").open("a", encoding="utf-8") as spec:
             spec.write("changed")
         self.call("seal", False)
 
@@ -88,7 +88,7 @@ class Gates(unittest.TestCase):
             self.call("seal", False)
 
     def test_inputs(self):
-        source = (self.path / "dossier.json").read_text()
+        source = (self.path / "dossier.json").read_text(encoding="utf-8")
         for group, field, value in [
             ("metadata","confirmed_revision",2), ("metadata","handoff_state","BLOCKED"),
             ("requirements","refs",["unknown"]), ("rules","id","DEC-01"),
@@ -102,7 +102,7 @@ class Gates(unittest.TestCase):
                 self.call("check", False)
 
     def test_uncovered(self):
-        obj = json.loads((self.path / "dossier.json").read_text())
+        obj = json.loads((self.path / "dossier.json").read_text(encoding="utf-8"))
         obj["acceptance"] = obj["acceptance"][:1]
         self.write("dossier.json", obj)
         self.call("check", False)

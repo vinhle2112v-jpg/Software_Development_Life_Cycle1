@@ -156,6 +156,9 @@ def main(cmd="--help", *args, workspace_root=None):
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     try:
         result = main(*sys.argv[1:])
         print(

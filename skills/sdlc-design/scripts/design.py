@@ -12,8 +12,8 @@ import sys
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-CATALOG = json.loads((HERE / 'catalog.json').read_text())
-POLICY = json.loads((HERE.parent / 'authority.json').read_text())
+CATALOG = json.loads((HERE / 'catalog.json').read_text(encoding="utf-8"))
+POLICY = json.loads((HERE.parent / 'authority.json').read_text(encoding="utf-8"))
 STATES = ['CURRENT', 'CHECK_IMPACT', 'REVIEW_REQUIRED', 'STALE']
 
 
@@ -67,7 +67,7 @@ def graph(reg):
         require(row['type'] in owner['outputs'], 'Sai chủ sở hữu '+key)
         require(row['freshness'] in STATES, 'Sai freshness '+key)
         path = Path(row['path'])
-        require(len(path.parts)>1 and str(path)==row['path'] and path.parts[0]=='artifacts' and '..' not in path.parts and path not in paths, 'Sai hoặc trùng path '+key)
+        require(len(path.parts)>1 and path.as_posix()==row['path'] and path.parts[0]=='artifacts' and '..' not in path.parts and path not in paths, 'Sai hoặc trùng path '+key)
         paths.add(path)
         for name, edges in [('depends_on',hard), ('checks',soft)]:
             for parent in ids(row,name):
@@ -150,11 +150,11 @@ def checksum(data):
 
 
 def source_spec(path):
-    proc = subprocess.run([sys.executable,HERE/'spec_gate.py','verify',path],capture_output=True,text=True)
+    proc = subprocess.run([sys.executable,HERE/'spec_gate.py','verify',path],capture_output=True,text=True, encoding="utf-8")
     require(proc.returncode==0,proc.stderr)
     digest = proc.stdout.split()[-1]
     dossier = json.loads((path/'baseline/dossier.json').read_bytes())
-    require((path/'baseline/checksum').read_text().strip()==digest,'Spec đã đổi')
+    require((path/'baseline/checksum').read_text(encoding="utf-8").strip()==digest,'Spec đã đổi')
     return digest,dossier
 
 
@@ -277,7 +277,7 @@ def gate(command, base, spec):
     require(all(receipt[k]==v for k,v in result.items()),'Xác nhận không khớp nội dung')
     result['checksum']=checksum(data)
     if command=='verify':
-        require((base/'checksum').read_text().strip()==result['checksum'],'Baseline đã đổi')
+        require((base/'checksum').read_text(encoding="utf-8").strip()==result['checksum'],'Baseline đã đổi')
         return result
     target=base/'baseline'
     if target.exists():
@@ -289,7 +289,7 @@ def gate(command, base, spec):
             file=tmp/name
             file.parent.mkdir(parents=True,exist_ok=True)
             file.write_bytes(raw)
-        (tmp/'checksum').write_text(result['checksum'])
+        (tmp/'checksum').write_text(result['checksum'], encoding="utf-8")
         require(all((base/name).read_bytes()==raw for name,raw in data.items() if name != "authority.json"),'Đầu vào vừa đổi')
         require(source_spec(spec)[0]==doc['spec_digest'],'Spec vừa đổi')
         os.rename(tmp,target)
@@ -330,6 +330,9 @@ def main():
 
 
 if __name__=='__main__':
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     try:
         print(json.dumps(main(),ensure_ascii=False,indent=2))
     except (ValueError,KeyError,TypeError,OSError,AttributeError,IndexError) as error:

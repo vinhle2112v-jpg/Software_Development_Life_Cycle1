@@ -19,7 +19,7 @@ class Guide(unittest.TestCase):
 
     def test_contract_knowledge(self):
         for path in (g.BASE / "skills").glob("*/contract.yaml"):
-            lines = path.read_text().splitlines()
+            lines = path.read_text(encoding="utf-8").splitlines()
             self.assertEqual(lines.count("knowledge:"), 1, path)
             self.assertIn("  strategy: progressive", lines, path)
             self.assertIn("  context_map: context-map.json", lines, path)

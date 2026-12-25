@@ -68,7 +68,7 @@ class Audit31(unittest.TestCase):
     def test_cli(self):
         proc = subprocess.run(
             [sys.executable, "-B", str(ROOT / "launch.py"), "audit", "acceptance"],
-            text=True,
+            text=True, encoding="utf-8",
             capture_output=True,
         )
         self.assertEqual(proc.returncode, 2)

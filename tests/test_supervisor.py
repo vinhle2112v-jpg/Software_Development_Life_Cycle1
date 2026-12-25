@@ -239,7 +239,7 @@ print(json.dumps(dict(status='DONE',tokens=10,micro_usd=2,output=q['task']+' '+q
         self.assertTrue(self.w.account()["stopped"])
 
     def test_approval_required(self):
-        obj = json.loads((BASE / "examples/supervisor/task.json").read_text())
+        obj = json.loads((BASE / "examples/supervisor/task.json").read_text(encoding="utf-8"))
         obj["files"] = ["source"]
         with self.w.tx():
             pin = self.w.add(obj)["basis"]

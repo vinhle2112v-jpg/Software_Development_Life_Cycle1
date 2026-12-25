@@ -93,15 +93,15 @@ def hashfile(p):
 
 
 def save(p, v):
-    p.write_text(json.dumps(v, ensure_ascii=False, indent=2) + "\n")
+    p.write_text(json.dumps(v, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def compile_maps():
-    registry = json.loads((BASE / "skills/sdlc/registry/skills.json").read_text())
+    registry = json.loads((BASE / "skills/sdlc/registry/skills.json").read_text(encoding="utf-8"))
     index = {}
     for name, meta in registry.items():
         d = BASE / "skills" / name
-        doc = yaml.safe_load((d / "contract.yaml").read_text())
+        doc = yaml.safe_load((d / "contract.yaml").read_text(encoding="utf-8"))
         assert (
             doc["contract_version"] == "2.0"
             and doc["id"] == name
@@ -109,10 +109,10 @@ def compile_maps():
         )
         phase = doc["phase"]
         why, avoid, example, bad, rule = PHASE[phase]
-        if (d / "contract.yaml").read_text().splitlines().count("knowledge:") != 1:
+        if (d / "contract.yaml").read_text(encoding="utf-8").splitlines().count("knowledge:") != 1:
             raise ValueError(f"{name}: expected a single knowledge mapping")
         refs = d / "references.md"
-        parts = re.findall("^## (.+)$", refs.read_text(), re.M)
+        parts = re.findall("^## (.+)$", refs.read_text(encoding="utf-8"), re.M)
         assert len(parts) == len(TOPICS), (name, parts)
         topics = {
             k: dict(

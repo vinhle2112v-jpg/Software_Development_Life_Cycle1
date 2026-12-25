@@ -46,7 +46,7 @@ class Resources(unittest.TestCase):
                     ".py",
                     ".md",
                 ]:
-                    t = re.sub(r"\]\(.*?\)", "]", p.read_text())
+                    t = re.sub(r"\]\(.*?\)", "]", p.read_text(encoding="utf-8"))
                     if p.name == "README.md":
                         t = re.sub(r"\x60\x60\x60[\s\S]*?\x60\x60\x60", "", t)
                     self.assertNotRegex(

@@ -57,7 +57,7 @@ def main():
     )
 
     def call(*args):
-        return subprocess.check_output([entry, "--root", root, *args], text=True)
+        return subprocess.check_output([entry, "--root", root, *args], text=True, encoding="utf-8")
 
     op = "update" if (root / ".sdlc/installation.json").exists() else "install"
     opts = (

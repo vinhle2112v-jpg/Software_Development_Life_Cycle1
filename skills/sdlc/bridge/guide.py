@@ -55,13 +55,13 @@ def read(k, topic, budget="16384"):
     require(limit > 0, "invalid budget")
     if topic in ("skill", "contract"):
         p = file(k, a["how"] if topic == "skill" else "contract.yaml")
-        text = p.read_text()
+        text = p.read_text(encoding="utf-8")
         level = 2
     else:
         require(topic in a["topics"], "unknown topic")
         ref = a["topics"][topic]
         p = file(k, "references.md")
-        sections = re.split(r"^## (.+)$", p.read_text(), flags=re.M)
+        sections = re.split(r"^## (.+)$", p.read_text(encoding="utf-8"), flags=re.M)
         text = dict(zip(sections[1::2], sections[2::2]))[ref["heading"]].strip()
         level = ref["level"]
     pin = sha(p)
@@ -110,7 +110,7 @@ def glossary(root):
         return dict(terms=[], conflicts=[], source=None)
     require(p.is_file() and p.stat().st_size <= 128000, "invalid glossary")
     terms = defaultdict(set)
-    for line in p.read_text().splitlines():
+    for line in p.read_text(encoding="utf-8").splitlines():
         if " :: " in line:
             key, meaning = line.split(" :: ", 1)
             terms[key.strip().casefold()].add(meaning.strip())
@@ -406,7 +406,7 @@ def stocktake(names):
                     failed.append("drift:" + doc)
                 if doc.endswith(".md"):
                     duplicate[pin].append(name + "/" + doc)
-                    for link in re.findall(r"\]\(([^)\s]+)\)", p.read_text()):
+                    for link in re.findall(r"\]\(([^)\s]+)\)", p.read_text(encoding="utf-8")):
                         if "://" in link or link.startswith("#"):
                             continue
                         dest = (p.parent / link.split("#")[0]).resolve()

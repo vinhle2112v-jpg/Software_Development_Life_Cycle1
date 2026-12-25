@@ -115,7 +115,7 @@ with tempfile.TemporaryDirectory() as tmp:
     )
     n = dict(skill="sdlc-deployment", action="release")
     f = root / "evidence"
-    f.write_text("SIMULATION")
+    f.write_text("SIMULATION", encoding="utf-8")
     save(
         root / ".spec/observations/LOGIN.json",
         dict(
@@ -142,7 +142,7 @@ with tempfile.TemporaryDirectory() as tmp:
         for k in ["be-01", "fe-18", "db-06", "sec-06", "architecture-09"]:
             path = root / (k + ".json")
             prev = path.read_bytes()
-            path.write_text("simulated change")
+            path.write_text("simulated change", encoding="utf-8")
             try:
                 protect(root, l, p, q, n)
             except ValueError as exc:

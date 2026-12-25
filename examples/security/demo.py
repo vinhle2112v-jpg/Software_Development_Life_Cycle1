@@ -89,7 +89,7 @@ def setup(root):
         if r["action"] == "EXCLUDE":
             continue
         file = k + ".txt"
-        (root / file).write_text("SIMULATION " + r["test"])
+        (root / file).write_text("SIMULATION " + r["test"], encoding="utf-8")
         document["results"][k] = dict(
             test=r["test"],
             result="PASS",
@@ -105,7 +105,7 @@ if __name__ == "__main__":
         root = Path(tmp)
         db, info, doc = setup(root)
         print("SIMULATION", security.results(root, info, doc, "build1")["status"])
-        (root / "sec-06.txt").write_text("changed")
+        (root / "sec-06.txt").write_text("changed", encoding="utf-8")
         x = security.results(root, info, doc, "build1")
         print(x["status"], "sec-06", x["checks"]["sec-06"])
         assert x["status"] == "BLOCKED"
