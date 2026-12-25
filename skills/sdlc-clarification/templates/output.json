@@ -3,8 +3,21 @@
     {
       "id": "Q-001",
       "text": "",
+      "group": "",
+      "situation": "",
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "consequence": ""
+        }
+      ],
+      "recommended": "",
+      "reason": "",
       "priority": "P1",
       "status": "open",
+      "owner": "",
+      "due": "",
       "refs": []
     }
   ],

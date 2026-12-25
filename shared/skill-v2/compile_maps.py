@@ -93,7 +93,7 @@ def hashfile(p):
 
 
 def save(p, v):
-    p.write_text(json.dumps(v, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    p.write_text(json.dumps(v, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def compile_maps():
@@ -109,6 +109,11 @@ def compile_maps():
         )
         phase = doc["phase"]
         why, avoid, example, bad, rule = PHASE[phase]
+        # Skill-specific guidance replaces the phase defaults field by field.
+        guide = doc.get("guide", {})
+        why = guide.get("why", why)
+        own = guide.get("outputs", {})
+        assert set(own) <= set(doc["outputs"]), (name, "unknown guide output")
         if (d / "contract.yaml").read_text(encoding="utf-8").splitlines().count("knowledge:") != 1:
             raise ValueError(f"{name}: expected a single knowledge mapping")
         refs = d / "references.md"
@@ -144,8 +149,8 @@ def compile_maps():
                     level="MUST",
                     authority="contract",
                     what="Xác minh " + o,
-                    why=why,
-                    how=meta["feature"]["action"],
+                    why=own.get(o, {}).get("why", why),
+                    how=own.get(o, {}).get("how", meta["feature"]["action"]),
                     verify="output+sha256",
                     failure="BLOCKED",
                 )
@@ -157,8 +162,8 @@ def compile_maps():
             phase=phase,
             what=meta["trigger"],
             why=why,
-            when=doc["activation"],
-            when_not=avoid,
+            when=guide.get("when", doc["activation"]),
+            when_not=guide.get("when_not", avoid),
             where=meta["role"],
             who=doc["approval"],
             for_whom="Điều phối và bên dùng " + ", ".join(outputs),
@@ -174,12 +179,20 @@ def compile_maps():
             stop=doc["quality_gates"],
             next="return_to_caller",
             revisit=doc["invalidated_by"],
-            pattern=example,
-            anti_pattern=bad,
+            pattern=guide.get("pattern", example),
+            anti_pattern=guide.get("anti_pattern", bad),
             rules=list(dict.fromkeys(["SCOPE", "DATA", "EVIDENCE", rule, "APPROVAL"])),
             topics=topics,
             lifecycle=doc["knowledge"]["status"],
         )
+        for key in ("which", "missing_input", "done"):
+            if key in guide:
+                card[key] = guide[key]
+        if "rules" in guide:
+            card["skill_rules"] = [
+                dict(r, authority="skill", verify="file+sha256", failure="BLOCKED")
+                for r in guide["rules"]
+            ]
         save(d / "context-map.json", card)
         names = [
             "SKILL.md",

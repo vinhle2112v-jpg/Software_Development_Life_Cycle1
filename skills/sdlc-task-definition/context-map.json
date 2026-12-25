@@ -14,8 +14,8 @@
       "level": "MUST",
       "authority": "contract",
       "what": "Xác minh task_contracts",
-      "why": "Chia việc để có thể kiểm chứng độc lập",
-      "how": "Gắn trường đặc tả với task, test và phụ thuộc",
+      "why": "Hợp đồng thiếu phạm vi hoặc phép kiểm sẽ do người nhận tự đoán",
+      "how": "Kiểm tra theo schema, mở từng đường dẫn và đối chiếu refs với verification",
       "verify": "output+sha256",
       "failure": "BLOCKED"
     }
@@ -25,9 +25,9 @@
   "id": "sdlc-task-definition",
   "phase": 4,
   "what": "Viết Task Contract 1.0 cho từng đơn vị công việc trước khi giao agent.",
-  "why": "Chia việc để có thể kiểm chứng độc lập",
-  "when": "Viết Task Contract 1.0 cho từng đơn vị công việc trước khi giao agent.",
-  "when_not": "Không giao việc thiếu đầu vào hoặc điều kiện hoàn thành",
+  "why": "Task mơ hồ khiến agent tự mở rộng phạm vi hoặc báo xong khi chưa kiểm tra",
+  "when": "Đã chia việc, thiết kế đã duyệt và cần giao từng phần cho người hoặc agent",
+  "when_not": "Thiết kế chưa duyệt, chưa chia việc, hoặc chỉ cần ước lượng",
   "where": "specialist",
   "who": {
     "policy": "authority.json",
@@ -126,8 +126,8 @@
     "changed_refs",
     "authority_policy"
   ],
-  "pattern": "Tách phần phụ thuộc trước khi giao việc",
-  "anti_pattern": "Lập lịch với phụ thuộc vòng",
+  "pattern": "Nêu một mục tiêu, hai tệp được sửa, việc không làm, ca từ chối và khi nào phải hỏi",
+  "anti_pattern": "Giao \"Làm phần quyền sửa đơn, viết test đầy đủ\"",
   "rules": [
     "SCOPE",
     "DATA",
@@ -182,5 +182,74 @@
       "level": 4
     }
   },
-  "lifecycle": "ACTIVE"
+  "lifecycle": "ACTIVE",
+  "which": {
+    "sdlc-work-breakdown": "Chưa biết chia thành những phần nào",
+    "sdlc-estimation": "Cần dự trù thời gian hoặc token",
+    "sdlc-replanning": "Task đã chốt nhưng phạm vi vừa thay đổi"
+  },
+  "missing_input": "Trả BLOCKED kèm tên phần thiếu, không tự quyết thiết kế",
+  "done": [
+    "Người chưa đọc cuộc trao đổi vẫn làm được task từ nội dung đã ghi",
+    "Mọi đường dẫn đã đối chiếu với mã nguồn hoặc đánh dấu là tạo mới",
+    "Mỗi task có nguồn, phép kiểm, điều kiện bắt đầu, kết thúc và dừng",
+    "Không còn trường của mẫu mang dữ liệu demo"
+  ],
+  "skill_rules": [
+    {
+      "id": "TSK-01",
+      "field": "task.objective",
+      "level": "MUST",
+      "what": "Mỗi task có một mục tiêu và ít nhất một đầu ra kiểm tra được",
+      "why": "Nhiều mục tiêu khiến không biết task đạt hay chưa",
+      "how": "Đọc objective và outputs, tách khi có hai kết quả độc lập",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "TSK-02",
+      "field": "task.paths",
+      "level": "MUST",
+      "what": "Ghi read và write bằng đường dẫn tương đối cụ thể với vùng ghi nhỏ nhất",
+      "why": "Vùng ghi rộng gây xung đột và che thay đổi ngoài ý muốn",
+      "how": "Mở từng đường dẫn, tìm ký tự đại diện, đường dẫn tuyệt đối và ..",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "TSK-03",
+      "field": "task.source",
+      "level": "MUST",
+      "what": "Mỗi task trỏ về yêu cầu, quy tắc hoặc AC và tài liệu thiết kế",
+      "why": "Việc không có căn cứ thường là phạm vi phát sinh",
+      "how": "Đối chiếu refs và artifacts với baseline đã duyệt",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "TSK-04",
+      "field": "task.verification",
+      "level": "MUST",
+      "what": "Mỗi task có phép kiểm nêu kết quả mong đợi và bằng chứng cần nộp",
+      "why": "Không có phép kiểm thì báo xong chỉ là lời nói",
+      "how": "Kiểm tra case, method, expected và evidence của từng verification",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "TSK-05",
+      "field": "task.decision",
+      "level": "MUST_NOT",
+      "what": "Đưa quyết định chưa duyệt về phạm vi, hành vi hoặc thiết kế vào task",
+      "why": "Người nhận task không có quyền quyết định thay chủ sản phẩm",
+      "how": "Mỗi điểm chưa chốt nằm trong escalate hoặc được trả về phase phụ trách",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    }
+  ]
 }

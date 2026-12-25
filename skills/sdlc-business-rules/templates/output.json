@@ -7,7 +7,20 @@
       "then": "",
       "exceptions": [],
       "precedence": [],
-      "table": [],
+      "table": [
+        {
+          "conditions": {},
+          "result": "",
+          "refs": []
+        }
+      ],
+      "boundaries": [
+        {
+          "input": "",
+          "result": ""
+        }
+      ],
+      "denied_result": "",
       "status": "proposed",
       "refs": []
     }

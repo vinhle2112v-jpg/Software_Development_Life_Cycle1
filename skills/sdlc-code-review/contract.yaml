@@ -412,3 +412,55 @@ conversation:
 
 memory_contract: "1.0"
 advice_contract: "1.0"
+
+guide:
+  why: Người viết code dễ bỏ qua giả định của chính mình
+  when: Có diff hoàn chỉnh, task và kết quả test, cần quyết định có nhận thay đổi hay không
+  when_not: Thay đổi còn viết dở, hoặc đã biết lỗi và chỉ cần tìm nguyên nhân
+  which:
+    sdlc-spec-compliance: Cần đối chiếu từng yêu cầu với bản triển khai
+    sdlc-security-verification: Cần chạy kiểm tra bảo mật
+    sdlc-debugging: Đã biết lỗi, cần tìm nguyên nhân
+  missing_input: Trả NEEDS_INPUT khi thiếu task, diff hoặc kết quả test, không kết luận APPROVED
+  done:
+  - Đã đọc toàn bộ diff hoặc nêu rõ phần chưa đọc và lý do
+  - Mỗi lỗi có vị trí, tình huống, tác động, mức độ và cách xác minh
+  - Quyết định gắn với revision cụ thể và người review
+  - Đã nêu phép kiểm không chạy được
+  pattern: Nêu tệp và dòng, ai làm gì thì hỏng, hậu quả và cách xác minh khi sửa
+  anti_pattern: Ghi "Phần quyền có vẻ chưa ổn, nên xem lại"
+  outputs:
+    review:
+      why: Quyết định không gắn revision sẽ bị dùng nhầm cho code đã đổi
+      how: Đối chiếu revision, reviewer, findings và decision với diff đang xét
+  rules:
+  - id: REV-01
+    field: review.independence
+    level: MUST
+    what: Người review khác người triển khai, tự review chỉ là kiểm tra sơ bộ
+    why: Tự duyệt không phát hiện được giả định sai của chính mình
+    how: So reviewer với người thực hiện trong lịch sử task
+  - id: REV-02
+    field: review.reading
+    level: MUST
+    what: Tự đọc diff, mã liên quan và test trước khi kết luận
+    why: Mô tả có thể thiếu hoặc sai so với thay đổi thật
+    how: Ghi tệp đã đọc và phần chưa đọc trong not_reviewed
+  - id: REV-03
+    field: review.finding
+    level: MUST
+    what: Mỗi lỗi nêu vị trí, tình huống, tác động và cách xác minh khi sửa
+    why: Lỗi mơ hồ không sửa được và không biết khi nào đã sửa xong
+    how: Dò lại từng scenario trên code của revision đang xét
+  - id: REV-04
+    field: review.approval
+    level: MUST_NOT
+    what: Ghi APPROVED khi còn lỗi BLOCKER, CRITICAL, MAJOR mở hoặc code đã đổi sau kiểm tra
+    why: Quyết định sẽ cho qua lỗi đã biết hoặc code chưa ai xem
+    how: Lọc findings đang mở và so revision với bản đã kiểm tra
+  - id: REV-05
+    field: review.readonly
+    level: MUST_NOT
+    what: Sửa code trong lúc review
+    why: Người review sẽ thành người duyệt phần mình vừa viết
+    how: So revision trước và sau review

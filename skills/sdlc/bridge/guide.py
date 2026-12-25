@@ -46,7 +46,11 @@ def card(k):
 def rules(k):
     a = card(k)
     ruleset = load(LIB / "rules.json")["rules"]
-    return [ruleset[i] for i in a["rules"]] + a["output_rules"]
+    return (
+        [ruleset[i] for i in a["rules"]]
+        + a.get("skill_rules", [])
+        + a["output_rules"]
+    )
 
 
 def read(k, topic, budget="16384"):

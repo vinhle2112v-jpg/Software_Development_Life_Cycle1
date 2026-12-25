@@ -14,8 +14,8 @@
       "level": "MUST",
       "authority": "contract",
       "what": "Xác minh decisions",
-      "why": "Định nghĩa hành vi có thể kiểm thử",
-      "how": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+      "why": "Quyết định thiếu người chọn hoặc bằng chứng không dùng được để viết đặc tả",
+      "how": "Kiểm tra by, at, confirmation_ref, refs và supersedes của từng dòng",
       "verify": "output+sha256",
       "failure": "BLOCKED"
     },
@@ -25,8 +25,8 @@
       "level": "MUST",
       "authority": "contract",
       "what": "Xác minh questions",
-      "why": "Định nghĩa hành vi có thể kiểm thử",
-      "how": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+      "why": "Câu hỏi bị bỏ quên sẽ thành giả định ngầm",
+      "how": "Đối chiếu ưu tiên, trạng thái, chủ trách nhiệm và hạn của từng câu",
       "verify": "output+sha256",
       "failure": "BLOCKED"
     }
@@ -36,9 +36,9 @@
   "id": "sdlc-clarification",
   "phase": 2,
   "what": "Làm rõ yêu cầu và ghi lại lựa chọn của chủ sản phẩm. Dùng khi có nhiều cách hiểu, mâu thuẫn hoặc giả định cần xác nhận.",
-  "why": "Định nghĩa hành vi có thể kiểm thử",
-  "when": "Làm rõ yêu cầu và ghi lại lựa chọn của chủ sản phẩm. Dùng khi có nhiều cách hiểu, mâu thuẫn hoặc giả định cần xác nhận.",
-  "when_not": "Không chọn công nghệ thay cho yêu cầu nghiệp vụ",
+  "why": "Hiểu sai yêu cầu sẽ thành thiết kế sai và phải làm lại",
+  "when": "Đã có yêu cầu nhưng hiểu được nhiều cách, mâu thuẫn hoặc dựa trên giả định chưa xác nhận",
+  "when_not": "Yêu cầu chỉ có một cách hiểu, thiếu dữ kiện có thể tra cứu, hoặc câu hỏi thuộc chi tiết kỹ thuật Phase 3",
   "where": "specialist",
   "who": {
     "policy": "authority.json",
@@ -114,8 +114,8 @@
     "authority_policy",
     "source_revision"
   ],
-  "pattern": "Gắn từng yêu cầu với tình huống biên",
-  "anti_pattern": "Bỏ qua trường hợp từ chối",
+  "pattern": "Nêu tình huống cụ thể, hai phương án kèm hệ quả và một đề xuất có lý do",
+  "anti_pattern": "Hỏi \"Bạn muốn sửa đơn như thế nào?\" và để người dùng tự phân tích",
   "rules": [
     "SCOPE",
     "DATA",
@@ -170,5 +170,74 @@
       "level": 4
     }
   },
-  "lifecycle": "ACTIVE"
+  "lifecycle": "ACTIVE",
+  "which": {
+    "sdlc-discovery": "Chưa rõ vấn đề, người dùng hoặc mục tiêu",
+    "sdlc-research": "Thiếu dữ kiện có thể tra cứu",
+    "sdlc-business-rules": "Đã quyết định, cần viết thành quy tắc"
+  },
+  "missing_input": "Trả NEEDS_INPUT và nêu đúng phần thiếu, không tự điền",
+  "done": [
+    "Không còn câu P0 hoặc P1 mở",
+    "Quyết định có người chọn, thời điểm, bằng chứng và ID liên quan",
+    "Câu P2 hoặc P3 còn lại có chủ trách nhiệm và hạn",
+    "Người dùng đã xác nhận bản đọc lại"
+  ],
+  "skill_rules": [
+    {
+      "id": "CLR-01",
+      "field": "clarify.lookup",
+      "level": "MUST",
+      "what": "Tra yêu cầu, quyết định, tài liệu và mã nguồn trước khi hỏi",
+      "why": "Hỏi lại điều đã có làm mất thời gian và dễ tạo quyết định trái nhau",
+      "how": "Ghi nguồn đã tra cho từng câu hỏi",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "CLR-02",
+      "field": "clarify.batch",
+      "level": "MUST",
+      "what": "Mỗi lượt tối đa ba câu độc lập, hoặc một câu nếu là quyết định lớn",
+      "why": "Hỏi dồn khiến câu trả lời qua loa và bỏ sót",
+      "how": "Đếm số câu trong từng lượt hỏi",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "CLR-03",
+      "field": "clarify.options",
+      "level": "MUST",
+      "what": "Mỗi câu có tình huống, phương án, hệ quả và đề xuất kèm lý do",
+      "why": "Người dùng cần thấy đánh đổi mới chọn được",
+      "how": "Kiểm tra situation, options, recommended và reason trong mẫu đầu ra",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "CLR-04",
+      "field": "clarify.consent",
+      "level": "MUST_NOT",
+      "what": "Coi im lặng hoặc câu trả lời chung chung là đồng ý",
+      "why": "Quyết định suy diễn không có người chịu trách nhiệm",
+      "how": "Mỗi quyết định approved phải có lời xác nhận trỏ tới confirmation_ref",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "CLR-05",
+      "field": "clarify.close",
+      "level": "MUST_NOT",
+      "what": "Kết thúc khi còn câu P0 hoặc P1 mở, hoặc bản đọc lại chưa được xác nhận",
+      "why": "Đặc tả viết trên điểm còn mở sẽ phải làm lại",
+      "how": "Lọc câu P0 và P1 có trạng thái open, lưu lời xác nhận bản đọc lại",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    }
+  ]
 }
