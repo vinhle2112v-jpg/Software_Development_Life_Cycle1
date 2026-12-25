@@ -401,3 +401,56 @@ conversation:
 
 memory_contract: "1.0"
 advice_contract: "1.0"
+
+guide:
+  why: Phần hợp đồng bỏ trống sẽ được bên gọi và bên cung cấp tự hiểu mỗi bên một kiểu
+  when: Có ít nhất hai bên gọi nhau qua HTTP, RPC hoặc event và cần chốt dữ liệu, quyền, lỗi
+  when_not: Hai phần cùng module, đổi trong cùng commit và không có bên gọi khác
+  which:
+    sdlc-integration-design: Gọi nhà cung cấp có sẵn API, cần đồng bộ và đối soát
+    sdlc-data-design: Cần thiết kế bảng, khóa hoặc migration
+    sdlc-business-rules: Chưa rõ quyền hoặc điều kiện nghiệp vụ
+  missing_input: Trả NEEDS_INPUT kèm operation thiếu yêu cầu hoặc quy tắc, không tự đặt quyền
+  done:
+  - Mỗi operation có quyền, dữ liệu vào ra, lỗi, ví dụ và liên kết tới yêu cầu hoặc AC
+  - Mỗi operation thay đổi dữ liệu có kết quả khi gửi lại và khi sửa đồng thời
+  - Mỗi danh sách có thứ tự ổn định, giới hạn trang và kết quả khi hết dữ liệu
+  - Hợp đồng qua validator hoặc ghi rõ là chưa kiểm tra và vì sao
+  - Thay đổi so với bản cũ đã phân loại, phần phá vỡ tương thích đã có người duyệt
+  pattern: POST /v1/leave-requests kèm Idempotency-Key, trả 201 và Location, lỗi có code ổn định
+  anti_pattern: POST /createLeave luôn trả 200 kèm success false và một câu thông báo
+  outputs:
+    api_contracts:
+      why: Hợp đồng thiếu lỗi hoặc thiếu cách gửi lại chỉ lộ ra khi ghép hai bên
+      how: Chạy validator rồi đối chiếu từng operation với quyền, lỗi, retry và refs
+  rules:
+  - id: APD-01
+    field: api.source
+    level: MUST
+    what: Mỗi ranh giới có đúng một hợp đồng gốc máy đọc được
+    why: Hai bản mô tả cùng một dữ liệu sẽ lệch nhau
+    how: Tìm nơi khai báo cùng cấu trúc và kiểm tra chúng được sinh hoặc đối chiếu từ hợp đồng
+  - id: APD-02
+    field: api.authorization
+    level: MUST
+    what: Mỗi operation nêu ai được gọi trên tài nguyên nào và phản hồi khi người khác gọi
+    why: Chỉ kiểm tra đăng nhập khiến người dùng đọc được dữ liệu của nhau
+    how: Gọi từng operation bằng người dùng thứ hai và so với phản hồi đã ghi
+  - id: APD-03
+    field: api.retry
+    level: MUST
+    what: Mỗi operation thay đổi dữ liệu nêu kết quả khi gửi lại và khi hai người cùng sửa
+    why: Client không biết yêu cầu mất phản hồi đã được xử lý hay chưa
+    how: Gửi hai yêu cầu giống nhau cùng lúc rồi đếm số thay đổi
+  - id: APD-04
+    field: api.errors
+    level: MUST
+    what: Mỗi lỗi có mã HTTP đúng nghĩa và mã lỗi ổn định đã ghi trong hợp đồng
+    why: Client dựa vào câu chữ sẽ hỏng khi thông báo thay đổi
+    how: So mã lỗi trong code với hợp đồng và tìm stack trace trong phản hồi 500
+  - id: APD-05
+    field: api.breaking
+    level: MUST_NOT
+    what: Phát hành thay đổi phá vỡ tương thích khi chưa duyệt và chưa có kế hoạch chuyển đổi
+    why: Bên gọi triển khai độc lập sẽ hỏng ngay khi bản mới chạy
+    how: So hợp đồng với bản cũ và chạy test bằng client còn hỗ trợ

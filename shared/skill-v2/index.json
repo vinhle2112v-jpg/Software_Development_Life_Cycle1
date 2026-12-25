@@ -21,10 +21,10 @@
     "contract.md": "3e10e2f5bea9f9722fc7b863074af5bbb6e56b287f36b0fe3d3feb96d19d8594"
   },
   "sdlc-api-design": {
-    "SKILL.md": "d603c112e8da7828c64e1862bf4e1733dab4fa075a6677fe6387b8e941fc6a40",
-    "references.md": "493c85c686bd743aa9e9a7139076038f6f06d8be15c4191beaf23dacdddda1de",
-    "context-map.json": "87b7b4585eec6aa63f1d30a6b8cdd29ec844b992423e48cef6959e1de900259f",
-    "contract.yaml": "e7fa9375c3a391f7a18031f375cc9f4666acbe94c11956fbafcd3d6e89fe02ae",
+    "SKILL.md": "6d2f8bdd119a8da9d1d0382561e57ff326007cd0416305b691c9e0bac596cb0f",
+    "references.md": "26952b67d16d2100220339e8e33f1ad23feef4805799a2a84c0cd48283bc93fc",
+    "context-map.json": "1ebb5c31e7481407a7bf7d3f4c2c5aea12375956a7eccd97a316066e1b38f7b9",
+    "contract.yaml": "b5a1f64c0b36a17bf1b38bdf0fb60d6769f9988ffed54318b71569ca3d41c4ff",
     "contract.md": "c55a141bc8c03c607351071445875e7b8302fb6be3be7c8c1aeb159ae50cacd8"
   },
   "sdlc-architecture": {

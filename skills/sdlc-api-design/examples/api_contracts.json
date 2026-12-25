@@ -1,0 +1,237 @@
+{
+  "operations": [
+    {
+      "operation_id": "createLeaveRequest",
+      "consumers": [
+        "web nhân viên"
+      ],
+      "method": "POST",
+      "path": "/v1/leave-requests",
+      "precondition": "Đã đăng nhập",
+      "retry": "Cùng Idempotency-Key và nội dung trả lại kết quả đầu",
+      "concurrency": "Hai yêu cầu cùng khóa chỉ tạo một đơn",
+      "pagination": "Không áp dụng",
+      "refs": [
+        "REQ-001",
+        "AC-001"
+      ]
+    },
+    {
+      "operation_id": "listLeaveRequests",
+      "consumers": [
+        "web nhân viên"
+      ],
+      "method": "GET",
+      "path": "/v1/leave-requests",
+      "precondition": "Đã đăng nhập",
+      "retry": "Gửi lại được",
+      "concurrency": "Đơn mới thêm khi đang đọc không làm lặp hoặc mất đơn cũ",
+      "pagination": "Cursor, createdAt giảm dần rồi id giảm dần, tối đa 100",
+      "refs": [
+        "REQ-002",
+        "AC-002"
+      ]
+    },
+    {
+      "operation_id": "getLeaveRequest",
+      "consumers": [
+        "web nhân viên"
+      ],
+      "method": "GET",
+      "path": "/v1/leave-requests/{id}",
+      "precondition": "Là chủ đơn",
+      "retry": "Gửi lại được",
+      "concurrency": "Trả ETag của phiên bản đang đọc",
+      "pagination": "Không áp dụng",
+      "refs": [
+        "REQ-002",
+        "AC-003"
+      ]
+    },
+    {
+      "operation_id": "cancelLeaveRequest",
+      "consumers": [
+        "web nhân viên"
+      ],
+      "method": "POST",
+      "path": "/v1/leave-requests/{id}/cancel",
+      "precondition": "Là chủ đơn và đơn đang chờ duyệt",
+      "retry": "Đơn đã hủy thì trả trạng thái hiện tại",
+      "concurrency": "If-Match cũ trả 412",
+      "pagination": "Không áp dụng",
+      "refs": [
+        "REQ-003",
+        "BRL-001",
+        "AC-004"
+      ]
+    }
+  ],
+  "schemas": [
+    {
+      "name": "NewLeaveRequest",
+      "source": "contracts/openapi.yaml",
+      "data_model_refs": [
+        "ENT-001"
+      ]
+    },
+    {
+      "name": "LeaveRequest",
+      "source": "contracts/openapi.yaml",
+      "data_model_refs": [
+        "ENT-001"
+      ]
+    },
+    {
+      "name": "LeaveRequestPage",
+      "source": "contracts/openapi.yaml",
+      "data_model_refs": [
+        "ENT-001"
+      ]
+    },
+    {
+      "name": "Problem",
+      "source": "contracts/openapi.yaml",
+      "data_model_refs": []
+    }
+  ],
+  "authorization": [
+    {
+      "operation_id": "createLeaveRequest",
+      "allowed": "Người đã đăng nhập, chỉ tạo cho chính mình",
+      "denied_result": "401 khi chưa đăng nhập",
+      "refs": [
+        "BRL-002"
+      ]
+    },
+    {
+      "operation_id": "listLeaveRequests",
+      "allowed": "Người đã đăng nhập, chỉ thấy đơn của mình",
+      "denied_result": "Không trả đơn của người khác",
+      "refs": [
+        "BRL-002"
+      ]
+    },
+    {
+      "operation_id": "getLeaveRequest",
+      "allowed": "Chủ đơn",
+      "denied_result": "404 giống đơn không tồn tại",
+      "refs": [
+        "BRL-002"
+      ]
+    },
+    {
+      "operation_id": "cancelLeaveRequest",
+      "allowed": "Chủ đơn",
+      "denied_result": "404 giống đơn không tồn tại, đơn giữ nguyên",
+      "refs": [
+        "BRL-002"
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": "malformed_json",
+      "status": 400,
+      "when": "Nội dung không phải JSON",
+      "client_action": "Sửa code gọi"
+    },
+    {
+      "code": "invalid_parameter",
+      "status": 400,
+      "when": "Bộ lọc hoặc giới hạn trang sai",
+      "client_action": "Sửa code gọi"
+    },
+    {
+      "code": "invalid_cursor",
+      "status": 400,
+      "when": "Cursor hỏng hoặc thuộc bộ lọc khác",
+      "client_action": "Đọc lại từ trang đầu"
+    },
+    {
+      "code": "idempotency_key_required",
+      "status": 400,
+      "when": "Thiếu khóa hoặc sai độ dài",
+      "client_action": "Sửa code gọi"
+    },
+    {
+      "code": "unauthenticated",
+      "status": 401,
+      "when": "Chưa đăng nhập hoặc phiên hết hạn",
+      "client_action": "Đăng nhập lại"
+    },
+    {
+      "code": "not_found",
+      "status": 404,
+      "when": "Không có đơn hoặc đơn của người khác",
+      "client_action": "Báo không tìm thấy"
+    },
+    {
+      "code": "not_cancellable",
+      "status": 409,
+      "when": "Đơn đã duyệt hoặc bị từ chối",
+      "client_action": "Tải lại và ẩn nút hủy"
+    },
+    {
+      "code": "version_mismatch",
+      "status": 412,
+      "when": "Đơn đổi sau lần đọc",
+      "client_action": "Tải lại, để người dùng quyết định"
+    },
+    {
+      "code": "unsupported_media_type",
+      "status": 415,
+      "when": "Sai Content-Type",
+      "client_action": "Sửa code gọi"
+    },
+    {
+      "code": "validation_failed",
+      "status": 422,
+      "when": "Một hoặc nhiều trường sai",
+      "client_action": "Hiện lỗi cạnh từng trường"
+    },
+    {
+      "code": "idempotency_key_reused",
+      "status": 422,
+      "when": "Khóa đã dùng cho nội dung khác",
+      "client_action": "Tạo khóa mới cho ý định mới"
+    },
+    {
+      "code": "if_match_required",
+      "status": 428,
+      "when": "Thiếu If-Match",
+      "client_action": "Sửa code gọi"
+    },
+    {
+      "code": "internal_error",
+      "status": 500,
+      "when": "Lỗi ngoài dự kiến",
+      "client_action": "Thử lại với cùng khóa, báo requestId nếu vẫn lỗi"
+    }
+  ],
+  "compatibility": [
+    {
+      "change": "Phiên bản đầu tiên, chưa có bên gọi cũ",
+      "kind": "safe",
+      "consumers": [],
+      "migration": "Không cần",
+      "decision_ref": null
+    }
+  ],
+  "examples": [
+    {
+      "operation_id": "createLeaveRequest",
+      "case": "Đúng",
+      "location": "contracts/openapi.yaml#/paths/~1v1~1leave-requests/post/requestBody"
+    },
+    {
+      "operation_id": "createLeaveRequest",
+      "case": "Ngày kết thúc trước ngày bắt đầu",
+      "location": "contracts/openapi.yaml#/paths/~1v1~1leave-requests/post/responses/422"
+    },
+    {
+      "operation_id": "createLeaveRequest",
+      "case": "Dùng lại khóa",
+      "location": "contracts/openapi.yaml#/paths/~1v1~1leave-requests/post/responses/422"
+    }
+  ]
+}

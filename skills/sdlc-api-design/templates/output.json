@@ -1,8 +1,54 @@
 {
-  "operations": [],
-  "schemas": [],
-  "authorization": [],
-  "errors": [],
-  "compatibility": [],
-  "examples": []
+  "operations": [
+    {
+      "operation_id": "",
+      "consumers": [],
+      "method": "",
+      "path": "",
+      "precondition": "",
+      "retry": "",
+      "concurrency": "",
+      "pagination": "",
+      "refs": []
+    }
+  ],
+  "schemas": [
+    {
+      "name": "",
+      "source": "contracts/openapi.yaml",
+      "data_model_refs": []
+    }
+  ],
+  "authorization": [
+    {
+      "operation_id": "",
+      "allowed": "",
+      "denied_result": "",
+      "refs": []
+    }
+  ],
+  "errors": [
+    {
+      "code": "",
+      "status": null,
+      "when": "",
+      "client_action": ""
+    }
+  ],
+  "compatibility": [
+    {
+      "change": "",
+      "kind": "safe|review|breaking",
+      "consumers": [],
+      "migration": "",
+      "decision_ref": null
+    }
+  ],
+  "examples": [
+    {
+      "operation_id": "",
+      "case": "",
+      "location": ""
+    }
+  ]
 }
