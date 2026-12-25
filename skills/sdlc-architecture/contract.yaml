@@ -400,3 +400,56 @@ conversation:
 
 memory_contract: "1.0"
 advice_contract: "1.0"
+
+guide:
+  why: Ranh giới đặt sai rất đắt để sửa vì mọi phần khác đã xây dựa trên nó
+  when: Cần chia hệ thống thành các phần, gán chủ dữ liệu hoặc chọn cách các phần giao tiếp
+  when_not: Thay đổi nằm gọn trong một module, không thêm nơi lưu dữ liệu và không thêm hệ thống phải vận hành
+  which:
+    sdlc-component-design: Đã có module, cần chia file, interface và phụ thuộc bên trong
+    sdlc-architecture-decision: Cần ghi lại một lựa chọn và lý do
+    sdlc-reliability-design: Cần mục tiêu chịu tải, phục hồi và dự phòng
+  missing_input: Trả NEEDS_INPUT kèm yêu cầu quyết định kiến trúc còn thiếu, không tự đặt mức tải
+  done:
+  - Mỗi yêu cầu quyết định kiến trúc chỉ ra được phần nào đáp ứng
+  - Mỗi loại dữ liệu có đúng một phần được ghi và phụ thuộc không có vòng
+  - Có ít nhất một phương án đơn giản hơn và lý do không chọn, hoặc chính nó được chọn
+  - Có một luồng chính và một luồng lỗi đi hết các phần
+  - Quyết định khó đảo ngược có ADR, giả định có cách kiểm tra
+  pattern: Một ứng dụng ba module cho 300 nhân viên, mỗi bảng một module ghi, email gửi từ bảng việc cần gửi
+  anti_pattern: Bốn dịch vụ nối bằng hàng đợi cho một đội bốn người mà không có yêu cầu nào cần
+  outputs:
+    architecture:
+      why: Bản vẽ thiếu chủ dữ liệu và luồng lỗi không giúp người làm quyết định
+      how: Đi thử luồng chính, luồng lỗi và ba thay đổi có khả năng xảy ra
+  rules:
+  - id: ARC-01
+    field: architecture.simplicity
+    level: MUST
+    what: Bắt đầu từ phương án đơn giản nhất, mỗi phần phải vận hành thêm có yêu cầu hoặc số đo buộc phải có
+    why: Mỗi thành phần thêm vào là một thứ có thể hỏng và phải trực
+    how: Bỏ thử từng thành phần và chỉ ra yêu cầu nào không còn đạt
+  - id: ARC-02
+    field: architecture.ownership
+    level: MUST
+    what: Mỗi loại dữ liệu có đúng một phần được ghi
+    why: Hai nơi cùng ghi khiến không ai bảo đảm được dữ liệu đúng
+    how: Lập bảng dữ liệu và phần ghi, tìm loại có hơn một phần
+  - id: ARC-03
+    field: architecture.failure
+    level: MUST
+    what: Mỗi đường gọi giữa các phần nêu điều xảy ra khi bên kia chậm, lỗi hoặc trả lời hai lần
+    why: Phần gọi không có giới hạn chờ sẽ hỏng theo phần bị gọi
+    how: Đi từng mũi tên trên sơ đồ và tìm giới hạn chờ cùng cách phục hồi
+  - id: ARC-04
+    field: architecture.direction
+    level: MUST
+    what: Phụ thuộc giữa các phần đi theo một chiều và không tạo vòng
+    why: Các phần trong vòng không thể đổi, kiểm thử hoặc phát hành riêng
+    how: Xuất đồ thị phụ thuộc từ mã nguồn và tìm chu trình
+  - id: ARC-05
+    field: architecture.assumption
+    level: MUST_NOT
+    what: Trình bày con số về tải, chi phí hoặc độ sẵn sàng như sự thật khi chưa có nguồn
+    why: Con số bịa sẽ dẫn tới hệ thống quá lớn hoặc quá yếu
+    how: Mở nguồn của từng con số trong bản thiết kế

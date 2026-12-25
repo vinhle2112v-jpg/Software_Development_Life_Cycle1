@@ -1,8 +1,63 @@
 {
-  "providers": [],
-  "mapping": [],
-  "contracts": [],
-  "recovery": [],
-  "reconciliation": [],
-  "exit_plan": []
+  "providers": [
+    {
+      "name": "",
+      "purpose": "",
+      "api_version": "",
+      "docs_source": "",
+      "docs_read_at": null,
+      "limits": "",
+      "cost": "",
+      "sandbox": "",
+      "approval_ref": null
+    }
+  ],
+  "mapping": [
+    {
+      "ours": "",
+      "theirs": "",
+      "unit": null,
+      "source_of_truth": "ours|theirs",
+      "purpose": "",
+      "personal_data": false,
+      "unsupported_values": ""
+    }
+  ],
+  "contracts": [
+    {
+      "operation": "",
+      "direction": "outbound|inbound",
+      "timeout_ms": null,
+      "retry": "",
+      "duplicate_protection": "",
+      "authenticity": "",
+      "evidence": "documented|tested|assumed"
+    }
+  ],
+  "recovery": [
+    {
+      "situation": "",
+      "our_state": "",
+      "action": "",
+      "user_sees": "",
+      "alert": ""
+    }
+  ],
+  "reconciliation": [
+    {
+      "key": "",
+      "compares": "",
+      "every": "",
+      "on_mismatch": "",
+      "owner": ""
+    }
+  ],
+  "exit_plan": [
+    {
+      "tied_to_provider": "",
+      "data_to_export": "",
+      "replacement_step": "",
+      "effort": ""
+    }
+  ]
 }

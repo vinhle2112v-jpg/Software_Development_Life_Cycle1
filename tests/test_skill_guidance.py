@@ -12,10 +12,16 @@ from bridge import guide as g
 OWN = [
     "sdlc-acceptance",
     "sdlc-api-design",
+    "sdlc-architecture",
+    "sdlc-architecture-decision",
     "sdlc-business-rules",
     "sdlc-clarification",
     "sdlc-code-review",
+    "sdlc-component-design",
+    "sdlc-data-design",
+    "sdlc-integration-design",
     "sdlc-task-definition",
+    "sdlc-ui-design",
 ]
 
 

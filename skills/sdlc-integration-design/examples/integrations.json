@@ -1,0 +1,122 @@
+{
+  "providers": [
+    {
+      "name": "Dịch vụ email giả định",
+      "purpose": "Báo cho nhân viên khi đơn được duyệt hoặc bị từ chối",
+      "api_version": "v1",
+      "docs_source": "Ví dụ, không có nhà cung cấp thật",
+      "docs_read_at": null,
+      "limits": "Chưa rõ, cần tài liệu",
+      "cost": "Chưa rõ, cần người duyệt chi phí",
+      "sandbox": "Chưa kiểm tra",
+      "approval_ref": null
+    }
+  ],
+  "mapping": [
+    {
+      "ours": "job.id",
+      "theirs": "reference",
+      "unit": null,
+      "source_of_truth": "ours",
+      "purpose": "Đối soát",
+      "personal_data": false,
+      "unsupported_values": "Không có"
+    },
+    {
+      "ours": "employee.email",
+      "theirs": "to",
+      "unit": null,
+      "source_of_truth": "ours",
+      "purpose": "Địa chỉ nhận",
+      "personal_data": true,
+      "unsupported_values": "Thiếu email thì báo phòng nhân sự"
+    },
+    {
+      "ours": "decision",
+      "theirs": "template",
+      "unit": null,
+      "source_of_truth": "ours",
+      "purpose": "Chọn nội dung, không gửi lý do nghỉ",
+      "personal_data": false,
+      "unsupported_values": "Trạng thái khác thì không gửi"
+    },
+    {
+      "ours": "delivery.status",
+      "theirs": "status",
+      "unit": null,
+      "source_of_truth": "theirs",
+      "purpose": "Biết email đã tới chưa",
+      "personal_data": false,
+      "unsupported_values": "Bỏ qua và đếm"
+    }
+  ],
+  "contracts": [
+    {
+      "operation": "Gửi email",
+      "direction": "outbound",
+      "timeout_ms": 5000,
+      "retry": "Tối đa 3 lần, chờ tăng dần có ngẫu nhiên, theo Retry-After",
+      "duplicate_protection": "Idempotency-Key là mã việc",
+      "authenticity": "Khóa API qua HTTPS",
+      "evidence": "assumed"
+    },
+    {
+      "operation": "Tra theo mã việc",
+      "direction": "outbound",
+      "timeout_ms": 5000,
+      "retry": "Lượt đối soát sau",
+      "duplicate_protection": "Chỉ đọc",
+      "authenticity": "Khóa API qua HTTPS",
+      "evidence": "assumed"
+    },
+    {
+      "operation": "Nhận trạng thái email",
+      "direction": "inbound",
+      "timeout_ms": null,
+      "retry": "Bên kia gửi lại khi nhận lỗi",
+      "duplicate_protection": "Mã sự kiện duy nhất",
+      "authenticity": "HMAC-SHA256 kèm thời điểm, lệch tối đa 5 phút",
+      "evidence": "assumed"
+    }
+  ],
+  "recovery": [
+    {
+      "situation": "Hết hạn chờ khi gửi",
+      "our_state": "unknown",
+      "action": "Đối soát rồi mới gửi lại",
+      "user_sees": "Đơn đã duyệt, email có thể đến muộn",
+      "alert": "Không"
+    },
+    {
+      "situation": "Sai khóa API",
+      "our_state": "rejected",
+      "action": "Dừng gửi, đổi khóa",
+      "user_sees": "Đơn đã duyệt, xem được trong ứng dụng",
+      "alert": "Báo người trực ngay"
+    },
+    {
+      "situation": "Bên kia ngừng nhiều giờ",
+      "our_state": "not_sent hoặc unknown",
+      "action": "Giữ việc, giảm tần suất gọi, gửi tiếp khi phục hồi",
+      "user_sees": "Trạng thái đơn trong ứng dụng vẫn đúng",
+      "alert": "Khi việc chờ quá lâu"
+    }
+  ],
+  "reconciliation": [
+    {
+      "key": "job.id = reference",
+      "compares": "Việc unknown với kết quả tra cứu của bên kia",
+      "every": "Chờ người vận hành chốt",
+      "on_mismatch": "Có thì lưu mã, không có thì chờ hết độ trễ rồi gửi lại",
+      "owner": "Đội sản phẩm"
+    }
+  ],
+  "exit_plan": [
+    {
+      "tied_to_provider": "client.ts, webhook.ts và mẫu nội dung email",
+      "data_to_export": "Danh sách địa chỉ bị trả về",
+      "replacement_step": "Viết lớp mới cùng interface, chạy cùng bộ ca thử, chuyển dần",
+      "effort": "Ước lượng, chưa thử"
+    }
+  ]
+}

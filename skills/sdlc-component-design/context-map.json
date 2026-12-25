@@ -14,8 +14,8 @@
       "level": "MUST",
       "authority": "contract",
       "what": "Xác minh components",
-      "why": "Giữ thiết kế nhất quán với yêu cầu",
-      "how": "Đối chiếu thiết kế với hành vi đã duyệt",
+      "why": "Thiếu interface rõ ràng thì hai người làm song song sẽ ghép không khớp",
+      "how": "Viết thử lời gọi, thay phần ngoài bằng bản giả và chạy kiểm tra phụ thuộc",
       "verify": "output+sha256",
       "failure": "BLOCKED"
     }
@@ -25,9 +25,9 @@
   "id": "sdlc-component-design",
   "phase": 3,
   "what": "Phân rã module, component và interface thành đơn vị triển khai có thể kiểm thử.",
-  "why": "Giữ thiết kế nhất quán với yêu cầu",
-  "when": "Phân rã module, component và interface thành đơn vị triển khai có thể kiểm thử.",
-  "when_not": "Không đổi baseline để hợp thức hóa thiết kế",
+  "why": "Nghiệp vụ trộn với HTTP và SQL khiến mỗi thay đổi nhỏ phải sửa và kiểm tra lại tất cả",
+  "when": "Đã biết module phụ trách, cần chia file, interface, phụ thuộc và điểm thay thế khi test",
+  "when_not": "Thay đổi chỉ sửa bên trong một hàm và không đổi interface nào",
   "where": "specialist",
   "who": {
     "policy": "authority.json",
@@ -117,8 +117,8 @@
     "authority_policy",
     "decision"
   ],
-  "pattern": "So sánh phương án và kiểm tra tương thích",
-  "anti_pattern": "Chọn công nghệ chỉ vì quen thuộc",
+  "pattern": "handler đổi HTTP, LeaveStore.cancel trả kết quả có tên, test dùng bản lưu trong bộ nhớ",
+  "anti_pattern": "Một hàm vừa đọc header, chạy SQL, kiểm tra trạng thái, gửi email và trả JSON",
   "rules": [
     "SCOPE",
     "DATA",
@@ -173,5 +173,75 @@
       "level": 4
     }
   },
-  "lifecycle": "ACTIVE"
+  "lifecycle": "ACTIVE",
+  "which": {
+    "sdlc-architecture": "Chưa rõ phần nào sở hữu dữ liệu hoặc hành vi",
+    "sdlc-logic-design": "Cần thuật toán, máy trạng thái hoặc xử lý đồng thời",
+    "sdlc-coding": "Thiết kế đã duyệt, cần viết code"
+  },
+  "missing_input": "Trả NEEDS_INPUT kèm module hoặc yêu cầu còn thiếu, không tự đổi chủ dữ liệu",
+  "done": [
+    "Mỗi hành vi trong yêu cầu có đúng một nơi chịu trách nhiệm",
+    "Mỗi interface công khai có kiểu vào ra, lỗi có tên và người gọi",
+    "Danh sách phụ thuộc được phép không có vòng và máy kiểm tra được",
+    "Mỗi quy tắc nghiệp vụ kiểm thử được mà không cần mạng hoặc database",
+    "Danh sách file đã đối chiếu với mã nguồn, kèm test giữ hành vi cũ"
+  ],
+  "skill_rules": [
+    {
+      "id": "CMP-01",
+      "field": "component.reuse",
+      "level": "MUST",
+      "what": "Đọc mã nguồn hiện tại và ưu tiên mở rộng phần đang có",
+      "why": "Hai phần làm cùng một việc sẽ dần khác nhau",
+      "how": "Tìm chức năng gần giống trong mã nguồn và ghi lý do không dùng",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "CMP-02",
+      "field": "component.isolation",
+      "level": "MUST",
+      "what": "Quy tắc nghiệp vụ không gọi thẳng HTTP, database, đồng hồ hoặc số ngẫu nhiên",
+      "why": "Không tách được thì không thử được các ca hiếm",
+      "how": "Chạy test nghiệp vụ khi tắt mạng và database",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "CMP-03",
+      "field": "component.interface",
+      "level": "MUST",
+      "what": "Mỗi interface công khai nêu đầu vào, đầu ra, lỗi có thể trả và ai được gọi",
+      "why": "Nơi gọi sẽ dựa vào chi tiết bên trong khi interface không đủ rõ",
+      "how": "Tìm import đi vào phần riêng của module khác",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "CMP-04",
+      "field": "component.regression",
+      "level": "MUST",
+      "what": "Mỗi hành vi cũ có thể bị ảnh hưởng có test giữ lại trước khi đổi cấu trúc",
+      "why": "Đổi cấu trúc mà không có test thì không biết đã làm hỏng gì",
+      "how": "Chạy test đó trên mã nguồn chưa sửa và thấy đạt",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "CMP-05",
+      "field": "component.speculation",
+      "level": "MUST_NOT",
+      "what": "Thêm interface, lớp trung gian hoặc cấu hình cho nhu cầu chưa có thật",
+      "why": "Lớp thừa làm người đọc phải đi qua nhiều file hơn",
+      "how": "Đếm số nơi dùng và số bản cài đặt thật của từng interface",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    }
+  ]
 }

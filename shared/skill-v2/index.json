@@ -28,17 +28,17 @@
     "contract.md": "c55a141bc8c03c607351071445875e7b8302fb6be3be7c8c1aeb159ae50cacd8"
   },
   "sdlc-architecture": {
-    "SKILL.md": "1eed814b56df9f2741ade175b6a1fedead51ff7280d70e9e1a500bfc20d02f6b",
-    "references.md": "9a0a5119471c575ef2ec43666a1540897da7d0f5bea33cf8400fa8b72eb8a8cf",
-    "context-map.json": "8f0f216ef9d46528b9203d296c7470e0bc940ffb8aa6877a64245391edcf1888",
-    "contract.yaml": "0acc5975aa7ea16edf20809bdc539094c52f6edd992138a30399f59f8e8b4f67",
+    "SKILL.md": "43119c8b08305f8e32af25f71f3529f393c2eda0881aff9565e3810eac229e0e",
+    "references.md": "b5a72f73a4676d6d9aed62e1bf3c3a30b6ce57fc66238ecbe294019c25df1e05",
+    "context-map.json": "30f04b1dd2b1ea4d22faa0280bcdbafeedb1fbe330dfa334d6a8aeeb8c76cc20",
+    "contract.yaml": "9ab3efd4c9c5e082c84f21b14a38a15e93f5638044427621f4d027fbdc1b5289",
     "contract.md": "439b95ea0eb3f323911f8c1554f11e3c38c830071c80a293ede00e0585858f91"
   },
   "sdlc-architecture-decision": {
-    "SKILL.md": "627368deefbd70d0c3d68e4e218c332021c35ecb9e505b6bfa4aa52e24f096f6",
-    "references.md": "07f4a64f8f29f61cea196352628165fdca67a1988f3829dd45f169af721e6af4",
-    "context-map.json": "31481035b5462e72d2f23a47885787f7abebcfff459bd348cb39bdafadbe644b",
-    "contract.yaml": "faf744f100c85a7c111bd2e2328bf2c97e6e08c27f8964f02f0e1f5f11389587",
+    "SKILL.md": "e1243907bce4964cf13cd87203ee7c8a8666b95c8cdcb15bc4d1e785d04393da",
+    "references.md": "98dd0fbd094e3200ed4fcab32b5fb02132a0cd4f1753ab5394bf98a4f0fab09c",
+    "context-map.json": "e57d90e7048e2d9e440e8063077629484fbdbf5ec4edc1c0d94db37980c5a5f9",
+    "contract.yaml": "d09b6a7b41ce874d77e35b7114e74c55f98fa800ba30caf888a00aed84016e81",
     "contract.md": "ae3e56e3e0adea8399cc03846465bf3a04562f2a64d4f96abbf0864818f7bdb5"
   },
   "sdlc-backlog-management": {
@@ -147,10 +147,10 @@
     "contract.md": "f13e57323e23c72e09d7204a8ece1e615b0db2e9d78d919ea858482f71e73ce0"
   },
   "sdlc-component-design": {
-    "SKILL.md": "82d9482fad5c153824e50601ad09a00f1fdebc01d7a275aa8381d5e1fc58dc8d",
-    "references.md": "18af7474c0cbf22f4670f2d256e3eed0168787fad86f109026e721d102d65fd7",
-    "context-map.json": "143695c1c6cf64660cfe8a99ddbb840e3d598702c3b44c0980119291c428de7b",
-    "contract.yaml": "b5958fd038ac0cdeb20b562e0236462bf0b58c49058e6c0d71654422ce57511f",
+    "SKILL.md": "6735137adc4de2b5703d0566c3bda3a2e22930cc11938ba15eb2f5a43d2bfbd9",
+    "references.md": "fe41bdc15f30e0278eff8a80cc42689a5a2b7501914c15a258836f37a685f0ca",
+    "context-map.json": "19a748cb50b095cb7087fe5bf90be8efdb4ba3e89f00139e952be8065c7bd678",
+    "contract.yaml": "005c57b4bf9eb93ae5f2edefae7e5a37000f313e8aa7da0faa916675fba02d9c",
     "contract.md": "5c4fb24f564dbadb250e8508c7f29636ed0618209f05ab043256c26beb9342d8"
   },
   "sdlc-configuration-management": {
@@ -168,10 +168,10 @@
     "contract.md": "f2614318f1e6c3ccc7a34757b39f7149b1275604b195386d62a1ace0aa4f81bf"
   },
   "sdlc-data-design": {
-    "SKILL.md": "14a797c9e16e4316121960bb1ef5c95dc7330e08c80ede6d3ce1b899d689c94c",
-    "references.md": "2153807c69716acf8fd71fffff0ad5d3a01796ae38c2b4ab27217b1a6f28156e",
-    "context-map.json": "adbb8271d6958f03f9a6f7cca5fbafab4f580dfab55d37a107a4eafbb88bf145",
-    "contract.yaml": "13f999d728f453b39908d868d11f11db131767f291adaf25251179f91d8d3714",
+    "SKILL.md": "cf197a21ccc2b4db53febab9538beac4e81c6c7384ea8d6c325da19e756b406e",
+    "references.md": "cd7ba6f3835e1c90c55441210b500e23cf4b829de5e97ebda6b16b39f2133548",
+    "context-map.json": "7402c94383d61048ca85f6678d1e468064e9a15f856a43e9cde87d13f1cafd59",
+    "contract.yaml": "3d218ff78f9171c2e18c1d94e91017e7b1b9262e5f7631306d2b82f7eb3bff6a",
     "contract.md": "60b381c147103c7705f88c49f0608cb85ea50837240d76dc557b8991b8c269ae"
   },
   "sdlc-debugging": {
@@ -378,10 +378,10 @@
     "contract.md": "fa9b35d445b2b9cc271f7d1d4e52a48ecfd6cb26ac5df524fa6788604c6122e0"
   },
   "sdlc-integration-design": {
-    "SKILL.md": "8a7aefc21d9727a47a8c80acee3d3a5f6c57d72d47e2687595170d4bb1261f05",
-    "references.md": "01a62b0dc7c61e48a1bdf58ec56537eabd126615d15e223ab25ba71b91ceb0c0",
-    "context-map.json": "5f5046a28ee0de5df3b17c6520a0e2bc806c9dab8a2ad4d711b487c556513202",
-    "contract.yaml": "9774d447a983a80a5db7f40cfc22d59fdb1823c6d80df87f27944edee838c533",
+    "SKILL.md": "d488356bced08ed0cf6fc1d880375056d080060aebaa7e4a81ed59b825b8797d",
+    "references.md": "61b30f9ac09f4258f278491e658111dfcb58c0fd87eca61fe009be3d074857ab",
+    "context-map.json": "aabd8336fa50d3502b224632936e48ef67a873cbc1fc004e7b65b7f740f302a3",
+    "contract.yaml": "5400705feb6ed8e8d3e99325129d0d1c9b7136c73bc26c9ad53944b03b684c8b",
     "contract.md": "006b133907590d639b6fa4e000b29a7ce54b45bc6bf37da0a8611b94b5910679"
   },
   "sdlc-issue-triage": {
@@ -805,10 +805,10 @@
     "contract.md": "6ac71ca2cd76b097fd22962c64450d8b6fa13cee02e188b2f2a56a263687ec04"
   },
   "sdlc-ui-design": {
-    "SKILL.md": "50f88e06aa53043620b75d66dcebcab849573f07ec67c7242c2a1475247f1326",
-    "references.md": "98c2fc03c2f1738a1c8631d731b6db50416c6a23c4eca06607371393dc16ac68",
-    "context-map.json": "fedf987882143ef8ce9774a07e61eceaaae364f4cc2e31ee5e109bf9b3cf65f3",
-    "contract.yaml": "9286269da48ab4216a2190ac99fb2e631b650eee0b9b971ed845696d501296ef",
+    "SKILL.md": "1cf27d01c7f99bf900b6771ba1944c69e21c5ce908c76df222f644bbcf544f1d",
+    "references.md": "0a4841b0431fce6bb0a114182efc32d5ea127edb6828821064aba709a10d4e79",
+    "context-map.json": "b8bb4e395d6dbb94fa12d86791a2e2be8d57d88136e8d3dbc9f09f268dae2d17",
+    "contract.yaml": "f72526c2d8a9328ea1c2ff8c897833df1a533a0e4f2704eb0e6186c5a672bd38",
     "contract.md": "275e0a4757ae3ae502ba9f565f3a4d252cefbd650c46f1f176e73f0f7719b26e"
   },
   "sdlc-ux-design": {

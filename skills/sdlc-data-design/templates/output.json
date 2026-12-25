@@ -1,8 +1,64 @@
 {
-  "entities": [],
-  "constraints": [],
-  "transactions": [],
-  "indexes": [],
-  "lifecycle": [],
-  "migration": []
+  "entities": [
+    {
+      "id": "ENT-001",
+      "table": "",
+      "purpose": "",
+      "source_of_truth": true,
+      "fields": [
+        {
+          "name": "",
+          "type": "",
+          "unit": null,
+          "null_means": null,
+          "sensitivity": "",
+          "refs": []
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "invariant": "",
+      "enforced_by": "",
+      "violation_test": "",
+      "refs": []
+    }
+  ],
+  "transactions": [
+    {
+      "operation": "",
+      "boundary": "",
+      "conflict": "",
+      "on_abort": ""
+    }
+  ],
+  "indexes": [
+    {
+      "name": "",
+      "query": "",
+      "columns": [],
+      "write_cost": "",
+      "evidence": null
+    }
+  ],
+  "lifecycle": [
+    {
+      "data": "",
+      "retention": null,
+      "deletion": "",
+      "copies": [],
+      "owner": ""
+    }
+  ],
+  "migration": [
+    {
+      "step": 1,
+      "change": "",
+      "online_impact": "",
+      "proceed_when": "",
+      "rollback": "",
+      "decision_ref": null
+    }
+  ]
 }

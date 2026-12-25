@@ -14,8 +14,8 @@
       "level": "MUST",
       "authority": "contract",
       "what": "Xác minh architecture_decisions",
-      "why": "Giữ thiết kế nhất quán với yêu cầu",
-      "how": "Đối chiếu thiết kế với hành vi đã duyệt",
+      "why": "ADR thiếu phương án bị loại không cho biết khi nào quyết định hết đúng",
+      "how": "Đưa cho người không tham gia đọc rồi hỏi lại đã chọn gì, vì sao, khi nào xem lại",
       "verify": "output+sha256",
       "failure": "BLOCKED"
     }
@@ -25,9 +25,9 @@
   "id": "sdlc-architecture-decision",
   "phase": 3,
   "what": "Ghi ADR cho lựa chọn kỹ thuật khó đảo ngược hoặc ảnh hưởng nhiều thành phần.",
-  "why": "Giữ thiết kế nhất quán với yêu cầu",
-  "when": "Ghi ADR cho lựa chọn kỹ thuật khó đảo ngược hoặc ảnh hưởng nhiều thành phần.",
-  "when_not": "Không đổi baseline để hợp thức hóa thiết kế",
+  "why": "Không ghi lý do thì đội sẽ tranh luận lại hoặc gỡ bỏ thứ mà không biết nó bảo vệ điều gì",
+  "when": "Có từ hai lựa chọn kỹ thuật, và lựa chọn khó đảo ngược hoặc ảnh hưởng nhiều phần",
+  "when_not": "Việc nhỏ đã có quy ước, đảo ngược được trong một ngày, hoặc lựa chọn thuộc về nghiệp vụ",
   "where": "specialist",
   "who": {
     "policy": "authority.json",
@@ -107,8 +107,8 @@
     "authority_policy",
     "decision"
   ],
-  "pattern": "So sánh phương án và kiểm tra tương thích",
-  "anti_pattern": "Chọn công nghệ chỉ vì quen thuộc",
+  "pattern": "Ghi lựa chọn, hai phương án bị loại theo tiêu chí, cái giá và dấu hiệu tồn quá 5 phút trong ba ngày",
+  "anti_pattern": "Chọn PostgreSQL vì phổ biến và mạnh",
   "rules": [
     "SCOPE",
     "DATA",
@@ -163,5 +163,75 @@
       "level": 4
     }
   },
-  "lifecycle": "ACTIVE"
+  "lifecycle": "ACTIVE",
+  "which": {
+    "sdlc-research": "Chưa biết có những lựa chọn nào hoặc thiếu số liệu",
+    "sdlc-technology-selection": "Cần chọn sản phẩm hoặc thư viện cụ thể",
+    "sdlc-clarification": "Lựa chọn làm đổi hành vi người dùng thấy"
+  },
+  "missing_input": "Trả NEEDS_RESEARCH khi thiếu số liệu cho tiêu chí chính, không điền phỏng đoán như sự thật",
+  "done": [
+    "Người không dự họp đọc xong hiểu đã chọn gì và vì sao trong hai phút",
+    "Mỗi lựa chọn bị loại có lý do gắn với một tiêu chí",
+    "Có hệ quả xấu và việc phải làm theo",
+    "Có dấu hiệu xem lại quan sát được và người theo dõi",
+    "Trạng thái đúng thực tế, bản cũ và bản mới trỏ tới nhau"
+  ],
+  "skill_rules": [
+    {
+      "id": "DCR-01",
+      "field": "decision.options",
+      "level": "MUST",
+      "what": "Mỗi ADR ghi một quyết định với ít nhất hai lựa chọn làm được thật",
+      "why": "Một lựa chọn duy nhất thì không phải là quyết định",
+      "how": "Hỏi ai sẽ bảo vệ từng lựa chọn, bỏ lựa chọn không ai bảo vệ",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "DCR-02",
+      "field": "decision.criteria",
+      "level": "MUST",
+      "what": "So mọi lựa chọn theo cùng tiêu chí và nêu cả nhược điểm của lựa chọn được chọn",
+      "why": "Tiêu chí riêng cho từng lựa chọn luôn cho ra kết quả đã định trước",
+      "how": "Kiểm tra bảng so sánh có ô trống hoặc chỉ toàn ưu điểm không",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "DCR-03",
+      "field": "decision.approval",
+      "level": "MUST",
+      "what": "Chỉ ghi Accepted khi người có quyền đã duyệt, kèm tên và ngày",
+      "why": "Bản nháp bị hiểu là đã chốt sẽ kéo theo thiết kế sai",
+      "how": "Đối chiếu trạng thái với bản ghi phê duyệt",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "DCR-04",
+      "field": "decision.history",
+      "level": "MUST_NOT",
+      "what": "Sửa nội dung ADR đã Accepted",
+      "why": "Sửa bản cũ làm mất lý do của những gì đã xây",
+      "how": "Xem lịch sử thay đổi của file và liên kết supersedes",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "DCR-05",
+      "field": "decision.revisit",
+      "level": "MUST",
+      "what": "Mỗi ADR nêu dấu hiệu đo hoặc quan sát được để xem lại",
+      "why": "Bối cảnh đổi mà không ai để ý thì quyết định đúng cũng thành sai",
+      "how": "Tìm nơi đo dấu hiệu và người theo dõi",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    }
+  ]
 }

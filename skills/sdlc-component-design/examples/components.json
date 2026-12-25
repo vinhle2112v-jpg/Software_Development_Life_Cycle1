@@ -1,0 +1,192 @@
+{
+  "layout": [
+    {
+      "path": "src/leave/contract.ts",
+      "action": "create",
+      "purpose": "Kiểu dữ liệu sinh từ hợp đồng API",
+      "refs": [
+        "REQ-001"
+      ]
+    },
+    {
+      "path": "src/leave/validate.ts",
+      "action": "create",
+      "purpose": "Kiểm tra đầu vào",
+      "refs": [
+        "AC-002"
+      ]
+    },
+    {
+      "path": "src/leave/store.ts",
+      "action": "create",
+      "purpose": "Interface lưu trữ và bản trong bộ nhớ cho test",
+      "refs": [
+        "REQ-003"
+      ]
+    },
+    {
+      "path": "src/leave/postgres-store.ts",
+      "action": "create",
+      "purpose": "Lưu trữ thật",
+      "refs": [
+        "REQ-003"
+      ]
+    },
+    {
+      "path": "src/leave/handler.ts",
+      "action": "create",
+      "purpose": "Đổi HTTP thành lời gọi và ngược lại",
+      "refs": [
+        "REQ-001",
+        "REQ-003"
+      ]
+    },
+    {
+      "path": "src/main.ts",
+      "action": "modify",
+      "purpose": "Lắp ráp handler với lưu trữ thật",
+      "refs": [
+        "REQ-001"
+      ]
+    }
+  ],
+  "responsibilities": [
+    {
+      "component": "handler",
+      "does": "Đọc yêu cầu, gọi lưu trữ, đổi kết quả thành mã HTTP",
+      "does_not": "Chạy SQL hoặc quyết định đơn có hủy được không"
+    },
+    {
+      "component": "validate",
+      "does": "Trả dữ liệu đúng kiểu hoặc mọi lỗi theo từng trường",
+      "does_not": "Đọc database"
+    },
+    {
+      "component": "LeaveStore",
+      "does": "Giữ dữ liệu đúng, kể cả khi có nhiều yêu cầu cùng lúc",
+      "does_not": "Biết về HTTP"
+    }
+  ],
+  "interfaces": [
+    {
+      "name": "LeaveStore.create",
+      "callers": [
+        "handler"
+      ],
+      "input": "người gọi, khóa gửi lại, dấu nội dung, dữ liệu đã kiểm tra",
+      "output": "đơn đã lưu",
+      "errors": [
+        "key_reused"
+      ],
+      "transaction": "Bên trong lời gọi",
+      "replaceable_in_tests": true
+    },
+    {
+      "name": "LeaveStore.cancel",
+      "callers": [
+        "handler"
+      ],
+      "input": "người gọi, ID, phiên bản",
+      "output": "đơn đã hủy",
+      "errors": [
+        "not_found",
+        "not_cancellable",
+        "version_mismatch"
+      ],
+      "transaction": "Bên trong lời gọi",
+      "replaceable_in_tests": true
+    },
+    {
+      "name": "validateNewLeaveRequest",
+      "callers": [
+        "handler"
+      ],
+      "input": "JSON chưa tin cậy",
+      "output": "NewLeaveRequest",
+      "errors": [
+        "danh sách lỗi theo trường"
+      ],
+      "transaction": "Không có",
+      "replaceable_in_tests": false
+    }
+  ],
+  "dependencies": [
+    {
+      "from": "contract.ts",
+      "may_use": []
+    },
+    {
+      "from": "validate.ts",
+      "may_use": [
+        "contract.ts"
+      ]
+    },
+    {
+      "from": "store.ts",
+      "may_use": [
+        "contract.ts"
+      ]
+    },
+    {
+      "from": "postgres-store.ts",
+      "may_use": [
+        "contract.ts",
+        "store.ts"
+      ]
+    },
+    {
+      "from": "handler.ts",
+      "may_use": [
+        "contract.ts",
+        "store.ts",
+        "validate.ts"
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "name": "not_cancellable",
+      "raised_by": "LeaveStore.cancel",
+      "handled_by": "handler",
+      "caller_sees": "409"
+    },
+    {
+      "name": "version_mismatch",
+      "raised_by": "LeaveStore.cancel",
+      "handled_by": "handler",
+      "caller_sees": "412"
+    },
+    {
+      "name": "Mất kết nối database",
+      "raised_by": "postgres-store",
+      "handled_by": "handler",
+      "caller_sees": "500 kèm mã tra cứu, chi tiết trong log"
+    }
+  ],
+  "tests": [
+    {
+      "protects": "Quy tắc hủy đơn",
+      "kind": "unit",
+      "path": "src/leave/handler.test.ts",
+      "refs": [
+        "AC-004"
+      ]
+    },
+    {
+      "protects": "Hủy và duyệt cùng lúc",
+      "kind": "integration",
+      "path": "src/leave/postgres-store.test.ts",
+      "refs": [
+        "AC-004"
+      ]
+    },
+    {
+      "protects": "Trang chủ và đăng nhập vẫn chạy sau khi sửa main.ts",
+      "kind": "regression",
+      "path": "src/main.test.ts",
+      "refs": [
+        "REQ-001"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "context": [
+    {
+      "id": "ADR-001",
+      "question": "Gửi email khi duyệt đơn bằng cách nào?",
+      "status": "Proposed",
+      "drivers": [
+        "NFR-001",
+        "AC-007",
+        "REQ-005"
+      ],
+      "scope": "Module leave và notify",
+      "supersedes": null
+    }
+  ],
+  "alternatives": [
+    {
+      "option": "Gọi email ngay khi duyệt",
+      "meets": [
+        "REQ-005"
+      ],
+      "fails": [
+        "NFR-001",
+        "AC-007"
+      ],
+      "evidence": "documented",
+      "source": "Luồng lỗi trong thiết kế kiến trúc"
+    },
+    {
+      "option": "Bảng việc cần gửi",
+      "meets": [
+        "NFR-001",
+        "AC-007",
+        "REQ-005"
+      ],
+      "fails": [],
+      "evidence": "documented",
+      "source": "Luồng lỗi trong thiết kế kiến trúc"
+    },
+    {
+      "option": "Hàng đợi riêng",
+      "meets": [
+        "NFR-001"
+      ],
+      "fails": [
+        "REQ-005"
+      ],
+      "evidence": "assumed",
+      "source": "Ước lượng của đội, chưa đo"
+    }
+  ],
+  "decision": [
+    {
+      "chosen": "Bảng việc cần gửi",
+      "because": "Đạt cả ba yêu cầu mà không thêm hệ thống phải trực",
+      "approver": null,
+      "approved_at": null
+    }
+  ],
+  "tradeoffs": [
+    {
+      "gives_up": "Email gửi tức thì",
+      "accepted_because": "Không yêu cầu nào cần dưới một phút",
+      "reversal_cost": "Vài ngày, chỉ đổi tác vụ gửi"
+    }
+  ],
+  "consequences": [
+    {
+      "effect": "Email lỗi không làm hỏng việc duyệt",
+      "good": true,
+      "follow_up": null
+    },
+    {
+      "effect": "Có thể gửi trùng khi ứng dụng dừng ngay sau khi gửi",
+      "good": false,
+      "follow_up": "Gửi kèm mã việc để bên nhận bỏ bản trùng"
+    },
+    {
+      "effect": "Bảng việc cần gửi lớn dần",
+      "good": false,
+      "follow_up": "Tác vụ dọn việc đã xong"
+    }
+  ],
+  "revisit": [
+    {
+      "signal": "Việc chưa gửi lâu nhất vượt 5 phút trong ba ngày liên tiếp",
+      "measured_at": "Bảng việc cần gửi",
+      "owner": "Đội sản phẩm"
+    },
+    {
+      "signal": "Có hệ thống thứ hai cần cùng sự kiện",
+      "measured_at": "Yêu cầu mới",
+      "owner": "Đội sản phẩm"
+    }
+  ]
+}

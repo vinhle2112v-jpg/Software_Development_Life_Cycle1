@@ -39,6 +39,9 @@ export function validateNewLeaveRequest(body: unknown): Validated {
   const reason = input.reason ?? null;
   if (reason !== null && typeof reason !== "string") {
     errors.push(error("/reason", "invalid", "Cần chuỗi hoặc null"));
+  } else if (reason?.includes("\0")) {
+    // PostgreSQL không lưu được ký tự này. Báo ở đây thay vì để thành lỗi 500.
+    errors.push(error("/reason", "invalid", "Có ký tự không hỗ trợ"));
   } else if (reason !== null && [...reason].length > 500) {
     errors.push(error("/reason", "too_long", "Tối đa 500 ký tự"));
   }
