@@ -83,7 +83,7 @@ if __name__ == "__main__":
         root = Path(tmp)
         db, info, doc = setup(root)
         print("SIMULATION", packs.results(root, info, doc, "build1")["status"])
-        (root / "architecture-09.txt").write_text("changed")
+        (root / "architecture-09.txt").write_text("changed", encoding="utf-8")
         x = packs.results(root, info, doc, "build1")
         print(x["status"], "architecture-09", x["checks"]["architecture-09"])
         assert x["status"] == "BLOCKED"

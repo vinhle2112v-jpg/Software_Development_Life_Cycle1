@@ -465,7 +465,7 @@ def cli(root, op, *args):
     if op == "guide":
         key = args[0].lower()
         require(key in CARDS, "unknown group")
-        return (B / (key + ".md")).read_text()
+        return (B / (key + ".md")).read_text(encoding="utf-8")
     if op == "contract":
         return next(
             v["schema"] for k, v in CONTRACTS.items() if args[0] in (k, v["name"])

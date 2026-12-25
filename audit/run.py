@@ -280,7 +280,7 @@ def inventory():
     wheel = 0
     for path in files:
         if path.suffix == ".md":
-            for link in re.findall(r"\]\(([^)]+)\)", path.read_text()):
+            for link in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
                 links += 1
                 if not (path.parent / link).is_file():
                     bad.append(str(path.relative_to(BASE)) + " " + link)
@@ -665,11 +665,12 @@ def suite():
         "Use the full ZIP with tests for a full audit",
     )
     proc = subprocess.run(
-        [sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests", "-v"],
+        [sys.executable, "-X", "utf8", "-B", "-m", "unittest", "discover", "-s", "tests", "-v"],
         cwd=BASE,
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
+        encoding="utf-8",
     )
     return parse_suite(proc.stdout, proc.returncode)
 
@@ -719,6 +720,7 @@ def mixed():
         [sys.executable, "-B", str(A / "mixed.py"), str(BASE)],
         text=True,
         capture_output=True,
+        encoding="utf-8",
     )
     return dict(
         status=(
@@ -740,6 +742,7 @@ def measure(t):
             capture_output=True,
             timeout=90,
             check=True,
+            encoding="utf-8",
         )
         rows = json.loads(p.stdout)
         verify(len(rows) == len(t), "token adapter length")
@@ -966,7 +969,7 @@ def run_all(saved=None):
 def write(path, v):
     path.parent.mkdir(exist_ok=True, parents=True)
     temp = path.with_name(path.name + ".tmp")
-    temp.write_text(json.dumps(v, ensure_ascii=False, indent=2) + "\n")
+    temp.write_text(json.dumps(v, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(path)
 
 
@@ -1256,6 +1259,8 @@ def run_probe(probe):
     proc = subprocess.run(
         [
             sys.executable,
+            "-X",
+            "utf8",
             "-B",
             "-m",
             "unittest",
@@ -1272,6 +1277,7 @@ def run_probe(probe):
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
+        encoding="utf-8",
     )
     x = parse_suite(proc.stdout, proc.returncode)
     verify(
@@ -1506,6 +1512,9 @@ def main(root, cmd, op, *args):
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     try:
         activate(PKG)
         value = main(Path(sys.argv[1]), *sys.argv[2:])

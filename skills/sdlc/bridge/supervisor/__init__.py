@@ -45,7 +45,7 @@ def run(s, op, *args):
         require(
             not cfg.is_relative_to(s.root), "use a trusted config outside the project"
         )
-        return s.register(json.loads(cfg.read_text()), int(args[1]))
+        return s.register(json.loads(cfg.read_text(encoding="utf-8")), int(args[1]))
     s.recover()
     a = s.account()
     if op in (
@@ -87,7 +87,7 @@ def run(s, op, *args):
             ],
         )
     if op == "add":
-        return s.add(json.loads(Path(args[0]).read_text()))
+        return s.add(json.loads(Path(args[0]).read_text(encoding="utf-8")))
     if op == "inspect":
         j = s.job(args[0])
         spec = json.loads(j["spec"])

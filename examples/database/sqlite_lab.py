@@ -6,7 +6,7 @@ from contextlib import closing
 
 
 def exercise():
-    limit = json.loads(Path(__file__).with_name("entities.json").read_text())[
+    limit = json.loads(Path(__file__).with_name("entities.json").read_text(encoding="utf-8"))[
         "User.email"
     ]["rules"]["maxLength"]
     assert type(limit) == int and limit > 0

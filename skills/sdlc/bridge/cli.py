@@ -2,7 +2,7 @@
 
 from .install import manage, describe
 from .project import *
-import argparse
+import argparse, sys
 import sdlc as legacy
 
 
@@ -129,12 +129,13 @@ def dispatch(root, cmd, *args):
     if cmd in ("install", "uninstall", "rollback", "update", "migrate"):
         return lifecycle(root, cmd, args)
     if cmd in ("audit", "simulation", "benchmark"):
-        import subprocess, sys
+        import subprocess
 
         run = subprocess.run(
             [sys.executable, "-B", str(BASE / "audit/run.py"), str(root), cmd, *args],
             capture_output=True,
             text=True,
+            encoding="utf-8",
         )
         require(run.returncode == 0, run.stderr.strip() or "audit execution failed")
         return json.loads(run.stdout)
@@ -313,6 +314,9 @@ Intent commands only preview. "event" requires adapter 1.1 for dispatch. Existin
 
 
 def entry():
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     args = sys.argv[1:]
     root = Path.cwd()
     try:

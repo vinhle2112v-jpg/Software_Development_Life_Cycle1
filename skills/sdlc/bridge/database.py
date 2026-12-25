@@ -294,7 +294,7 @@ def cli(root, op, *args):
     if op == "guide":
         k = args[0].lower()
         require(k in CARDS, "unknown database group")
-        return (B / (k + ".md")).read_text()
+        return (B / (k + ".md")).read_text(encoding="utf-8")
     if op == "compare":
         return cross(readfile(args[0]), readfile(args[1]))
     fid = ident(args[0])

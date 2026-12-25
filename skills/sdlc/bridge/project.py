@@ -35,7 +35,7 @@ def git(root, kind="status"):
         "core.fsmonitor=false",
         *args[kind],
     ]
-    out = subprocess.run(cmd, timeout=15, capture_output=True, text=True)
+    out = subprocess.run(cmd, timeout=15, capture_output=True, text=True, encoding="utf-8")
     require(not out.returncode, "Git unavailable or no matching revision")
     return out.stdout.splitlines()[:200]
 

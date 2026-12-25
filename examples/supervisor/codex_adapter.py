@@ -59,6 +59,7 @@ def quota():
             stderr=subprocess.DEVNULL,
             text=True,
             start_new_session=True,
+            encoding="utf-8",
         )
         try:
             import select
@@ -161,7 +162,7 @@ def execute(req):
             raise ValueError("unverified")
         return dict(
             status="DONE",
-            output=output.read_text(),
+            output=output.read_text(encoding="utf-8"),
             tokens=sum(r["input_tokens"] + r["output_tokens"] for r in receipts),
             micro_usd=0,
         )

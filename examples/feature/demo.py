@@ -11,7 +11,7 @@ from bridge.features import *
 def setup(root, registry=None):
     db = registry or load(PKG / "examples/feature/registry.json")
     evidence = root / "cross-lab.txt"
-    evidence.write_text("SIMULATION ONLY: cross-layer review")
+    evidence.write_text("SIMULATION ONLY: cross-layer review", encoding="utf-8")
     records = {
         "REQ-LOGIN": dict(kind="requirement", body="Authenticate registered user"),
         "SIM-TEST": dict(

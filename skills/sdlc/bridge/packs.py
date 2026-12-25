@@ -244,7 +244,7 @@ def cli(root, op, *args):
         return CAT
     if op == "guide":
         require(args[0] in CAT, "unknown pack")
-        return (B / (args[0] + ".md")).read_text()
+        return (B / (args[0] + ".md")).read_text(encoding="utf-8")
     if op == "graph":
         return graph(readfile(args[0]))
     fid = ident(args[0])

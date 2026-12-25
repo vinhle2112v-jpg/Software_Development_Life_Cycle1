@@ -20,6 +20,7 @@ def run(root, *args, stdin=None, env=None):
         capture_output=True,
         timeout=120,
         env=env,
+        encoding="utf-8",
     )
     ensure(result.returncode == 0, result.stderr[-600:] + result.stdout[-500:])
     return result.stdout
@@ -128,4 +129,7 @@ def pilot(root, tests):
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     print(json.dumps(pilot(Path(sys.argv[1]).resolve(), sys.argv[2:]), indent=2))

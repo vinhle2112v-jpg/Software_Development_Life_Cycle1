@@ -8,7 +8,7 @@ D = Path(__file__).resolve().parent
 
 
 def load(p):
-    return json.loads(Path(p).read_text())
+    return json.loads(Path(p).read_text(encoding="utf-8"))
 
 
 B = load(D / "bindings.json")
@@ -468,6 +468,9 @@ def main(cmd, *args):
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     try:
         print(json.dumps(main(*sys.argv[1:]), ensure_ascii=False, indent=2))
     except Exception as e:

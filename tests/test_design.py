@@ -32,7 +32,7 @@ class DesignTests(unittest.TestCase):
     def ready(self):
         def run(command):
             result = subprocess.check_output(
-                [sys.executable, SCRIPTS / "spec_gate.py", command, self.spec], text=True)
+                [sys.executable, SCRIPTS / "spec_gate.py", command, self.spec], text=True, encoding="utf-8")
             return dict(line.split() for line in result.splitlines())
 
         digest = run("check")["digest"]

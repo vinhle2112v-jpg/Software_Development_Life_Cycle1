@@ -14,7 +14,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 DESIGN = HERE.parents[1] / "sdlc-design/scripts/design.py"
-POLICY = json.loads((HERE.parent / "execution-policy.json").read_text())
+POLICY = json.loads((HERE.parent / "execution-policy.json").read_text(encoding="utf-8"))
 FILES = ["plan.json", "registry.json", "review.json", "approval.json"]
 ACTIVE = {"ASSIGNED", "IN_PROGRESS", "IMPLEMENTED", "VERIFYING", "REVIEWING"}
 NEXT = {
@@ -108,7 +108,7 @@ class Sources:
         self.spec = base/paths["spec"]/"baseline"
         self.design = base/paths["design"]/"baseline"
         proc = subprocess.run([sys.executable, DESIGN, "verify", self.design.parent,
-                               self.spec.parent], capture_output=True, text=True)
+                               self.spec.parent], capture_output=True, text=True, encoding="utf-8")
         check(proc.returncode == 0, proc.stderr)
         self.doc = read(self.spec/"dossier.json")
         self.design_doc = read(self.design/"design.json")
@@ -560,6 +560,9 @@ def main():
 
 
 if __name__=="__main__":
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     try:
         print(json.dumps(main(),ensure_ascii=False,indent=2))
     except (ValueError,KeyError,TypeError,OSError,AttributeError,IndexError,sqlite3.Error) as error:
