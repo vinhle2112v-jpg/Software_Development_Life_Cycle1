@@ -11,6 +11,7 @@ from bridge import guide as g
 
 OWN = [
     "sdlc-acceptance",
+    "sdlc-api-design",
     "sdlc-business-rules",
     "sdlc-clarification",
     "sdlc-code-review",

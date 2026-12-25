@@ -145,7 +145,8 @@ def skill(name, doc="SKILL.md"):
     require(name in S, "unknown skill")
     p = inside(D.parent / name, doc)
     require(
-        p.suffix in (".md", ".yaml", ".json") and p.is_file(), "document unavailable"
+        p.suffix in (".md", ".yaml", ".json", ".ts") and p.is_file(),
+        "document unavailable",
     )
     return p.read_text(encoding="utf-8")
 

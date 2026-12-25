@@ -1,0 +1,279 @@
+# Ví dụ minh họa. Quy tắc nghiệp vụ trong tệp này là giả định.
+openapi: 3.1.0
+info:
+  title: Leave API (ví dụ)
+  version: 1.0.0
+  description: Nhân viên tạo, xem và hủy đơn nghỉ của chính mình.
+servers:
+  - url: https://api.example.com
+security:
+  - bearer: []
+
+paths:
+  /v1/leave-requests:
+    post:
+      operationId: createLeaveRequest
+      summary: Tạo đơn nghỉ cho người đang đăng nhập
+      description: >-
+        Gửi lại cùng Idempotency-Key và cùng nội dung sẽ nhận lại kết quả đầu tiên.
+        Khóa gắn với người gọi và được giữ ít nhất 24 giờ.
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/NewLeaveRequest' }
+            examples:
+              valid:
+                value: { type: annual, startDate: '2030-03-04', endDate: '2030-03-05', reason: null }
+      responses:
+        '201':
+          description: Đã tạo, hoặc kết quả cũ của cùng một yêu cầu
+          headers:
+            Location: { required: true, schema: { type: string } }
+            ETag: { $ref: '#/components/headers/ETag' }
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/LeaveRequest' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '415':
+          description: Nội dung không phải application/json
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+        '422':
+          description: Sai nội dung, hoặc dùng lại khóa cho nội dung khác
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+              examples:
+                endBeforeStart:
+                  value:
+                    type: https://api.example.com/problems/validation_failed
+                    title: Dữ liệu chưa hợp lệ
+                    status: 422
+                    code: validation_failed
+                    requestId: 7b0f4c1e-0000-4000-8000-000000000001
+                    errors:
+                      - { pointer: /endDate, code: before_start, message: Ngày kết thúc phải từ ngày bắt đầu trở đi }
+                keyReused:
+                  value:
+                    type: https://api.example.com/problems/idempotency_key_reused
+                    title: Khóa đã dùng cho nội dung khác
+                    status: 422
+                    code: idempotency_key_reused
+                    requestId: 7b0f4c1e-0000-4000-8000-000000000002
+        '500': { $ref: '#/components/responses/InternalError' }
+    get:
+      operationId: listLeaveRequests
+      summary: Liệt kê đơn của người đang đăng nhập
+      description: Sắp theo createdAt giảm dần, rồi id giảm dần. Đổi bộ lọc thì bỏ cursor và đọc lại từ đầu.
+      parameters:
+        - name: status
+          in: query
+          schema: { $ref: '#/components/schemas/LeaveStatus' }
+        - name: limit
+          in: query
+          schema: { type: integer, minimum: 1, maximum: 100, default: 20 }
+        - name: cursor
+          in: query
+          description: Giá trị nextCursor của trang trước. Không tự tạo hoặc giải mã.
+          schema: { type: string }
+      responses:
+        '200':
+          description: Một trang đơn nghỉ. Không có đơn nào thì items rỗng.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/LeaveRequestPage' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '500': { $ref: '#/components/responses/InternalError' }
+
+  /v1/leave-requests/{id}:
+    get:
+      operationId: getLeaveRequest
+      summary: Xem một đơn của mình
+      parameters:
+        - $ref: '#/components/parameters/LeaveRequestId'
+      responses:
+        '200':
+          description: Đơn nghỉ
+          headers:
+            ETag: { $ref: '#/components/headers/ETag' }
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/LeaveRequest' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '500': { $ref: '#/components/responses/InternalError' }
+
+  /v1/leave-requests/{id}/cancel:
+    post:
+      operationId: cancelLeaveRequest
+      summary: Hủy một đơn đang chờ duyệt
+      description: >-
+        Đơn đã hủy thì trả 200 với trạng thái hiện tại, nên gửi lại sau khi mất phản hồi là an toàn.
+      parameters:
+        - $ref: '#/components/parameters/LeaveRequestId'
+        - name: If-Match
+          in: header
+          description: ETag nhận được khi đọc đơn. Thiếu thì trả 428.
+          schema: { type: string }
+      responses:
+        '200':
+          description: Đơn đã ở trạng thái hủy
+          headers:
+            ETag: { $ref: '#/components/headers/ETag' }
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/LeaveRequest' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '409':
+          description: Đơn đã được duyệt hoặc từ chối nên không hủy được
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+        '412':
+          description: Đơn đã thay đổi sau lần đọc
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+        '428':
+          description: Thiếu If-Match
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+        '500': { $ref: '#/components/responses/InternalError' }
+
+components:
+  securitySchemes:
+    bearer: { type: http, scheme: bearer }
+
+  parameters:
+    LeaveRequestId:
+      name: id
+      in: path
+      required: true
+      schema: { type: string }
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      description: Tạo một khóa cho mỗi ý định của người dùng và giữ nguyên khi thử lại.
+      schema: { type: string, minLength: 8, maxLength: 100 }
+
+  headers:
+    ETag:
+      required: true
+      description: Phiên bản của đơn, dùng cho If-Match.
+      schema: { type: string }
+
+  responses:
+    BadRequest:
+      description: Sai cú pháp, thiếu khóa gửi lại, tham số hoặc cursor không hợp lệ
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/Problem' }
+    Unauthorized:
+      description: Chưa xác thực
+      headers:
+        WWW-Authenticate: { required: true, schema: { type: string } }
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/Problem' }
+    NotFound:
+      description: Không có đơn, hoặc đơn thuộc người khác. Hai trường hợp trả giống nhau.
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/Problem' }
+    InternalError:
+      description: Lỗi ngoài dự kiến. Dùng requestId để tra log.
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/Problem' }
+
+  schemas:
+    LeaveType:
+      type: string
+      enum: [annual, sick]
+    LeaveStatus:
+      type: string
+      enum: [pending, approved, rejected, cancelled]
+      description: Client phải hiển thị được cả giá trị chưa biết.
+    NewLeaveRequest:
+      type: object
+      additionalProperties: false
+      required: [type, startDate, endDate]
+      properties:
+        type: { $ref: '#/components/schemas/LeaveType' }
+        startDate: { type: string, format: date }
+        endDate:
+          type: string
+          format: date
+          description: Tính cả ngày này. Không trước startDate.
+        reason:
+          type: [string, 'null']
+          maxLength: 500
+          description: Bỏ trống và null có cùng ý nghĩa là không nêu lý do.
+    LeaveRequest:
+      type: object
+      required: [id, type, startDate, endDate, reason, status, version, createdAt]
+      properties:
+        id: { type: string, description: Mã không có cấu trúc. Không phân tích nội dung. }
+        type: { $ref: '#/components/schemas/LeaveType' }
+        startDate: { type: string, format: date }
+        endDate: { type: string, format: date }
+        reason: { type: [string, 'null'] }
+        status: { $ref: '#/components/schemas/LeaveStatus' }
+        version: { type: integer, minimum: 1 }
+        createdAt: { type: string, format: date-time, description: Giờ UTC. }
+    LeaveRequestPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items:
+          type: array
+          items: { $ref: '#/components/schemas/LeaveRequest' }
+        nextCursor:
+          type: [string, 'null']
+          description: Null khi đã hết dữ liệu.
+    FieldError:
+      type: object
+      required: [pointer, code, message]
+      properties:
+        pointer: { type: string, description: JSON Pointer tới trường sai. }
+        code:
+          type: string
+          enum: [required, invalid, too_long, unknown_field, before_start]
+        message: { type: string }
+    Problem:
+      type: object
+      required: [type, title, status, code, requestId]
+      properties:
+        type: { type: string, format: uri }
+        title: { type: string }
+        status: { type: integer }
+        code:
+          type: string
+          description: Client dựa vào trường này, không dựa vào title.
+          enum:
+            - malformed_json
+            - invalid_parameter
+            - invalid_cursor
+            - idempotency_key_required
+            - unauthenticated
+            - not_found
+            - not_cancellable
+            - version_mismatch
+            - unsupported_media_type
+            - validation_failed
+            - idempotency_key_reused
+            - if_match_required
+            - internal_error
+        requestId: { type: string }
+        errors:
+          type: array
+          items: { $ref: '#/components/schemas/FieldError' }
