@@ -181,6 +181,11 @@ function encodeCursor(last: Position, status: string | null): string {
   return Buffer.from(JSON.stringify([last.createdAt, last.id, status])).toString("base64url");
 }
 
+function isTimestamp(value: string): boolean {
+  const date = new Date(value);
+  return !Number.isNaN(date.getTime()) && date.toISOString() === value;
+}
+
 function decodeCursor(cursor: string, status: string | null): Position {
   let parts: unknown;
   try {
@@ -193,7 +198,7 @@ function decodeCursor(cursor: string, status: string | null): Position {
     if (
       typeof createdAt === "string" &&
       typeof id === "string" &&
-      !Number.isNaN(Date.parse(createdAt))
+      isTimestamp(createdAt)
     ) {
       return { createdAt, id };
     }

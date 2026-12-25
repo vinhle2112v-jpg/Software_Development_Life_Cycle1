@@ -1,0 +1,189 @@
+{
+  "direction": [
+    {
+      "decision": "Một cột, chữ hệ thống, một màu nhấn cho thao tác chính",
+      "because": "Nhân viên dùng vài phút mỗi tháng, thường trên điện thoại",
+      "avoid": [
+        "Ảnh trang trí",
+        "Hiệu ứng khi mở trang",
+        "Chia form ngắn thành nhiều bước"
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "name": "color-surface",
+      "purpose": "Nền trang",
+      "light": "#ffffff",
+      "dark": "#131917",
+      "source": "new",
+      "reason_if_new": "Ví dụ chưa có design system"
+    },
+    {
+      "name": "color-text",
+      "purpose": "Chữ chính",
+      "light": "#1b2420",
+      "dark": "#e8eeeb",
+      "source": "new",
+      "reason_if_new": "Ví dụ chưa có design system"
+    },
+    {
+      "name": "color-border-control",
+      "purpose": "Viền ô nhập",
+      "light": "#76837d",
+      "dark": "#7f8d87",
+      "source": "new",
+      "reason_if_new": "Ví dụ chưa có design system"
+    },
+    {
+      "name": "color-action",
+      "purpose": "Nút chính",
+      "light": "#0b6b4f",
+      "dark": "#5fd0a8",
+      "source": "new",
+      "reason_if_new": "Ví dụ chưa có design system"
+    },
+    {
+      "name": "color-danger",
+      "purpose": "Lỗi",
+      "light": "#b3261e",
+      "dark": "#ffb4ab",
+      "source": "new",
+      "reason_if_new": "Ví dụ chưa có design system"
+    },
+    {
+      "name": "color-focus",
+      "purpose": "Viền focus",
+      "light": "#1d4ed8",
+      "dark": "#93b4ff",
+      "source": "new",
+      "reason_if_new": "Ví dụ chưa có design system"
+    }
+  ],
+  "components": [
+    {
+      "name": "Loại nghỉ",
+      "element": "fieldset và input radio",
+      "source": "new",
+      "variants": [
+        "bình thường",
+        "lỗi"
+      ],
+      "keyboard": "Mũi tên để đổi lựa chọn",
+      "accessible_name": "legend"
+    },
+    {
+      "name": "Ô ngày",
+      "element": "input type=date",
+      "source": "new",
+      "variants": [
+        "bình thường",
+        "lỗi"
+      ],
+      "keyboard": "Có sẵn của trình duyệt",
+      "accessible_name": "label"
+    },
+    {
+      "name": "Nút gửi",
+      "element": "button",
+      "source": "new",
+      "variants": [
+        "bình thường",
+        "đang gửi"
+      ],
+      "keyboard": "Enter hoặc Space",
+      "accessible_name": "Chữ trên nút"
+    }
+  ],
+  "states": [
+    {
+      "screen_id": "SCR-001",
+      "state": "Trống",
+      "user_sees": "Bạn chưa có đơn nào. Đơn đã gửi sẽ hiện ở đây.",
+      "focus": "Không đổi",
+      "announced": "Không"
+    },
+    {
+      "screen_id": "SCR-001",
+      "state": "Thiếu hoặc sai trường",
+      "user_sees": "Lỗi ngay dưới từng ô",
+      "focus": "Ô sai đầu tiên",
+      "announced": "Lỗi được đọc cùng ô"
+    },
+    {
+      "screen_id": "SCR-001",
+      "state": "Đang gửi",
+      "user_sees": "Nút ghi Đang gửi…",
+      "focus": "Giữ ở nút",
+      "announced": "Tên nút đổi"
+    },
+    {
+      "screen_id": "SCR-001",
+      "state": "Máy chủ từ chối một trường",
+      "user_sees": "Lỗi của máy chủ ngay dưới ô đó",
+      "focus": "Ô sai đầu tiên",
+      "announced": "Lỗi được đọc cùng ô"
+    },
+    {
+      "screen_id": "SCR-001",
+      "state": "Mất kết nối",
+      "user_sees": "Chưa biết đơn đã gửi chưa, bấm lại an toàn",
+      "focus": "Giữ ở nút",
+      "announced": "Vùng trạng thái"
+    },
+    {
+      "screen_id": "SCR-001",
+      "state": "Lỗi hệ thống",
+      "user_sees": "Thử lại sau ít phút, kèm mã tra cứu",
+      "focus": "Giữ ở nút",
+      "announced": "Vùng trạng thái"
+    },
+    {
+      "screen_id": "SCR-001",
+      "state": "Thành công",
+      "user_sees": "Đã gửi đơn, đơn mới hiện đầu danh sách",
+      "focus": "Giữ ở nút",
+      "announced": "Vùng trạng thái"
+    },
+    {
+      "screen_id": "SCR-001",
+      "state": "Không có quyền",
+      "user_sees": "Không xảy ra, ai đăng nhập cũng tạo được đơn của mình",
+      "focus": "Không áp dụng",
+      "announced": "Không áp dụng"
+    }
+  ],
+  "screens": [
+    {
+      "id": "SCR-001",
+      "main_action": "Gửi đơn",
+      "roles": [
+        "Nhân viên"
+      ],
+      "flow_refs": [
+        "SCN-001"
+      ],
+      "acceptance_refs": [
+        "AC-001",
+        "AC-002"
+      ],
+      "checked": [
+        "Rộng 320px và 640px, không cuộn ngang",
+        "Thứ tự focus khi có lỗi, đang gửi và mất kết nối",
+        "Lý do dài 180 ký tự không có dấu cách",
+        "Tương phản đo trên token nền sáng và nền tối",
+        "Chưa thử với trình đọc màn hình"
+      ]
+    }
+  ],
+  "breakpoints": [
+    {
+      "when": "Đủ chỗ cho hai ô ngày rộng 13rem",
+      "change": "Hai ô ngày nằm cạnh nhau"
+    },
+    {
+      "when": "Hẹp hơn, tới 320px",
+      "change": "Mọi ô xếp một cột"
+    }
+  ]
+}

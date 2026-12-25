@@ -397,3 +397,56 @@ conversation:
 
 memory_contract: "1.0"
 advice_contract: "1.0"
+
+guide:
+  why: Dữ liệu đã ghi sai hoặc đã xóa có thể không lấy lại được, trong khi code sửa được ngay
+  when: Đã rõ khái niệm và quy tắc, cần bảng, ràng buộc, chỉ mục, giao dịch hoặc migration
+  when_not: Thay đổi không lưu thêm gì và không đổi cách đọc dữ liệu đang có
+  which:
+    sdlc-domain-modeling: Chưa thống nhất khái niệm và quan hệ nghiệp vụ
+    sdlc-api-design: Cần chốt dữ liệu trao đổi giữa các bên
+    sdlc-technology-selection: Cần chọn sản phẩm database
+  missing_input: Trả NEEDS_INPUT kèm thực thể hoặc quy tắc còn thiếu, không tự đặt thời hạn giữ dữ liệu
+  done:
+  - Mỗi trường có ý nghĩa, kiểu, null, chủ dữ liệu và mức nhạy cảm
+  - Mỗi điều luôn phải đúng có nơi chặn và ca thử vi phạm
+  - Mỗi chỉ mục trỏ về truy vấn kèm kết quả kiểm tra hoặc ghi rõ chưa kiểm chứng
+  - Mỗi bước migration có điều kiện đi tiếp, cách quay lui và tác động khi hệ thống đang chạy
+  - Phần không đảo ngược được đã có người duyệt
+  pattern: Thêm cột cho phép null, phát hành bản ghi cột mới, điền theo lô, đếm thiếu bằng 0 rồi mới bắt buộc
+  anti_pattern: Một migration thêm department_id NOT NULL vào bảng đang có dữ liệu
+  outputs:
+    data_model:
+      why: Mô hình thiếu ràng buộc hoặc thiếu đường quay lui chỉ lộ ra khi đã có dữ liệu thật
+      how: Thử ghi dữ liệu vi phạm, xem kế hoạch truy vấn và chạy migration trên bản sao
+  rules:
+  - id: DTD-01
+    field: data.invariant
+    level: MUST
+    what: Mỗi điều luôn phải đúng của dữ liệu được gắn với nơi chặn vi phạm
+    why: Code có nhiều đường ghi, chỉ một đường quên kiểm tra là dữ liệu sai
+    how: Ghi thẳng dữ liệu vi phạm vào database thử và xem có bị từ chối không
+  - id: DTD-02
+    field: data.concurrency
+    level: MUST
+    what: Mỗi thao tác đọc rồi ghi nêu cách chống hai người cùng sửa
+    why: Kiểm tra trước ở code không ngăn được hai yêu cầu chạy xen kẽ
+    how: Chạy hai kết nối cùng sửa một dòng rồi đối chiếu kết quả cuối
+  - id: DTD-03
+    field: data.index
+    level: MUST
+    what: Mỗi chỉ mục phục vụ một truy vấn có thật và đã xem kế hoạch thực thi
+    why: Chỉ mục thừa làm chậm mọi lần ghi, chỉ mục sai thứ tự cột không được dùng
+    how: Chạy EXPLAIN trên lượng dữ liệu gần thực tế
+  - id: DTD-04
+    field: data.migration
+    level: MUST
+    what: Mỗi migration chạy được khi bản ứng dụng cũ và mới cùng hoạt động và có cách quay lui
+    why: Khi phát hành luôn có lúc hai phiên bản cùng ghi
+    how: Chạy bản cũ sau mỗi bước migration và diễn tập quay lui
+  - id: DTD-05
+    field: data.destructive
+    level: MUST_NOT
+    what: Thiết kế bước xóa hoặc ghi đè dữ liệu gốc khi chưa duyệt và chưa thử khôi phục
+    why: Bản sao lưu chưa từng khôi phục có thể không dùng được
+    how: Xem phê duyệt và biên bản khôi phục thử gần nhất

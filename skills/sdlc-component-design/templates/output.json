@@ -1,8 +1,50 @@
 {
-  "layout": [],
-  "responsibilities": [],
-  "interfaces": [],
-  "dependencies": [],
-  "errors": [],
-  "tests": []
+  "layout": [
+    {
+      "path": "",
+      "action": "create|modify",
+      "purpose": "",
+      "refs": []
+    }
+  ],
+  "responsibilities": [
+    {
+      "component": "",
+      "does": "",
+      "does_not": ""
+    }
+  ],
+  "interfaces": [
+    {
+      "name": "",
+      "callers": [],
+      "input": "",
+      "output": "",
+      "errors": [],
+      "transaction": "",
+      "replaceable_in_tests": false
+    }
+  ],
+  "dependencies": [
+    {
+      "from": "",
+      "may_use": []
+    }
+  ],
+  "errors": [
+    {
+      "name": "",
+      "raised_by": "",
+      "handled_by": "",
+      "caller_sees": ""
+    }
+  ],
+  "tests": [
+    {
+      "protects": "",
+      "kind": "unit|integration|regression",
+      "path": "",
+      "refs": []
+    }
+  ]
 }

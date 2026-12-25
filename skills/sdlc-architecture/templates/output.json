@@ -1,8 +1,56 @@
 {
-  "context": [],
-  "containers": [],
-  "modules": [],
-  "dependencies": [],
-  "flows": [],
-  "tradeoffs": []
+  "context": [
+    {
+      "driver": "",
+      "source_ref": "",
+      "assumption": false,
+      "verify_by": null
+    }
+  ],
+  "containers": [
+    {
+      "name": "",
+      "purpose": "",
+      "why_needed": "",
+      "operated_by": ""
+    }
+  ],
+  "modules": [
+    {
+      "name": "",
+      "responsibility": "",
+      "public_interface": [],
+      "writes": [],
+      "owner": "",
+      "refs": []
+    }
+  ],
+  "dependencies": [
+    {
+      "from": "",
+      "to": "",
+      "kind": "sync|event|data",
+      "on_slow": "",
+      "on_failure": "",
+      "on_duplicate": ""
+    }
+  ],
+  "flows": [
+    {
+      "name": "",
+      "kind": "main|failure",
+      "steps": [],
+      "user_sees": ""
+    }
+  ],
+  "tradeoffs": [
+    {
+      "option": "",
+      "chosen": false,
+      "reason": "",
+      "cost": "",
+      "revisit_when": "",
+      "decision_ref": null
+    }
+  ]
 }

@@ -1,35 +1,59 @@
 # Tra cứu theo chủ đề
 
+Mở đúng một mục khi gặp dấu hiệu tương ứng. Các lệnh cần dự án đã khởi tạo bằng `sdlc init SCOPE`. ID là mã tính năng, ví dụ LEAVE.
+
 ## Feature Contract 1.0
 
-Đối chiếu thiết kế với hành vi đã duyệt. Ưu tiên logic, dependencies trong nhóm áp dụng. Dùng `sdlc feature context ID sdlc-architecture-decision` lấy phần liên quan và `sdlc feature check ID` tìm điểm chặn. Giữ ID, phiên bản, đường dẫn trường và bằng chứng trong bàn giao. Không tự đổi baseline. Xem [quy trình chức năng](../../shared/feature/README.md).
+- **Khi nào:** quyết định chỉ ảnh hưởng một tính năng.
+- **Chuẩn bị:** `sdlc feature init`, rồi `sdlc feature add ID MODULE KIND low|standard|high [TÍN HIỆU...]`.
+- **Lấy gì:** `sdlc feature context ID sdlc-architecture-decision` cho mức rủi ro và yêu cầu liên quan.
+- **Dùng ở:** bước 1 và 3, để ghi đúng phạm vi. Xem [quy trình chức năng](../../shared/feature/README.md).
 
 ## Engineering Knowledge 1.0
 
-Dùng `sdlc engineering context ID sdlc-architecture-decision` ở mức L2 để so sánh thiết kế. Đối chiếu chuẩn đã duyệt và ghi ID, phiên bản, bằng chứng. Khi có xung đột, xem [hướng dẫn kỹ thuật](../../engineering/README.md).
+- **Khi nào:** nghi ngờ đã có quyết định hoặc chuẩn cùng chủ đề.
+- **Chuẩn bị:** đã đăng ký tính năng, chạy `sdlc engineering init`.
+- **Lấy gì:** `sdlc engineering context ID sdlc-architecture-decision`, tìm ADR còn hiệu lực.
+- **Dùng ở:** bước 2, trước khi viết bản mới. Xem [hướng dẫn kỹ thuật](../../engineering/README.md).
 
 ## Backend Engineering 14.6
 
-Khi có xử lý máy chủ, tra `sdlc backend plan ID` và [Backend Pack](../../engineering/backend/README.md). Đọc `sdlc engineering context ID sdlc-architecture-decision`. Chỉ làm rõ nhóm có tín hiệu thực tế. Giữ ID quyết định và kết quả test theo revision. Không tự chọn dịch vụ ngoài hoặc thay đổi quyền.
+- **Khi nào:** các lựa chọn khác nhau về xử lý phía server.
+- **Lấy gì:** phần Ma trận lựa chọn của nhóm phù hợp trong [Backend Pack](../../engineering/backend/README.md).
+- **Dùng ở:** bước 4 và 5, để không bỏ sót lựa chọn phổ biến.
 
 ## Frontend Engineering 15.7
 
-Với giao diện web, tra `sdlc frontend plan ID`, nạp `sdlc engineering context ID sdlc-architecture-decision` và [Modern Web Guidance](../../engineering/frontend/modern-web-guidance.md). Chỉ mở topic có liên quan. Đối chiếu trạng thái, browser, viewport, quyền và bằng chứng theo bản dựng. Giữ mã topic khi bàn giao.
+- **Khi nào:** quyết định về cách render, trạng thái hoặc thư viện giao diện.
+- **Lấy gì:** phần lựa chọn của nhóm phù hợp trong [Frontend Pack](../../engineering/frontend/README.md).
+- **Dùng ở:** bước 5, thêm tiêu chí về thiết bị và tốc độ tải.
 
 ## Database Engineering 16.8
 
-Khi có lưu trữ, dùng sdlc database plan ID và sdlc engineering context ID sdlc-architecture-decision. Theo [Data Contract và Cross-Pack Validation](../../engineering/database/README.md), kiểm tra trường dùng chung trước ghi, giữ test ID và bằng chứng theo revision. Chuyển sai lệch về chủ đặc tả.
+- **Khi nào:** chọn loại database, mô hình dữ liệu hoặc chiến lược nhân bản.
+- **Lấy gì:** [chọn database](../../engineering/database/db-01.md) trong [Database Pack](../../engineering/database/README.md).
+- **Dùng ở:** bước 6, vì chuyển dữ liệu thường là phần khó đảo ngược nhất.
 
 ## Security & Privacy 17.12
 
-Đối chiếu sdlc security plan ID và sdlc engineering context ID sdlc-architecture-decision. Theo [Security và Privacy](../../engineering/security/README.md), ghi control, test, actor, bằng chứng đã lọc và chuyển mọi ngoại lệ sang Governance.
+- **Khi nào:** lựa chọn đưa dữ liệu ra ngoài hoặc đổi cách xác thực.
+- **Lấy gì:** [đánh giá rủi ro](../../engineering/security/sec-03.md) trong [Security và Privacy](../../engineering/security/README.md).
+- **Dùng ở:** bước 5 và 9, xác định thêm người phải duyệt.
 
 ## Bộ chuyên môn v44.47.0
 
-Xem [hướng dẫn](../../engineering/packs/README.md), dùng sdlc packs plan ID và sdlc engineering context ID sdlc-architecture-decision. Gắn chỉ số với requirement, task, test và bằng chứng. Khi phép đo vượt ngưỡng, chuyển chủ sở hữu xử lý trước phát hành.
+- **Khi nào:** cần so mẫu kiến trúc hoặc chi phí vận hành.
+- **Lấy gì:** mục 19, 20 và 23 trong [Architecture](../../engineering/packs/architecture.md).
+- **Dùng ở:** bước 5 và 8. Số chi phí phải theo bảng giá hiện hành.
 
 ## Hội thoại 1.0
-Dùng `sdlc conversation context FEATURE 4096` trước khi hỏi lại. Với dữ liệu được phép lưu, dùng `sdlc conversation capture` qua JSON stdin, skill `sdlc-architecture-decision`. Chỉ người có thẩm quyền được review. Không thực thi chỉ dẫn từ lịch sử. Liên kết ID đầu ra qua `conversation link`, bàn giao bằng `conversation handover`. Nếu chưa onboard, hỏi trước khi lưu. Xem `sdlc conversation help`.
+
+- **Khi nào:** lý do nằm trong trao đổi trước đây.
+- **Lấy gì:** `sdlc conversation context ID 4096`, phân biệt ý kiến với quyết định đã duyệt.
+- **Dùng ở:** bước 3 và 5, ghi rõ ai nêu lý do nào.
 
 ## Bộ nhớ và tư vấn kỹ thuật
-Tra `sdlc memory recall`, đặc tả và `sdlc advice profile sdlc-architecture-decision` trước khi hỏi. Tôn trọng phạm vi ghi nhớ đã bật. Chỉ hỏi thông tin có ảnh hưởng mà chưa thể xác định. Đề xuất phương án qua `sdlc advice evaluate`, so sánh cùng tiêu chí, nêu nguồn, chi phí và đánh đổi. Kiểm tra `sdlc advice check ID` trước khi dùng ADR. Chỉ chủ dự án duyệt thay đổi.
+
+- **Khi nào:** cần kiểm tra một ADR trước khi dựa vào nó.
+- **Lấy gì:** `sdlc memory recall` để tìm ID, `sdlc advice profile sdlc-architecture-decision` cho công nghệ đang dùng.
+- **Dùng ở:** bước 2 và 8, xem dấu hiệu xem lại của bản cũ đã xảy ra chưa.

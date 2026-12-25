@@ -1,8 +1,54 @@
 {
-  "direction": [],
-  "tokens": [],
-  "components": [],
-  "states": [],
-  "screens": [],
-  "breakpoints": []
+  "direction": [
+    {
+      "decision": "",
+      "because": "",
+      "avoid": []
+    }
+  ],
+  "tokens": [
+    {
+      "name": "",
+      "purpose": "",
+      "light": "",
+      "dark": null,
+      "source": "existing|new",
+      "reason_if_new": null
+    }
+  ],
+  "components": [
+    {
+      "name": "",
+      "element": "",
+      "source": "existing|new",
+      "variants": [],
+      "keyboard": "",
+      "accessible_name": ""
+    }
+  ],
+  "states": [
+    {
+      "screen_id": "",
+      "state": "",
+      "user_sees": "",
+      "focus": "",
+      "announced": ""
+    }
+  ],
+  "screens": [
+    {
+      "id": "SCR-001",
+      "main_action": "",
+      "roles": [],
+      "flow_refs": [],
+      "acceptance_refs": [],
+      "checked": []
+    }
+  ],
+  "breakpoints": [
+    {
+      "when": "",
+      "change": ""
+    }
+  ]
 }

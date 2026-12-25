@@ -394,3 +394,56 @@ conversation:
 
 memory_contract: "1.0"
 advice_contract: "1.0"
+
+guide:
+  why: Bản vẽ chỉ có trạng thái đẹp nhất để lập trình viên tự nghĩ ra phần còn lại
+  when: Đã có luồng thao tác, cần hình thức, component, trạng thái và câu chữ
+  when_not: Chỉ sửa câu chữ hoặc dùng nguyên component đã có mà không thêm trạng thái
+  which:
+    sdlc-ux-design: Chưa rõ người dùng đi qua những bước nào
+    sdlc-scenarios: Chưa rõ lỗi nào có thể xảy ra
+    sdlc-api-design: Cần biết API trả lỗi dạng nào
+  missing_input: Trả NEEDS_INPUT kèm luồng hoặc quyền còn thiếu, không tự thêm bước cho người dùng
+  done:
+  - Mỗi màn hình có một việc chính, đủ trạng thái và câu chữ thật
+  - Mỗi giá trị hình thức trỏ về token, phần thêm mới có lý do
+  - Mỗi thao tác có cách làm bằng bàn phím và thông báo cho trình đọc màn hình
+  - Đã thử nội dung dài, 320px, phóng to 200%, nền sáng và nền tối nếu có hỗ trợ
+  - Phần chưa thử trên trình duyệt được ghi rõ
+  pattern: Form kèm bảng trạng thái ghi câu chữ, vị trí lỗi và focus cho thiếu dữ liệu, đang gửi, mất mạng
+  anti_pattern: Một mockup form đã điền đẹp kèm ghi chú báo lỗi màu đỏ
+  outputs:
+    ui_system:
+      why: Thiếu trạng thái hoặc câu chữ thì mỗi người dựng một kiểu
+      how: Đi qua từng màn hình bằng bàn phím với nội dung dài và lỗi giả lập
+  rules:
+  - id: UID-01
+    field: ui.reuse
+    level: MUST
+    what: Dùng lại token và component đang có, phần thêm mới nêu vì sao phần cũ không đủ
+    why: Mỗi biến thể thêm vào là một thứ phải giữ đồng bộ mãi
+    how: Tìm giá trị màu và khoảng cách viết thẳng, không qua token
+  - id: UID-02
+    field: ui.states
+    level: MUST
+    what: Mỗi màn hình mô tả đủ trạng thái đang tải, trống, lỗi, thành công và không có quyền
+    why: Người dùng gặp trạng thái lỗi vào lúc cần giúp nhất
+    how: Đối chiếu bảng trạng thái với mã lỗi của API và các quyền
+  - id: UID-03
+    field: ui.accessible
+    level: MUST
+    what: Mọi thao tác làm được bằng bàn phím, nhìn thấy focus, có nhãn, không chỉ dựa vào màu
+    why: Một phần người dùng sẽ không dùng được chức năng
+    how: Làm hết luồng không dùng chuột, đo tương phản và đọc cây trợ năng
+  - id: UID-04
+    field: ui.errors
+    level: MUST
+    what: Mỗi lỗi nêu chuyện gì xảy ra và làm gì tiếp, đặt cạnh nơi cần sửa, giữ dữ liệu đã nhập
+    why: Lỗi chung chung khiến người dùng thử lại mò hoặc bỏ cuộc
+    how: Giả lập từng lỗi và xem người mới có biết làm gì tiếp không
+  - id: UID-05
+    field: ui.verified
+    level: MUST_NOT
+    what: Ghi mockup là đã kiểm chứng khi chưa thử trên trình duyệt
+    why: Ảnh tĩnh không cho thấy tràn chữ, mất focus hoặc vỡ bố cục
+    how: Xem ảnh chụp ở 320px, phóng to 200% và nội dung dài

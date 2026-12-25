@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tạo đơn nghỉ (ví dụ)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  *, ::before, ::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: var(--space-4) var(--space-3) var(--space-5);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: var(--text-body)/1.5 system-ui, sans-serif;
+  }
+  main { max-width: 34rem; margin: 0 auto; }
+  h1 { font-size: var(--text-title); line-height: 1.25; margin: 0 0 var(--space-4); text-wrap: balance; }
+  h2 { font-size: var(--text-body); margin: var(--space-5) 0 var(--space-2); }
+  form { display: grid; gap: var(--space-4); }
+  fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+  legend, label { padding: 0; font-weight: 600; }
+  .choice { display: flex; align-items: center; gap: var(--space-2); min-height: var(--control-height); font-weight: 400; }
+  .choice input { width: 1.25rem; height: 1.25rem; accent-color: var(--color-action); }
+  .dates { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: var(--space-4) var(--space-3); }
+  .field { display: grid; gap: var(--space-1); align-content: start; }
+  .hint { color: var(--color-text-muted); font-size: var(--text-small); }
+  .control {
+    width: 100%;
+    min-height: var(--control-height);
+    padding: var(--space-2);
+    border: 1px solid var(--color-border-control);
+    border-radius: var(--radius-control);
+    background: var(--color-surface);
+    color: inherit;
+    font: inherit;
+  }
+  textarea.control { min-height: 6rem; resize: vertical; }
+  .control[aria-invalid="true"] { border: 2px solid var(--color-danger); }
+  .error { color: var(--color-danger); font-size: var(--text-small); }
+  .error:empty { display: none; }
+  .error:not(:empty)::before { content: "Lỗi: "; font-weight: 600; }
+  button {
+    justify-self: start;
+    min-height: var(--control-height);
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid transparent;
+    border-radius: var(--radius-control);
+    background: var(--color-action);
+    color: var(--color-on-action);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  button[aria-disabled="true"] { cursor: progress; background: var(--color-surface-raised); color: var(--color-text); border-color: var(--color-border-control); }
+  :focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+  #message { min-height: 1.5rem; margin: 0; }
+  #message[data-kind="error"] { color: var(--color-danger); }
+  #message[data-kind="success"] { color: var(--color-success); }
+  #list { margin: 0; padding: 0; list-style: none; }
+  #list li { padding: var(--space-2) 0; border-top: 1px solid var(--color-border-control); overflow-wrap: anywhere; }
+  .demo { margin-top: var(--space-5); padding: var(--space-3); background: var(--color-surface-raised); border-radius: var(--radius-control); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tạo đơn nghỉ</h1>
+  <!-- novalidate: tự hiện lỗi để câu chữ và vị trí giống nhau trên mọi trình duyệt. -->
+  <form id="form" novalidate>
+    <fieldset id="type" aria-describedby="type-error">
+      <legend>Loại nghỉ</legend>
+      <label class="choice"><input type="radio" name="type" value="annual"> Nghỉ phép năm</label>
+      <label class="choice"><input type="radio" name="type" value="sick"> Nghỉ ốm</label>
+      <div class="error" id="type-error"></div>
+    </fieldset>
+    <div class="dates">
+      <div class="field">
+        <label for="startDate">Từ ngày</label>
+        <input class="control" type="date" id="startDate" name="startDate" required aria-describedby="startDate-error">
+        <div class="error" id="startDate-error"></div>
+      </div>
+      <div class="field">
+        <label for="endDate">Đến hết ngày</label>
+        <input class="control" type="date" id="endDate" name="endDate" required aria-describedby="endDate-error">
+        <div class="error" id="endDate-error"></div>
+      </div>
+    </div>
+    <div class="field">
+      <label for="reason">Lý do (không bắt buộc)</label>
+      <span class="hint" id="reason-hint">Người quản lý sẽ đọc được. Tối đa 500 ký tự.</span>
+      <textarea class="control" id="reason" name="reason" aria-describedby="reason-hint reason-error"></textarea>
+      <div class="error" id="reason-error"></div>
+    </div>
+    <button id="submit" type="submit">Gửi đơn</button>
+    <p id="message" role="status"></p>
+  </form>
+
+  <h2 id="list-title">Đơn của bạn</h2>
+  <p id="empty">Bạn chưa có đơn nào. Đơn đã gửi sẽ hiện ở đây.</p>
+  <ul id="list" aria-labelledby="list-title" hidden></ul>
+
+  <div class="demo">
+    <label for="demo">Phản hồi giả lập của máy chủ</label>
+    <select class="control" id="demo">
+      <option value="ok">Tạo được đơn</option>
+      <option value="invalid">422, sai một trường</option>
+      <option value="offline">Mất kết nối</option>
+      <option value="failure">500, lỗi hệ thống</option>
+    </select>
+  </div>
+</main>
+<script type="module">
+  const form = document.querySelector("#form");
+  const button = document.querySelector("#submit");
+  const message = document.querySelector("#message");
+  const FIELDS = ["type", "startDate", "endDate", "reason"];
+  const TYPES = { annual: "Nghỉ phép năm", sick: "Nghỉ ốm" };
+  let pending = false;
+  // Giữ khóa khi thử lại cùng nội dung, để mất kết nối không tạo hai đơn.
+  let attempt = { body: "", key: "" };
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (pending) return;
+    const data = new FormData(form);
+    const input = {
+      type: data.get("type") ?? "",
+      startDate: data.get("startDate"),
+      endDate: data.get("endDate"),
+      reason: data.get("reason").trim() || null,
+    };
+    say("");
+    if (showErrors(check(input))) return;
+
+    const body = JSON.stringify(input);
+    if (attempt.body !== body) attempt = { body, key: crypto.randomUUID() };
+    setPending(true);
+    try {
+      const response = await fakeServer(body, attempt.key);
+      const result = await response.json();
+      if (response.status === 201) {
+        add(result);
+        form.reset();
+        attempt = { body: "", key: "" };
+        say("Đã gửi đơn. Người quản lý sẽ xem và phản hồi.", "success");
+      } else if (response.status === 422 && result.errors) {
+        showErrors(result.errors.map((e) => [e.pointer.slice(1), e.message]));
+      } else {
+        say(`Chưa gửi được đơn vì hệ thống gặp lỗi. Hãy thử lại sau ít phút. Mã tra cứu: ${result.requestId}`, "error");
+      }
+    } catch {
+      say("Mất kết nối nên chưa biết đơn đã gửi chưa. Hãy bấm Gửi đơn lần nữa, đơn sẽ không bị tạo hai lần.", "error");
+    } finally {
+      setPending(false);
+    }
+  });
+
+  function check({ type, startDate, endDate, reason }) {
+    const errors = [];
+    if (!type) errors.push(["type", "Chọn một loại nghỉ"]);
+    if (!startDate) errors.push(["startDate", "Chọn ngày bắt đầu nghỉ"]);
+    if (!endDate) errors.push(["endDate", "Chọn ngày nghỉ cuối cùng"]);
+    else if (startDate && endDate < startDate) {
+      errors.push(["endDate", "Chọn ngày từ ngày bắt đầu trở đi"]);
+    }
+    if (reason && [...reason].length > 500) errors.push(["reason", "Rút ngắn còn tối đa 500 ký tự"]);
+    return errors;
+  }
+
+  // Dùng chung cho lỗi kiểm tra tại chỗ và lỗi máy chủ trả về.
+  function showErrors(errors) {
+    const byField = new Map(errors);
+    for (const name of FIELDS) {
+      const text = byField.get(name) ?? "";
+      document.querySelector(`#${name}-error`).textContent = text;
+      const control = name === "type" ? null : document.querySelector(`#${name}`);
+      if (control) text ? control.setAttribute("aria-invalid", "true") : control.removeAttribute("aria-invalid");
+    }
+    const first = FIELDS.find((name) => byField.has(name));
+    if (first) form.querySelector(`[name="${first}"]`).focus();
+    else if (errors.length) say("Máy chủ từ chối dữ liệu mà màn hình này chưa hiển thị được.", "error");
+    return errors.length > 0;
+  }
+
+  // aria-disabled giữ nút nhận focus, nên người dùng bàn phím không bị mất vị trí.
+  function setPending(value) {
+    pending = value;
+    button.setAttribute("aria-disabled", String(value));
+    button.textContent = value ? "Đang gửi…" : "Gửi đơn";
+  }
+
+  function say(text, kind = "") {
+    message.textContent = text;
+    message.dataset.kind = kind;
+  }
+
+  function add(leave) {
+    const day = (value) => value.split("-").reverse().join("/");
+    const item = document.createElement("li");
+    // textContent, không dùng innerHTML: lý do là chữ do người dùng nhập.
+    item.textContent = `${TYPES[leave.type]}, ${day(leave.startDate)} đến ${day(leave.endDate)}. Đang chờ duyệt.`
+      + (leave.reason ? ` Lý do: ${leave.reason}` : "");
+    document.querySelector("#list").prepend(item);
+    document.querySelector("#list").hidden = false;
+    document.querySelector("#empty").hidden = true;
+  }
+
+  // Thay bằng fetch("/v1/leave-requests", { method: "POST", headers: { "Idempotency-Key": key } }).
+  async function fakeServer(body, key) {
+    window.lastKey = key;
+    await new Promise((resolve) => setTimeout(resolve, 600));
+    const mode = document.querySelector("#demo").value;
+    if (mode === "offline") throw new TypeError("Failed to fetch");
+    if (mode === "failure") return Response.json({ code: "internal_error", requestId: "demo-500" }, { status: 500 });
+    if (mode === "invalid") {
+      return Response.json({
+        code: "validation_failed",
+        errors: [{ pointer: "/startDate", code: "invalid", message: "Ngày này đã có trong một đơn khác" }],
+      }, { status: 422 });
+    }
+    return Response.json({ ...JSON.parse(body), id: key }, { status: 201 });
+  }
+</script>
+</body>
+</html>

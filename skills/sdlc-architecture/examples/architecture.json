@@ -1,0 +1,167 @@
+{
+  "context": [
+    {
+      "driver": "Khoảng 300 nhân viên dùng",
+      "source_ref": "REQ-001",
+      "assumption": false,
+      "verify_by": null
+    },
+    {
+      "driver": "Một đội bốn người vừa phát triển vừa vận hành",
+      "source_ref": "REQ-005",
+      "assumption": false,
+      "verify_by": null
+    },
+    {
+      "driver": "Duyệt đơn vẫn chạy khi dịch vụ email lỗi",
+      "source_ref": "NFR-001",
+      "assumption": false,
+      "verify_by": null
+    },
+    {
+      "driver": "Đỉnh tải dưới 20 yêu cầu mỗi giây",
+      "source_ref": "",
+      "assumption": true,
+      "verify_by": "Đo log hệ thống cũ trong tuần cao điểm"
+    }
+  ],
+  "containers": [
+    {
+      "name": "Ứng dụng web",
+      "purpose": "Giao diện, API và tác vụ gửi email",
+      "why_needed": "Nơi chạy ba module",
+      "operated_by": "Đội sản phẩm"
+    },
+    {
+      "name": "PostgreSQL",
+      "purpose": "Dữ liệu của cả ba module",
+      "why_needed": "Duyệt đơn và tạo việc cần gửi phải cùng thành công",
+      "operated_by": "Đội sản phẩm"
+    }
+  ],
+  "modules": [
+    {
+      "name": "leave",
+      "responsibility": "Vòng đời đơn nghỉ",
+      "public_interface": [
+        "createLeaveRequest",
+        "cancelLeaveRequest",
+        "decideLeaveRequest",
+        "pendingNotifications"
+      ],
+      "writes": [
+        "leave_requests",
+        "outbox"
+      ],
+      "owner": "Đội sản phẩm",
+      "refs": [
+        "REQ-001",
+        "REQ-003"
+      ]
+    },
+    {
+      "name": "people",
+      "responsibility": "Nhân viên và người quản lý",
+      "public_interface": [
+        "managerOf"
+      ],
+      "writes": [
+        "employees"
+      ],
+      "owner": "Đội sản phẩm",
+      "refs": [
+        "REQ-004"
+      ]
+    },
+    {
+      "name": "notify",
+      "responsibility": "Gửi email từ việc cần gửi",
+      "public_interface": [
+        "deliverPending"
+      ],
+      "writes": [
+        "deliveries"
+      ],
+      "owner": "Đội sản phẩm",
+      "refs": [
+        "NFR-001"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "from": "leave",
+      "to": "people",
+      "kind": "sync",
+      "on_slow": "Cùng tiến trình, theo hạn chờ của truy vấn",
+      "on_failure": "Từ chối thao tác, không lưu gì",
+      "on_duplicate": "Chỉ đọc"
+    },
+    {
+      "from": "notify",
+      "to": "leave",
+      "kind": "sync",
+      "on_slow": "Email đến muộn, người dùng vẫn làm việc bình thường",
+      "on_failure": "Gọi lại pendingNotifications ở lượt sau",
+      "on_duplicate": "Bỏ qua việc đã có trong deliveries"
+    },
+    {
+      "from": "notify",
+      "to": "Dịch vụ email",
+      "kind": "sync",
+      "on_slow": "Hết hạn chờ thì thử lại sau",
+      "on_failure": "Thử lại có giới hạn rồi báo người trực",
+      "on_duplicate": "Gửi kèm mã việc để bên nhận bỏ qua bản trùng"
+    }
+  ],
+  "flows": [
+    {
+      "name": "Quản lý duyệt đơn",
+      "kind": "main",
+      "steps": [
+        "API gọi leave",
+        "leave hỏi people ai là người quản lý",
+        "leave lưu quyết định và việc cần gửi trong một giao dịch",
+        "notify gửi email"
+      ],
+      "user_sees": "Đơn chuyển sang đã duyệt, email đến sau"
+    },
+    {
+      "name": "Duyệt đơn khi dịch vụ email lỗi",
+      "kind": "failure",
+      "steps": [
+        "leave lưu quyết định và việc cần gửi",
+        "notify gọi dịch vụ email và hết hạn chờ",
+        "Việc giữ trạng thái chưa gửi",
+        "notify thử lại, quá số lần thì báo người trực"
+      ],
+      "user_sees": "Đơn vẫn đã duyệt, email đến muộn"
+    }
+  ],
+  "tradeoffs": [
+    {
+      "option": "Một ứng dụng ba module",
+      "chosen": true,
+      "reason": "Đáp ứng mọi yêu cầu với ít thứ phải vận hành nhất",
+      "cost": "Các module phát hành cùng nhau",
+      "revisit_when": "Có đội thứ hai cần phát hành notify riêng",
+      "decision_ref": "ADR-001"
+    },
+    {
+      "option": "Bốn dịch vụ và hàng đợi",
+      "chosen": false,
+      "reason": "Không yêu cầu nào cần phát hành hoặc mở rộng riêng",
+      "cost": "Bốn phần phải trực, giao dịch duyệt đơn bị chia cắt",
+      "revisit_when": "Khi điều kiện của phương án đã chọn không còn đúng",
+      "decision_ref": "ADR-001"
+    },
+    {
+      "option": "Giữ bảng tính hiện tại",
+      "chosen": false,
+      "reason": "Không chặn được hai người cùng sửa và không gửi được thông báo",
+      "cost": "Không tốn phát triển, tốn công đối chiếu",
+      "revisit_when": "Khi dự án bị dừng",
+      "decision_ref": "ADR-001"
+    }
+  ]
+}

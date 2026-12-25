@@ -1,0 +1,257 @@
+{
+  "entities": [
+    {
+      "id": "ENT-001",
+      "table": "leave_requests",
+      "purpose": "Đơn nghỉ của nhân viên",
+      "source_of_truth": true,
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "unit": null,
+          "null_means": null,
+          "sensitivity": "Nội bộ",
+          "refs": [
+            "REQ-001"
+          ]
+        },
+        {
+          "name": "owner_id",
+          "type": "text",
+          "unit": null,
+          "null_means": null,
+          "sensitivity": "Cá nhân",
+          "refs": [
+            "BRL-002"
+          ]
+        },
+        {
+          "name": "type",
+          "type": "text",
+          "unit": null,
+          "null_means": null,
+          "sensitivity": "Nhạy cảm, có thể cho biết việc nghỉ ốm",
+          "refs": [
+            "REQ-001"
+          ]
+        },
+        {
+          "name": "start_date",
+          "type": "date",
+          "unit": "ngày theo lịch",
+          "null_means": null,
+          "sensitivity": "Cá nhân",
+          "refs": [
+            "REQ-001"
+          ]
+        },
+        {
+          "name": "end_date",
+          "type": "date",
+          "unit": "ngày theo lịch, tính cả ngày này",
+          "null_means": null,
+          "sensitivity": "Cá nhân",
+          "refs": [
+            "REQ-001"
+          ]
+        },
+        {
+          "name": "reason",
+          "type": "text",
+          "unit": null,
+          "null_means": "Người tạo không nêu lý do",
+          "sensitivity": "Nhạy cảm, có thể chứa thông tin sức khỏe",
+          "refs": [
+            "REQ-001"
+          ]
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "unit": null,
+          "null_means": null,
+          "sensitivity": "Nội bộ",
+          "refs": [
+            "BRL-001"
+          ]
+        },
+        {
+          "name": "version",
+          "type": "integer",
+          "unit": null,
+          "null_means": null,
+          "sensitivity": "Nội bộ",
+          "refs": [
+            "AC-004"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz(3)",
+          "unit": "UTC, mili giây",
+          "null_means": null,
+          "sensitivity": "Nội bộ",
+          "refs": [
+            "REQ-002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ENT-002",
+      "table": "idempotency_keys",
+      "purpose": "Nhận biết yêu cầu gửi lại",
+      "source_of_truth": false,
+      "fields": [
+        {
+          "name": "key",
+          "type": "text",
+          "unit": null,
+          "null_means": null,
+          "sensitivity": "Nội bộ",
+          "refs": [
+            "AC-001"
+          ]
+        },
+        {
+          "name": "fingerprint",
+          "type": "text",
+          "unit": null,
+          "null_means": null,
+          "sensitivity": "Nhạy cảm, chứa nội dung đơn",
+          "refs": [
+            "AC-001"
+          ]
+        },
+        {
+          "name": "response",
+          "type": "jsonb",
+          "unit": null,
+          "null_means": "Giao dịch tạo đơn chưa xong",
+          "sensitivity": "Nhạy cảm, chứa nội dung đơn",
+          "refs": [
+            "AC-001"
+          ]
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "invariant": "Ngày kết thúc không trước ngày bắt đầu",
+      "enforced_by": "CHECK leave_dates_in_order",
+      "violation_test": "Ghi đơn kết thúc 2030-03-01, bắt đầu 2030-03-04",
+      "refs": [
+        "BRL-003"
+      ]
+    },
+    {
+      "invariant": "Một khóa gửi lại chỉ tạo một đơn",
+      "enforced_by": "PRIMARY KEY (owner_id, operation, key)",
+      "violation_test": "Gửi 20 yêu cầu cùng khóa cùng lúc",
+      "refs": [
+        "AC-001"
+      ]
+    },
+    {
+      "invariant": "Chỉ đơn đang chờ mới hủy được",
+      "enforced_by": "UPDATE có điều kiện status và version",
+      "violation_test": "Hủy và duyệt cùng lúc 20 lần",
+      "refs": [
+        "BRL-001"
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "operation": "Tạo đơn",
+      "boundary": "Giữ khóa, tạo đơn và lưu phản hồi trong một giao dịch",
+      "conflict": "Yêu cầu cùng khóa đợi giao dịch đầu xong",
+      "on_abort": "Khóa cũng bị hủy, gửi lại tạo được đơn"
+    },
+    {
+      "operation": "Hủy đơn",
+      "boundary": "Một câu UPDATE",
+      "conflict": "Không đổi dòng nào thì trả lỗi phiên bản hoặc trạng thái",
+      "on_abort": "Đơn giữ nguyên"
+    }
+  ],
+  "indexes": [
+    {
+      "name": "leave_requests_owner_newest",
+      "query": "Đơn của một người, mới nhất trước, theo cursor",
+      "columns": [
+        "owner_id",
+        "created_at DESC",
+        "id DESC"
+      ],
+      "write_cost": "Thêm một mục cho mỗi đơn mới",
+      "evidence": "EXPLAIN trên 20.000 đơn trong postgres.test.ts"
+    },
+    {
+      "name": "idempotency_keys_created",
+      "query": "Dọn khóa quá hạn",
+      "columns": [
+        "created_at"
+      ],
+      "write_cost": "Thêm một mục cho mỗi yêu cầu tạo",
+      "evidence": null
+    }
+  ],
+  "lifecycle": [
+    {
+      "data": "leave_requests",
+      "retention": null,
+      "deletion": "Chờ chủ dữ liệu quyết định",
+      "copies": [
+        "idempotency_keys.response",
+        "bản sao lưu"
+      ],
+      "owner": "Phòng nhân sự"
+    },
+    {
+      "data": "idempotency_keys",
+      "retention": "Tối thiểu 24 giờ theo hợp đồng API",
+      "deletion": "Tác vụ định kỳ theo created_at",
+      "copies": [
+        "bản sao lưu"
+      ],
+      "owner": "Đội API"
+    }
+  ],
+  "migration": [
+    {
+      "step": 1,
+      "change": "Thêm department_id cho phép null",
+      "online_impact": "Khóa ngắn, bỏ cuộc sau 2 giây",
+      "proceed_when": "Mọi bản đang chạy đều ghi department_id",
+      "rollback": "DROP COLUMN",
+      "decision_ref": null
+    },
+    {
+      "step": 2,
+      "change": "Điền department_id theo lô",
+      "online_impact": "Khóa từng lô 1.000 dòng",
+      "proceed_when": "missing = 0",
+      "rollback": "Không cần, cột chưa được đọc",
+      "decision_ref": null
+    },
+    {
+      "step": 3,
+      "change": "Tạo chỉ mục theo phòng ban",
+      "online_impact": "Không chặn ghi, tốn thêm tài nguyên",
+      "proceed_when": "Chỉ mục ở trạng thái hợp lệ",
+      "rollback": "DROP INDEX CONCURRENTLY",
+      "decision_ref": null
+    },
+    {
+      "step": 4,
+      "change": "Bắt buộc có department_id",
+      "online_impact": "Khóa ngắn, quét bảng không chặn ghi",
+      "proceed_when": "VALIDATE CONSTRAINT đạt",
+      "rollback": "DROP NOT NULL",
+      "decision_ref": null
+    }
+  ]
+}

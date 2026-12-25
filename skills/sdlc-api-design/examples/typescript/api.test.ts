@@ -105,6 +105,7 @@ test("kiểm tra đúng tại biên", async () => {
   assert.equal(problem.errors?.[0]?.code, "before_start");
   assert.equal((await create("an", { ...VALID, reason: "ạ".repeat(500) })).status, 201);
   assert.equal((await create("an", { ...VALID, reason: "ạ".repeat(501) })).status, 422);
+  assert.equal((await create("an", { ...VALID, reason: "a\0b" })).status, 422);
 });
 
 test("phân biệt lỗi cú pháp, header và kiểu nội dung", async () => {
@@ -164,6 +165,8 @@ test("từ chối cursor hỏng, cursor của bộ lọc khác và giới hạn 
   const mixed = await call("an", "GET", `?status=pending&cursor=${first.nextCursor}`);
   await expectProblem(mixed, 400, "invalid_cursor");
   await expectProblem(await call("an", "GET", "?cursor=abc"), 400, "invalid_cursor");
+  const loose = Buffer.from(JSON.stringify(["2030", "x", null])).toString("base64url");
+  await expectProblem(await call("an", "GET", `?cursor=${loose}`), 400, "invalid_cursor");
   for (const query of ["?limit=0", "?limit=101", "?limit=x", "?status=other"]) {
     await expectProblem(await call("an", "GET", query), 400, "invalid_parameter");
   }

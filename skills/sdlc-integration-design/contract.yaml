@@ -398,3 +398,56 @@ conversation:
 
 memory_contract: "1.0"
 advice_contract: "1.0"
+
+guide:
+  why: Hệ thống ngoài đổi và hỏng theo lịch của họ, dữ liệu của mình vẫn phải đúng
+  when: Cần gọi hoặc nhận dữ liệu từ hệ thống mà mình không kiểm soát
+  when_not: Hai bên cùng nằm trong một hệ thống, một đội và một database
+  which:
+    sdlc-api-design: Mình là bên cung cấp API cho người khác gọi
+    sdlc-technology-selection: Chưa chọn nhà cung cấp
+    sdlc-security-design: Cần chính sách bảo vệ dữ liệu và khóa bí mật
+  missing_input: Trả NEEDS_RESEARCH khi thiếu tài liệu nhà cung cấp, không đoán hành vi của họ
+  done:
+  - Mỗi lời gọi có hạn chờ, giới hạn thử lại và cách xử lý khi không rõ kết quả
+  - Mỗi webhook có cách xác minh, chống trùng và quy tắc thứ tự
+  - Mỗi trường gửi đi có mục đích và người duyệt khi là dữ liệu cá nhân
+  - Có đối soát với mã chung, chu kỳ và người xử lý lệch
+  - Hành vi của nhà cung cấp có nguồn, phần chưa thử ghi rõ là giả định
+  pattern: Lưu việc cần gửi, gọi với cùng một khóa, hết hạn chờ thì ghi unknown rồi tra theo mã việc
+  anti_pattern: Gọi email ngay trong lúc duyệt, thử ba lần rồi ghi gửi thất bại
+  outputs:
+    integrations:
+      why: Thiếu trạng thái không rõ thì mất phản hồi sẽ thành gửi trùng hoặc bỏ sót
+      how: Giả lập mất phản hồi, gửi trùng, sai thứ tự và ngừng hoạt động rồi đối chiếu dữ liệu
+  rules:
+  - id: ITG-01
+    field: integration.outcome
+    level: MUST
+    what: Mỗi lời gọi ra ngoài có hạn chờ, thử lại giới hạn và phân biệt đã xong, chưa làm, không rõ
+    why: Không có hạn chờ thì lỗi của họ kéo hệ thống của mình dừng theo
+    how: Cho server giả treo, trả 503 rồi mất kết nối và xem kết quả ghi nhận
+  - id: ITG-02
+    field: integration.reconcile
+    level: MUST
+    what: Kết quả không rõ được đối soát bằng mã của mình trước khi làm lại
+    why: Ghi nhầm thành thất bại sẽ dẫn tới gửi hoặc thu tiền hai lần
+    how: Làm mất phản hồi sau khi bên kia đã nhận rồi đếm số tác động
+  - id: ITG-03
+    field: integration.inbound
+    level: MUST
+    what: Dữ liệu nhận từ ngoài được xác minh nguồn và chịu được trùng, sai thứ tự, đến sớm
+    why: Địa chỉ webhook là công khai, ai cũng gửi tới được
+    how: Gửi webhook sai chữ ký, quá cũ, lặp lại và đảo thứ tự
+  - id: ITG-04
+    field: integration.disclosure
+    level: MUST
+    what: Chỉ gửi đi trường cần cho mục đích đã duyệt
+    why: Dữ liệu đã gửi ra ngoài thì không thu lại được
+    how: So nội dung gửi thật với bảng ánh xạ và phê duyệt
+  - id: ITG-05
+    field: integration.assumption
+    level: MUST_NOT
+    what: Khẳng định hành vi nhà cung cấp khi chưa có tài liệu đúng phiên bản hoặc kết quả thử
+    why: Đoán sai về khóa chống trùng sẽ làm mất tiền thật
+    how: Mở nguồn của từng nhận định, kiểm tra phiên bản và ngày đọc

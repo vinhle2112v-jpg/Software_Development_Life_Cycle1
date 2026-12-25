@@ -1,8 +1,50 @@
 {
-  "context": [],
-  "alternatives": [],
-  "decision": [],
-  "tradeoffs": [],
-  "consequences": [],
-  "revisit": []
+  "context": [
+    {
+      "id": "ADR-001",
+      "question": "",
+      "status": "Proposed",
+      "drivers": [],
+      "scope": "",
+      "supersedes": null
+    }
+  ],
+  "alternatives": [
+    {
+      "option": "",
+      "meets": [],
+      "fails": [],
+      "evidence": "measured|documented|assumed",
+      "source": ""
+    }
+  ],
+  "decision": [
+    {
+      "chosen": "",
+      "because": "",
+      "approver": null,
+      "approved_at": null
+    }
+  ],
+  "tradeoffs": [
+    {
+      "gives_up": "",
+      "accepted_because": "",
+      "reversal_cost": ""
+    }
+  ],
+  "consequences": [
+    {
+      "effect": "",
+      "good": true,
+      "follow_up": null
+    }
+  ],
+  "revisit": [
+    {
+      "signal": "",
+      "measured_at": "",
+      "owner": ""
+    }
+  ]
 }

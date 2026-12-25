@@ -141,11 +141,14 @@ def route(root, text, intent="auto"):
     )
 
 
+READABLE = (".md", ".yaml", ".json", ".ts", ".sql", ".css", ".html")
+
+
 def skill(name, doc="SKILL.md"):
     require(name in S, "unknown skill")
     p = inside(D.parent / name, doc)
     require(
-        p.suffix in (".md", ".yaml", ".json", ".ts") and p.is_file(),
+        p.suffix in READABLE and p.is_file(),
         "document unavailable",
     )
     return p.read_text(encoding="utf-8")
