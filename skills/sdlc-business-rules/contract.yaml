@@ -381,3 +381,55 @@ conversation:
 
 memory_contract: "1.0"
 advice_contract: "1.0"
+
+guide:
+  why: Khoảng hở hoặc chồng lấn trong quy tắc khiến mỗi nơi xử lý một kiểu
+  when: Đã biết điều phải xảy ra và có điều kiện, công thức, quyền, ngoại lệ hoặc thứ tự ưu tiên
+  when_not: Chưa ai quyết định kết quả, hoặc yêu cầu không có điều kiện, công thức, quyền hay ngoại lệ
+  which:
+    sdlc-clarification: Chưa ai quyết định điều phải xảy ra
+    sdlc-scenarios: Cần mô tả chuỗi thao tác của người dùng
+    sdlc-acceptance: Quy tắc đã chốt, cần cách kiểm tra
+  missing_input: Trả NEEDS_INPUT, chuyển câu hỏi cho sdlc-clarification, không tự đặt con số
+  done:
+  - Mỗi tổ hợp điều kiện hợp lệ có đúng một kết quả
+  - Mọi ngưỡng có kết quả tại biên và khi rỗng
+  - Mỗi quy tắc có refs tới nguồn và trạng thái xác nhận đúng thực tế
+  - Không còn xung đột chưa có người quyết định
+  pattern: Lập bảng quyết định và chỉ ra dòng đúng 5 triệu chưa có người duyệt
+  anti_pattern: Chép câu "dưới 5 triệu, trên 5 triệu" thành quy tắc và bỏ sót đúng 5 triệu
+  outputs:
+    rules:
+      why: Quy tắc thiếu nguồn hoặc thiếu biên không kiểm thử được
+      how: Đối chiếu table, boundaries, precedence, status và refs của từng quy tắc
+  rules:
+  - id: RUL-01
+    field: rules.source
+    level: MUST
+    what: Mỗi quy tắc có nguồn là yêu cầu hoặc quyết định đã xác nhận
+    why: Con số tự đặt sẽ bị hiểu là cam kết của chủ sản phẩm
+    how: Mở từng refs và so nội dung với quy tắc
+  - id: RUL-02
+    field: rules.coverage
+    level: MUST
+    what: Mọi tổ hợp điều kiện hợp lệ có đúng một kết quả
+    why: Tổ hợp bị bỏ sót hoặc trùng sẽ do lập trình viên tự quyết
+    how: Liệt kê tổ hợp trong table, tìm dòng thiếu và dòng khớp trùng
+  - id: RUL-03
+    field: rules.boundary
+    level: MUST
+    what: Ghi giá trị tại biên, giá trị rỗng, đơn vị, múi giờ và cách làm tròn khi áp dụng
+    why: Lỗi thường nằm ở đúng ngưỡng và giá trị rỗng
+    how: Kiểm tra boundaries có dưới, đúng, trên ngưỡng và rỗng
+  - id: RUL-04
+    field: rules.conflict
+    level: MUST_NOT
+    what: Tự chọn quy tắc thắng khi hai quy tắc xung đột
+    why: Thứ tự ưu tiên là quyết định nghiệp vụ
+    how: Mỗi precedence trỏ tới quyết định của người có quyền
+  - id: RUL-05
+    field: rules.permission
+    level: MUST
+    what: Quy tắc về quyền nêu cả người được làm và kết quả khi người khác thử làm
+    why: Chỉ nêu phía được phép sẽ bỏ sót kiểm tra từ chối
+    how: Kiểm tra denied_result của từng quy tắc về quyền

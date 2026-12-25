@@ -2,7 +2,22 @@
   "review": {
     "revision": null,
     "reviewer": null,
-    "findings": null,
+    "findings": [
+      {
+        "id": "FND-001",
+        "severity": "MINOR",
+        "location": "",
+        "scenario": "",
+        "impact": "",
+        "evidence": "",
+        "verification": "",
+        "owner": "",
+        "status": "open"
+      }
+    ],
+    "questions": [],
+    "not_reviewed": [],
+    "checks_not_run": [],
     "evidence": null,
     "decision": null
   }

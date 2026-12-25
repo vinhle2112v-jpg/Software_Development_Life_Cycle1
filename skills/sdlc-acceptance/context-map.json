@@ -14,8 +14,8 @@
       "level": "MUST",
       "authority": "contract",
       "what": "Xác minh acceptance",
-      "why": "Định nghĩa hành vi có thể kiểm thử",
-      "how": "Chốt hành vi, ngoại lệ và tiêu chí nghiệm thu",
+      "why": "AC thiếu liên kết hoặc thiếu kết quả đo được không chứng minh được yêu cầu",
+      "how": "Đối chiếu hai chiều refs với yêu cầu, quy tắc và NFR rồi đọc given, when, then",
       "verify": "output+sha256",
       "failure": "BLOCKED"
     }
@@ -25,9 +25,9 @@
   "id": "sdlc-acceptance",
   "phase": 2,
   "what": "Viết tiêu chí nghiệm thu và đối chiếu độ bao phủ. Dùng khi cần chứng minh yêu cầu có thể kiểm tra.",
-  "why": "Định nghĩa hành vi có thể kiểm thử",
-  "when": "Viết tiêu chí nghiệm thu và đối chiếu độ bao phủ. Dùng khi cần chứng minh yêu cầu có thể kiểm tra.",
-  "when_not": "Không chọn công nghệ thay cho yêu cầu nghiệp vụ",
+  "why": "Tiêu chí mơ hồ khiến tranh cãi chỉ xuất hiện lúc bàn giao",
+  "when": "Đã có yêu cầu, quy tắc hoặc cam kết chất lượng và cần xác định thế nào là đạt",
+  "when_not": "Kết quả mong muốn chưa rõ, hoặc phần đang xét không có hành vi hay kết quả quan sát được",
   "where": "specialist",
   "who": {
     "policy": "authority.json",
@@ -101,8 +101,8 @@
     "authority_policy",
     "source_revision"
   ],
-  "pattern": "Gắn từng yêu cầu với tình huống biên",
-  "anti_pattern": "Bỏ qua trường hợp từ chối",
+  "pattern": "Phân bổ giảm giá 100.000đ cho ba dòng hàng thành 33.334đ, 33.333đ, 33.333đ và tổng đúng 100.000đ",
+  "anti_pattern": "Viết \"Hệ thống phân bổ giảm giá chính xác\" mà không có dữ liệu đầu và kết quả",
   "rules": [
     "SCOPE",
     "DATA",
@@ -157,5 +157,74 @@
       "level": 4
     }
   },
-  "lifecycle": "ACTIVE"
+  "lifecycle": "ACTIVE",
+  "which": {
+    "sdlc-clarification": "Kết quả mong muốn chưa rõ",
+    "sdlc-scenarios": "Thiếu luồng hoặc ngoại lệ để viết tiêu chí",
+    "sdlc-test-design": "Đã có AC, cần dữ liệu, môi trường và ca kiểm thử"
+  },
+  "missing_input": "Trả NEEDS_INPUT kèm ID yêu cầu thiếu kết quả, không tự đặt ngưỡng",
+  "done": [
+    "Không còn yêu cầu must, NFR bắt buộc hoặc quy tắc thiếu AC",
+    "Không còn AC mồ côi",
+    "Mỗi AC có đủ given, when, then, method và refs",
+    "Mỗi điều kiện từ chối có ca kiểm tra dữ liệu không đổi"
+  ],
+  "skill_rules": [
+    {
+      "id": "ACP-01",
+      "field": "acceptance.coverage",
+      "level": "MUST",
+      "what": "Mỗi yêu cầu must, NFR bắt buộc và quy tắc có ít nhất một AC liên kết trực tiếp",
+      "why": "Mục không có AC sẽ không ai kiểm tra",
+      "how": "Lập danh sách ID cần phủ và trừ đi các ID có trong refs",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "ACP-02",
+      "field": "acceptance.observable",
+      "level": "MUST",
+      "what": "Mỗi AC có trạng thái đầu, một hành động và kết quả quan sát hoặc đo được",
+      "why": "Kết quả không quan sát được thì ai cũng có thể kết luận khác nhau",
+      "how": "Thử mô tả một bản cài đặt sai vẫn qua được AC",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "ACP-03",
+      "field": "acceptance.negative",
+      "level": "MUST",
+      "what": "Quy tắc có điều kiện từ chối phải có ca bị từ chối và nêu dữ liệu không đổi",
+      "why": "Thông báo lỗi đúng vẫn có thể đi kèm dữ liệu đã bị ghi",
+      "how": "Kiểm tra unchanged của các ca negative",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "ACP-04",
+      "field": "acceptance.threshold",
+      "level": "MUST",
+      "what": "Tiêu chí chất lượng nêu ngưỡng đã duyệt, cách đo, môi trường và mức tải",
+      "why": "Cùng một con số cho kết quả khác nhau ở môi trường khác nhau",
+      "how": "Mở nguồn của ngưỡng và đối chiếu điều kiện đo",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    },
+    {
+      "id": "ACP-05",
+      "field": "acceptance.result",
+      "level": "MUST_NOT",
+      "what": "Ghi AC là đã đạt khi mới viết xong tiêu chí",
+      "why": "Viết tiêu chí không phải là bằng chứng kiểm chứng",
+      "how": "Kết quả chỉ được ghi ở bước kiểm chứng kèm báo cáo chạy thật",
+      "authority": "skill",
+      "verify": "file+sha256",
+      "failure": "BLOCKED"
+    }
+  ]
 }
